@@ -1,0 +1,40 @@
+{
+  "title": "Four same-sign shifts fail the magnitude test",
+  "inputs": {
+    "decisions": "fb1e8e21720a31bc38ab3a4c7509735647eaa4a81f818ac4e7d107cc93f33c3e",
+    "mechanisms": "800fe10f8860157aba9edfb24610187082ddcde992fdc014ace8b26cb09dacc5"
+  },
+  "panels": [
+    {
+      "panel": "F13a",
+      "recipe": "reserved",
+      "x": "Pressure (atm)",
+      "y": "Marker (K)",
+      "title": ""
+    },
+    {
+      "panel": "F13b",
+      "recipe": "scatter",
+      "x": "Sector shift (K)",
+      "y": "Refit shift (K)",
+      "title": ""
+    },
+    {
+      "panel": "F13c",
+      "recipe": "B",
+      "x": "B (K)",
+      "y": "Pressure (atm)",
+      "title": ""
+    },
+    {
+      "panel": "F13d",
+      "recipe": "table",
+      "x": "",
+      "y": "",
+      "title": ""
+    }
+  ],
+  "run": "6455e5ffb37175b75b06557b37e01573effa2555990631f352432c4a5a790607",
+  "coordinates": "8606c0a6a631a1bf0bb8836041c11172639579e38db00b673d856eed04c608e1",
+  "dpi": 300
+}

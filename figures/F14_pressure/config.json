@@ -1,0 +1,42 @@
+{
+  "title": "Pressure offsets do not identify a unique mechanism",
+  "inputs": {
+    "development_markers": "3b8899e64337a3124f8a38beb8d5e728b767b11f0242249788223c5f30716492",
+    "mechanisms": "800fe10f8860157aba9edfb24610187082ddcde992fdc014ace8b26cb09dacc5",
+    "protocol/spectrum_forecasts": "91e479e96833f100e04425fcef9374b6786501953a4883b85df1b396d0281afc",
+    "resolution": "36300303dbb87cd0538a68f3b760423831c0b5e00671a649d7d2b143d18254ca"
+  },
+  "panels": [
+    {
+      "panel": "F14a",
+      "recipe": "pressure",
+      "x": "Pressure (atm)",
+      "y": "Temperature (K)",
+      "title": ""
+    },
+    {
+      "panel": "F14b",
+      "recipe": "offsets",
+      "x": "Pressure (atm)",
+      "y": "Shift (K)",
+      "title": ""
+    },
+    {
+      "panel": "F14c",
+      "recipe": "forecast",
+      "x": "Pressure (atm)",
+      "y": "Absolute error (K)",
+      "title": ""
+    },
+    {
+      "panel": "F14d",
+      "recipe": "errors",
+      "x": "Candidate",
+      "y": "Absolute error (K)",
+      "title": ""
+    }
+  ],
+  "run": "aff3e3c266fe1aceaffdd695e6536e8e199f13643079ef5aa3ae661e4d6f7496",
+  "coordinates": "f5271f61efa5fffbaa665decd24604164361bde340f933f82617fca1a02ea801",
+  "dpi": 300
+}

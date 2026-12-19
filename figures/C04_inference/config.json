@@ -1,0 +1,43 @@
+{
+  "title": "What can be inferred about the liquid?",
+  "inputs": {
+    "calorimetry": "5de932da40357338d20ec292bef321cfe9220c1ebbaa6a5b2dc12d7a3de5ee53",
+    "external_validation": "88fe801f9d8ea5892aa33c360b6b320794183622981fedae37a99faa21f657cc",
+    "models": "fc66a96ed29f3d519b00593389a38e7e1a24e0cadaf6e47b278ac6054c2ee975",
+    "reference": "6ed98a5759addbe242d56806f71e5dd877a27a66e337bf29c83cf4be6f054cfb",
+    "reference_paths": "4a8de21cea8b1e969a88ad3b61dac5573eb20a40ba746ac23ab6c5303e56f762"
+  },
+  "panels": [
+    {
+      "panel": "C04a",
+      "recipe": "errorsR",
+      "x": "Temperature (K)",
+      "y": "Signed error (%)",
+      "title": ""
+    },
+    {
+      "panel": "C04b",
+      "recipe": "medians",
+      "x": "Pressure (atm)",
+      "y": "TV (%)",
+      "title": ""
+    },
+    {
+      "panel": "C04c",
+      "recipe": "extres",
+      "x": "Temperature (K)",
+      "y": "Heat-capacity residual / \u03c3",
+      "title": ""
+    },
+    {
+      "panel": "C04d",
+      "recipe": "cals",
+      "x": "Temperature (K)",
+      "y": "Integral / fit \u2212 1 (%)",
+      "title": ""
+    }
+  ],
+  "run": "8af7e4d106207304addd3dd56d27bbc9d00d292feb50a0e89b0b497457028303",
+  "coordinates": "ecd677c319a1620df2a308b52f06e83db2d5f2c1c6f8532b04614befddab379b",
+  "dpi": 300
+}

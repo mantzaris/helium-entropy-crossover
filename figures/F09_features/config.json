@@ -1,0 +1,39 @@
+{
+  "title": "Generator and feature effects separate",
+  "inputs": {
+    "models": "fc66a96ed29f3d519b00593389a38e7e1a24e0cadaf6e47b278ac6054c2ee975"
+  },
+  "panels": [
+    {
+      "panel": "F09a",
+      "recipe": "model",
+      "x": "Temperature (K)",
+      "y": "TV (%)",
+      "title": ""
+    },
+    {
+      "panel": "F09b",
+      "recipe": "swap",
+      "x": "F7 TV (%)",
+      "y": "Log-feature TV (%)",
+      "title": ""
+    },
+    {
+      "panel": "F09c",
+      "recipe": "deltas",
+      "x": "Pressure (atm)",
+      "y": "RBF \u2212 Shannon (pp)",
+      "title": ""
+    },
+    {
+      "panel": "F09d",
+      "recipe": "efficiency",
+      "x": "TV (%)",
+      "y": "Absolute response error (%)",
+      "title": ""
+    }
+  ],
+  "run": "c9ab70afb6384bb59da8ab820a10d9eadc81792c78e79bc7b98f031b1c9f2b87",
+  "coordinates": "bee6b267e7e8e727b0842215090c75530a242c34a62242a4425b96076a89707f",
+  "dpi": 300
+}

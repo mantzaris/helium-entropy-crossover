@@ -1,0 +1,44 @@
+{
+  "title": "Scope and the largest pressure disagreement",
+  "inputs": {
+    "development_markers": "3b8899e64337a3124f8a38beb8d5e728b767b11f0242249788223c5f30716492",
+    "mechanisms": "800fe10f8860157aba9edfb24610187082ddcde992fdc014ace8b26cb09dacc5",
+    "peaks": "0bb65d7ca20d29fe5d36fcb7b7603e92df8f0ad299b79756f9bb1cd73e75dfd4",
+    "reserved_markers": "e1116f46ab25bc32bb2df46455407a43106aca618f8023d379c2c1d0d6a87f7f",
+    "reserved_paths": "134b0d549953103c2073d66a55c184d8a9dd6adabc7c2989d277fdfcd2f9d629",
+    "states": "d91d8ae10c8ffb4c45157151e28c266847a666adf57aadb5a9b8fd174f0f5878"
+  },
+  "panels": [
+    {
+      "panel": "F20a",
+      "recipe": "map",
+      "x": "Temperature (K)",
+      "y": "Pressure (atm)",
+      "title": ""
+    },
+    {
+      "panel": "F20b",
+      "recipe": "markers",
+      "x": "Pressure (atm)",
+      "y": "Temperature (K)",
+      "title": ""
+    },
+    {
+      "panel": "F20c",
+      "recipe": "coverage",
+      "x": "Width (mK)",
+      "y": "Pressure (atm)",
+      "title": ""
+    },
+    {
+      "panel": "F20d",
+      "recipe": "worst",
+      "x": "Temperature (K)",
+      "y": "Score range scaled to [0, 1]",
+      "title": ""
+    }
+  ],
+  "run": "7cf8266e01d15ffe48e0e72fcd12dd6b2afa070381c4a026a8826abc673af101",
+  "coordinates": "3e2deb91385564fac76e92f0d340e13e0be8dc959a4a1cbd7bc6a829b7f4325d",
+  "dpi": 300
+}

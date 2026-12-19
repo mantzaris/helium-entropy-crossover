@@ -1,0 +1,4 @@
+question,decision,tracking,stable,lower,upper,eligible,rule,wins
+width,mixed or unresolved,4.0,0.0,0.12943540953174615,0.1557014304552241,4,4 of 5 and conservative median tracking error <= 0.02 K,
+pressure,unresolved,,,,,4,median margin 0.01 K and 4 paired wins,
+conditional,not supported,,,,,5,>=10% lower median TV and improved response in 4/5,2.0

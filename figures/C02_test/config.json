@@ -1,0 +1,48 @@
+{
+  "title": "Coarsening moves the peak farther than predicted",
+  "inputs": {
+    "mechanisms": "800fe10f8860157aba9edfb24610187082ddcde992fdc014ace8b26cb09dacc5",
+    "profiles": "2b0df23b4bb06e53cfd2febffcbb2406cf8d1ba350ac76f8dd981660fc8a22fc",
+    "resolution": "36300303dbb87cd0538a68f3b760423831c0b5e00671a649d7d2b143d18254ca"
+  },
+  "panels": [
+    {
+      "panel": "C02a",
+      "recipe": "zoomlo",
+      "x": "Energy / $k_B$ (K)",
+      "y": "Mass density (K\u207b\u00b9)",
+      "title": ""
+    },
+    {
+      "panel": "C02b",
+      "recipe": "zoomhi",
+      "x": "Energy / $k_B$ (K)",
+      "y": "Mass density (K\u207b\u00b9)",
+      "title": ""
+    },
+    {
+      "panel": "C02c",
+      "recipe": "prediction",
+      "x": "Width (mK)",
+      "y": "Sector switch (K)",
+      "title": ""
+    },
+    {
+      "panel": "C02d",
+      "recipe": "scatter",
+      "x": "Sector shift (K)",
+      "y": "Refit shift (K)",
+      "title": ""
+    },
+    {
+      "panel": "C02e",
+      "recipe": "B",
+      "x": "B (K)",
+      "y": "Pressure (atm)",
+      "title": ""
+    }
+  ],
+  "run": "99516883ada1ec79355a0b9a1adc29b709e55d83b5ce6ce785c6f46fe6f2b80c",
+  "coordinates": "6b936ca600f1ebfe5db3d6c05968e68a38df190d11155ebd89bdf5d2796a5736",
+  "dpi": 300
+}
