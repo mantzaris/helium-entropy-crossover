@@ -1,0 +1,370 @@
+panel,series,x,y,x_label,y_label
+F04a,Chord,0.015625,0.03125,Width / (curvature × spacing²),Admitted length / spacing
+F04a,Chord,0.03125,0.0625,Width / (curvature × spacing²),Admitted length / spacing
+F04a,Chord,0.0625,0.125,Width / (curvature × spacing²),Admitted length / spacing
+F04a,Chord,0.125,0.25,Width / (curvature × spacing²),Admitted length / spacing
+F04a,Chord,0.25,0.5,Width / (curvature × spacing²),Admitted length / spacing
+F04a,Chord,0.5,1,Width / (curvature × spacing²),Admitted length / spacing
+F04a,Chord,1,2,Width / (curvature × spacing²),Admitted length / spacing
+F04a,Chord,2,2.6666666666667,Width / (curvature × spacing²),Admitted length / spacing
+F04a,Chord,4,4,Width / (curvature × spacing²),Admitted length / spacing
+F04a,Chord,8,5.6,Width / (curvature × spacing²),Admitted length / spacing
+F04a,Chord,16,8,Width / (curvature × spacing²),Admitted length / spacing
+F04a,Chord,32,11.272727272727,Width / (curvature × spacing²),Admitted length / spacing
+F04a,Chord,64,16,Width / (curvature × spacing²),Admitted length / spacing
+F04a,"Smooth, slope ½",0.015625,0.25,Width / (curvature × spacing²),Admitted length / spacing
+F04a,"Smooth, slope ½",0.03125,0.35355339059327,Width / (curvature × spacing²),Admitted length / spacing
+F04a,"Smooth, slope ½",0.0625,0.5,Width / (curvature × spacing²),Admitted length / spacing
+F04a,"Smooth, slope ½",0.125,0.70710678118655,Width / (curvature × spacing²),Admitted length / spacing
+F04a,"Smooth, slope ½",0.25,1,Width / (curvature × spacing²),Admitted length / spacing
+F04a,"Smooth, slope ½",0.5,1.4142135623731,Width / (curvature × spacing²),Admitted length / spacing
+F04a,"Smooth, slope ½",1,2,Width / (curvature × spacing²),Admitted length / spacing
+F04a,"Smooth, slope ½",2,2.8284271247462,Width / (curvature × spacing²),Admitted length / spacing
+F04a,"Smooth, slope ½",4,4,Width / (curvature × spacing²),Admitted length / spacing
+F04a,"Smooth, slope ½",8,5.6568542494924,Width / (curvature × spacing²),Admitted length / spacing
+F04a,"Smooth, slope ½",16,8,Width / (curvature × spacing²),Admitted length / spacing
+F04a,"Smooth, slope ½",32,11.313708498985,Width / (curvature × spacing²),Admitted length / spacing
+F04a,"Smooth, slope ½",64,16,Width / (curvature × spacing²),Admitted length / spacing
+F04a,Slope 1,0.015625,0.03125,Width / (curvature × spacing²),Admitted length / spacing
+F04a,Slope 1,0.03125,0.0625,Width / (curvature × spacing²),Admitted length / spacing
+F04a,Slope 1,0.0625,0.125,Width / (curvature × spacing²),Admitted length / spacing
+F04a,Slope 1,0.125,0.25,Width / (curvature × spacing²),Admitted length / spacing
+F04a,Slope 1,0.25,0.5,Width / (curvature × spacing²),Admitted length / spacing
+F04a,Slope 1,0.5,1,Width / (curvature × spacing²),Admitted length / spacing
+F04a,Slope 1,1,2,Width / (curvature × spacing²),Admitted length / spacing
+F04b,θ = 0,0.015625,0.03125,Width / (curvature × spacing²),Admitted length / spacing
+F04b,θ = 0,0.03125,0.0625,Width / (curvature × spacing²),Admitted length / spacing
+F04b,θ = 0,0.0625,0.125,Width / (curvature × spacing²),Admitted length / spacing
+F04b,θ = 0,0.125,0.25,Width / (curvature × spacing²),Admitted length / spacing
+F04b,θ = 0,0.25,0.5,Width / (curvature × spacing²),Admitted length / spacing
+F04b,θ = 0,0.5,1,Width / (curvature × spacing²),Admitted length / spacing
+F04b,θ = 0,1,2,Width / (curvature × spacing²),Admitted length / spacing
+F04b,θ = 0,2,2.6666666666667,Width / (curvature × spacing²),Admitted length / spacing
+F04b,θ = 0,4,4,Width / (curvature × spacing²),Admitted length / spacing
+F04b,θ = 0,8,5.6,Width / (curvature × spacing²),Admitted length / spacing
+F04b,θ = 0,16,8,Width / (curvature × spacing²),Admitted length / spacing
+F04b,θ = 0,32,11.272727272727,Width / (curvature × spacing²),Admitted length / spacing
+F04b,θ = 0,64,16,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.0,0.015625,0.03125,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.0,0.03125,0.0625,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.0,0.0625,0.125,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.0,0.125,0.25,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.0,0.25,0.5,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.0,0.5,1,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.0,1,2,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.0,2,2.6666666666667,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.0,4,4,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.0,8,5.6,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.0,16,8,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.0,32,11.272727272727,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.0,64,16,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.0,0.015625,0.03125,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.0,0.03125,0.0625,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.0,0.0625,0.125,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.0,0.125,0.25,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.0,0.25,0.5,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.0,0.5,1,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.0,1,2,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.0,2,2.6666666666667,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.0,4,4,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.0,8,5.6,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.0,16,8,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.0,32,11.272727272727,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.0,64,16,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.0,0.015625,0.03125,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.0,0.03125,0.0625,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.0,0.0625,0.125,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.0,0.125,0.25,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.0,0.25,0.5,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.0,0.5,1,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.0,1,2,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.0,2,2.6666666666667,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.0,4,4,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.0,8,5.6,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.0,16,8,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.0,32,11.272727272727,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.0,64,16,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.0,0.015625,0.03125,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.0,0.03125,0.0625,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.0,0.0625,0.125,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.0,0.125,0.25,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.0,0.25,0.5,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.0,0.5,1,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.0,1,2,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.0,2,2.6666666666667,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.0,4,4,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.0,8,5.6,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.0,16,8,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.0,32,11.272727272727,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.0,64,16,Width / (curvature × spacing²),Admitted length / spacing
+F04b,θ = 0.125,0.015625,0.033333333333333,Width / (curvature × spacing²),Admitted length / spacing
+F04b,θ = 0.125,0.03125,0.066666666666667,Width / (curvature × spacing²),Admitted length / spacing
+F04b,θ = 0.125,0.0625,0.13333333333333,Width / (curvature × spacing²),Admitted length / spacing
+F04b,θ = 0.125,0.125,0.26666666666667,Width / (curvature × spacing²),Admitted length / spacing
+F04b,θ = 0.125,0.25,0.53333333333333,Width / (curvature × spacing²),Admitted length / spacing
+F04b,θ = 0.125,0.5,1.0666666666667,Width / (curvature × spacing²),Admitted length / spacing
+F04b,θ = 0.125,1,1.8909090909091,Width / (curvature × spacing²),Admitted length / spacing
+F04b,θ = 0.125,2,2.6853146853147,Width / (curvature × spacing²),Admitted length / spacing
+F04b,θ = 0.125,4,3.9514170040486,Width / (curvature × spacing²),Admitted length / spacing
+F04b,θ = 0.125,8,5.6140350877193,Width / (curvature × spacing²),Admitted length / spacing
+F04b,θ = 0.125,16,7.976354679803,Width / (curvature × spacing²),Admitted length / spacing
+F04b,θ = 0.125,32,11.278552971576,Width / (curvature × spacing²),Admitted length / spacing
+F04b,θ = 0.125,64,15.988255444091,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.125,0.015625,0.033333333333333,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.125,0.03125,0.066666666666667,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.125,0.0625,0.13333333333333,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.125,0.125,0.26666666666667,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.125,0.25,0.53333333333333,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.125,0.5,1.0666666666667,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.125,1,1.8909090909091,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.125,2,2.6853146853147,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.125,4,3.9514170040486,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.125,8,5.6140350877193,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.125,16,7.976354679803,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.125,32,11.278552971576,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.125,64,15.988255444091,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.125,0.015625,0.033333333333333,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.125,0.03125,0.066666666666667,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.125,0.0625,0.13333333333333,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.125,0.125,0.26666666666667,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.125,0.25,0.53333333333333,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.125,0.5,1.0666666666667,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.125,1,1.8909090909091,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.125,2,2.6853146853147,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.125,4,3.9514170040486,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.125,8,5.6140350877193,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.125,16,7.976354679803,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.125,32,11.278552971576,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.125,64,15.988255444091,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.125,0.015625,0.033333333333333,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.125,0.03125,0.066666666666667,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.125,0.0625,0.13333333333333,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.125,0.125,0.26666666666667,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.125,0.25,0.53333333333333,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.125,0.5,1.0666666666667,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.125,1,1.8909090909091,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.125,2,2.6853146853147,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.125,4,3.9514170040486,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.125,8,5.6140350877193,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.125,16,7.976354679803,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.125,32,11.278552971576,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.125,64,15.988255444091,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.125,0.015625,0.033333333333333,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.125,0.03125,0.066666666666667,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.125,0.0625,0.13333333333333,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.125,0.125,0.26666666666667,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.125,0.25,0.53333333333333,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.125,0.5,1.0666666666667,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.125,1,1.8909090909091,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.125,2,2.6853146853147,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.125,4,3.9514170040486,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.125,8,5.6140350877193,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.125,16,7.976354679803,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.125,32,11.278552971576,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.125,64,15.988255444091,Width / (curvature × spacing²),Admitted length / spacing
+F04b,θ = 0.25,0.015625,0.041666666666667,Width / (curvature × spacing²),Admitted length / spacing
+F04b,θ = 0.25,0.03125,0.083333333333333,Width / (curvature × spacing²),Admitted length / spacing
+F04b,θ = 0.25,0.0625,0.16666666666667,Width / (curvature × spacing²),Admitted length / spacing
+F04b,θ = 0.25,0.125,0.33333333333333,Width / (curvature × spacing²),Admitted length / spacing
+F04b,θ = 0.25,0.25,0.66666666666667,Width / (curvature × spacing²),Admitted length / spacing
+F04b,θ = 0.25,0.5,1.3333333333333,Width / (curvature × spacing²),Admitted length / spacing
+F04b,θ = 0.25,1,1.8666666666667,Width / (curvature × spacing²),Admitted length / spacing
+F04b,θ = 0.25,2,2.7428571428571,Width / (curvature × spacing²),Admitted length / spacing
+F04b,θ = 0.25,4,3.9365079365079,Width / (curvature × spacing²),Admitted length / spacing
+F04b,θ = 0.25,8,5.6223776223776,Width / (curvature × spacing²),Admitted length / spacing
+F04b,θ = 0.25,16,7.9686274509804,Width / (curvature × spacing²),Admitted length / spacing
+F04b,θ = 0.25,32,11.296066252588,Width / (curvature × spacing²),Admitted length / spacing
+F04b,θ = 0.25,64,15.984359726295,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.25,0.015625,0.041666666666667,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.25,0.03125,0.083333333333333,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.25,0.0625,0.16666666666667,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.25,0.125,0.33333333333333,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.25,0.25,0.66666666666667,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.25,0.5,1.3333333333333,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.25,1,1.8666666666667,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.25,2,2.7428571428571,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.25,4,3.9365079365079,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.25,8,5.6223776223776,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.25,16,7.9686274509804,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.25,32,11.296066252588,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.25,64,15.984359726295,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.25,0.015625,0.041666666666667,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.25,0.03125,0.083333333333333,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.25,0.0625,0.16666666666667,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.25,0.125,0.33333333333333,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.25,0.25,0.66666666666667,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.25,0.5,1.3333333333333,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.25,1,1.8666666666667,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.25,2,2.7428571428571,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.25,4,3.9365079365079,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.25,8,5.6223776223776,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.25,16,7.9686274509804,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.25,32,11.296066252588,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.25,64,15.984359726295,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.25,0.015625,0.041666666666667,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.25,0.03125,0.083333333333333,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.25,0.0625,0.16666666666667,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.25,0.125,0.33333333333333,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.25,0.25,0.66666666666667,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.25,0.5,1.3333333333333,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.25,1,1.8666666666667,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.25,2,2.7428571428571,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.25,4,3.9365079365079,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.25,8,5.6223776223776,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.25,16,7.9686274509804,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.25,32,11.296066252588,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.25,64,15.984359726295,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.25,0.015625,0.041666666666667,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.25,0.03125,0.083333333333333,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.25,0.0625,0.16666666666667,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.25,0.125,0.33333333333333,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.25,0.25,0.66666666666667,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.25,0.5,1.3333333333333,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.25,1,1.8666666666667,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.25,2,2.7428571428571,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.25,4,3.9365079365079,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.25,8,5.6223776223776,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.25,16,7.9686274509804,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.25,32,11.296066252588,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.25,64,15.984359726295,Width / (curvature × spacing²),Admitted length / spacing
+F04b,θ = 0.5,0.015625,1.015625,Width / (curvature × spacing²),Admitted length / spacing
+F04b,θ = 0.5,0.03125,1.03125,Width / (curvature × spacing²),Admitted length / spacing
+F04b,θ = 0.5,0.0625,1.0625,Width / (curvature × spacing²),Admitted length / spacing
+F04b,θ = 0.5,0.125,1.125,Width / (curvature × spacing²),Admitted length / spacing
+F04b,θ = 0.5,0.25,1.25,Width / (curvature × spacing²),Admitted length / spacing
+F04b,θ = 0.5,0.5,1.5,Width / (curvature × spacing²),Admitted length / spacing
+F04b,θ = 0.5,1,2,Width / (curvature × spacing²),Admitted length / spacing
+F04b,θ = 0.5,2,3,Width / (curvature × spacing²),Admitted length / spacing
+F04b,θ = 0.5,4,4,Width / (curvature × spacing²),Admitted length / spacing
+F04b,θ = 0.5,8,5.6666666666667,Width / (curvature × spacing²),Admitted length / spacing
+F04b,θ = 0.5,16,8,Width / (curvature × spacing²),Admitted length / spacing
+F04b,θ = 0.5,32,11.333333333333,Width / (curvature × spacing²),Admitted length / spacing
+F04b,θ = 0.5,64,16,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.5,0.015625,1.015625,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.5,0.03125,1.03125,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.5,0.0625,1.0625,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.5,0.125,1.125,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.5,0.25,1.25,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.5,0.5,1.5,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.5,1,2,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.5,2,3,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.5,4,4,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.5,8,5.6666666666667,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.5,16,8,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.5,32,11.333333333333,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.5,64,16,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.5,0.015625,1.015625,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.5,0.03125,1.03125,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.5,0.0625,1.0625,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.5,0.125,1.125,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.5,0.25,1.25,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.5,0.5,1.5,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.5,1,2,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.5,2,3,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.5,4,4,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.5,8,5.6666666666667,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.5,16,8,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.5,32,11.333333333333,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.5,64,16,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.5,0.015625,1.015625,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.5,0.03125,1.03125,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.5,0.0625,1.0625,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.5,0.125,1.125,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.5,0.25,1.25,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.5,0.5,1.5,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.5,1,2,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.5,2,3,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.5,4,4,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.5,8,5.6666666666667,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.5,16,8,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.5,32,11.333333333333,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.5,64,16,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.5,0.015625,1.015625,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.5,0.03125,1.03125,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.5,0.0625,1.0625,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.5,0.125,1.125,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.5,0.25,1.25,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.5,0.5,1.5,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.5,1,2,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.5,2,3,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.5,4,4,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.5,8,5.6666666666667,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.5,16,8,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.5,32,11.333333333333,Width / (curvature × spacing²),Admitted length / spacing
+F04b,_0.5,64,16,Width / (curvature × spacing²),Admitted length / spacing
+F04c,Integral,3.90625,0.6909939206211,Width (mK),Sector switch (K)
+F04c,Integral,7.8125,0.6910076879244,Width (mK),Sector switch (K)
+F04c,Integral,15.625,0.70178086591514,Width (mK),Sector switch (K)
+F04c,Integral,31.25,0.73805595144697,Width (mK),Sector switch (K)
+F04c,Integral,62.5,0.75243502903204,Width (mK),Sector switch (K)
+F04c,Sampled,3.90625,0.69753147358501,Width (mK),Sector switch (K)
+F04c,Sampled,7.8125,0.69753147358501,Width (mK),Sector switch (K)
+F04c,Sampled,15.625,0.71180380123295,Width (mK),Sector switch (K)
+F04c,Sampled,31.25,0.73119032646353,Width (mK),Sector switch (K)
+F04c,Sampled,62.5,0.74951739416526,Width (mK),Sector switch (K)
+F04c,Smooth,3.90625,0.65144349262797,Width (mK),Sector switch (K)
+F04c,Smooth,7.8125,0.67017728954261,Width (mK),Sector switch (K)
+F04c,Smooth,15.625,0.71650005279295,Width (mK),Sector switch (K)
+F04c,Smooth,31.25,0.72535766799899,Width (mK),Sector switch (K)
+F04c,Smooth,62.5,0.74540769863799,Width (mK),Sector switch (K)
+F04d,linear,-0.095,6.5375529639034,Width (mK),Prediction − switch (mK)
+F04d,linear,-0.095,6.5034216672379,Width (mK),Prediction − switch (mK)
+F04d,linear,-0.095,6.4919724757305,Width (mK),Prediction − switch (mK)
+F04d,linear,-0.095,6.5147243594304,Width (mK),Prediction − switch (mK)
+F04d,linear,0.905,6.5237856606126,Width (mK),Prediction − switch (mK)
+F04d,linear,0.905,1.0095610425914,Width (mK),Prediction − switch (mK)
+F04d,linear,0.905,6.4918174958152,Width (mK),Prediction − switch (mK)
+F04d,linear,0.905,6.4779302913535,Width (mK),Prediction − switch (mK)
+F04d,linear,1.905,10.022935317812,Width (mK),Prediction − switch (mK)
+F04d,linear,1.905,-0.058746862526049,Width (mK),Prediction − switch (mK)
+F04d,linear,1.905,-15.833615585694,Width (mK),Prediction − switch (mK)
+F04d,linear,1.905,3.5092674685445,Width (mK),Prediction − switch (mK)
+F04d,linear,2.905,-6.8656249834384,Width (mK),Prediction − switch (mK)
+F04d,linear,2.905,1.3400608747478,Width (mK),Prediction − switch (mK)
+F04d,linear,2.905,5.085200927037,Width (mK),Prediction − switch (mK)
+F04d,linear,2.905,-8.7418349367177,Width (mK),Prediction − switch (mK)
+F04d,linear,3.905,-2.9176348667832,Width (mK),Prediction − switch (mK)
+F04d,linear,3.905,-1.2950717972718,Width (mK),Prediction − switch (mK)
+F04d,linear,3.905,-0.8567604690215,Width (mK),Prediction − switch (mK)
+F04d,linear,3.905,-4.9704095868314,Width (mK),Prediction − switch (mK)
+F04d,pchip,0,39.458239250374,Width (mK),Prediction − switch (mK)
+F04d,pchip,0,31.858034929988,Width (mK),Prediction − switch (mK)
+F04d,pchip,0,23.187098880194,Width (mK),Prediction − switch (mK)
+F04d,pchip,0,17.385597260712,Width (mK),Prediction − switch (mK)
+F04d,pchip,1,21.960819693874,Width (mK),Prediction − switch (mK)
+F04d,pchip,1,18.734599072174,Width (mK),Prediction − switch (mK)
+F04d,pchip,1,9.2315406846269,Width (mK),Prediction − switch (mK)
+F04d,pchip,1,-1.9305323587782,Width (mK),Prediction − switch (mK)
+F04d,pchip,2,0.787086468806,Width (mK),Prediction − switch (mK)
+F04d,pchip,2,6.2343691155569,Width (mK),Prediction − switch (mK)
+F04d,pchip,2,-4.875243245104,Width (mK),Prediction − switch (mK)
+F04d,pchip,2,2.4209796595734,Width (mK),Prediction − switch (mK)
+F04d,pchip,3,0.7345947342696,Width (mK),Prediction − switch (mK)
+F04d,pchip,3,8.0299310759766,Width (mK),Prediction − switch (mK)
+F04d,pchip,3,-8.7695346201661,Width (mK),Prediction − switch (mK)
+F04d,pchip,3,-3.0354860575574,Width (mK),Prediction − switch (mK)
+F04d,pchip,4,0.9536296801324,Width (mK),Prediction − switch (mK)
+F04d,pchip,4,3.1272307402036,Width (mK),Prediction − switch (mK)
+F04d,pchip,4,6.0795751415233,Width (mK),Prediction − switch (mK)
+F04d,pchip,4,-16.223427025039,Width (mK),Prediction − switch (mK)
+F04d,quad,0.095,43.635677831853,Width (mK),Prediction − switch (mK)
+F04d,quad,0.095,36.540152761609,Width (mK),Prediction − switch (mK)
+F04d,quad,0.095,28.256135891952,Width (mK),Prediction − switch (mK)
+F04d,quad,0.095,19.969029553798,Width (mK),Prediction − switch (mK)
+F04d,quad,1.095,0.2148783853173,Width (mK),Prediction − switch (mK)
+F04d,quad,1.095,20.982511055475,Width (mK),Prediction − switch (mK)
+F04d,quad,1.095,12.28688514513,Width (mK),Prediction − switch (mK)
+F04d,quad,1.095,1.5692030676408,Width (mK),Prediction − switch (mK)
+F04d,quad,2.095,-11.9082621396,Width (mK),Prediction − switch (mK)
+F04d,quad,2.095,4.9945341415048,Width (mK),Prediction − switch (mK)
+F04d,quad,2.095,-4.5391050200379,Width (mK),Prediction − switch (mK)
+F04d,quad,2.095,4.2398121904293,Width (mK),Prediction − switch (mK)
+F04d,quad,3.095,-0.9964868643709,Width (mK),Prediction − switch (mK)
+F04d,quad,3.095,6.7246100009221,Width (mK),Prediction − switch (mK)
+F04d,quad,3.095,-14.883759427984,Width (mK),Prediction − switch (mK)
+F04d,quad,3.095,-4.1426186397027,Width (mK),Prediction − switch (mK)
+F04d,quad,4.095,0.6387829604185,Width (mK),Prediction − switch (mK)
+F04d,quad,4.095,2.1781895111229,Width (mK),Prediction − switch (mK)
+F04d,quad,4.095,4.7129954601994,Width (mK),Prediction − switch (mK)
+F04d,quad,4.095,-17.354333255878,Width (mK),Prediction − switch (mK)
+F04d,Horizontal guide,,0,Width (mK),Prediction − switch (mK)

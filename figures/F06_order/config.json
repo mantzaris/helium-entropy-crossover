@@ -1,0 +1,42 @@
+{
+  "title": "The histograms allow opposite entropy rankings",
+  "inputs": {
+    "dominance": "a44af1762a741e20fa8965c74678ac3e5213a4735d82252c31405ea6c46b8295",
+    "lorenz": "17edaa75ee34b976436aae463dda8836adbd7322ed94d9007f8db1dcb7905635",
+    "rankings": "5abee0ddb08b3f679fd6f6aeea87cba9c6d5165c57597a456a95d046e86b4380",
+    "reversal": "2f21d3cd2dd9287f0316649c0e0232b5a126b68e71bb7fb4184d00210e0ca4dd"
+  },
+  "panels": [
+    {
+      "panel": "F06a",
+      "recipe": "lorenz",
+      "x": "Rank, largest mass first",
+      "y": "0.70 K minus 0.80 K",
+      "title": ""
+    },
+    {
+      "panel": "F06b",
+      "recipe": "dominance",
+      "x": "Compared temperature (K)",
+      "y": "Dominating temperature (K)",
+      "title": ""
+    },
+    {
+      "panel": "F06c",
+      "recipe": "attain",
+      "x": "Temperature (K)",
+      "y": "",
+      "title": ""
+    },
+    {
+      "panel": "F06d",
+      "recipe": "reversal",
+      "x": "Temperature (K)",
+      "y": "Score range scaled to [0, 1]",
+      "title": ""
+    }
+  ],
+  "run": "f18c57d833744e2da09545d0f5f02f42fa2c0d6b4b596428fc5d3f1067620f19",
+  "coordinates": "80ecc48bca8c612720edfbf93e6a8b82ed9c8d22d7bfea28438621ecfbcab283",
+  "dpi": 300
+}

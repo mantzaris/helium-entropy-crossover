@@ -1,0 +1,179 @@
+panel,series,x,y,x_label,y_label
+F19a,Equality,0,0,Predicted exponent,Fitted log slope
+F19a,Equality,1.65,1.65,Predicted exponent,Fitted log slope
+F19a,First,0.25,0.25,Predicted exponent,Fitted log slope
+F19a,Largest,0.25,0.25,Predicted exponent,Fitted log slope
+F19a,_First,0.5,0.5,Predicted exponent,Fitted log slope
+F19a,_Largest,0.5,0.5,Predicted exponent,Fitted log slope
+F19a,_First,1,1,Predicted exponent,Fitted log slope
+F19a,_Largest,1,1,Predicted exponent,Fitted log slope
+F19a,_First,1.5,1.5,Predicted exponent,Fitted log slope
+F19a,_Largest,1.5,0.99833535564916,Predicted exponent,Fitted log slope
+F19b,β = 0.25,0.5,-0.5,Order α,Exponent of width
+F19b,β = 0.25,1.3333333333333,0.33333333333333,Order α,Exponent of width
+F19b,β = 0.25,1.5,0.375,Order α,Exponent of width
+F19b,β = 0.25,2,0.5,Order α,Exponent of width
+F19b,β = 0.25,3,0.75,Order α,Exponent of width
+F19b,β = 0.25,5,1.25,Order α,Exponent of width
+F19b,β = 0.25,10,2.5,Order α,Exponent of width
+F19b,_Fitted,0.5,-0.49903381512065,Order α,Exponent of width
+F19b,_Fitted,1.3333333333333,0.26495928509644,Order α,Exponent of width
+F19b,_Fitted,1.5,0.34794314728312,Order α,Exponent of width
+F19b,_Fitted,2,0.49906868932857,Order α,Exponent of width
+F19b,_Fitted,3,0.74999929746215,Order α,Exponent of width
+F19b,_Fitted,5,1.2499999999994,Order α,Exponent of width
+F19b,_Fitted,10,2.5,Order α,Exponent of width
+F19b,β = 0.5,0.5,-0.5,Order α,Exponent of width
+F19b,β = 0.5,1.3333333333333,0.33333333333333,Order α,Exponent of width
+F19b,β = 0.5,1.5,0.5,Order α,Exponent of width
+F19b,β = 0.5,2,1,Order α,Exponent of width
+F19b,β = 0.5,3,1.5,Order α,Exponent of width
+F19b,β = 0.5,5,2.5,Order α,Exponent of width
+F19b,β = 0.5,10,5,Order α,Exponent of width
+F19b,_Fitted,0.5,-0.49989429833594,Order α,Exponent of width
+F19b,_Fitted,1.3333333333333,0.32984018748253,Order α,Exponent of width
+F19b,_Fitted,1.5,0.49028184661639,Order α,Exponent of width
+F19b,_Fitted,2,0.91846042619667,Order α,Exponent of width
+F19b,_Fitted,3,1.4983186909647,Order α,Exponent of width
+F19b,_Fitted,5,2.4999997950207,Order α,Exponent of width
+F19b,_Fitted,10,5,Order α,Exponent of width
+F19b,β = 1,0.5,-0.5,Order α,Exponent of width
+F19b,β = 1,1.3333333333333,0.33333333333333,Order α,Exponent of width
+F19b,β = 1,1.5,0.5,Order α,Exponent of width
+F19b,β = 1,2,1,Order α,Exponent of width
+F19b,β = 1,3,2,Order α,Exponent of width
+F19b,β = 1,5,4,Order α,Exponent of width
+F19b,β = 1,10,9,Order α,Exponent of width
+F19b,_Fitted,0.5,-0.5,Order α,Exponent of width
+F19b,_Fitted,1.3333333333333,0.33333333333333,Order α,Exponent of width
+F19b,_Fitted,1.5,0.5,Order α,Exponent of width
+F19b,_Fitted,2,1,Order α,Exponent of width
+F19b,_Fitted,3,2,Order α,Exponent of width
+F19b,_Fitted,5,4,Order α,Exponent of width
+F19b,_Fitted,10,9,Order α,Exponent of width
+F19b,β = 1.5,0.5,-0.5,Order α,Exponent of width
+F19b,β = 1.5,1.3333333333333,0.33333333333333,Order α,Exponent of width
+F19b,β = 1.5,1.5,0.5,Order α,Exponent of width
+F19b,β = 1.5,2,1,Order α,Exponent of width
+F19b,β = 1.5,3,2,Order α,Exponent of width
+F19b,β = 1.5,5,4,Order α,Exponent of width
+F19b,β = 1.5,10,9,Order α,Exponent of width
+F19b,_Fitted,0.5,-0.49999858831372,Order α,Exponent of width
+F19b,_Fitted,1.3333333333333,0.33333317622587,Order α,Exponent of width
+F19b,_Fitted,1.5,0.49999983810798,Order α,Exponent of width
+F19b,_Fitted,2,0.99999987704097,Order α,Exponent of width
+F19b,_Fitted,3,1.9999999047716,Order α,Exponent of width
+F19b,_Fitted,5,3.9999998510821,Order α,Exponent of width
+F19b,_Fitted,10,8.9999995692035,Order α,Exponent of width
+F19c,β = 0.25,4,1.435917503718,−log₂(width / K),Moment / power law
+F19c,β = 0.25,5,1.5450789426005,−log₂(width / K),Moment / power law
+F19c,β = 0.25,6,1.6542421823537,−log₂(width / K),Moment / power law
+F19c,β = 0.25,7,1.7634058725983,−log₂(width / K),Moment / power law
+F19c,β = 0.25,8,1.872569675483,−log₂(width / K),Moment / power law
+F19c,β = 0.25,9,1.9817335065287,−log₂(width / K),Moment / power law
+F19c,β = 0.25,10,2.0908973446148,−log₂(width / K),Moment / power law
+F19c,β = 0.25,11,2.2000611844609,−log₂(width / K),Moment / power law
+F19c,β = 0.25,12,2.3092250247471,−log₂(width / K),Moment / power law
+F19c,β = 0.25,13,2.4183888651432,−log₂(width / K),Moment / power law
+F19c,β = 0.25,14,2.5275527055669,−log₂(width / K),Moment / power law
+F19c,β = 0.5,4,1.6908125142595,−log₂(width / K),Moment / power law
+F19c,β = 0.5,5,1.8640916851169,−log₂(width / K),Moment / power law
+F19c,β = 0.5,6,2.0373765732282,−log₂(width / K),Moment / power law
+F19c,β = 0.5,7,2.210662891551,−log₂(width / K),Moment / power law
+F19c,β = 0.5,8,2.383949567483,−log₂(width / K),Moment / power law
+F19c,β = 0.5,9,2.5572363328207,−log₂(width / K),Moment / power law
+F19c,β = 0.5,10,2.7305231205101,−log₂(width / K),Moment / power law
+F19c,β = 0.5,11,2.9038099137875,−log₂(width / K),Moment / power law
+F19c,β = 0.5,12,3.0770967084618,−log₂(width / K),Moment / power law
+F19c,β = 0.5,13,3.2503835034854,−log₂(width / K),Moment / power law
+F19c,β = 0.5,14,3.4236702985963,−log₂(width / K),Moment / power law
+F19d,Equality,1e-12,1e-12,Predicted edge mass,Integrated edge mass
+F19d,Equality,0.035,0.035,Predicted edge mass,Integrated edge mass
+F19d,Lower,2.3857168731738e-05,2.385521090897e-05,Predicted edge mass,Integrated edge mass
+F19d,Lower,0.0005504507325545,0.000550436028339,Predicted edge mass,Integrated edge mass
+F19d,Lower,0.0020467309563196,0.0020467067228951,Predicted edge mass,Integrated edge mass
+F19d,Lower,0.0054212198194043,0.0054211899584757,Predicted edge mass,Integrated edge mass
+F19d,Lower,1.1928584365869e-05,1.1927559956071e-05,Predicted edge mass,Integrated edge mass
+F19d,Lower,0.0002752253662772,0.0002752169642909,Predicted edge mass,Integrated edge mass
+F19d,Lower,0.0010233654781598,0.0010233494575985,Predicted edge mass,Integrated edge mass
+F19d,Lower,0.0027106099097021,0.002710584638912,Predicted edge mass,Integrated edge mass
+F19d,Lower,3.3739131580247e-05,3.3738004540548e-05,Predicted edge mass,Integrated edge mass
+F19d,Lower,0.0007784548913968,0.0007784504330329,Predicted edge mass,Integrated edge mass
+F19d,Lower,0.0028945146769561,0.002894519625151,Predicted edge mass,Integrated edge mass
+F19d,Lower,0.0076667625932074,0.0076667999726903,Predicted edge mass,Integrated edge mass
+F19d,Lower,1.6869565790124e-05,1.6868873570199e-05,Predicted edge mass,Integrated edge mass
+F19d,Lower,0.0003892274456984,0.0003892222469025,Predicted edge mass,Integrated edge mass
+F19d,Lower,0.001447257338478,0.0014472487705663,Predicted edge mass,Integrated edge mass
+F19d,Lower,0.0038333812966037,0.0038333707389738,Predicted edge mass,Integrated edge mass
+F19d,Upper,7.3340487801612e-08,7.3348282884214e-08,Predicted edge mass,Integrated edge mass
+F19d,Upper,6.076634836593e-05,6.0769126089163e-05,Predicted edge mass,Integrated edge mass
+F19d,Upper,0.0006293248041037,0.0006293420034169,Predicted edge mass,Integrated edge mass
+F19d,Upper,0.0025543252799103,0.0025543755061763,Predicted edge mass,Integrated edge mass
+F19d,Upper,3.9767407823923e-12,3.977151487717e-12,Predicted edge mass,Integrated edge mass
+F19d,Upper,9.366282572719e-07,9.366678245626e-07,Predicted edge mass,Integrated edge mass
+F19d,Upper,5.8774096952735e-05,5.8775403054448e-05,Predicted edge mass,Integrated edge mass
+F19d,Upper,0.00052063050729,0.0005206373785601,Predicted edge mass,Integrated edge mass
+F19d,Upper,5.027718278433e-06,5.0280194420926e-06,Predicted edge mass,Integrated edge mass
+F19d,Upper,0.0003715493821313,0.0003715607573149,Predicted edge mass,Integrated edge mass
+F19d,Upper,0.0018998250189196,0.0018998676359436,Predicted edge mass,Integrated edge mass
+F19d,Upper,0.0057528886022993,0.0057529980531516,Predicted edge mass,Integrated edge mass
+F19d,Upper,5.1859556260049e-08,5.186231210516e-08,Predicted edge mass,Integrated edge mass
+F19d,Upper,4.2968296997493e-05,4.2969279049772e-05,Predicted edge mass,Integrated edge mass
+F19d,Upper,0.0004449998365506,0.0004450059173375,Predicted edge mass,Integrated edge mass
+F19d,Upper,0.0018061807267808,0.0018061984842263,Predicted edge mass,Integrated edge mass
+F19e,Matched fraction,4,0.75309681619156,−log₂(width / K),Upper / lower mass
+F19e,Matched fraction,5,0.75172924218377,−log₂(width / K),Upper / lower mass
+F19e,Matched fraction,6,0.75104760373344,−log₂(width / K),Upper / lower mass
+F19e,Matched fraction,7,0.75070731765323,−log₂(width / K),Upper / lower mass
+F19e,Matched fraction,8,0.75053730740523,−log₂(width / K),Upper / lower mass
+F19e,Matched fraction,9,0.7504523354178,−log₂(width / K),Upper / lower mass
+F19e,Matched fraction,10,0.75040985770056,−log₂(width / K),Upper / lower mass
+F19e,Matched fraction,11,0.7503886209101,−log₂(width / K),Upper / lower mass
+F19e,Matched fraction,12,0.7503780030318,−log₂(width / K),Upper / lower mass
+F19e,Matched fraction,13,0.75037269422186,−log₂(width / K),Upper / lower mass
+F19e,Matched fraction,14,0.75037003984919,−log₂(width / K),Upper / lower mass
+F19e,Common grid,4,1.1444180353024,−log₂(width / K),Upper / lower mass
+F19e,Common grid,5,0.75542537743868,−log₂(width / K),Upper / lower mass
+F19e,Common grid,6,1.0661412576817,−log₂(width / K),Upper / lower mass
+F19e,Common grid,7,1.0789018877528,−log₂(width / K),Upper / lower mass
+F19e,Common grid,8,1.1047453713072,−log₂(width / K),Upper / lower mass
+F19e,Common grid,9,1.155075729517,−log₂(width / K),Upper / lower mass
+F19e,Common grid,10,0.95404297095167,−log₂(width / K),Upper / lower mass
+F19e,Common grid,11,0.73725538381592,−log₂(width / K),Upper / lower mass
+F19e,Common grid,12,1.2065518455007,−log₂(width / K),Upper / lower mass
+F19e,Common grid,13,0.76791482862081,−log₂(width / K),Upper / lower mass
+F19e,Common grid,14,1.0158175386095,−log₂(width / K),Upper / lower mass
+F19e,Horizontal guide,,1,−log₂(width / K),Upper / lower mass
+F19f,Chord,0.015625,0.03125,Width / (curvature × spacing²),Admitted length / spacing
+F19f,Chord,0.03125,0.0625,Width / (curvature × spacing²),Admitted length / spacing
+F19f,Chord,0.0625,0.125,Width / (curvature × spacing²),Admitted length / spacing
+F19f,Chord,0.125,0.25,Width / (curvature × spacing²),Admitted length / spacing
+F19f,Chord,0.25,0.5,Width / (curvature × spacing²),Admitted length / spacing
+F19f,Chord,0.5,1,Width / (curvature × spacing²),Admitted length / spacing
+F19f,Chord,1,2,Width / (curvature × spacing²),Admitted length / spacing
+F19f,Chord,2,2.6666666666667,Width / (curvature × spacing²),Admitted length / spacing
+F19f,Chord,4,4,Width / (curvature × spacing²),Admitted length / spacing
+F19f,Chord,8,5.6,Width / (curvature × spacing²),Admitted length / spacing
+F19f,Chord,16,8,Width / (curvature × spacing²),Admitted length / spacing
+F19f,Chord,32,11.272727272727,Width / (curvature × spacing²),Admitted length / spacing
+F19f,Chord,64,16,Width / (curvature × spacing²),Admitted length / spacing
+F19f,"Smooth, slope ½",0.015625,0.25,Width / (curvature × spacing²),Admitted length / spacing
+F19f,"Smooth, slope ½",0.03125,0.35355339059327,Width / (curvature × spacing²),Admitted length / spacing
+F19f,"Smooth, slope ½",0.0625,0.5,Width / (curvature × spacing²),Admitted length / spacing
+F19f,"Smooth, slope ½",0.125,0.70710678118655,Width / (curvature × spacing²),Admitted length / spacing
+F19f,"Smooth, slope ½",0.25,1,Width / (curvature × spacing²),Admitted length / spacing
+F19f,"Smooth, slope ½",0.5,1.4142135623731,Width / (curvature × spacing²),Admitted length / spacing
+F19f,"Smooth, slope ½",1,2,Width / (curvature × spacing²),Admitted length / spacing
+F19f,"Smooth, slope ½",2,2.8284271247462,Width / (curvature × spacing²),Admitted length / spacing
+F19f,"Smooth, slope ½",4,4,Width / (curvature × spacing²),Admitted length / spacing
+F19f,"Smooth, slope ½",8,5.6568542494924,Width / (curvature × spacing²),Admitted length / spacing
+F19f,"Smooth, slope ½",16,8,Width / (curvature × spacing²),Admitted length / spacing
+F19f,"Smooth, slope ½",32,11.313708498985,Width / (curvature × spacing²),Admitted length / spacing
+F19f,"Smooth, slope ½",64,16,Width / (curvature × spacing²),Admitted length / spacing
+F19f,Slope 1,0.015625,0.03125,Width / (curvature × spacing²),Admitted length / spacing
+F19f,Slope 1,0.03125,0.0625,Width / (curvature × spacing²),Admitted length / spacing
+F19f,Slope 1,0.0625,0.125,Width / (curvature × spacing²),Admitted length / spacing
+F19f,Slope 1,0.125,0.25,Width / (curvature × spacing²),Admitted length / spacing
+F19f,Slope 1,0.25,0.5,Width / (curvature × spacing²),Admitted length / spacing
+F19f,Slope 1,0.5,1,Width / (curvature × spacing²),Admitted length / spacing
+F19f,Slope 1,1,2,Width / (curvature × spacing²),Admitted length / spacing

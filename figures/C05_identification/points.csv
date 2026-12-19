@@ -1,0 +1,159 @@
+panel,series,x,y,x_label,y_label
+C05a,Larger,1,0.59038636931976,Pair index,Bin mass (%)
+C05a,Larger,2,0.5803229457017,Pair index,Bin mass (%)
+C05a,Larger,3,0.57276312186178,Pair index,Bin mass (%)
+C05a,Larger,4,0.17766254910289,Pair index,Bin mass (%)
+C05a,Larger,5,0.12581708075458,Pair index,Bin mass (%)
+C05a,Larger,6,0.10187300296853,Pair index,Bin mass (%)
+C05a,Larger,7,0.06700312047008,Pair index,Bin mass (%)
+C05a,Smaller,1,0.52635318439893,Pair index,Bin mass (%)
+C05a,Smaller,2,0.51486288555673,Pair index,Bin mass (%)
+C05a,Smaller,3,0.50873144464425,Pair index,Bin mass (%)
+C05a,Smaller,4,0.11271668152945,Pair index,Bin mass (%)
+C05a,Smaller,5,0.06195735513603,Pair index,Bin mass (%)
+C05a,Smaller,6,0.03764893895581,Pair index,Bin mass (%)
+C05a,Smaller,7,0.0031280896410321,Pair index,Bin mass (%)
+C05b,TV,0,0.03192986280927,Physical support at 0.70 K,TV (%)
+C05b,TV,1,0.03198228073368,Physical support at 0.70 K,TV (%)
+C05b,TV,2,0.03592238625275,Physical support at 0.70 K,TV (%)
+C05b,TV,3,1.4205285202332,Physical support at 0.70 K,TV (%)
+C05b,TV,4,2.9343753791639,Physical support at 0.70 K,TV (%)
+C05c,0%,0.78,0,Temperature (K),Cost allowance
+C05c,1%,0.64,1,Temperature (K),Cost allowance
+C05c,1%,0.65,1,Temperature (K),Cost allowance
+C05c,1%,0.66,1,Temperature (K),Cost allowance
+C05c,1%,0.76,1,Temperature (K),Cost allowance
+C05c,1%,0.77,1,Temperature (K),Cost allowance
+C05c,1%,0.78,1,Temperature (K),Cost allowance
+C05c,5%,0.62,2,Temperature (K),Cost allowance
+C05c,5%,0.63,2,Temperature (K),Cost allowance
+C05c,5%,0.64,2,Temperature (K),Cost allowance
+C05c,5%,0.65,2,Temperature (K),Cost allowance
+C05c,5%,0.66,2,Temperature (K),Cost allowance
+C05c,5%,0.75,2,Temperature (K),Cost allowance
+C05c,5%,0.76,2,Temperature (K),Cost allowance
+C05c,5%,0.77,2,Temperature (K),Cost allowance
+C05c,5%,0.78,2,Temperature (K),Cost allowance
+C05d,Original,0.45,11.290448153609,Temperature (K),Score × 10³
+C05d,Original,0.46,11.417256495042,Temperature (K),Score × 10³
+C05d,Original,0.47,11.562119826555,Temperature (K),Score × 10³
+C05d,Original,0.48,11.704593745713,Temperature (K),Score × 10³
+C05d,Original,0.49,11.864029559385,Temperature (K),Score × 10³
+C05d,Original,0.5,12.017016294076,Temperature (K),Score × 10³
+C05d,Original,0.51,12.171992930236,Temperature (K),Score × 10³
+C05d,Original,0.52,12.381494598816,Temperature (K),Score × 10³
+C05d,Original,0.53,12.583678867337,Temperature (K),Score × 10³
+C05d,Original,0.54,12.799847477961,Temperature (K),Score × 10³
+C05d,Original,0.55,13.016764528059,Temperature (K),Score × 10³
+C05d,Original,0.56,13.23367030363,Temperature (K),Score × 10³
+C05d,Original,0.57,13.68907631097,Temperature (K),Score × 10³
+C05d,Original,0.58,14.113131109143,Temperature (K),Score × 10³
+C05d,Original,0.59,14.480663827427,Temperature (K),Score × 10³
+C05d,Original,0.6,14.795681908738,Temperature (K),Score × 10³
+C05d,Original,0.61,15.276993271969,Temperature (K),Score × 10³
+C05d,Original,0.62,15.369910348346,Temperature (K),Score × 10³
+C05d,Original,0.63,15.526414195022,Temperature (K),Score × 10³
+C05d,Original,0.64,15.666006557028,Temperature (K),Score × 10³
+C05d,Original,0.65,15.888786691799,Temperature (K),Score × 10³
+C05d,Original,0.66,15.841426904103,Temperature (K),Score × 10³
+C05d,Original,0.67,15.969658442995,Temperature (K),Score × 10³
+C05d,Original,0.68,16.099163817758,Temperature (K),Score × 10³
+C05d,Original,0.69,16.264372129608,Temperature (K),Score × 10³
+C05d,Original,0.7,16.364162212452,Temperature (K),Score × 10³
+C05d,Original,0.71,16.432201520872,Temperature (K),Score × 10³
+C05d,Original,0.72,16.01696954333,Temperature (K),Score × 10³
+C05d,Original,0.73,14.926857811132,Temperature (K),Score × 10³
+C05d,Original,0.74,13.823521556982,Temperature (K),Score × 10³
+C05d,Original,0.75,12.689993461331,Temperature (K),Score × 10³
+C05d,Original,0.76,11.927309946063,Temperature (K),Score × 10³
+C05d,Original,0.77,11.807311971015,Temperature (K),Score × 10³
+C05d,Original,0.78,10.509864629501,Temperature (K),Score × 10³
+C05d,Original,0.79,9.4563799543947,Temperature (K),Score × 10³
+C05d,Original,0.8,9.2684243365162,Temperature (K),Score × 10³
+C05d,Original,0.81,8.1537244171265,Temperature (K),Score × 10³
+C05d,Original,0.82,7.5045499252547,Temperature (K),Score × 10³
+C05d,Original,0.83,7.0858534468525,Temperature (K),Score × 10³
+C05d,Original,0.84,6.8230709003125,Temperature (K),Score × 10³
+C05d,Original,0.85,8.0437829685329,Temperature (K),Score × 10³
+C05d,Original,0.86,8.4909231563931,Temperature (K),Score × 10³
+C05d,Original,0.87,8.5159124535089,Temperature (K),Score × 10³
+C05d,Original,0.88,8.8241415581551,Temperature (K),Score × 10³
+C05d,Original,0.89,8.8343768333374,Temperature (K),Score × 10³
+C05d,Original,0.9,8.8385865477535,Temperature (K),Score × 10³
+C05d,Original,0.91,8.3943760952294,Temperature (K),Score × 10³
+C05d,Original,0.92,7.5506148965236,Temperature (K),Score × 10³
+C05d,Original,0.93,7.5863815896773,Temperature (K),Score × 10³
+C05d,Original,0.94,7.5936110680953,Temperature (K),Score × 10³
+C05d,Original,0.95,7.571425961629,Temperature (K),Score × 10³
+C05d,Original,0.96,7.3853029511,Temperature (K),Score × 10³
+C05d,Original,0.97,7.370684597983,Temperature (K),Score × 10³
+C05d,Original,0.98,7.3586190128975,Temperature (K),Score × 10³
+C05d,Original,0.99,7.3545740458642,Temperature (K),Score × 10³
+C05d,Original,1,7.340204825415,Temperature (K),Score × 10³
+C05d,Original,1.01,7.3169888239121,Temperature (K),Score × 10³
+C05d,Original,1.02,7.5137004654017,Temperature (K),Score × 10³
+C05d,Original,1.03,7.6139144943899,Temperature (K),Score × 10³
+C05d,Original,1.04,7.7680926934423,Temperature (K),Score × 10³
+C05d,Original,1.05,7.991349750894,Temperature (K),Score × 10³
+C05d,Shifted,0.45,13.30513826702,Temperature (K),Score × 10³
+C05d,Shifted,0.46,13.4083544028,Temperature (K),Score × 10³
+C05d,Shifted,0.47,13.529763606902,Temperature (K),Score × 10³
+C05d,Shifted,0.48,13.648784090168,Temperature (K),Score × 10³
+C05d,Shifted,0.49,13.7847677713,Temperature (K),Score × 10³
+C05d,Shifted,0.5,13.914302085021,Temperature (K),Score × 10³
+C05d,Shifted,0.51,14.045825038066,Temperature (K),Score × 10³
+C05d,Shifted,0.52,14.192585626682,Temperature (K),Score × 10³
+C05d,Shifted,0.53,14.332026683474,Temperature (K),Score × 10³
+C05d,Shifted,0.54,14.485453185334,Temperature (K),Score × 10³
+C05d,Shifted,0.55,14.639628818335,Temperature (K),Score × 10³
+C05d,Shifted,0.56,14.793793084893,Temperature (K),Score × 10³
+C05d,Shifted,0.57,15.098392618924,Temperature (K),Score × 10³
+C05d,Shifted,0.58,15.371653739644,Temperature (K),Score × 10³
+C05d,Shifted,0.59,15.588384340136,Temperature (K),Score × 10³
+C05d,Shifted,0.6,15.752605096059,Temperature (K),Score × 10³
+C05d,Shifted,0.61,16.08311102205,Temperature (K),Score × 10³
+C05d,Shifted,0.62,16.080846849998,Temperature (K),Score × 10³
+C05d,Shifted,0.63,16.142174325895,Temperature (K),Score × 10³
+C05d,Shifted,0.64,16.186580362713,Temperature (K),Score × 10³
+C05d,Shifted,0.65,16.314180832522,Temperature (K),Score × 10³
+C05d,Shifted,0.66,16.171658549598,Temperature (K),Score × 10³
+C05d,Shifted,0.67,16.233844651496,Temperature (K),Score × 10³
+C05d,Shifted,0.68,16.297307235148,Temperature (K),Score × 10³
+C05d,Shifted,0.69,16.396471056536,Temperature (K),Score × 10³
+C05d,Shifted,0.7,16.430218741011,Temperature (K),Score × 10³
+C05d,Shifted,0.71,16.432201520872,Temperature (K),Score × 10³
+C05d,Shifted,0.72,16.432201520872,Temperature (K),Score × 10³
+C05d,Shifted,0.73,15.833986096734,Temperature (K),Score × 10³
+C05d,Shifted,0.74,15.222580058398,Temperature (K),Score × 10³
+C05d,Shifted,0.75,14.580921081771,Temperature (K),Score × 10³
+C05d,Shifted,0.76,14.310042041953,Temperature (K),Score × 10³
+C05d,Shifted,0.77,14.903953419094,Temperature (K),Score × 10³
+C05d,Shifted,0.78,14.320441022533,Temperature (K),Score × 10³
+C05d,Shifted,0.79,13.980746244154,Temperature (K),Score × 10³
+C05d,Shifted,0.8,14.506511679494,Temperature (K),Score × 10³
+C05d,Shifted,0.81,14.105649075613,Temperature (K),Score × 10³
+C05d,Shifted,0.82,14.093421361462,Temperature (K),Score × 10³
+C05d,Shifted,0.83,14.088919790943,Temperature (K),Score × 10³
+C05d,Shifted,0.84,14.180862209469,Temperature (K),Score × 10³
+C05d,Shifted,0.85,15.537728321826,Temperature (K),Score × 10³
+C05d,Shifted,0.86,16.078386007967,Temperature (K),Score × 10³
+C05d,Shifted,0.87,16.127664009989,Temperature (K),Score × 10³
+C05d,Shifted,0.88,16.432201520872,Temperature (K),Score × 10³
+C05d,Shifted,0.89,16.432201520872,Temperature (K),Score × 10³
+C05d,Shifted,0.9,16.432211520872,Temperature (K),Score × 10³
+C05d,Shifted,0.91,15.660201208253,Temperature (K),Score × 10³
+C05d,Shifted,0.92,14.543184720709,Temperature (K),Score × 10³
+C05d,Shifted,0.93,14.544201735797,Temperature (K),Score × 10³
+C05d,Shifted,0.94,14.568866782275,Temperature (K),Score × 10³
+C05d,Shifted,0.95,14.581888325823,Temperature (K),Score × 10³
+C05d,Shifted,0.96,14.433142405007,Temperature (K),Score × 10³
+C05d,Shifted,0.97,14.40325164667,Temperature (K),Score × 10³
+C05d,Shifted,0.98,14.375914646292,Temperature (K),Score × 10³
+C05d,Shifted,0.99,14.356597467106,Temperature (K),Score × 10³
+C05d,Shifted,1,14.32695813899,Temperature (K),Score × 10³
+C05d,Shifted,1.01,14.288468325172,Temperature (K),Score × 10³
+C05d,Shifted,1.02,14.429533826572,Temperature (K),Score × 10³
+C05d,Shifted,1.03,14.474103030385,Temperature (K),Score × 10³
+C05d,Shifted,1.04,14.572637949174,Temperature (K),Score × 10³
+C05d,Shifted,1.05,14.740242225565,Temperature (K),Score × 10³
+C05d,Vertical guide,0.9,,Temperature (K),Score × 10³

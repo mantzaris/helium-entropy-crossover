@@ -1,0 +1,44 @@
+{
+  "title": "Exact obstruction and freedom of continuation",
+  "inputs": {
+    "continuation_rbf_1": "95edd7fa73e2729336c5beb35dacbaf06cb391d5bf29407526c050c609fa5500",
+    "feasibility": "f303d7c12cd9dfcf4f834faecc016415b70f4403492645344986fc4d7b1bef1d",
+    "graph": "c0227503eb9dfb912c1be79ca7092c0478b5c2c6621137e96d182b64dfca1593",
+    "joint_packing": "ff8ce3d91ab1b77b57bf8a0e80fd913a8918d3d8ceda10bc08caa9823b0fa4d7",
+    "reference_paths": "4a8de21cea8b1e969a88ad3b61dac5573eb20a40ba746ac23ab6c5303e56f762",
+    "witness": "8541dd76a3440a94ebe8113a42e3690df5a962c93ded52232c2427b62f58c690"
+  },
+  "panels": [
+    {
+      "panel": "C05a",
+      "recipe": "pairs",
+      "x": "Pair index",
+      "y": "Bin mass (%)",
+      "title": ""
+    },
+    {
+      "panel": "C05b",
+      "recipe": "floors",
+      "x": "Physical support at 0.70 K",
+      "y": "TV (%)",
+      "title": ""
+    },
+    {
+      "panel": "C05c",
+      "recipe": "graph",
+      "x": "Temperature (K)",
+      "y": "Cost allowance",
+      "title": ""
+    },
+    {
+      "panel": "C05d",
+      "recipe": "forcepath",
+      "x": "Temperature (K)",
+      "y": "Score \u00d7 10\u00b3",
+      "title": ""
+    }
+  ],
+  "run": "80017b22cbaf1a7703717d7e6dda1d40a0d4aca9cd85a5f38d8f9e89dda55730",
+  "coordinates": "59fe9bd4ce638a83727600ecd0b5b8e4d84c053b36d8f195b267ce9f2eb34237",
+  "dpi": 300
+}

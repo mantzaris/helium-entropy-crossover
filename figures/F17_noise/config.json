@@ -1,0 +1,42 @@
+{
+  "title": "Sensitivity to observation and sampling",
+  "inputs": {
+    "blur": "8f0399e18e23ec8803771e5880d8b11ff65612b94391084fec6f54ee8c59d9cb",
+    "graph": "c0227503eb9dfb912c1be79ca7092c0478b5c2c6621137e96d182b64dfca1593",
+    "noise": "63d68d817fdac4cd5f1693f1cf76e45f93511b436924acbdc0ab07611a5fe7cc",
+    "noise_peaks": "d8bd7b3fc7fc2e3c0043f7c8eac9ab1245cd7509a18d8b3ee2a9415368c92d77"
+  },
+  "panels": [
+    {
+      "panel": "F17a",
+      "recipe": "blur",
+      "x": "Gaussian \u03c3 (mK)",
+      "y": "Sector switch (K)",
+      "title": ""
+    },
+    {
+      "panel": "F17b",
+      "recipe": "graph",
+      "x": "Temperature (K)",
+      "y": "Cost allowance",
+      "title": ""
+    },
+    {
+      "panel": "F17c",
+      "recipe": "noise",
+      "x": "Simulated event count",
+      "y": "Median TV to truth (%)",
+      "title": ""
+    },
+    {
+      "panel": "F17d",
+      "recipe": "fail",
+      "x": "Simulated event count",
+      "y": "Unresolved (%)",
+      "title": ""
+    }
+  ],
+  "run": "f577e1c1efc188a55308c423da309ecfbaf3c805f265299d9b33d72f4c58c646",
+  "coordinates": "3ce2988cfacb18c12805f6a5a49af4977ad49a631278c7aff8f53d40aae1ba5b",
+  "dpi": 300
+}

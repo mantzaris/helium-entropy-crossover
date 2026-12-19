@@ -1,0 +1,56 @@
+{
+  "title": "What changes when the generator moves?",
+  "inputs": {
+    "cross": "45b42b4b5df3986153f9f7de0c0c3036e20192fa660aa417978775db2b62d673",
+    "forced": "b9a9e5fe1c4f2b2309188e4c093732ccb2aacfe4ef308b45e6f03777cde29bc1",
+    "graph": "c0227503eb9dfb912c1be79ca7092c0478b5c2c6621137e96d182b64dfca1593",
+    "identifiability": "03759ae08ae69fd35f37ec40f63c575e325671b4ef507b7f9928e164bf807990"
+  },
+  "panels": [
+    {
+      "panel": "F07a",
+      "recipe": "cross",
+      "x": "Histogram temperature (K)",
+      "y": "Generator temperature (K)",
+      "title": ""
+    },
+    {
+      "panel": "F07b",
+      "recipe": "fixed",
+      "x": "Temperature (K)",
+      "y": "Score \u00d7 10\u00b3",
+      "title": ""
+    },
+    {
+      "panel": "F07c",
+      "recipe": "gauge",
+      "x": "Temperature (K)",
+      "y": "$J_a$",
+      "title": ""
+    },
+    {
+      "panel": "F07d",
+      "recipe": "increment",
+      "x": "Temperature (K)",
+      "y": "Change \u00d7 10\u00b3",
+      "title": ""
+    },
+    {
+      "panel": "F07e",
+      "recipe": "force",
+      "x": "Temperature (K)",
+      "y": "Cost / original cost",
+      "title": ""
+    },
+    {
+      "panel": "F07f",
+      "recipe": "graph",
+      "x": "Temperature (K)",
+      "y": "Cost allowance",
+      "title": ""
+    }
+  ],
+  "run": "2e94c8b369da2daa87e76f29ba7fab05506054bc5e294fe826a79c8a860afecc",
+  "coordinates": "f23cb2dc34b06f3e2540e4f809533c7b235da4ce11a598e05d974b28741d13b2",
+  "dpi": 300
+}

@@ -1,0 +1,40 @@
+{
+  "title": "Resolution can conceal a persistent Bose correction",
+  "inputs": {
+    "cold_helium": "aec587b27838f111145eec0e2070ab8ec9d075dd8c8cd8a11ff55f78327434bd",
+    "phonon": "fc8394a09b9f872652492ba34321b4f5136132aa3771fdf27b681c34a50cdd55"
+  },
+  "panels": [
+    {
+      "panel": "F18a",
+      "recipe": "phonon",
+      "x": "Energy / thermal energy",
+      "y": "Scaled density",
+      "title": ""
+    },
+    {
+      "panel": "F18b",
+      "recipe": "contract",
+      "x": "Width / temperature",
+      "y": "TV (%)",
+      "title": ""
+    },
+    {
+      "panel": "F18c",
+      "recipe": "cold",
+      "x": "Temperature (K)",
+      "y": "Boltzmann / Bose",
+      "title": ""
+    },
+    {
+      "panel": "F18d",
+      "recipe": "power",
+      "x": "Temperature (K)",
+      "y": "Logarithmic slope",
+      "title": ""
+    }
+  ],
+  "run": "9530190bd1d4fb2048851c4be192f79d112bbbef3ab1f40a3018d8a4be0d168f",
+  "coordinates": "c90eba40aafb6c8af4192e6828dd023a4215ae539114557e2183d504cf16b4f6",
+  "dpi": 300
+}

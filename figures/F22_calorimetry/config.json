@@ -1,0 +1,40 @@
+{
+  "title": "A provisional comparison with corrected calorimetry",
+  "inputs": {
+    "calorimetry": "5de932da40357338d20ec292bef321cfe9220c1ebbaa6a5b2dc12d7a3de5ee53",
+    "sound": "1e0593f6049bcdeceedd7a05c9b03248ec7a8c7f799715296b0cfb3c4f489a15"
+  },
+  "panels": [
+    {
+      "panel": "F22a",
+      "recipe": "cal",
+      "x": "Temperature (K)",
+      "y": "$C_V$ (J mol\u207b\u00b9 K\u207b\u00b9)",
+      "title": ""
+    },
+    {
+      "panel": "F22b",
+      "recipe": "cals",
+      "x": "Temperature (K)",
+      "y": "Integral / fit \u2212 1 (%)",
+      "title": ""
+    },
+    {
+      "panel": "F22c",
+      "recipe": "calp",
+      "x": "Pressure (atm)",
+      "y": "Integral / fit \u2212 1 (%)",
+      "title": ""
+    },
+    {
+      "panel": "F22d",
+      "recipe": "sound",
+      "x": "Pressure (bar)",
+      "y": "Difference from ultrasound (m/s)",
+      "title": ""
+    }
+  ],
+  "run": "f6fc3dfafbc6dc61952432ec23f69b16cbdf8585e2ed797ee58b54e48cbe0239",
+  "coordinates": "612a8f18558917f656a4cb48aaefbacbebe96d41f91986b38d16707ce07999ab",
+  "dpi": 300
+}

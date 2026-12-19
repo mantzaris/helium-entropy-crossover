@@ -1,0 +1,40 @@
+{
+  "title": "Smooth and sampled edges make different predictions",
+  "inputs": {
+    "edge_fixture": "fa77b62698ca9535a81360ecdf0b4810ab251de581d0758a4bbcd1c27bf2138c",
+    "resolution": "36300303dbb87cd0538a68f3b760423831c0b5e00671a649d7d2b143d18254ca"
+  },
+  "panels": [
+    {
+      "panel": "F04a",
+      "recipe": "edge",
+      "x": "Width / (curvature \u00d7 spacing\u00b2)",
+      "y": "Admitted length / spacing",
+      "title": ""
+    },
+    {
+      "panel": "F04b",
+      "recipe": "collapse",
+      "x": "Width / (curvature \u00d7 spacing\u00b2)",
+      "y": "Admitted length / spacing",
+      "title": ""
+    },
+    {
+      "panel": "F04c",
+      "recipe": "prediction",
+      "x": "Width (mK)",
+      "y": "Sector switch (K)",
+      "title": ""
+    },
+    {
+      "panel": "F04d",
+      "recipe": "phase",
+      "x": "Width (mK)",
+      "y": "Prediction \u2212 switch (mK)",
+      "title": ""
+    }
+  ],
+  "run": "eb28bd1330289c0d90a98279d003a2bb62f977be7b33df5a1ad5e48ccde560d1",
+  "coordinates": "52d02d0e9b27502336a17195c88a379709a517037de68be57aee2caca46b435d",
+  "dpi": 300
+}

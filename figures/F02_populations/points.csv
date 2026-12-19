@@ -1,0 +1,785 @@
+panel,series,x,y,x_label,y_label
+F02a,Low q,0.35,6.7258360165527e+23,Temperature (K),Count (m⁻³)
+F02a,Low q,0.36,7.3124727156628e+23,Temperature (K),Count (m⁻³)
+F02a,Low q,0.37,7.9318281659959e+23,Temperature (K),Count (m⁻³)
+F02a,Low q,0.38,8.5847481722735e+23,Temperature (K),Count (m⁻³)
+F02a,Low q,0.39,9.2720767725852e+23,Temperature (K),Count (m⁻³)
+F02a,Low q,0.4,9.9946564793884e+23,Temperature (K),Count (m⁻³)
+F02a,Low q,0.41,1.0753328525164e+24,Temperature (K),Count (m⁻³)
+F02a,Low q,0.42,1.1548933112315e+24,Temperature (K),Count (m⁻³)
+F02a,Low q,0.43,1.2382309666884e+24,Temperature (K),Count (m⁻³)
+F02a,Low q,0.44,1.3254297095827e+24,Temperature (K),Count (m⁻³)
+F02a,Low q,0.45,1.4165734047545e+24,Temperature (K),Count (m⁻³)
+F02a,Low q,0.46,1.5117459175494e+24,Temperature (K),Count (m⁻³)
+F02a,Low q,0.47,1.6110311404696e+24,Temperature (K),Count (m⁻³)
+F02a,Low q,0.48,1.7145130201137e+24,Temperature (K),Count (m⁻³)
+F02a,Low q,0.49,1.8222755843925e+24,Temperature (K),Count (m⁻³)
+F02a,Low q,0.5,1.9344029700396e+24,Temperature (K),Count (m⁻³)
+F02a,Low q,0.51,2.050979450415e+24,Temperature (K),Count (m⁻³)
+F02a,Low q,0.52,2.1720894636293e+24,Temperature (K),Count (m⁻³)
+F02a,Low q,0.53,2.2978176410097e+24,Temperature (K),Count (m⁻³)
+F02a,Low q,0.54,2.4282488359409e+24,Temperature (K),Count (m⁻³)
+F02a,Low q,0.55,2.5634681531218e+24,Temperature (K),Count (m⁻³)
+F02a,Low q,0.56,2.7035609782827e+24,Temperature (K),Count (m⁻³)
+F02a,Low q,0.57,2.8486130084199e+24,Temperature (K),Count (m⁻³)
+F02a,Low q,0.58,2.9987102826041e+24,Temperature (K),Count (m⁻³)
+F02a,Low q,0.59,3.1539392134245e+24,Temperature (K),Count (m⁻³)
+F02a,Low q,0.6,3.3143866191526e+24,Temperature (K),Count (m⁻³)
+F02a,Low q,0.61,3.4801397566853e+24,Temperature (K),Count (m⁻³)
+F02a,Low q,0.62,3.6512863553579e+24,Temperature (K),Count (m⁻³)
+F02a,Low q,0.63,3.8279146516999e+24,Temperature (K),Count (m⁻³)
+F02a,Low q,0.64,4.0101134252197e+24,Temperature (K),Count (m⁻³)
+F02a,Low q,0.65,4.1979720353026e+24,Temperature (K),Count (m⁻³)
+F02a,Low q,0.66,4.3915804593044e+24,Temperature (K),Count (m⁻³)
+F02a,Low q,0.67,4.591029331901e+24,Temperature (K),Count (m⁻³)
+F02a,Low q,0.68,4.7964099858052e+24,Temperature (K),Count (m⁻³)
+F02a,Low q,0.69,5.0078144938735e+24,Temperature (K),Count (m⁻³)
+F02a,Low q,0.7,5.2253357127041e+24,Temperature (K),Count (m⁻³)
+F02a,Low q,0.71,5.4490673277585e+24,Temperature (K),Count (m⁻³)
+F02a,Low q,0.72,5.6791039000512e+24,Temperature (K),Count (m⁻³)
+F02a,Low q,0.73,5.9155409144574e+24,Temperature (K),Count (m⁻³)
+F02a,Low q,0.74,6.1584748296267e+24,Temperature (K),Count (m⁻³)
+F02a,Low q,0.75,6.4080031295657e+24,Temperature (K),Count (m⁻³)
+F02a,Low q,0.76,6.6642243768255e+24,Temperature (K),Count (m⁻³)
+F02a,Low q,0.77,6.9272382673385e+24,Temperature (K),Count (m⁻³)
+F02a,Low q,0.78,7.1971456868124e+24,Temperature (K),Count (m⁻³)
+F02a,Low q,0.79,7.4740487687024e+24,Temperature (K),Count (m⁻³)
+F02a,Low q,0.8,7.758050953655e+24,Temperature (K),Count (m⁻³)
+F02a,Low q,0.81,8.0492570503697e+24,Temperature (K),Count (m⁻³)
+F02a,Low q,0.82,8.3477732978318e+24,Temperature (K),Count (m⁻³)
+F02a,Low q,0.83,8.6537074287391e+24,Temperature (K),Count (m⁻³)
+F02a,Low q,0.84,8.9671687341269e+24,Temperature (K),Count (m⁻³)
+F02a,Low q,0.85,9.2882681289723e+24,Temperature (K),Count (m⁻³)
+F02a,Low q,0.86,9.6171182187441e+24,Temperature (K),Count (m⁻³)
+F02a,Low q,0.87,9.9538333666913e+24,Temperature (K),Count (m⁻³)
+F02a,Low q,0.88,1.0298529761811e+25,Temperature (K),Count (m⁻³)
+F02a,Low q,0.89,1.0651325487283e+25,Temperature (K),Count (m⁻³)
+F02a,Low q,0.9,1.101234058927e+25,Temperature (K),Count (m⁻³)
+F02a,Low q,0.91,1.1381697145943e+25,Temperature (K),Count (m⁻³)
+F02a,Low q,0.92,1.1759519336566e+25,Temperature (K),Count (m⁻³)
+F02a,Low q,0.93,1.2145933510492e+25,Temperature (K),Count (m⁻³)
+F02a,Low q,0.94,1.2541068255997e+25,Temperature (K),Count (m⁻³)
+F02a,Low q,0.95,1.2945054468714e+25,Temperature (K),Count (m⁻³)
+F02a,Low q,0.96,1.3358025419596e+25,Temperature (K),Count (m⁻³)
+F02a,Low q,0.97,1.378011682237e+25,Temperature (K),Count (m⁻³)
+F02a,Low q,0.98,1.4211466900213e+25,Temperature (K),Count (m⁻³)
+F02a,Low q,0.99,1.4652216451652e+25,Temperature (K),Count (m⁻³)
+F02a,Low q,1,1.5102508915607e+25,Temperature (K),Count (m⁻³)
+F02a,Low q,1.01,1.5562490435511e+25,Temperature (K),Count (m⁻³)
+F02a,Low q,1.02,1.6032309922358e+25,Temperature (K),Count (m⁻³)
+F02a,Low q,1.03,1.6512119116792e+25,Temperature (K),Count (m⁻³)
+F02a,Low q,1.04,1.7002072650079e+25,Temperature (K),Count (m⁻³)
+F02a,Low q,1.05,1.7502328104021e+25,Temperature (K),Count (m⁻³)
+F02a,Low q,1.06,1.8013046069873e+25,Temperature (K),Count (m⁻³)
+F02a,Low q,1.07,1.8534390206189e+25,Temperature (K),Count (m⁻³)
+F02a,Low q,1.08,1.906652729572e+25,Temperature (K),Count (m⁻³)
+F02a,Low q,1.09,1.9609627301403e+25,Temperature (K),Count (m⁻³)
+F02a,Low q,1.1,2.0163863421675e+25,Temperature (K),Count (m⁻³)
+F02a,Low q,1.11,2.0729412144948e+25,Temperature (K),Count (m⁻³)
+F02a,Low q,1.12,2.1306453303648e+25,Temperature (K),Count (m⁻³)
+F02a,Low q,1.13,2.1895170127926e+25,Temperature (K),Count (m⁻³)
+F02a,Low q,1.14,2.2495749299007e+25,Temperature (K),Count (m⁻³)
+F02a,Low q,1.15,2.3108381002732e+25,Temperature (K),Count (m⁻³)
+F02a,Low q,1.16,2.3733258983239e+25,Temperature (K),Count (m⁻³)
+F02a,Low q,1.17,2.4370580597105e+25,Temperature (K),Count (m⁻³)
+F02a,Low q,1.18,2.5020546868354e+25,Temperature (K),Count (m⁻³)
+F02a,Low q,1.19,2.5683362544291e+25,Temperature (K),Count (m⁻³)
+F02a,Low q,1.2,2.635923615288e+25,Temperature (K),Count (m⁻³)
+F02a,High q,0.35,7.4448740762295e+17,Temperature (K),Count (m⁻³)
+F02a,High q,0.36,1.4896495699061e+18,Temperature (K),Count (m⁻³)
+F02a,High q,0.37,2.8719948338026e+18,Temperature (K),Count (m⁻³)
+F02a,High q,0.38,5.3509367893371e+18,Temperature (K),Count (m⁻³)
+F02a,High q,0.39,9.6597495665134e+18,Temperature (K),Count (m⁻³)
+F02a,High q,0.4,1.6936386788447e+19,Temperature (K),Count (m⁻³)
+F02a,High q,0.41,2.8901682094832e+19,Temperature (K),Count (m⁻³)
+F02a,High q,0.42,4.8096461447852e+19,Temperature (K),Count (m⁻³)
+F02a,High q,0.43,7.8190289788492e+19,Temperature (K),Count (m⁻³)
+F02a,High q,0.44,1.2437553931448e+20,Temperature (K),Count (m⁻³)
+F02a,High q,0.45,1.938611435775e+20,Temperature (K),Count (m⁻³)
+F02a,High q,0.46,2.964807419355e+20,Temperature (K),Count (m⁻³)
+F02a,High q,0.47,4.4542989143574e+20,Temperature (K),Count (m⁻³)
+F02a,High q,0.48,6.5814660974199e+20,Temperature (K),Count (m⁻³)
+F02a,High q,0.49,9.5734871647513e+20,Temperature (K),Count (m⁻³)
+F02a,High q,0.5,1.3722402722672e+21,Temperature (K),Count (m⁻³)
+F02a,High q,0.51,1.9398979107971e+21,Temperature (K),Count (m⁻³)
+F02a,High q,0.52,2.7068460570693e+21,Temperature (K),Count (m⁻³)
+F02a,High q,0.53,3.7308279703559e+21,Temperature (K),Count (m⁻³)
+F02a,High q,0.54,5.0827773172701e+21,Temperature (K),Count (m⁻³)
+F02a,High q,0.55,6.8489925905008e+21,Temperature (K),Count (m⁻³)
+F02a,High q,0.56,9.1335142579094e+21,Temperature (K),Count (m⁻³)
+F02a,High q,0.57,1.2060702054738e+22,Temperature (K),Count (m⁻³)
+F02a,High q,0.58,1.5778007394346e+22,Temperature (K),Count (m⁻³)
+F02a,High q,0.59,2.0458933594071e+22,Temperature (K),Count (m⁻³)
+F02a,High q,0.6,2.6306174297039e+22,Temperature (K),Count (m⁻³)
+F02a,High q,0.61,3.3554918585289e+22,Temperature (K),Count (m⁻³)
+F02a,High q,0.62,4.2476309299574e+22,Temperature (K),Count (m⁻³)
+F02a,High q,0.63,5.3381039552567e+22,Temperature (K),Count (m⁻³)
+F02a,High q,0.64,6.6623070997366e+22,Temperature (K),Count (m⁻³)
+F02a,High q,0.65,8.2603456273698e+22,Temperature (K),Count (m⁻³)
+F02a,High q,0.66,1.0177424718697e+23,Temperature (K),Count (m⁻³)
+F02a,High q,0.67,1.2464246946936e+23,Temperature (K),Count (m⁻³)
+F02a,High q,0.68,1.5177414457524e+23,Temperature (K),Count (m⁻³)
+F02a,High q,0.69,1.8379833888104e+23,Temperature (K),Count (m⁻³)
+F02a,High q,0.7,2.2141122047486e+23,Temperature (K),Count (m⁻³)
+F02a,High q,0.71,2.6538010400357e+23,Temperature (K),Count (m⁻³)
+F02a,High q,0.72,3.1654746487426e+23,Temperature (K),Count (m⁻³)
+F02a,High q,0.73,3.7583490377048e+23,Temperature (K),Count (m⁻³)
+F02a,High q,0.74,4.4424704402634e+23,Temperature (K),Count (m⁻³)
+F02a,High q,0.75,5.2287534506824e+23,Temperature (K),Count (m⁻³)
+F02a,High q,0.76,6.1290181526908e+23,Temperature (K),Count (m⁻³)
+F02a,High q,0.77,7.1560261044836e+23,Temperature (K),Count (m⁻³)
+F02a,High q,0.78,8.3235150221891e+23,Temperature (K),Count (m⁻³)
+F02a,High q,0.79,9.6462320586399e+23,Temperature (K),Count (m⁻³)
+F02a,High q,0.8,1.1139965545531e+24,Temperature (K),Count (m⁻³)
+F02a,High q,0.81,1.2821575099712e+24,Temperature (K),Count (m⁻³)
+F02a,High q,0.82,1.4709020009004e+24,Temperature (K),Count (m⁻³)
+F02a,High q,0.83,1.6821385816721e+24,Temperature (K),Count (m⁻³)
+F02a,High q,0.84,1.9178909040683e+24,Temperature (K),Count (m⁻³)
+F02a,High q,0.85,2.1802999970067e+24,Temperature (K),Count (m⁻³)
+F02a,High q,0.86,2.471626351275e+24,Temperature (K),Count (m⁻³)
+F02a,High q,0.87,2.7942518050753e+24,Temperature (K),Count (m⁻³)
+F02a,High q,0.88,3.1506812289126e+24,Temperature (K),Count (m⁻³)
+F02a,High q,0.89,3.543544010819e+24,Temperature (K),Count (m⁻³)
+F02a,High q,0.9,3.9755953402814e+24,Temperature (K),Count (m⁻³)
+F02a,High q,0.91,4.4497172941461e+24,Temperature (K),Count (m⁻³)
+F02a,High q,0.92,4.9689197259616e+24,Temperature (K),Count (m⁻³)
+F02a,High q,0.93,5.5363409658354e+24,Temperature (K),Count (m⁻³)
+F02a,High q,0.94,6.1552483262747e+24,Temperature (K),Count (m⁻³)
+F02a,High q,0.95,6.829038430384e+24,Temperature (K),Count (m⁻³)
+F02a,High q,0.96,7.5612373648268e+24,Temperature (K),Count (m⁻³)
+F02a,High q,0.97,8.3555006576744e+24,Temperature (K),Count (m⁻³)
+F02a,High q,0.98,9.2156130984906e+24,Temperature (K),Count (m⁻³)
+F02a,High q,0.99,1.0145488406756e+25,Temperature (K),Count (m⁻³)
+F02a,High q,1,1.1149168748363e+25,Temperature (K),Count (m⁻³)
+F02a,High q,1.01,1.2230824127633e+25,Temperature (K),Count (m⁻³)
+F02a,High q,1.02,1.3394751643705e+25,Temperature (K),Count (m⁻³)
+F02a,High q,1.03,1.4645374644839e+25,Temperature (K),Count (m⁻³)
+F02a,High q,1.04,1.5987241764348e+25,Temperature (K),Count (m⁻³)
+F02a,High q,1.05,1.742502588569e+25,Temperature (K),Count (m⁻³)
+F02a,High q,1.06,1.8963523003658e+25,Temperature (K),Count (m⁻³)
+F02a,High q,1.07,2.0607651043702e+25,Temperature (K),Count (m⁻³)
+F02a,High q,1.08,2.2362448608757e+25,Temperature (K),Count (m⁻³)
+F02a,High q,1.09,2.4233073690663e+25,Temperature (K),Count (m⁻³)
+F02a,High q,1.1,2.6224802355682e+25,Temperature (K),Count (m⁻³)
+F02a,High q,1.11,2.8343027421274e+25,Temperature (K),Count (m⁻³)
+F02a,High q,1.12,3.0593257118941e+25,Temperature (K),Count (m⁻³)
+F02a,High q,1.13,3.2981113775502e+25,Temperature (K),Count (m⁻³)
+F02a,High q,1.14,3.5512332539717e+25,Temperature (K),Count (m⁻³)
+F02a,High q,1.15,3.8192760123235e+25,Temperature (K),Count (m⁻³)
+F02a,High q,1.16,4.1028353622375e+25,Temperature (K),Count (m⁻³)
+F02a,High q,1.17,4.4025179400828e+25,Temperature (K),Count (m⁻³)
+F02a,High q,1.18,4.718941206706e+25,Temperature (K),Count (m⁻³)
+F02a,High q,1.19,5.0527333548456e+25,Temperature (K),Count (m⁻³)
+F02a,High q,1.2,5.4045332282397e+25,Temperature (K),Count (m⁻³)
+F02a,Vertical guide,0.7,,Temperature (K),Count (m⁻³)
+F02b,Number,0.35,1.106905642233e-06,Temperature (K),Fraction
+F02b,Number,0.36,2.0371310679956e-06,Temperature (K),Fraction
+F02b,Number,0.37,3.620835417356e-06,Temperature (K),Fraction
+F02b,Number,0.38,6.2330348303562e-06,Temperature (K),Fraction
+F02b,Number,0.39,1.0417999298507e-05,Temperature (K),Fraction
+F02b,Number,0.4,1.6945154476978e-05,Temperature (K),Fraction
+F02b,Number,0.41,2.6876241396899e-05,Temperature (K),Fraction
+F02b,Number,0.42,4.1644070536812e-05,Temperature (K),Fraction
+F02b,Number,0.43,6.3142785747702e-05,Temperature (K),Fraction
+F02b,Number,0.44,9.3829094346637e-05,Temperature (K),Fraction
+F02b,Number,0.45,0.0001368334434623,Temperature (K),Fraction
+F02b,Number,0.46,0.0001960796484745,Temperature (K),Fraction
+F02b,Number,0.47,0.0002764110255329,Temperature (K),Fraction
+F02b,Number,0.48,0.0003837206586205,Temperature (K),Fraction
+F02b,Number,0.49,0.000525083053893,Temperature (K),Fraction
+F02b,Number,0.5,0.0007088841023262,Temperature (K),Fraction
+F02b,Number,0.51,0.0009449459923397,Temperature (K),Fraction
+F02b,Number,0.52,0.0012446434845476,Temperature (K),Fraction
+F02b,Number,0.53,0.0016210077783021,Temperature (K),Fraction
+F02b,Number,0.54,0.0020888140726797,Temperature (K),Fraction
+F02b,Number,0.55,0.0026646488360108,Temperature (K),Fraction
+F02b,Number,0.56,0.0033669527781417,Temperature (K),Fraction
+F02b,Number,0.57,0.0042160355480516,Temperature (K),Fraction
+F02b,Number,0.58,0.0052340582800385,Temperature (K),Fraction
+F02b,Number,0.59,0.0064449803227379,Temperature (K),Fraction
+F02b,Number,0.6,0.0078744667419345,Temperature (K),Fraction
+F02b,Number,0.61,0.0095497536600004,Temperature (K),Fraction
+F02b,Number,0.62,0.011499469011909,Temperature (K),Fraction
+F02b,Number,0.63,0.013753407057565,Temperature (K),Fraction
+F02b,Number,0.64,0.016342255885115,Temperature (K),Fraction
+F02b,Number,0.65,0.019297278236595,Temperature (K),Fraction
+F02b,Number,0.66,0.022649947274348,Temperature (K),Fraction
+F02b,Number,0.67,0.026431540344503,Temperature (K),Fraction
+F02b,Number,0.68,0.030672695392112,Temperature (K),Fraction
+F02b,Number,0.69,0.035402936390293,Temperature (K),Fraction
+F02b,Number,0.7,0.040650175818915,Temperature (K),Fraction
+F02b,Number,0.71,0.046440203916924,Temperature (K),Fraction
+F02b,Number,0.72,0.052796176029524,Temperature (K),Fraction
+F02b,Number,0.73,0.059738110491123,Temperature (K),Fraction
+F02b,Number,0.74,0.067282410576618,Temperature (K),Fraction
+F02b,Number,0.75,0.075441424486362,Temperature (K),Fraction
+F02b,Number,0.76,0.084223057164365,Temperature (K),Fraction
+F02b,Number,0.77,0.093630447354751,Temperature (K),Fraction
+F02b,Number,0.78,0.10366172160269,Temperature (K),Fraction
+F02b,Number,0.79,0.11430983557262,Temperature (K),Fraction
+F02b,Number,0.8,0.12556251006574,Temperature (K),Fraction
+F02b,Number,0.81,0.13740226647099,Temperature (K),Fraction
+F02b,Number,0.82,0.14980656312062,Temperature (K),Fraction
+F02b,Number,0.83,0.16274803049288,Temperature (K),Fraction
+F02b,Number,0.84,0.17619479982806,Temperature (K),Fraction
+F02b,Number,0.85,0.1901109164681,Temperature (K),Fraction
+F02b,Number,0.86,0.20445682650991,Temperature (K),Fraction
+F02b,Number,0.87,0.21918992283357,Temperature (K),Fraction
+F02b,Number,0.88,0.2342651350392,Temperature (K),Fraction
+F02b,Number,0.89,0.24963554693426,Temperature (K),Fraction
+F02b,Number,0.9,0.26525302476393,Temperature (K),Fraction
+F02b,Number,0.91,0.2810688401207,Temperature (K),Fraction
+F02b,Number,0.92,0.29703427243802,Temperature (K),Fraction
+F02b,Number,0.93,0.31310117786302,Temperature (K),Fraction
+F02b,Number,0.94,0.32922251285108,Temperature (K),Fraction
+F02b,Number,0.95,0.34535280405684,Temperature (K),Fraction
+F02b,Number,0.96,0.36144855785536,Temperature (K),Fraction
+F02b,Number,0.97,0.37746860530126,Temperature (K),Fraction
+F02b,Number,0.98,0.39337438122893,Temperature (K),Fraction
+F02b,Number,0.99,0.40913013783678,Temperature (K),Fraction
+F02b,Number,1,0.42470309482982,Temperature (K),Fraction
+F02b,Number,1.01,0.4400635303805,Temperature (K),Fraction
+F02b,Number,1.02,0.45518481733671,Temperature (K),Fraction
+F02b,Number,1.03,0.47004341096505,Temperature (K),Fraction
+F02b,Number,1.04,0.48461879393761,Temperature (K),Fraction
+F02b,Number,1.05,0.49889338570631,Temperature (K),Fraction
+F02b,Number,1.06,0.51285242192016,Temperature (K),Fraction
+F02b,Number,1.07,0.52648381090138,Temperature (K),Fraction
+F02b,Number,1.08,0.53977797231382,Temperature (K),Fraction
+F02b,Number,1.09,0.55272766372328,Temperature (K),Fraction
+F02b,Number,1.1,0.56532779971617,Temperature (K),Fraction
+F02b,Number,1.11,0.57757526774323,Temperature (K),Fraction
+F02b,Number,1.12,0.58946874404188,Temperature (K),Fraction
+F02b,Number,1.13,0.60100851277654,Temperature (K),Fraction
+F02b,Number,1.14,0.61219629082805,Temperature (K),Fraction
+F02b,Number,1.15,0.62303505973491,Temperature (K),Fraction
+F02b,Number,1.16,0.63352890657974,Temperature (K),Fraction
+F02b,Number,1.17,0.64368287452553,Temperature (K),Fraction
+F02b,Number,1.18,0.65350282374856,Temperature (K),Fraction
+F02b,Number,1.19,0.66299530300793,Temperature (K),Fraction
+F02b,Number,1.2,0.67216743195259,Temperature (K),Fraction
+F02b,Normal density,0.35,0.0012572471830387,Temperature (K),Fraction
+F02b,Normal density,0.36,0.0021884338693109,Temperature (K),Fraction
+F02b,Normal density,0.37,0.0036825210393332,Temperature (K),Fraction
+F02b,Normal density,0.38,0.0060051231610167,Temperature (K),Fraction
+F02b,Normal density,0.39,0.0095096684633743,Temperature (K),Fraction
+F02b,Normal density,0.4,0.014649464300524,Temperature (K),Fraction
+F02b,Normal density,0.41,0.02198307473208,Temperature (K),Fraction
+F02b,Normal density,0.42,0.032167838619323,Temperature (K),Fraction
+F02b,Normal density,0.43,0.045935453646377,Temperature (K),Fraction
+F02b,Normal density,0.44,0.064043894135947,Temperature (K),Fraction
+F02b,Normal density,0.45,0.087202594295702,Temperature (K),Fraction
+F02b,Normal density,0.46,0.1159737005546,Temperature (K),Fraction
+F02b,Normal density,0.47,0.1506611120137,Temperature (K),Fraction
+F02b,Normal density,0.48,0.19120878763263,Temperature (K),Fraction
+F02b,Normal density,0.49,0.23713595829017,Temperature (K),Fraction
+F02b,Normal density,0.5,0.28753434018434,Temperature (K),Fraction
+F02b,Normal density,0.51,0.3411388493156,Temperature (K),Fraction
+F02b,Normal density,0.52,0.39646213665132,Temperature (K),Fraction
+F02b,Normal density,0.53,0.45196337571218,Temperature (K),Fraction
+F02b,Normal density,0.54,0.50621250077539,Temperature (K),Fraction
+F02b,Normal density,0.55,0.55801630129312,Temperature (K),Fraction
+F02b,Normal density,0.56,0.60648850068802,Temperature (K),Fraction
+F02b,Normal density,0.57,0.65106385364125,Temperature (K),Fraction
+F02b,Normal density,0.58,0.69146917606387,Temperature (K),Fraction
+F02b,Normal density,0.59,0.7276692862324,Temperature (K),Fraction
+F02b,Normal density,0.6,0.75980440265401,Temperature (K),Fraction
+F02b,Normal density,0.61,0.78813075165195,Temperature (K),Fraction
+F02b,Normal density,0.62,0.81297080586754,Temperature (K),Fraction
+F02b,Normal density,0.63,0.83467532994776,Temperature (K),Fraction
+F02b,Normal density,0.64,0.85359672323242,Temperature (K),Fraction
+F02b,Normal density,0.65,0.870071829616,Temperature (K),Fraction
+F02b,Normal density,0.66,0.8844120001511,Temperature (K),Fraction
+F02b,Normal density,0.67,0.89689833223004,Temperature (K),Fraction
+F02b,Normal density,0.68,0.90778037331743,Temperature (K),Fraction
+F02b,Normal density,0.69,0.91727698914748,Temperature (K),Fraction
+F02b,Normal density,0.7,0.92557846779009,Temperature (K),Fraction
+F02b,Normal density,0.71,0.93284923023437,Temperature (K),Fraction
+F02b,Normal density,0.72,0.93923074202487,Temperature (K),Fraction
+F02b,Normal density,0.73,0.94484437909992,Temperature (K),Fraction
+F02b,Normal density,0.74,0.9497941093738,Temperature (K),Fraction
+F02b,Normal density,0.75,0.95416892204781,Temperature (K),Fraction
+F02b,Normal density,0.76,0.9580449808498,Temperature (K),Fraction
+F02b,Normal density,0.77,0.96148750395895,Temperature (K),Fraction
+F02b,Normal density,0.78,0.96455238766852,Temperature (K),Fraction
+F02b,Normal density,0.79,0.96728759826072,Temperature (K),Fraction
+F02b,Normal density,0.8,0.96973435872039,Temperature (K),Fraction
+F02b,Normal density,0.81,0.97192815686691,Temperature (K),Fraction
+F02b,Normal density,0.82,0.97389959974567,Temperature (K),Fraction
+F02b,Normal density,0.83,0.9756751366873,Temperature (K),Fraction
+F02b,Normal density,0.84,0.97727767081875,Temperature (K),Fraction
+F02b,Normal density,0.85,0.97872707619555,Temperature (K),Fraction
+F02b,Normal density,0.86,0.98004063530652,Temperature (K),Fraction
+F02b,Normal density,0.87,0.9812334094758,Temperature (K),Fraction
+F02b,Normal density,0.88,0.98231855278788,Temperature (K),Fraction
+F02b,Normal density,0.89,0.98330757849488,Temperature (K),Fraction
+F02b,Normal density,0.9,0.98421058541237,Temperature (K),Fraction
+F02b,Normal density,0.91,0.98503645062927,Temperature (K),Fraction
+F02b,Normal density,0.92,0.98579299381688,Temperature (K),Fraction
+F02b,Normal density,0.93,0.98648711758221,Temperature (K),Fraction
+F02b,Normal density,0.94,0.98712492755332,Temperature (K),Fraction
+F02b,Normal density,0.95,0.98771183534839,Temperature (K),Fraction
+F02b,Normal density,0.96,0.98825264702223,Temperature (K),Fraction
+F02b,Normal density,0.97,0.98875163917485,Temperature (K),Fraction
+F02b,Normal density,0.98,0.98921262458776,Temperature (K),Fraction
+F02b,Normal density,0.99,0.98963900893189,Temperature (K),Fraction
+F02b,Normal density,1,0.99003383984669,Temperature (K),Fraction
+F02b,Normal density,1.01,0.99039984951704,Temperature (K),Fraction
+F02b,Normal density,1.02,0.99073949165919,Temperature (K),Fraction
+F02b,Normal density,1.03,0.99105497372936,Temperature (K),Fraction
+F02b,Normal density,1.04,0.99134828500466,Temperature (K),Fraction
+F02b,Normal density,1.05,0.99162122113295,Temperature (K),Fraction
+F02b,Normal density,1.06,0.9918754056088,Temperature (K),Fraction
+F02b,Normal density,1.07,0.99211230861967,Temperature (K),Fraction
+F02b,Normal density,1.08,0.99233326359255,Temperature (K),Fraction
+F02b,Normal density,1.09,0.99253948175786,Temperature (K),Fraction
+F02b,Normal density,1.1,0.99273206498772,Temperature (K),Fraction
+F02b,Normal density,1.11,0.99291201713286,Temperature (K),Fraction
+F02b,Normal density,1.12,0.9930802540447,Temperature (K),Fraction
+F02b,Normal density,1.13,0.99323761245504,Temperature (K),Fraction
+F02b,Normal density,1.14,0.99338485785779,Temperature (K),Fraction
+F02b,Normal density,1.15,0.99352269150624,Temperature (K),Fraction
+F02b,Normal density,1.16,0.99365175664523,Temperature (K),Fraction
+F02b,Normal density,1.17,0.99377264406331,Temperature (K),Fraction
+F02b,Normal density,1.18,0.99388589704957,Temperature (K),Fraction
+F02b,Normal density,1.19,0.99399201582352,Temperature (K),Fraction
+F02b,Normal density,1.2,0.99409146150017,Temperature (K),Fraction
+F02b,0.70 K,0.7,0.040650175818915,Temperature (K),Fraction
+F02b,0.70 K,0.7,0.92557846779009,Temperature (K),Fraction
+F02b,Horizontal guide,,0.5,Temperature (K),Fraction
+F02b,Equal shares,0.538855,0.5,Temperature (K),Fraction
+F02b,Equal shares,1.050793,0.5,Temperature (K),Fraction
+F02b,Vertical guide,0.7,,Temperature (K),Fraction
+F02c,One branch,0.35,0.0001692226418866,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,0.36,0.0001891166245742,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,0.37,0.0002108190389984,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,0.38,0.0002345249102338,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,0.39,0.0002604905751375,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,0.4,0.00028905902575,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,0.41,0.0003206931067489,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,0.42,0.0003560180026326,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,0.43,0.0003958744600777,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,0.44,0.0004413841468997,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,0.45,0.0004940284498247,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,0.46,0.0005557418602882,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,0.47,0.0006290208955153,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,0.48,0.0007170492576454,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,0.49,0.0008238396560015,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,0.5,0.0009543924156313,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,0.51,0.0011148706807646,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,0.52,0.0013127917046234,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,0.53,0.0015572334060727,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,0.54,0.0018590550817184,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,0.55,0.002231130889481,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,0.56,0.0026885944839266,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,0.57,0.0032490929779965,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,0.58,0.0039330482382153,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,0.59,0.0047639234058463,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,0.6,0.0057684924324235,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,0.61,0.0069771104011626,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,0.62,0.0084239823752236,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,0.63,0.010147428560283,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,0.64,0.012190143624729,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,0.65,0.014599448113254,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,0.66,0.017427530010939,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,0.67,0.020731674643733,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,0.68,0.024574481259067,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,0.69,0.029024064813423,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,0.7,0.03415424163755,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,0.71,0.040044697842421,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,0.72,0.046781139574764,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,0.73,0.054455424282015,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,0.74,0.063165672456659,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,0.75,0.073016359477097,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,0.76,0.0841183872204,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,0.77,0.096589135539122,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,0.78,0.11055249341494,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,0.79,0.12613887033366,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,0.8,0.14348518799714,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,0.81,0.16273485289038,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,0.82,0.18403771034948,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,0.83,0.20754998076099,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,0.84,0.23343417865834,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,0.85,0.26185901550186,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,0.86,0.29299928719879,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,0.87,0.32703574714198,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,0.88,0.36415496579578,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,0.89,0.40454917804514,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,0.9,0.44841611911166,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,0.91,0.4959588503199,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,0.92,0.54738557567835,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,0.93,0.60290945078221,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,0.94,0.66274838411602,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,0.95,0.72712483313042,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,0.96,0.79626559573148,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,0.97,0.8704015975303,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,0.98,0.94976767699515,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,0.99,1.0346023692864,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,1,1.1251476888251,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,1.01,1.2216489134941,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,1.02,1.3243543692056,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,1.03,1.4335152181707,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,1.04,1.5493852489698,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,1.05,1.6722206729811,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,1.06,1.80227992347,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,1.07,1.9398234631703,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,1.08,2.0851135968103,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,1.09,2.2384142917742,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,1.1,2.3999910072354,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,1.11,2.5701105328231,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,1.12,2.7490408356499,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,1.13,2.9370509181692,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,1.14,3.1344106886155,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,1.15,3.3413908403669,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,1.16,3.5582627456704,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,1.17,3.7852983610313,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,1.18,4.0227701465366,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,1.19,4.2709509984223,Temperature (K),Normal density (kg m⁻³)
+F02c,One branch,1.2,4.5301141958279,Temperature (K),Normal density (kg m⁻³)
+F02c,Vertical guide,0.7,,Temperature (K),Normal density (kg m⁻³)
+F02d,10 mK,0.35,,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,0.36,3.955110016212,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,0.37,3.9801920313981,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,0.38,4.0188363594109,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,0.39,4.0759538229895,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,0.4,4.1574921595126,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,0.41,4.2703359110479,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,0.42,4.4220272167184,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,0.43,4.6202537978841,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,0.44,4.8720721207092,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,0.45,5.182883993274,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,0.46,5.5552661432889,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,0.47,5.9878510410164,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,0.48,6.4745376633518,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,0.49,7.0043217997428,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,0.5,7.5619359260274,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,0.51,8.1292835154513,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,0.52,8.6874105106574,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,0.53,9.2185843293248,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,0.54,9.7080304418385,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,0.55,10.145012984406,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,0.56,10.523165412581,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,0.57,10.840179281644,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,0.58,11.097075511614,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,0.59,11.297300336042,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,0.6,11.445838266071,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,0.61,11.548458653126,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,0.62,11.611142895814,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,0.63,11.639691155803,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,0.64,11.639481372571,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,0.65,11.615344453565,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,0.66,11.571520707488,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,0.67,11.511668546399,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,0.68,11.438903697943,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,0.69,11.355853672282,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,0.7,11.264717523237,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,0.71,11.16732493448,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,0.72,11.065191175806,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,0.73,10.959566334076,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,0.74,10.851478398051,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,0.75,10.741770208669,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,0.76,10.631130832724,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,0.77,10.520121901068,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,0.78,10.409199627401,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,0.79,10.298733161155,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,0.8,10.189019728898,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,0.81,10.080297210778,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,0.82,9.9727545384703,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,0.83,9.8665402713064,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,0.84,9.761769674722,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,0.85,9.6585305880842,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,0.86,9.5568882711887,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,0.87,9.4568893909436,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,0.88,9.3585653533509,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,0.89,9.2619350534724,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,0.9,9.1670071473737,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,0.91,9.0737819487545,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,0.92,8.9822530233518,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,0.93,8.8924084652604,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,0.94,8.8042319784372,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,0.95,8.7177038374078,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,0.96,8.6328016004728,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,0.97,8.5495007296808,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,0.98,8.4677751539835,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,0.99,8.3875976698961,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,1,8.3089403187633,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,1.01,8.2317746896132,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,1.02,8.1560721677266,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,1.03,8.0818041328041,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,1.04,8.0089421435895,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,1.05,7.9374580689547,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,1.06,7.8673241990374,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,1.07,7.7985133635643,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,1.08,7.7309989669178,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,1.09,7.6647550740968,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,1.1,7.599756472484,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,1.11,7.53597868702,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,1.12,7.4733979908799,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,1.13,7.411991470937,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,1.14,7.3517370182211,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,1.15,7.2926133261637,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,1.16,7.2345999182744,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,1.17,7.1776771390112,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,1.18,7.121826153979,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,1.19,7.0670289361022,Temperature (K),d log ρₙ / d log T
+F02d,10 mK,1.2,,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,0.35,,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,0.36,,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,0.37,3.9861116010733,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,0.38,4.0268123211386,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,0.39,4.0863858408878,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,0.4,4.1707140773283,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,0.41,4.2865323699977,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,0.42,4.4411275893342,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,0.43,4.6418146997128,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,0.44,4.8951731668789,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,0.45,5.2060755858878,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,0.46,5.5766151162263,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,0.47,6.0051194651614,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,0.48,6.4854951170987,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,0.49,7.0071378107414,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,0.5,7.5555500383,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,0.51,8.113636323596,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,0.52,8.663457291958,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,0.53,9.1880896996588,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,0.54,9.6732186513624,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,0.55,10.108185975158,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,0.56,10.486387970817,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,0.57,10.805085129395,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,0.58,11.064798328709,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,0.59,11.268500705928,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,0.6,11.420786120817,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,0.61,11.527135382081,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,0.62,11.593339030813,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,0.63,11.625087187852,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,0.64,11.627708044268,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,0.65,11.606023896901,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,0.66,11.564292043778,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,0.67,11.506202028931,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,0.68,11.434906972192,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,0.69,11.353073006061,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,0.7,11.262936120508,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,0.71,11.166359650538,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,0.72,11.064888587944,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,0.73,10.959798756264,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,0.74,10.852140046032,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,0.75,10.742773773316,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,0.76,10.63240443578,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,0.77,10.521606503877,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,0.78,10.410846845256,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,0.79,10.300503370714,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,0.8,10.190880552909,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,0.81,10.082222239681,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,0.82,9.9747222662788,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,0.83,9.868533222782,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,0.84,9.763773699586,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,0.85,9.6605342689158,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,0.86,9.5588824277547,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,0.87,9.4588666995695,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,0.88,9.3605200126897,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,0.89,9.2638625106554,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,0.9,9.168903882192,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,0.91,9.0756452996546,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,0.92,8.984081010119,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,0.93,8.8941996770761,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,0.94,8.8059855013975,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,0.95,8.7194191212653,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,0.96,8.6344784047821,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,0.97,8.5511390892983,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,0.98,8.4693752931586,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,0.99,8.3891599870869,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,1,8.3104653466067,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,1.01,8.2332630657364,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,1.02,8.1575246081122,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,1.03,8.0832214239657,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,1.04,8.0103251151219,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,1.05,7.9388075832632,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,1.06,7.8686411547065,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,1.07,7.7997986538726,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,1.08,7.7322535055702,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,1.09,7.6659797832783,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,1.1,7.6009522600279,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,1.11,7.5371464448336,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,1.12,7.4745386227576,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,1.13,7.4131058555482,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,1.14,7.3528260137674,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,1.15,7.2936777856634,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,1.16,7.2356406717356,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,1.17,7.1786949987644,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,1.18,7.1228219083251,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,1.19,,Temperature (K),d log ρₙ / d log T
+F02d,20 mK,1.2,,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,0.35,,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,0.36,,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,0.37,,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,0.38,4.0402804599277,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,0.39,4.1038898659416,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,0.4,4.1927586752388,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,0.41,4.313361411875,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,0.42,4.4725552228783,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,0.43,4.6770457441121,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,0.44,4.9326540383524,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,0.45,5.2434354600612,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,0.46,5.6107621670243,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,0.47,6.0325354578605,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,0.48,6.50271773554,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,0.49,7.0113461136886,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,0.5,7.5451061968537,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,0.51,8.0884235479716,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,0.52,8.6249072923242,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,0.53,9.1388946456722,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,0.54,9.6168248967825,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,0.55,10.048222810707,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,0.56,10.426176091452,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,0.57,10.74731292247,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,0.58,11.011384876224,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,0.59,11.220612010511,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,0.6,11.378947853113,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,0.61,11.491386941364,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,0.62,11.563388394613,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,0.63,11.600443658662,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,0.64,11.607784134694,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,0.65,11.590206708938,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,0.66,11.551988959421,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,0.67,11.496866874383,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,0.68,11.428052487947,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,0.69,11.34827438547,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,0.7,11.259829119964,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,0.71,11.164635769211,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,0.72,11.064288914283,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,0.73,10.960107459002,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,0.74,10.853178146222,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,0.75,10.744393406009,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,0.76,10.634483813456,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,0.77,10.524045556497,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,0.78,10.413563494739,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,0.79,10.303430425676,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,0.8,10.193963083278,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,0.81,10.085415426311,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,0.82,9.9779896080289,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,0.83,9.8718450621386,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,0.84,9.7671060080632,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,0.85,9.6638676466766,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,0.86,9.5622012879403,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,0.87,9.462158586667,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,0.88,9.3637750537957,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,0.89,9.2670729564414,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,0.9,9.1720637355261,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,0.91,9.0787499951293,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,0.92,8.9871271637774,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,0.93,8.8971848817417,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,0.94,8.808908139156,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,0.95,8.7222782346451,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,0.96,8.6372735662334,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,0.97,8.553870296721,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,0.98,8.4720429079865,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,0.99,8.3917646449371,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,1,8.3130079144382,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,1.01,8.2357445875755,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,1.02,8.1599462713495,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,1.03,8.0855845206906,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,1.04,8.0126310209202,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,1.05,7.9410577375362,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,1.06,7.8708370274877,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,1.07,7.8019417512535,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,1.08,7.7343453424723,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,1.09,7.6680218817057,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,1.1,7.6029461323754,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,1.11,7.5390935963737,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,1.12,7.4764405354036,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,1.13,7.4149639973011,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,1.14,7.3546418254706,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,1.15,7.295452677453,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,1.16,7.2373760308999,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,1.17,7.1803921753355,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,1.18,,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,1.19,,Temperature (K),d log ρₙ / d log T
+F02d,30 mK,1.2,,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,0.35,,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,0.36,,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,0.37,3.9863899893792,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,0.38,4.0273563831266,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,0.39,4.0873170773158,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,0.4,4.172193849292,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,0.41,4.2887681074128,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,0.42,4.4443764771858,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,0.43,4.6463819020841,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,0.44,4.9014004670643,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,0.45,5.2143158415267,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,0.46,5.5871893318015,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,0.47,6.0182576913518,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,0.48,6.5012697579178,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,0.49,7.0254058736669,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,0.5,7.5759247858058,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,0.51,8.135504281116,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,0.52,8.6860432250735,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,0.53,9.2105554533862,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,0.54,9.6947701087658,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,0.55,10.128161635909,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,0.56,10.504312027548,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,0.57,10.820681415195,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,0.58,11.077972629106,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,0.59,11.279304147344,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,0.6,11.429372087554,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,0.61,11.533718992515,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,0.62,11.598164026016,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,0.63,11.628401743171,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,0.64,11.629748887234,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,0.65,11.6070071457,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,0.66,11.564408957537,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,0.67,11.505618046307,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,0.68,11.43376276979,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,0.69,11.351486654762,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,0.7,11.261005713469,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,0.71,11.164166034135,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,0.72,11.062497963051,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,0.73,10.957265028447,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,0.74,10.849506899929,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,0.75,10.740076445797,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,0.76,10.629671221678,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,0.77,10.518860010244,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,0.78,10.408105029233,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,0.79,10.297780407261,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,0.8,10.188187534682,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,0.81,10.0795677551,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,0.82,9.9721128735785,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,0.83,9.8659738359273,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,0.84,9.7612679007735,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,0.85,9.6580845657321,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,0.86,9.5564904644931,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,0.87,9.4565334241909,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,0.88,9.3582458172707,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,0.89,9.2616473456394,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,0.9,9.1667473474988,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,0.91,9.0735467185698,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,0.92,8.9820394957551,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,0.93,8.892214179807,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,0.94,8.8040548437238,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,0.95,8.7175420407034,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,0.96,8.6326535771268,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,0.97,8.5493651457697,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,0.98,8.4676508455203,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,0.99,8.3874836368055,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,1,8.3088356974189,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,1.01,8.2316787332509,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,1.02,8.1559842273095,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,1.03,8.081723652873,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,1.04,8.008868641102,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,1.05,7.9373911259822,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,1.06,7.8672634654676,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,1.07,7.7984585239476,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,1.08,7.7309497604499,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,1.09,7.6647112848369,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,1.1,7.599717910251,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,1.11,7.5359451850869,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,1.12,7.4733694274728,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,1.13,7.4119677386893,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,1.14,7.3517180267994,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,1.15,7.2925990133503,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,1.16,7.2345902348345,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,1.17,7.1776720517657,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,1.18,7.1218256396317,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,1.19,,Temperature (K),d log ρₙ / d log T
+F02d,Quadratic,1.2,,Temperature (K),d log ρₙ / d log T
+F02d,Vertical guide,0.64,,Temperature (K),d log ρₙ / d log T
+F02d,Vertical guide,0.7,,Temperature (K),d log ρₙ / d log T

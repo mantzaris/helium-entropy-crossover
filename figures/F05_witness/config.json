@@ -1,0 +1,42 @@
+{
+  "title": "Seven order comparisons rule out exact reconstruction",
+  "inputs": {
+    "feasibility": "f303d7c12cd9dfcf4f834faecc016415b70f4403492645344986fc4d7b1bef1d",
+    "joint_packing": "ff8ce3d91ab1b77b57bf8a0e80fd913a8918d3d8ceda10bc08caa9823b0fa4d7",
+    "reference_paths": "4a8de21cea8b1e969a88ad3b61dac5573eb20a40ba746ac23ab6c5303e56f762",
+    "witness": "8541dd76a3440a94ebe8113a42e3690df5a962c93ded52232c2427b62f58c690"
+  },
+  "panels": [
+    {
+      "panel": "F05a",
+      "recipe": "pairs",
+      "x": "Pair index",
+      "y": "Bin mass (%)",
+      "title": ""
+    },
+    {
+      "panel": "F05b",
+      "recipe": "weights",
+      "x": "Pair index",
+      "y": "Weight",
+      "title": ""
+    },
+    {
+      "panel": "F05c",
+      "recipe": "floors",
+      "x": "Physical support at 0.70 K",
+      "y": "TV (%)",
+      "title": ""
+    },
+    {
+      "panel": "F05d",
+      "recipe": "feasible",
+      "x": "Temperature (K)",
+      "y": "Feature / support",
+      "title": ""
+    }
+  ],
+  "run": "4848f9be9bd7f87b68c968d639540b02343c97d91c470bc99d4ac4f4cad8dec9",
+  "coordinates": "6f0f303c19a5d11614abc7b4ee77dc4047f99df915f810a262fd63a1ba7ba926",
+  "dpi": 300
+}

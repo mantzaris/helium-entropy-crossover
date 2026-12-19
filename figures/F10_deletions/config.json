@@ -1,0 +1,54 @@
+{
+  "title": "Removing terms and rotating the representation",
+  "inputs": {
+    "deletion": "b72b434d892e079522f2d59e2afa4097745c2ae6fa0debc9de01d62ced5d65c2",
+    "multipliers": "02a6bc4332506f8248a08928924cf86d760278290a8f2c1aa06a1322f2ca92c1"
+  },
+  "panels": [
+    {
+      "panel": "F10a",
+      "recipe": "deletions",
+      "x": "Deleted column (zero-based)",
+      "y": "",
+      "title": ""
+    },
+    {
+      "panel": "F10b",
+      "recipe": "deletionTV",
+      "x": "Deleted column (zero-based)",
+      "y": "",
+      "title": ""
+    },
+    {
+      "panel": "F10c",
+      "recipe": "deletionR",
+      "x": "Deleted column (zero-based)",
+      "y": "",
+      "title": ""
+    },
+    {
+      "panel": "F10d",
+      "recipe": "beta",
+      "x": "Temperature (K)",
+      "y": "\u03b2",
+      "title": ""
+    },
+    {
+      "panel": "F10e",
+      "recipe": "lam",
+      "x": "Temperature (K)",
+      "y": "\u03bb",
+      "title": ""
+    },
+    {
+      "panel": "F10f",
+      "recipe": "rotated",
+      "x": "Temperature (K)",
+      "y": "Contribution",
+      "title": ""
+    }
+  ],
+  "run": "2cc51b1c63a600fcf7e26cb4165cf64e74487aa05fca3b77ddc13526fd13b1b8",
+  "coordinates": "728b56f63a7554361db158f5846a86e622576dc1261de40de54fafd964eda4cc",
+  "dpi": 300
+}

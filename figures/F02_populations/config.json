@@ -1,0 +1,39 @@
+{
+  "title": "Counting excitations and measuring response",
+  "inputs": {
+    "reference": "6ed98a5759addbe242d56806f71e5dd877a27a66e337bf29c83cf4be6f054cfb"
+  },
+  "panels": [
+    {
+      "panel": "F02a",
+      "recipe": "counts",
+      "x": "Temperature (K)",
+      "y": "Count (m\u207b\u00b3)",
+      "title": ""
+    },
+    {
+      "panel": "F02b",
+      "recipe": "shares",
+      "x": "Temperature (K)",
+      "y": "Fraction",
+      "title": ""
+    },
+    {
+      "panel": "F02c",
+      "recipe": "rho",
+      "x": "Temperature (K)",
+      "y": "Normal density (kg m\u207b\u00b3)",
+      "title": ""
+    },
+    {
+      "panel": "F02d",
+      "recipe": "slope",
+      "x": "Temperature (K)",
+      "y": "d log \u03c1\u2099 / d log T",
+      "title": ""
+    }
+  ],
+  "run": "f86d48f930fbb30a9efa666917d8ab17076e477a7e098cbf2b56c7c51c6536f6",
+  "coordinates": "42c2a65a2383e7ea8e7e7ed5f8a115d3c5b9026b3294c1fd57f405b977d87f9c",
+  "dpi": 300
+}

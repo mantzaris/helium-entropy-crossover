@@ -1,0 +1,55 @@
+{
+  "title": "Spectral-edge scaling beyond the helium example",
+  "inputs": {
+    "chain": "50c72f77f61330221c3b7aeb79c669ff57bbb610496566966713612150407b83",
+    "edge_fixture": "fa77b62698ca9535a81360ecdf0b4810ab251de581d0758a4bbcd1c27bf2138c",
+    "exponents": "e8af8d43361efda858c0242a090ba767b18058ead7ccfed56b76653be33f7dfa"
+  },
+  "panels": [
+    {
+      "panel": "F19a",
+      "recipe": "exponents",
+      "x": "Predicted exponent",
+      "y": "Fitted log slope",
+      "title": ""
+    },
+    {
+      "panel": "F19b",
+      "recipe": "renyi",
+      "x": "Order \u03b1",
+      "y": "Exponent of width",
+      "title": ""
+    },
+    {
+      "panel": "F19c",
+      "recipe": "critical",
+      "x": "\u2212log\u2082(width / K)",
+      "y": "Moment / power law",
+      "title": ""
+    },
+    {
+      "panel": "F19d",
+      "recipe": "chain",
+      "x": "Predicted edge mass",
+      "y": "Integrated edge mass",
+      "title": ""
+    },
+    {
+      "panel": "F19e",
+      "recipe": "gridchain",
+      "x": "\u2212log\u2082(width / K)",
+      "y": "Upper / lower mass",
+      "title": ""
+    },
+    {
+      "panel": "F19f",
+      "recipe": "edge",
+      "x": "Width / (curvature \u00d7 spacing\u00b2)",
+      "y": "Admitted length / spacing",
+      "title": ""
+    }
+  ],
+  "run": "8ad6ccb93d0c26cd514208d5da8fad7c2765f451c9d55f12a774d9f46a320cdc",
+  "coordinates": "d491c864767419ec32fb9eb3ba0751de353e6324505fd8b96a28acdd87949306",
+  "dpi": 300
+}
