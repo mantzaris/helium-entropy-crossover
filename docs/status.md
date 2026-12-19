@@ -4,3 +4,5 @@ S00. Initial checkout ad43327 matched origin/main. The public repository contain
 Verified pinned archive and audit replay on CPU. The first replay needed an extra dependency. The second passed. No reserved outcome was computed. Next run the S01 comparison with the reference inputs. Remote receipts go to ignored local/receipts.
 
 S01 after d8e7504 (remote verified). Processed 201 temperatures and 326 audit rows. Saved maxima 0.70, 0.68, 0.71 K. Independent local integration agrees to 6e-15 per bin, three border masks differ. See deviations. Next run S02 widths and S03 identification. Fresh solver cost and S04 remain open.
+
+S02 after 2442707 (remote verified). Five resolutions, four offsets and three interpolants, 5,160 reference states. Fine to coarse sector switch 0.691 to 0.752 K. Number and normal-response crossings 1.051 and 0.539 K. Native H1, H2 and min-entropy peak at 0.94, 0.80 and 0.70 K. The slope peaks at 0.64 K. Pure rebinning conserved integrals. Next run inverse.run and continuation diagnostics. Figures are rendered together from verified scalar tables.
