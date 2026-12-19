@@ -1,0 +1,72 @@
+{
+  "frozen": {
+    "250_16_base_16_F7_0.0": "3236f8f44c3ef02f857d04e365ca3a96871f290693f3a957dedd378e2de3ca16",
+    "250_2_base_16_F7_0.0": "090ba5c21bb6223e95190d0bd047d350295551133577f192052a852c8778c334",
+    "250_4_base_16_F7_0.0": "1f5767dacb12b375b92d89b99caeb0e068805191fa7511c1a9e33f1ce898b204",
+    "training_250_16_base_16_F7_0.0": "b4e7c583ba40af23d06a14646e0d885106d9a1ab2df294760166f37d1295e3f2",
+    "training_250_2_base_16_F7_0.0": "ae90d6757aadfb27d76859e676a01a3a6e7eb06b9f1a3003cf8b2e60c0302c8a",
+    "training_250_4_base_16_F7_0.0": "573e59fa5ce21e63089be89f2d22048b5806b7ebd907a49deaed08307d595f2f"
+  },
+  "hashes": {
+    "configs/reserved.toml": "b7b2bed69eb68d142d7860cb887889e7c6a516a4e69f46c54cf50e8071d56522",
+    "data/manifest.csv": "493946e56807c80860aae4f95043d45a4a668f680ed5bd738e4a87b46791489d",
+    "docs/protocol.md": "dc91cbc91427b998f0656863e43b5715874a6fc53c1c23f01a32e571fe47093a",
+    "requirements.lock": "c2c26223846202421d02540553e2df59e0d6e246307bd7af302a17d960ed5596",
+    "results/development_markers.csv": "3b8899e64337a3124f8a38beb8d5e728b767b11f0242249788223c5f30716492",
+    "results/development_models.csv": "67e4f7fb88787ef54162c88dbada29afccf74c452ee10d51a2b04690ca495af3",
+    "results/protocol/eligibility.csv": "7a9a5bc69f9525778817ae26e6287fa9a4726e70f11affd69504a80be773841d",
+    "results/protocol/models.csv": "cd1e0ebf9c7f3e3620d19b18726484d0fdf8f95f9e92f2da3ed53cf436c5a7e6",
+    "results/protocol/predictions.csv": "5c5e6c622178266594caa7d3297f30407ed62820c818cae55638fac1f016463c",
+    "results/reference_paths.csv": "4a8de21cea8b1e969a88ad3b61dac5573eb20a40ba746ac23ab6c5303e56f762",
+    "src/helium_entropy/__init__.py": "883152e9613127ac9abeeb2c272dd477643217816c8789e5b356480c88649d90",
+    "src/helium_entropy/batch.py": "d95c9fede30ebd0a1460c7d2591ebfd6d209469fb66fe58b4b87556163a96379",
+    "src/helium_entropy/comparison.py": "165dd8833f8ef0b75bcafd5601443ee6293328630cf5ec610b052fa6c4a87ef7",
+    "src/helium_entropy/controls.py": "33f0e9c99a163fec342e2ffcaf09c5d5d85b0dad05bd18e56e6474d1585efec5",
+    "src/helium_entropy/decisions.py": "e1877617b2c39f647869bf8f99cdafc025e880cf7a5adbb683f18d0c75c522a5",
+    "src/helium_entropy/forward.py": "9832d70b6d03f8a7af8b616426797fc427cab660f6bbfe1a963443c7f7c16f0d",
+    "src/helium_entropy/inverse.py": "b92a045647767bb094f33253e5994501c060e7e3a5b9f9a4012d2ed74b9a4ba5",
+    "src/helium_entropy/learned.py": "d7f95e1828ba571e081316088228c5ff87f3a84dfeaa1c6ff2030fda87c398c0",
+    "src/helium_entropy/library.py": "c02bd9223290ed090500a3f8b9391a693df77ba78c784e4bd4b9991c51981d16",
+    "src/helium_entropy/mechanisms.py": "55db1ead4224732b73cb683dbd81f969526d929216889d8e3c43cd2c03df35f6",
+    "src/helium_entropy/paths.py": "a86d33d3b3c71d12390f9e18ccfaa8e8e75c76da8cb3d23fd47e163f3f3aa318",
+    "src/helium_entropy/physics.py": "7f7801014eae9ef1d7e0b3e706e12d1f764d47aa0ded21a90988986b570647e4",
+    "src/helium_entropy/pilot.py": "ff7efcca2a691ab242fbad3d7dd7d1c7099fecbef63e0447f88044676808cf67",
+    "src/helium_entropy/protocol.py": "64507a37a657d806f860764485389b708366d4475fbf0998c80908cff7376f09",
+    "src/helium_entropy/rankings.py": "984bbe4828b92b175b6ebeddcbc90293bbfff2f824ad9017ec827acc00cf3abd",
+    "src/helium_entropy/replay.py": "49140e0dbbd554c484831c367a3cfe991643f4e335cd08645aab4274adf5cac6",
+    "src/helium_entropy/solve.cpp": "5426e393217411e17de3216c84122aa7fd81d0a425d662b6811a12de39d13b29",
+    "src/helium_entropy/sources.py": "27f1ba3b583b1fc50c7ac636fcd50be7518d38635151ee37b9c81d3dc78258db",
+    "src/helium_entropy/trajectory.py": "eee6336b0fe24d218e9aebbba9c7514ec586ccc569b899a41e33ba71872378b8"
+  },
+  "pressure_centiatm": [
+    125,
+    375,
+    750,
+    1250,
+    1750
+  ],
+  "ref_peak": 0.63,
+  "reference": "601f6a6472ff1352e9b9ebb0dae6ba6842c641d9",
+  "revision": "79539cb034e9dc0545875c1a6daa7ba3f821ac65",
+  "search": [
+    45,
+    105
+  ],
+  "seed": 20261218,
+  "strongest": [
+    "Shannon",
+    "log"
+  ],
+  "temperature": [
+    35,
+    120
+  ],
+  "utc": "2026-12-19T01:44:05.349864+00:00",
+  "version": 1,
+  "viewer": "f52409d29366f9e25dc5d28cc62874d3b4e38f04b3fe0a17da1666f12c3f5f1a",
+  "widths": [
+    2,
+    4,
+    16
+  ]
+}
