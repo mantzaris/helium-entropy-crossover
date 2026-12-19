@@ -2,7 +2,7 @@
 
 from check_assessment import check
 from helium_entropy import extensions, external
-import bridge
+import bridge, check_continuations
 import observation, extra_checks, sensitivity, noise, noise_retry, coordinates, certify_grid, verify_orders, calorimetry, recheck
 
 
@@ -22,6 +22,7 @@ def run():
     certify_grid.run()
     verify_orders.run()
     bridge.run()
+    check_continuations.run()
 
 
 if __name__ == "__main__":
