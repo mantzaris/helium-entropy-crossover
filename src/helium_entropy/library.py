@@ -141,6 +141,9 @@ class Library:
 
 
 def learn(w, change="base", name="F7", kind="rbf", delete=None, cut=False, phase=0.0):
+    # The truncated dispersion never reaches 15 K. Its tail column is identically zero.
+    if change.startswith("low") and name in ("F7", "log") and delete is None:
+        delete = 6
     data = []
     for t in range(10, 211, 10):
         z = state(250, t, w, change=change, phase=phase)
