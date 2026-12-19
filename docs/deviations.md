@@ -1,2 +1,6 @@
 # Deviations and incidents
 18 December 2026, before evaluation. The upstream dependency list omitted SymPy imported from numerical_core. The clean Python 3.10 replay failed before fitting. Added SymPy 1.13.3 with its dependency, kept every upstream pin, reran in the disposable extraction. No upstream source edits. NVIDIA driver unavailable. CPU only. The original plans remain local to avoid publishing personal paths and collaboration material.
+
+S01. Two strict regression targets failed and are preserved. Three cutoff cells differ between cumulative weighted histogram summation and local positive integration. At (centikelvin, full index) = (30,706), (35,816), (57,1258), the archived probabilities in units of 1e-13 are 0.99709, 1.00376, 1.00030 versus 1.00062, 0.99471, 0.99977. Every mass differs by at most 6e-15. Replay uses archived masks. Physical analyses do not censor positive mode bins.
+
+Independent Shannon F7 uses column equilibration before rank truncation. At 0.10 to 0.21 K a very small Gaussian column changes numerical rank, with fitted covariance conditions above 1e14. Mean TV on 192 common states changes by -0.000275 percentage points. The unmodified audit itself matches all numerical rows and missing entries to tolerance. Preserve both, do not infer a method effect at that scale.
