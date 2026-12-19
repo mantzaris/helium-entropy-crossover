@@ -34,7 +34,7 @@ def run():
         ("reserved", "independent", 1250),
     ]:
 
-        def data(t):
+        def data(t, P=P):
             return (
                 pd.read_csv(RES / (t + "_paths.csv"))
                 .query("P==@P and change=='base'")
