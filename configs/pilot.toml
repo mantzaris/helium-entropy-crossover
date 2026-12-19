@@ -1,0 +1,7 @@
+split = "pilot"
+pressure_centiatm = [250]
+seed = 20261218
+width_index = [2,4,16]
+temperature_centiK = [35,50,54,63,68,70,71,75,80,100,105,120]
+search = [45,105]
+workers = 4

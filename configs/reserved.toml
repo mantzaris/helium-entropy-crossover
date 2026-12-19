@@ -1,0 +1,7 @@
+split = "reserved"
+pressure_centiatm = [125,375,750,1250,1750]
+seed = 20261218
+width_index = [2,4,16]
+temperature_centiK = [35,120,1]
+search = [45,105]
+workers = 4

@@ -1,0 +1,2 @@
+# Internal evaluation record
+Development uses 0.10, 2.50, 5, 10, 15 and 20 atm. Five additional processed slices are reserved under the owner's 18 December protocol. Neither the local audit nor the initial checkout used those slices for model choices. No sampling inference from interpolated states. Hold all outcomes until the scientific digest and forecasts are committed. This is an internal lock, not independent preregistration.

@@ -1,0 +1,15 @@
+.external/
+.venv*/
+local/
+runs/
+data/*
+!data/manifest.csv
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+build/
+*.log
+.env*
+plan/

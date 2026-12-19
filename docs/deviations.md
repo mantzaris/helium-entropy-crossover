@@ -1,0 +1,2 @@
+# Deviations and incidents
+18 December 2026, before evaluation. The upstream dependency list omitted SymPy imported from numerical_core. The clean Python 3.10 replay failed before fitting. Added SymPy 1.13.3 with its dependency, kept every upstream pin, reran in the disposable extraction. No upstream source edits. NVIDIA driver unavailable. CPU only. The original plans remain local to avoid publishing personal paths and collaboration material.

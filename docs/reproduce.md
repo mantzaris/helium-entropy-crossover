@@ -1,0 +1,2 @@
+# Reproduction
+Use Python 3.12 for requirements.lock, Python 3.10 for requirements-upstream.lock and one BLAS thread. Use separate .venv and .venv-up environments. Extract the pinned release into both .external/rafael-helium and disposable .external/replay without the top directory. Set HELIUM_SOURCE_ROOT to the read-only source directory. Run bash scripts/replay.sh second on a fresh copy, then .venv/bin/python -m pytest -q. Only synthetic tests should run without the data.

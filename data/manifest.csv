@@ -1,0 +1,15 @@
+source,locator,sha256,units,processing,redistribution,access
+local viewer,histogram_pressure_temperature.html,f52409d29366f9e25dc5d28cc62874d3b4e38f04b3fe0a17da1666f12c3f5f1a,"K, atm, inverse angstrom","processed grid, no full mask",reference only,2026-12-18
+local audit,check_helium.py,ac26596363ef258f904e2a5aeaf865f15d54d77e46848322ecea388c6423ebee,SI,independent calculation,reference only,2026-12-18
+local comparison,comparison.csv,33fb24a971d8147f032382f4370ec21735c9858a1a12aad4b6102aecb49074cd,"SI, %",audit outputs,reference only,2026-12-18
+601f6a6472ff1352e9b9ebb0dae6ba6842c641d9,release_sha256.json,fdc9f9a1915aeb3cb43418c7ba6c78911a19480bd39dabf43c91058b67fa2c09,"K, atm",export checksums,reference only,2026-12-18
+601f6a6472ff1352e9b9ebb0dae6ba6842c641d9,reference.csv,33ec22a87167b4dd79ab9f55298e839a016d0299b8414f4dca108c63aa6d04be,SI and J/g,transcription,reference only,2026-12-18
+2012.09067v1,2012.09067v1.pdf,8edc7c459c1843a173527297d4479ede6d0d5c5618da88eaea5ff2e858b506cf,see source headers,"paper, supplement or ancillary calculation",reference only,2026-12-18
+2012.09067v1,2020-Dispersion-paper-v6d.tex,78a8214fe11b62b01b3f9af7e0d8bd8e28fc33102c5ecd195c67fa7f27c9ac6c,see source headers,"paper, supplement or ancillary calculation",reference only,2026-12-18
+2604.24802v1,2604.24802v1.pdf,b7f5e6a211d290abd5cb01cf5f673b24e8f01818b541bf37454a1236245ff34f,see source headers,"paper, supplement or ancillary calculation",reference only,2026-12-18
+2012.09067v1,Godfrin.tar.gz,5ca3f8d6077b6aac7f70e14152f6d2fa7e4a3cd32b5604e42ed2fc10abed29d6,see source headers,"paper, supplement or ancillary calculation",reference only,2026-12-18
+2012.09067v1,Cv-and-Entropy.txt,9aa7cff247bcbc317560896b63b6508998f2749f8ddae021b23a4becd4fa7155,see source headers,"paper, supplement or ancillary calculation",reference only,2026-12-18
+2012.09067v1,DispersionAllPressures.txt,15a56ccdd2f681de0e1d3d1517dc4641732dbef4e2d6153591154cc4b039b50a,see source headers,"paper, supplement or ancillary calculation",reference only,2026-12-18
+2012.09067v1,DispersionP0allRange.txt,59ca6ea78dd08880b69bf32cb2906cdefc811d5e0423c6439b01263696baa645,see source headers,"paper, supplement or ancillary calculation",reference only,2026-12-18
+2012.09067v1,ExcitationsNumberDensity.txt,eecd824f9e084b10ad3ab0332dec460ea49a8c91633aacd7a63c52ca079b1346,see source headers,"paper, supplement or ancillary calculation",reference only,2026-12-18
+2012.09067v1,Supplemental-v2.tex,e734a6d87fe41c6926a2cc12381be70cdad1f1ddc7fbfeecbe5cd2af2379a259,see source headers,"paper, supplement or ancillary calculation",reference only,2026-12-18
