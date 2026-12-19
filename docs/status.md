@@ -18,3 +18,7 @@ S05 after ab4e97b. All 258 full-spectrum fits passed and two independent runs ga
 S06. Scientific checkpoint 79539cb verified remotely. Locked before the first reserved outcome. Canonical anchor and generator payloads are hashed without run times. Predictions include pressure-only offsets and width shifts. Next after remote verification run python -m helium_entropy.cli evaluate --lock runs/locked_protocol.json --resume. This first writes a separate time-stamped receipt for .35 K dispersion forecasts.
 
 External comparison after dcf760d (verified on main). The 0.70 K SVP check gives 0.0003089765 excitations per atom and 0.03845948 J mol^-1 K^-1. Switch 0.72837 to 0.81276 K for width index 2 to 16. Reproduce with python -c 'from helium_entropy import external as e; e.issue(); e.run()' after fetching the public ancillaries. Reserved path evaluation running separately.
+
+S07 and S08 after 7d96ef7, remote independently verified. Completed the locked run in 354.72 s and checked the decisions locally. The detailed derived tables are held locally pending release review. An independent assessment checker is available.
+
+M1, M2, E8. Ran 832 geometric fixtures, 26 phonon partitions and 704 chain comparisons. All matched-fraction edge ratios were below one. A shared origin reversed that result 11 times. The continuous shape distance was 0.0880387744. At 0.10 K a one-sided log difference respects the viewer boundary. Run python -m helium_entropy.extensions --public for synthetic checks. Follow with the intervention and noise runs, clean export, plots and documents.
