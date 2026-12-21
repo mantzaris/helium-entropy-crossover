@@ -1,0 +1,13 @@
+{
+  "caption": "The two four-cell tables have quadratic stationary slopes at all eight knots. Both analytic witnesses reverse the ranking. Lines in D are exact attainable intervals in the bounded-curvature class. Diamonds show two values only. The vertical line in C marks saturation at 1/64.",
+  "dpi": 310,
+  "files": {
+    "MATH-P3-F01.pdf": "77991c9832869e31621ea55d57cd87e31a64432b18d6bc9edd1c5b224095e389",
+    "MATH-P3-F01.png": "c133878b36f2b77566f91a5e5e888aff033fd5e47c613412a341f55583dc8143",
+    "points.csv": "1e66dfa4924b6b3782b96fa523eef5780d5d0de736c689fcef35cc2d295d1984"
+  },
+  "inputs": {
+    "analytic": "c5022c41a7b57a624f6e9bc16b24fe3dd3cde21e1af48daff2c6d51a3fcfc3ce",
+    "residual": "4ada345309216fe0e0766ba342222b3fe37bd3241431f15d3cbb394a010025c0"
+  }
+}

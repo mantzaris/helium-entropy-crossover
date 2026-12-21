@@ -1,0 +1,277 @@
+{
+  "pressure_atm": 2.5,
+  "T_plot_K": [
+    0.45,
+    1.0
+  ],
+  "formula": "R(T)=T*[S(T+h)-S(T-h)]/[2*h*Smax]",
+  "normalization": "Original fixed per-method maxima from the combined report; no new response scaling",
+  "h_K": [
+    0.01,
+    0.02,
+    0.05
+  ],
+  "no_refitting": true,
+  "no_smoothing": true,
+  "no_gap_bridging": true,
+  "interpretation": "Derivative of learned normalized-histogram entropy scores along the fixed-pressure path, not physical Cv. The derivative includes the temperature dependence of the generator.",
+  "reference_Cv_at_070K_J_kg_K": 8.6487,
+  "reference_Cp_at_070K_J_kg_K": 8.6499,
+  "reference_Cv_strictly_increasing_on_tabulated_window": true,
+  "maximum_Cp_Cv_relative_difference": 0.00015921031682850559,
+  "crossings": [
+    {
+      "method": "bspline",
+      "h_K": 0.01,
+      "entropy_max_T_K": 0.7,
+      "nearest_positive_to_negative_crossing_T_K": 0.6931986424996448
+    },
+    {
+      "method": "bspline",
+      "h_K": 0.02,
+      "entropy_max_T_K": 0.7,
+      "nearest_positive_to_negative_crossing_T_K": 0.68630560525636
+    },
+    {
+      "method": "bspline",
+      "h_K": 0.05,
+      "entropy_max_T_K": 0.7,
+      "nearest_positive_to_negative_crossing_T_K": 0.6715489489476979
+    },
+    {
+      "method": "chebyshev",
+      "h_K": 0.01,
+      "entropy_max_T_K": 0.68,
+      "nearest_positive_to_negative_crossing_T_K": 0.6785339252759308
+    },
+    {
+      "method": "chebyshev",
+      "h_K": 0.02,
+      "entropy_max_T_K": 0.68,
+      "nearest_positive_to_negative_crossing_T_K": 0.6825632849453092
+    },
+    {
+      "method": "chebyshev",
+      "h_K": 0.05,
+      "entropy_max_T_K": 0.68,
+      "nearest_positive_to_negative_crossing_T_K": 0.6755443802793716
+    },
+    {
+      "method": "rbf",
+      "h_K": 0.01,
+      "entropy_max_T_K": 0.71,
+      "nearest_positive_to_negative_crossing_T_K": 0.7032276002933936
+    },
+    {
+      "method": "rbf",
+      "h_K": 0.02,
+      "entropy_max_T_K": 0.71,
+      "nearest_positive_to_negative_crossing_T_K": 0.6984725933058297
+    },
+    {
+      "method": "rbf",
+      "h_K": 0.05,
+      "entropy_max_T_K": 0.71,
+      "nearest_positive_to_negative_crossing_T_K": 0.6751535334032048
+    }
+  ],
+  "selected_responses": [
+    {
+      "method": "bspline",
+      "T_K": 0.6,
+      "h_K": 0.01,
+      "valid": true,
+      "raw_entropy": 0.11025269752007044,
+      "normalized_entropy": 0.824175536359896,
+      "raw_T_dS_dT": 0.24656266694446166,
+      "normalized_T_dS_dT": 1.843137835591601,
+      "normalized_coefficient_change": 1.8237509170539523,
+      "normalized_probability_change": 0.019386918537741132
+    },
+    {
+      "method": "bspline",
+      "T_K": 0.65,
+      "h_K": 0.01,
+      "valid": true,
+      "raw_entropy": 0.12672707640586942,
+      "normalized_entropy": 0.947326990789642,
+      "raw_T_dS_dT": 0.14870234905239216,
+      "normalized_T_dS_dT": 1.111599453300646,
+      "normalized_coefficient_change": 1.0888384712303834,
+      "normalized_probability_change": 0.02276098207032087
+    },
+    {
+      "method": "bspline",
+      "T_K": 0.7,
+      "h_K": 0.01,
+      "valid": true,
+      "raw_entropy": 0.13377331970689063,
+      "normalized_entropy": 1.0,
+      "raw_T_dS_dT": -0.21461815519563715,
+      "normalized_T_dS_dT": -1.6043419993305452,
+      "normalized_coefficient_change": -1.628824355234446,
+      "normalized_probability_change": 0.02448235590401571
+    },
+    {
+      "method": "bspline",
+      "T_K": 0.75,
+      "h_K": 0.01,
+      "valid": true,
+      "raw_entropy": 0.09665304080667225,
+      "normalized_entropy": 0.7225135850590219,
+      "raw_T_dS_dT": -0.590477697337115,
+      "normalized_T_dS_dT": -4.414016925280054,
+      "normalized_coefficient_change": -4.437182157596809,
+      "normalized_probability_change": 0.02316523231674043
+    },
+    {
+      "method": "bspline",
+      "T_K": 0.8,
+      "h_K": 0.01,
+      "valid": true,
+      "raw_entropy": 0.05364130418028053,
+      "normalized_entropy": 0.400986566662272,
+      "raw_T_dS_dT": -0.41627251369091806,
+      "normalized_T_dS_dT": -3.1117753121699345,
+      "normalized_coefficient_change": -3.1302628326200903,
+      "normalized_probability_change": 0.018487520450131065
+    },
+    {
+      "method": "chebyshev",
+      "T_K": 0.6,
+      "h_K": 0.01,
+      "valid": true,
+      "raw_entropy": 0.014818600403645356,
+      "normalized_entropy": 0.9552308637732843,
+      "raw_T_dS_dT": 0.020881940596103335,
+      "normalized_T_dS_dT": 1.346083544298235,
+      "normalized_coefficient_change": 1.1643314413867636,
+      "normalized_probability_change": 0.18175210291265687
+    },
+    {
+      "method": "chebyshev",
+      "T_K": 0.65,
+      "h_K": 0.01,
+      "valid": true,
+      "raw_entropy": 0.015346185223400012,
+      "normalized_entropy": 0.9892398315138502,
+      "raw_T_dS_dT": 0.004808856004496712,
+      "normalized_T_dS_dT": 0.309986608033963,
+      "normalized_coefficient_change": 0.12460013088838026,
+      "normalized_probability_change": 0.18538647714346723
+    },
+    {
+      "method": "chebyshev",
+      "T_K": 0.7,
+      "h_K": 0.01,
+      "valid": true,
+      "raw_entropy": 0.015453955334750092,
+      "normalized_entropy": 0.9961868665744997,
+      "raw_T_dS_dT": -0.00626072678951059,
+      "normalized_T_dS_dT": -0.40357653868050597,
+      "normalized_coefficient_change": -0.5740852493533254,
+      "normalized_probability_change": 0.17050871066933318
+    },
+    {
+      "method": "chebyshev",
+      "T_K": 0.75,
+      "h_K": 0.01,
+      "valid": true,
+      "raw_entropy": 0.0151976705846939,
+      "normalized_entropy": 0.9796663385556814,
+      "raw_T_dS_dT": -0.02166598590891485,
+      "normalized_T_dS_dT": -1.3966243687346709,
+      "normalized_coefficient_change": -1.572153457290993,
+      "normalized_probability_change": 0.17552908855519456
+    },
+    {
+      "method": "chebyshev",
+      "T_K": 0.8,
+      "h_K": 0.01,
+      "valid": true,
+      "raw_entropy": 0.011401060982708272,
+      "normalized_entropy": 0.7349307649705722,
+      "raw_T_dS_dT": -0.09707212229364547,
+      "normalized_T_dS_dT": -6.2574254451219495,
+      "normalized_coefficient_change": -6.384079179132484,
+      "normalized_probability_change": 0.12665373401131705
+    },
+    {
+      "method": "rbf",
+      "T_K": 0.6,
+      "h_K": 0.01,
+      "valid": true,
+      "raw_entropy": 0.014795681908738183,
+      "normalized_entropy": 0.9004077688521939,
+      "raw_T_dS_dT": 0.02388988333625505,
+      "normalized_T_dS_dT": 1.453845566944275,
+      "normalized_coefficient_change": 1.292302080281476,
+      "normalized_probability_change": 0.1615434866753135
+    },
+    {
+      "method": "rbf",
+      "T_K": 0.65,
+      "h_K": 0.01,
+      "valid": true,
+      "raw_entropy": 0.015888786691799262,
+      "normalized_entropy": 0.9669298828654996,
+      "raw_T_dS_dT": 0.005701161279969171,
+      "normalized_T_dS_dT": 0.3469505454109446,
+      "normalized_coefficient_change": 0.19200768594244136,
+      "normalized_probability_change": 0.1549428594621623
+    },
+    {
+      "method": "rbf",
+      "T_K": 0.7,
+      "h_K": 0.01,
+      "valid": true,
+      "raw_entropy": 0.0163641622124521,
+      "normalized_entropy": 0.995859391796425,
+      "raw_T_dS_dT": 0.005874028694265189,
+      "normalized_T_dS_dT": 0.3574705852288863,
+      "normalized_coefficient_change": 0.19674911903129422,
+      "normalized_probability_change": 0.16072146622518782
+    },
+    {
+      "method": "rbf",
+      "T_K": 0.75,
+      "h_K": 0.01,
+      "valid": true,
+      "raw_entropy": 0.012689993461330632,
+      "normalized_entropy": 0.7722637435532769,
+      "raw_T_dS_dT": -0.07110793540949117,
+      "normalized_T_dS_dT": -4.3273529307177565,
+      "normalized_coefficient_change": -4.425847928152913,
+      "normalized_probability_change": 0.09849499745428322
+    },
+    {
+      "method": "rbf",
+      "T_K": 0.8,
+      "h_K": 0.01,
+      "valid": true,
+      "raw_entropy": 0.009268424336516251,
+      "normalized_entropy": 0.564040328056072,
+      "raw_T_dS_dT": -0.052106221490725885,
+      "normalized_T_dS_dT": -3.1709823802087893,
+      "normalized_coefficient_change": -3.2865446010437283,
+      "normalized_probability_change": 0.11556222081967259
+    }
+  ],
+  "verification": "New derivatives agree with independently saved prior diagnostic; exact coefficient/probability product split sums to total.",
+  "source_sha256": {
+    "occupation_combined_term_report/normalization_audit.json": "3ce9f5aff2e408c4c194dd7e6c73911ee1b8e5a649ba6738bee170bdae4c32a4",
+    "occupation_minimum_variation_full/paths/w00625_zero_bspline.npz": "5ee0a0cb28b5dcb12ce6e70e19a2171d424bacc12a1598fee4b94ad4ce4c0852",
+    "occupation_chebyshev_minimum_variation/paths/w00625_zero_chebyshev.npz": "01f484754eda95fef11883af0cac7beeae81bbea8996447a154495a6ac2ae5a3",
+    "occupation_minimum_variation_full/paths/w00625_zero_rbf.npz": "17164c18a9207a33f55730252edf19a9befde7d69712b03e350995594787ef82",
+    "occupation_entropy_response_report/bspline_h01.npz": "fdc566165fd67ddff7868770480137c627c6b7949622b8e94ffd6407d31593b0",
+    "occupation_entropy_response_report/bspline_h02.npz": "b88ce97d9b963d9bd3ac356f8ae2d3bb4a3ad387b2b8eeb40e2a216c78f6fa06",
+    "occupation_entropy_response_report/bspline_h05.npz": "3d5df2ee7d5d74dfb6182b61ff42208015436943b7c3f1dfd3b5fe98cca3781a",
+    "occupation_entropy_response_report/chebyshev_h01.npz": "7032d3ed750dae4fc29f3634bcc580abb4649bf76ede6c9ddc4fb64a0f523670",
+    "occupation_entropy_response_report/chebyshev_h02.npz": "f262b703e70593293aff182f0e1699809c99abadd02fb40daabfbc78803a1328",
+    "occupation_entropy_response_report/chebyshev_h05.npz": "3db00a0fbca1a443fa6154eb2e5dabab30b9620c2e55b35f7d69aa37adb1d9fb",
+    "occupation_entropy_response_report/rbf_h01.npz": "80826e13724674696840366b790991253b21be17ff71827c164377798010e46a",
+    "occupation_entropy_response_report/rbf_h02.npz": "fc540c31fff5ec1caa60f879983b7b136941d414061a818a0241d4d634e5753c",
+    "occupation_entropy_response_report/rbf_h05.npz": "261592f63c634c95bccd34ba1d8d0e0ddbb9ed84877180fbd9bba61e27a09d85",
+    "brooks_donnelly_reference/reference.csv": "33ec22a87167b4dd79ab9f55298e839a016d0299b8414f4dca108c63aa6d04be"
+  }
+}

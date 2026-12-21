@@ -1,0 +1,12 @@
+{
+  "caption": "On each frozen spectrum the coarse width is 16/256 K and the fine width is 2/256 K. Gaussian widths are standard deviations. All cases shown had a root. Single-sector controls had none. SVP is a separately reconstructed spectrum at saturated vapor pressure. No observations of the crossing enter these curves.",
+  "dpi": 310,
+  "files": {
+    "PHYS-F03.pdf": "d56d1e19ac7d66838cb31f259033b3a30807a038e954eaf4bfe75ba83f2db8cc",
+    "PHYS-F03.png": "827d237c3a7d34e4ebfdafbd6ea8e35abc618a59a4011405e0ba5f2ba45fdb41",
+    "points.csv": "7498f6511073530754d75a24201b7e037daa9429035b2e198dde7ce044c2b609"
+  },
+  "inputs": {
+    "roots": "b331d51e5935ff8d35b49cf21e6626cb100acc2f7f1f88e2d105b51d8f713b93"
+  }
+}

@@ -1,0 +1,24 @@
+\topic{A12 / Evidence and sources}{How to reproduce and challenge the findings}
+\sub{Reproduction from the repository root}
+Use the project Python 3.12 lock, one BLAS thread, the original hashed viewer and the Godfrin v1 ancillary files. Read the study README for exact paths, synthetic subsets and the separate output variable. The historical baseline is retained unchanged. Commands use the study driver \code{python studies/physics/run.py} followed by one of the following arguments.
+\tab{\begin{tabularx}{\linewidth}{M{1.32in}L}\toprule
+Argument & Purpose\\ \midrule
+\code{audit}, \code{fixtures} & Compare original observables, edge constants, integrals and low-temperature powers.\\
+\code{freeze}, \code{forecast} & Verify existing receipts. Never replace an existing seal with changed inputs.\\
+\code{all --resume} & Recompute or reuse valid numerical stages. The pressure grid also checkpoints individual sources.\\
+\code{verify} & Check locks, forecast joins, brackets, recovery failures, enclosures and the heat-capacity construction.\\
+\code{report} & Build figures with coordinates and metadata, populate tables and typeset both PDFs twice.\\
+\code{verify --reports} & Validate figure inputs, claim links, text extraction, fonts and document completeness.\\ \bottomrule
+\end{tabularx}}
+Nine tests in \code{studies/physics/tests} include a regression for a one-sided supremum. The independent output tree reproduced all 45 numerical files byte for byte. The report source and derivations are separate from the run cache. The unmodified initial forecast and the later contact repair are identifiable in the local history.
+
+\sub{Selected references and their limits}
+\begin{enumerate}
+\item \href{https://doi.org/10.1103/PhysRevB.103.104516}{Godfrin et al., Phys. Rev. B 103, 104516 (2021)} and the \href{https://arxiv.org/abs/2012.09067v1}{v1 ancillary package}. Dispersion, pressure fits, acoustic extension and thermal integrals. The occupation-window test is an additional calculation.
+\item \href{https://doi.org/10.1103/PhysRev.89.1189}{Van Hove, Phys. Rev. 89, 1189 (1953)} on singular frequencies. \href{https://doi.org/10.1103/PhysRev.128.2131}{des Cloizeaux and Pearson, Phys. Rev. 128, 2131 (1962)} for the sine boundary. Neither supplies a helium crossing measurement.
+\item \href{https://arxiv.org/abs/1404.5886}{Saumard and Wellner, Log-Concavity and Strong Log-Concavity}, Proposition 2.3 and section 3. Translation order and convolution closure are established results. Our comparison applies them to separate optimized centers and a Bose tilt.
+\item \href{https://doi.org/10.1103/PhysRevB.18.2127}{Greywall, Phys. Rev. B 18, 2127 (1978)} and \href{https://doi.org/10.1103/PhysRevB.21.1329}{1980 correction}. \href{https://doi.org/10.1103/PhysRev.186.255}{Romer and Duffy} begin at 1.45 K. \href{https://doi.org/10.1103/PhysRev.93.28}{de Klerk et al.} probe second sound. No matched normal-density curve of demonstrated independence and precision was established.
+\item \href{https://doi.org/10.1063/1.556028}{Donnelly and Barenghi} and \href{https://doi.org/10.1063/1.555549}{Brooks and Donnelly} give thermodynamic context. \href{https://arxiv.org/abs/1802.08120}{Beauvois et al.} address a scattering observable. \href{https://arxiv.org/abs/2604.24802v1}{Domenikos et al.} supply the original entropy motivation.
+\end{enumerate}
+\bad{Unresolved.}{A priority search is incomplete. A defensible next test requires a previously unused response with calibrated energy scale, angular acceptance, intrinsic linewidths, mode strengths, background, temperature uncertainty and enough counts in both bands. Seal the response and predictions before opening those outcomes.}
+\src{Full access notes, source hashes, evidence types and limitations are in the literature directory and PHYS claim register.}

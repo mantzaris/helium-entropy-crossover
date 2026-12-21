@@ -1,0 +1,9 @@
+{
+  "fold_errors": 122,
+  "max_audit_spin_gap": 1.0964578905152086e-05,
+  "max_fold_error_mK": 8.491873870752897e-11,
+  "max_path_error": 1.0009354456386177e-15,
+  "max_spin_residual": 3.747002708109903e-15,
+  "rows": 305,
+  "spin_matches": 86
+}

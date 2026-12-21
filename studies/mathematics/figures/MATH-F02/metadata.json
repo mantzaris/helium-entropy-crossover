@@ -1,0 +1,14 @@
+{
+  "caption": "Top panels use the mean-only pair. A shared tail translates both scores equally. Bottom panels use the quadratic-moment pair and fixed slopes. Targeting gaps with nonzero count differences contracts uncertainty faster than uniform subdivision.",
+  "dpi": 310,
+  "files": {
+    "MATH-F02.pdf": "982e5a6eb51d5649dd4e6a2275b18143412703e2e5e0e0a6aa305d15ffa3625d",
+    "MATH-F02.png": "3521cb18d118f84fd72eca53f6bdcab40ed218bcc5992367d0dea27835c29c3e",
+    "points.csv": "6e3cf498f9bac2feb0c8fa642b06ea2f601ab8dc2fe1dc2ea2e5a59f7e22c939"
+  },
+  "inputs": {
+    "anchors": "cd88a1d9bd796dd5085cb08c14fa07e5c77713105d6969327e1bbb0cf3a5295e",
+    "fixtures": "4bef28f698188a523cae9620f5c951d7bfe01405bcd27c5e2c87ad20b0439d21",
+    "mesh": "50f5dfa63d862b146de5c1937a6d3e347a5056391af7a12810ec478f8106100c"
+  }
+}

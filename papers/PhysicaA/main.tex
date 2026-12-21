@@ -1,0 +1,194 @@
+\documentclass[final,3p,times,nopreprintline]{elsarticle}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm,booktabs,microtype}
+\usepackage[hidelinks]{hyperref}
+\journal{Physica A}
+\newtheorem{theorem}{Theorem}
+\newtheorem{prop}{Proposition}
+\newcommand{\dd}{\,\mathrm{d}}
+\newcommand{\fig}[3]{\begin{figure}[tbp]\centering\includegraphics[width=\linewidth]{figures/#1.pdf}\caption{#2}\label{#3}\end{figure}}
+\setlength{\emergencystretch}{1.5em}
+\begin{document}
+\begin{frontmatter}
+\title{Entropy-order dependence of spectral maxima\\ in thermally occupied bosonic systems}
+% ORCID https://orcid.org/0000-0002-1046-1068
+\author[1]{George-Rafael Domenikos}\ead{georgios.rd@ntu.edu.sg}
+% ORCID https://orcid.org/0000-0002-0026-5725
+\author[2]{Alexander V. Mantzaris}\ead{Alexander.Mantzaris@ucf.edu}
+\address[1]{Early Mental Potential \& Wellbeing Research Centre, Nanyang Technological University, Clinical Sciences Building, 11 Mandalay Road, Singapore 308232}
+\address[2]{Dr. Yvette Kanouff School of Data, Mathematical, and Statistical Sciences, University of Central Florida, 4000 Central Florida Blvd., Orlando, FL 32816, USA}
+\begin{abstract}
+How does the temperature of maximum entropy change when a spectral histogram gives greater weight to highly occupied bins? We study normalized Bose occupations and treat the maximum as a set. For fixed disjoint bands the optimum divides the mass in proportion to their effective numbers of bins. Changing shapes can invalidate this reduction, and an exactly soluble three-group spectrum reverses the direction of motion. For a family of helium dispersion fits we instead bound the convex logarithms of the power sums. An integer interval calculation on 22 pressure slices, each with 86 temperatures, isolates 323 switches of the global maximizer over all real R\'enyi orders from one to infinity. Every switch is to a lower temperature. This statement is exact for the stored, renormalized arrays. On ten held pressure labels, freezing the shapes of two bands while retaining their mixing schedule gives a mean absolute error of 26.98 mK. Interpolation of neighboring optimal temperatures gives 9.23 mK. The two-band reduction explains the direction of motion under explicit shape assumptions. The order dependence concerns the occupied energy distribution at a specified resolution. Thermodynamic entropy and the behavior between sampled temperatures require separate information.
+\end{abstract}
+\begin{keyword}
+R\'enyi entropy \sep Bose occupation \sep spectral histogram \sep superfluid helium \sep single crossing
+\end{keyword}
+\end{frontmatter}
+\thispagestyle{plain}
+
+\section{An order-dependent temperature}
+A narrow concentration of excitations can control the most populated energy bin while a broad background still carries most of the probability. The temperature at which the distribution looks most even can then depend on how evenness is measured. This question arises in liquid helium because a neighborhood of a roton minimum supplies many modes within a small energy range, while acoustic modes occupy a broad range of energies. The two regions acquire thermal occupation at very different rates.
+
+There are two comparisons here. At a fixed temperature, increasing R\'enyi order decreases entropy. This elementary fact says little about where a family of entropy curves attains its maxima. A second familiar comparison concerns mixing as temperature changes. Under appropriate hypotheses, thermal families become more mixed in the sense of majorization \cite{canosa}. A curve with this property would put every maximum at the hot endpoint. Combining a rapidly growing band with normalization by the occupied population puts the second comparison in doubt.
+
+We study the temperatures selected by \emph{fixed} entropy functionals. The occupied distributions descend from the construction of Domenikos \cite{computation} and its generative context \cite{dcl}. The present question requires the target populations directly. It involves neither inferring an entropy from optimality nor following a fitted generator with temperature. A separate analysis of the same family considers the energy interval that contains the greatest population. Maximizing over the locations of overlapping windows changes the observable. Here the partition is fixed before the entropy is evaluated.
+
+Our approach combines a physical reduction with a global test. A two-band model gives an interpretable prediction and specifies the condition required for its direction. A comparison of convex power sums can decide the order of globally optimal temperatures even when the band model is inaccurate. The distinction matters in the helium example, where many competing local maxima occur.
+
+\section{Occupied histograms and local motion}
+% A01 A02
+Write $E(k,T)=\epsilon(k,T)/k_B$ in kelvin and $k$ in inverse angstroms. The mass assigned to a fixed disjoint energy bin $I_i$ is
+\begin{equation}
+ b_i(T)=\int_0^{k_c}\frac{k^2\,{\bf 1}_{I_i}(E(k,T))}{\exp[E(k,T)/T]-1}\dd k,\qquad
+ p_i(T)=\frac{b_i(T)}{\sum_j b_j(T)} .
+ \label{eq:mass}
+\end{equation}
+Here $k_c$ is the radial cutoff. The common angular and volume factors cancel. We use one isotropic bosonic mode, zero chemical potential and an acoustic low-energy limit, for which the origin is integrable. The normalization removes the total number of occupied excitations. In particular the functional below lacks the modewise Bose entropy terms involving $1+n$, where $n$ is the occupation. It measures diversity of occupied bins.
+
+For $\alpha>1$ set $M_\alpha=\sum_i p_i^\alpha$ and $H_\alpha=\log M_\alpha/(1-\alpha)$. At one and infinity take $-\sum_i p_i\log p_i$ and $-\log\max_i p_i$, respectively, with zero masses omitted and natural logarithms throughout. For a temperature domain $I$ let
+\begin{equation}
+ \mathcal T_\alpha=\{T\in I:H_\alpha(T)=\max_{t\in I}H_\alpha(t)\}.
+\end{equation}
+We take $I$ finite or compact with continuous probabilities. A downward switch means that a tie between two global optima is followed, as order increases, by selection of the colder one.
+
+On a smooth positive support with a unique interior global maximum $T^*$ and $H_{TT}<0$, the implicit function theorem yields
+\begin{equation}
+ \frac{dT^*}{d\alpha}=-\frac{H_{T\alpha}}{H_{TT}},\qquad
+ H_{T\alpha}=\frac{\alpha}{1-\alpha}
+ \operatorname{Cov}_{w}(\log p_i,\partial_T\log p_i),
+ \quad w_i=p_i^\alpha/M_\alpha .
+ \label{eq:slope}
+\end{equation}
+Indeed $H_T=\alpha\sum_i w_i\partial_T\log p_i/(1-\alpha)$, so the derivative of the prefactor drops out at stationarity. Positive covariance lowers the temperature for orders above one. At the Shannon limit the mixed derivative is $-\tfrac12\partial_T\operatorname{Var}_p(\log p_i)$, by expansion of the log moment generating function. The local statement requires persistence of the global branch. At a switch, at the endpoint or where the most occupied bin changes identity, we compare values directly.
+
+\section{A prediction from two bands}
+% A03
+Suppose the distribution consists of disjoint groups $((1-x)u,xv)$, with fixed normalized laws $u,v$ and a continuous, strictly increasing mass fraction $x(T)$ covering the required optimum. Write $N_\alpha(u)=\exp H_\alpha(u)$ for an effective number of bins \cite{jost}. These are entropies of the individual conditional distributions. An averaged conditional R\'enyi entropy would require an additional convention \cite{fehr}.
+
+\begin{prop}
+For orders from one through infinity the maximizing fraction is
+\begin{equation}
+ x_\alpha^*=\frac{N_\alpha(v)}{N_\alpha(u)+N_\alpha(v)}.
+ \label{eq:mix}
+\end{equation}
+Consequently the maximizing temperature is nonincreasing precisely when $H_\alpha(v)-H_\alpha(u)$ is nonincreasing.
+\end{prop}
+\begin{proof}
+The power sum is $(1-x)^\alpha M_\alpha(u)+x^\alpha M_\alpha(v)$. For finite $\alpha>1$ its strict minimum equates the two marginal costs, giving Eq.~\eqref{eq:mix}. At one, adding binary mixing entropy to the weighted Shannon entropies gives the same answer by differentiation. At infinity the two largest scaled masses must be equal. Strict ordering of $x$ then transfers the order of the log odds to temperature.
+\end{proof}
+
+A narrow high-energy feature can lose effective bins more rapidly with order than the acoustic background. In that case equalization requires less of the new band at larger order. The entropies of both bands generally decrease, so the \emph{difference} in the proposition is essential. If only part of the mixing range is accessible, continuous optima are clipped to that range. We maximize the predicted entropy directly on a discrete grid.
+
+Changing conditional shapes or merging bins changes the objective. If $F$ is the ideal entropy curve and $|H-F|\le\varepsilon$ uniformly, a true maximum at $t$ satisfies $\max F-F(t)\le 2\varepsilon$. This follows by evaluating $H-F$ at both optima. A flat top can turn a small score discrepancy into a substantial displacement. Below we evaluate the implied temperature set as well as the point prediction.
+
+\section{Ordering a finite family for every order}
+% A04 A05
+For two temperatures, power-sum comparisons are related to power majorization \cite{kribs}. Here some comparisons must reverse. In the language of monotone comparative statics \cite{milgrom}, the relevant condition is a single crossing in the appropriate direction. Let $\Delta$ mean the warmer value minus the colder one, and define the integrated distribution of surprisal difference
+\begin{equation}
+ R(z)=\Delta\sum_i p_i(z+\log p_i)_+ .
+\end{equation}
+A direct integration of each ramp gives
+\begin{equation}
+ \Delta M_{1+r}=r^2\int_0^\infty e^{-rz}R(z)\dd z,\qquad r>0.
+\end{equation}
+If $R$ is nonnegative before $z_0$ and nonpositive afterwards, a nonnegative power-sum difference cannot become negative as $r$ increases. To see this, tilt the integrand by $\exp[-\delta(z-z_0)]$ for $\delta>0$. This increases the positive contribution and reduces the magnitude of the negative one. One-signed ramps give dominance. A strict loss of the warmer row at a finite order therefore excludes a win or tie at every larger \emph{finite} order. A strict loss at one gives $\Delta M_{1+r}>0$ for small positive $r$ by differentiation at one. At infinity only a strict warmer win is excluded, since distinct finite power sums may have the same limiting root. A tied endpoint is possible (Supplement, Sec.~S2). A complicated sign pattern leaves the comparison open.
+
+We therefore use a second argument that only examines possible global winners. For grid point $i$ let $f_i(a)=\log M_a(T_i)$. Its first derivative is the weighted mean log probability and its second is the weighted variance. Thus $f_i$ is convex even when the dependence on $T_i$ is irregular.
+
+\begin{theorem}\label{thm:order}
+On a finite interval $[l,r]\subset[1,\infty)$ discard a row if a tangent to it lies strictly above the chord of another row at both endpoints. At $l=1$ equality there is allowed for a tangent taken at one. If one row remains, it wins throughout. If two remain, $i<j$ in temperature order, and
+\begin{equation}
+ f'_j(l)>f'_i(r),\label{eq:orient}
+\end{equation}
+they can exchange the optimum at most once, from $j$ to $i$. For an unbounded final interval starting at $A>1$, a row with largest mass $m_*$ wins uniquely if $(A-1)\log m_*<A\log m_i$ for every other row's largest mass $m_i$.
+\end{theorem}
+\begin{proof}
+The tangent bounds a convex function below and the chord bounds it above. The strict endpoint inequalities persist between them, so the discarded row cannot minimize $f$ at any interior order. At one all log sums vanish. The tangent exception then implies strict ordering of derivatives at one, and $H_1=-f'(1)$. Equation~\eqref{eq:orient} makes $f_j-f_i$ strictly increasing throughout the interval. Endpoint signs decide whether a tie is present. Finally $m_i^a\le M_a(T_i)\le m_i^{a-1}$. The strict tail inequality implies $m_*<m_i$ and strengthens with $a$. This also gives the unique min-entropy winner.
+\end{proof}
+
+Subdivision deals with inconclusive intervals. We accept an ordering only if the full partition is covered and adjacent endpoint winners agree. A completed calculation gives a finite proof for specified inputs. An arbitrary family need not admit this simple pruning, for instance at a multiple tangency.
+
+\section{Temperature grids and spectral resolution}
+% A01 A06
+The pressure-dependent inputs are supplied dispersion fits from the earlier helium computation \cite{computation}. The underlying physical setting and the distinction between measured and represented branches are discussed by Godfrin et al.~\cite{godfrin}. The pressure labels share an interpolation model. They do not constitute independent observations. We use 22 slices from 0.10 to 20 atm, each with 86 temperatures from 0.35 to 1.20 K in 10 mK steps. The native disjoint bins have width 15.625 mK. Stored target weights are treated as exact binary numbers and renormalized by their exact row sums for the interval proof. A separate power evaluation at 41 orders checks compatibility with the earlier Shannon, collision and min-entropy records.
+
+\fig{migration}{Global competition. (a) Loss from the largest entropy on each temperature grid at 2.50 atm for five orders, with the winning points marked. Curves join samples for visibility. A narrow vertical range exposes the small differences near the leading candidates. (b) Staircases obtained by locating changes of winner inside bounded order intervals. The right endpoint is min-entropy. At a jump both adjacent temperatures maximize the entropy.}{fig:migrate}
+
+At 2.50 atm we also integrate Eq.~\eqref{eq:mass} from the fitted radial nodes through $3$~\AA$^{-1}$. We split at the nodes, turning points and every bin crossing before Gaussian quadrature. The widths are $2^j/256$ K for $j=0,\ldots,4$. The four origins shift each grid by zero to three quarters of a bin. We compare chords, a shape-preserving piecewise cubic and a differentiable interpolation with a locally fitted parabolic minimum. The historical resolution window is 0.45--1.05 K. To separate changing dispersion from changing occupation we hold the 0.35 K curve fixed and refine each bracketed maximum on the wider native interval. Details and controls are in the supplementary material.
+
+\section{Results}
+% A04 A05 A06
+\subsection{Switches, including those between sampled orders}
+The 41-order scan shows no increase among 880 adjacent comparisons. Yet 900 of 902 profiles have a second local maximum when endpoints count. Six winning gaps to another grid point are below $10^{-5}$ nats. The smallest is $1.19\times10^{-6}$ nats. The gap to a different local peak is at least $7.91\times10^{-5}$ nats. Consequently neither visual inspection nor a derivative along one branch can establish the global result.
+
+The ramp test leaves 3163 of 80410 temperature pairs unresolved. Even after excluding dominated temperatures, 82 pairs remain inconclusive. In contrast, the interval test covers all orders in 1690 leaves, including 22 unbounded tails. Exactly 323 leaves contain a switch, with between 10 and 18 switches per pressure. Every switch is to a colder temperature (Fig.~\ref{fig:migrate}). Each crossing has precisely two maximizers, and all other orders have one. The extremal selections from $\mathcal T_\alpha$ are both nonincreasing. This conclusion fixes the temperature grid and the input values. No regularity in temperature has been presumed.
+
+\begin{table}[tbp]\centering
+\caption{Maximizing temperatures (K) at selected orders. The final row uses a frozen 2.50 atm spectrum and continuous local refinement. Additional digits describe that model alone.}
+\label{tab:peaks}
+\begin{tabular}{lrrrrrrr}\toprule
+Pressure (atm) & 1 & 1.5 & 2 & 3 & 5 & 10 & $\infty$\\\midrule
+0.10 & .97 & .90 & .90 & .83 & .77 & .75 & .74\\
+2.50 & .94 & .87 & .80 & .78 & .77 & .73 & .70\\
+10 & .79 & .74 & .71 & .68 & .65 & .63 & .62\\
+20 & .68 & .64 & .62 & .59 & .57 & .56 & .55\\
+Frozen, chords & .925 & .863 & .828 & .790 & .759 & .737 & .720\\\bottomrule
+\end{tabular}\end{table}
+
+Pressure broadly lowers the selected temperatures (Table~\ref{tab:peaks}). The Shannon peak nevertheless rises by 10 mK from 1 to 2 atm. At infinite order the same upward step occurs from 2.50 to 3 and from 18 to 19 atm. An ordering in entropy order at fixed pressure does not establish an ordering in pressure.
+
+\fig{pressure}{Optimal temperatures and errors on the same grid. (a) Color marks the optimum at each supplied pressure. Gaps separate slices. (b) Error averaged over the ten odd integer labels. The horizontal coordinate in (a,b) is $1-1/\alpha$. (c) Error averaged over all 41 orders. Interpolation joins neighboring training optima without rounding. Two bands uses the target mixing schedule. Lines guide the eye.}{fig:pressure}
+
+\subsection{How much does the band model explain?}
+% A03
+Split the energy axis at 7 K and retain the conditional shapes at 0.80 K. In each slice the upper mass increases throughout the grid. We use its full temperature schedule, replace the shapes by their reference values and maximize the resulting entropy. Ten odd integer pressure labels were reserved for the model comparison. All labels had already appeared in the descriptive analysis. This is a test of a restricted description of the same model family.
+
+At each of 41 orders, including infinity, fit a separate median and a least-squares straight line with intercept to the optimal temperatures of the other twelve labels. Also interpolate linearly between the two training neighbors bracketing each target. These three methods use pressure and known optima at other pressures. The two-band calculation instead requires the target spectrum through its mass schedule and the two reference shapes. None of the training fits use a held optimum.
+
+On the same 410 combinations, freezing shapes reduces the mean absolute displacement from 116.29 mK for a constant 0.80 K to 26.98 mK (Fig.~\ref{fig:pressure}). The training median gives 55.32 mK, regression 9.54 mK and interpolation 9.23 mK. Interpolation beats the band calculation on average at each of the ten pressures, and again at each of seven contiguous central labels when those labels are withheld together. The 410 comparisons reuse fitted curves and neighboring orders. They are correlated, retrospective calculations.
+
+The band model is most informative at large order, where few occupied bins dominate. Its mean error falls from 54 mK at order one to 14 mK at infinity. Changes in the distribution within a band matter even when its total mass is known. The largest error is 90 mK and the mean displacement limit from uniform score error is 337 mK. This bound is too loose to account for the observed accuracy.
+
+\subsection{Changing the resolution}
+Among the 60 reconstructed settings all seven sampled orders give nonincreasing peak sequences. The shift between order one and infinity ranges from 130 to 270 mK, with median 210 mK. Freezing the spectrum yields corresponding refined shifts of 148 to 263 mK, with median 213 mK. The largest difference between a frozen grid winner and its refinement is 8.79 mK. For 18 smooth finite-order optima at native width the slope in Eq.~\eqref{eq:slope}, including its Shannon limit, is negative. Additional Gaussian smoothing of 10 or 50 mK standard deviation preserves the direction in the tested subset. None of these extra grids shares the all-order certificate by implication.
+
+\fig{reversal}{Direction and its limits. (a) Median Shannon-to-min-entropy temperature difference at each width. Ranges span the twelve combinations of origin and interpolation, with horizontal offsets for visibility. Moving spectra use grid temperatures. Frozen spectra are refined within brackets. (b) Entropy loss for three Bose groups. The two vertical lines locate the analytically distinct optima. The more concentrated order now favors a higher temperature.}{fig:reverse}
+\section{What the edge does and does not determine}
+% A07 A08
+Consider a positive spectral edge $E-E_0\sim c|k-k_0|^\nu$ in $d_\perp$ transverse dimensions, with a smooth nonzero tangential weight. The mass up to $E_0+y$ scales as $y^\beta$, $\beta=d_\perp/\nu$, by integration over the transverse ball. The positive gap keeps the occupation smooth. An acoustic zero requires its own Bose factor. Singular mode densities at stationary points and the corresponding change of generalized dimensions are familiar \cite{van,hp,ott}.
+
+For $0<\beta<1$, normalize the edge to $[0,1]$ and take $N$ equal bins starting at zero. The $j$th mass is $N^{-\beta}[j^\beta-(j-1)^\beta]$. Since the increment is asymptotic to $\beta j^{\beta-1}$, the power sum changes character at $\alpha_c=1/(1-\beta)$. Below it, $M_\alpha$ scales as $N^{1-\alpha}$. At equality a factor $\log N$ appears, and above it the first few bins control a sum of order $N^{-\alpha\beta}$. A quadratic shell thus gives $\alpha_c=2$. The threshold concerns a limit of partitions.
+
+To test a prediction rather than a power law alone, let the other band be uniform on $N$ bins and take $\log[x/(1-x)]=6(t-1)$ for reduced temperature $t$. Substituting the leading terms, including their coefficients, into Eq.~\eqref{eq:mix} gives mean absolute errors of 0.0167 for $\beta=1/2$ and 0.00995 for $\beta=0.70$ against exact bin integrals. Equal mixing gives 0.277 and 0.110. The approximation fails strikingly at $\beta=1/4$, $N=32$, $\alpha=4/3$. It predicts $t=1.303$ in place of 0.782. The critical logarithm by itself overestimates the number of effective bins. Edge scaling cannot supply a universal finite-temperature prediction.
+
+For comparison, a continuous quadratic shell plus a sound branch gives interior maxima with shifts between 160 and 271 mK. In the selected acoustic-only and gapped-chain controls every winner is at the upper boundary. A two-group model with energies $(1,2)$ and degeneracies $(1,3)$ attains equal masses at $T=1/\log 2$ in units of the first energy divided by $k_B$. Every order then has the same maximizer.
+
+\subsection{An opposite trend in three groups}
+With energies $(1,2,4)$ and degeneracies $(1,1,15)$, put $x=\exp(1/T)>1$. Multiplying the occupations by a common positive factor gives
+\begin{equation}
+ w=((x+1)(x^2+1),\,x^2+1,\,15).
+\end{equation}
+Up to $x=2$ the largest probability is the third and decreases with $x$. Above 2 the first dominates and increases, since both competing ratios to it decrease. Thus $T^*_\infty=1/\log 2$. Write $W=\sum w_i$ and $S=\sum w_i^2$. The sign of $d(S/W^2)/dx$ is the sign of $D=S'W-2SW'$. With $y=x-1$,
+\begin{equation}
+ D(1+y)=2y^7+14y^6+138y^5+700y^4+1876y^3+1470y^2-2156y-2744 .
+\end{equation}
+There is one sign change. Since $D(2)<0$ and $D$ tends to positive infinity, its unique root for $x>1$ lies above 2. The collision probability therefore has a global minimum at $x=2.0644540\ldots$. This gives $T^*_2=1.379566\ldots<T^*_\infty=1.442695\ldots$ (Fig.~\ref{fig:reverse}). Bose occupation alone cannot fix the direction.
+
+\section{Discussion and conclusions}
+The most useful distinction is between predicting a displacement and proving its sign. Where neighboring optima are known, interpolation is the more accurate predictor here. The value of the two-band model lies in identifying the competition between acoustic occupation and the concentration of weight near the roton minimum. It separates a changing mass ratio from the order dependence of the effective band sizes. Its assumptions can be examined directly, and its largest errors reveal the importance of the temperature dependence within each group. For the supplied discrete family the exact comparison succeeds even where the sufficient shape test is inconclusive.
+
+The 323 switches describe a deterministic set of histograms, with no sampling interpretation attached to their count. The order comparison survives many changes of resolution at the sampled orders. The proof for the native family does not establish robustness to errors in the fitted dispersion or the behavior of an unknown continuous-temperature spectrum. A stringent physical extension would independently resolve the occupied populations near competing temperatures and repeat the comparison for a declared energy response. The three-group reversal gives a clear reason to require such evidence before extending the observed direction to other bosonic spectra.
+
+\appendix
+\section{Arithmetic of the global comparison}
+% A05
+Write $m=\max p_i$, $u_i=(p_i/m)^a$ and $Z=\sum u_i$. Then
+\begin{equation}
+ f(a)=a\log m+\log Z,\qquad
+ f'(a)=\log m-\frac{\sum_i u_i\log(m/p_i)}{Z}.
+\end{equation}
+The input values have exact integer ratios. We enclose $u_i$ in multiples of $10^{-22}$, squaring at doubled orders and taking the geometric mean at interval midpoints. Integer square roots and directed divisions bound both sides. The logarithms reduce to logs of positive integers of at most 1201 binary digits. Correct rounding to 34 decimal significant digits followed by outward integer padding bounds these logs on the same scale. All comparisons of tangents, chords and derivative bounds then use rational arithmetic. We use $f(1)=0$ exactly. A separate floating calculation locates the crossings for plotting. The supplementary material describes replay and arithmetic limitations.
+\paragraph{Input access.} Reproduction of the numerical order certificate requires the exact supplied probability files. Their redistribution is subject to permission. The analytic comparisons, endpoint example and counterexample are independent of access to these files. Supplementary Material describes the verification procedure and the conditional nature of the numerical result.
+\bibliographystyle{elsarticle-num}
+\bibliography{references}
+\end{document}

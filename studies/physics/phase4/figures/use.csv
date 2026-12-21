@@ -1,0 +1,4 @@
+"figure","scientific_question","result","assumptions","main","appendix","archive_only","command_from_root"
+"PHYS-P4-F01","Does the adaptive peak follow the moving target?","Five of 61 selected hits, two absent paths.","Coarse survey only.","one sentence","full","no","python studies/phase4_build.py physics"
+"PHYS-P4-F02","Do the four markers agree?","Forward roots lag and alignment changes local pressure order.","Fine pressure and separate frozen grid.","condense","full","no","python studies/phase4_build.py physics"
+"PHYS-P4-F03","Can fixed weights or statistics identify a mechanism?","Changing libraries and shared peak geometry qualify the result.","RBF retraining and fixed target functionals.","no","full","no","python studies/phase4_build.py physics"

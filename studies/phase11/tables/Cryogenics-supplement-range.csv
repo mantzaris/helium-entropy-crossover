@@ -1,0 +1,7 @@
+Design,Bound,Exact,.1%,.5%,1%,Worst
+Per-pulse median,1.051,12,12,9,3,.759
+Temperature midpoint,1.518,9,8,7,3,1.718
+Fixed .703589 K,2.201,8,4,0,0,1.680
+Fixed .617686 K,1.357,12,9,8,1,1.055
+Fixed .525024 K,2.157,9,9,6,2,1.620
+Two stationary sites,.620,12,12,12,4,.381

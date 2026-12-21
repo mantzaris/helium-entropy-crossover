@@ -1,0 +1,7 @@
+Source,Allowance or scale
+Net pulse energy,81.51~\muJ (0.815%)
+Liquid amount,0.99185--1.00822 mol
+"Vessel, heater and thermometer combined",mean 209.5~\muJ/K
+Net parasitic power over 100 s,0.815~\muW
+Unrelaxed heat in a single exponential,0.815% after 4.81 time constants
+Vapor or flow enthalpy,"|\Delta n\,\Delta h|\le81.51~\muJ"

@@ -1,0 +1,34 @@
+[
+  {
+    "case": "all",
+    "peak_T_K": 0.71,
+    "peak_score": 0.01643220152087222,
+    "peak_TV_percent": 1.590066048187005,
+    "focus_mean_TV_percent": 2.11754475387115,
+    "focus_max_TV_percent": 4.5371964208135305
+  },
+  {
+    "case": "fixed_060",
+    "peak_T_K": 0.62,
+    "peak_score": 0.011118814431935421,
+    "peak_TV_percent": 1.033961682490357,
+    "focus_mean_TV_percent": 0.6134465280317707,
+    "focus_max_TV_percent": 1.1238136727145325
+  },
+  {
+    "case": "fixed_070",
+    "peak_T_K": 0.85,
+    "peak_score": 0.011322720728434491,
+    "peak_TV_percent": 1.7544389800340887,
+    "focus_mean_TV_percent": 1.5617059879080095,
+    "focus_max_TV_percent": 2.8093004506183057
+  },
+  {
+    "case": "fixed_080",
+    "peak_T_K": 0.51,
+    "peak_score": 0.011857379841553476,
+    "peak_TV_percent": 4.410978401921046,
+    "focus_mean_TV_percent": 3.066643681644483,
+    "focus_max_TV_percent": 4.757400292713442
+  }
+]

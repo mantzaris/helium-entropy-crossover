@@ -1,0 +1,13 @@
+{
+  "caption": "Pair evaluated at the midpoint of its two roots for each resolution. Four independent Poisson windows, equal net counts, an equal-exposure background run and a three-standard-error contrast are assumed. Loss scale uses detailed balance at the gap. The near-zero contrast around 28 mK makes discrimination very expensive. No beam time is inferred.",
+  "dpi": 310,
+  "files": {
+    "PHYS-P3-F04.pdf": "3c89606ede4278500da1a85656e43ea1e98cb2003e8984cdcc29ff6e01c22e24",
+    "PHYS-P3-F04.png": "501ed08e99e9a7a6de70ed20398d62dfe7684698304c1dbd62e59024505dcfb7",
+    "points.csv": "a1cc8635ea7f0e573696a81faa002301e229edaf7b927dd1818e15a88bac373f"
+  },
+  "inputs": {
+    "instrument": "e38cfd892dbdfd1ec288c100f144618df5ac64f380359b183958a2a7e17edc38",
+    "kernel": "a439e3118b8c7483eeb890ff4df48dc76fdb859dbfb185b15ff5fca3fce019bb"
+  }
+}

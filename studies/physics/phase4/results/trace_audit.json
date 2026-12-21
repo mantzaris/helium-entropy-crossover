@@ -1,0 +1,11 @@
+{
+  "accepted_masks_match": true,
+  "matched_coarse_rows": 1449,
+  "max_differences": {
+    "native_TV_pct": 0.0,
+    "normalized": 0.0,
+    "score": 0.0
+  },
+  "stage_rows": 3720,
+  "unmapped_block_paths": 0
+}

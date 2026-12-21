@@ -1,0 +1,15 @@
+{
+  "caption": "A uses the four-outcome example. B uses the two-tail family. C averages 60 paths per point, with fixed derivatives. D shows 100 count draws per total on three cycling graph systems. Exact binomial intervals are descriptive working intervals, conditional on pooling.",
+  "dpi": 310,
+  "files": {
+    "MATH-F04.pdf": "2b9fdb78cc0b3034b0475aaa34535c77bdae0b598606295154787236b4e72de4",
+    "MATH-F04.png": "cd87c7988a8aaa78842d66d94b2c193dcfe6d37ce73583f8312d65e3e8b2de93",
+    "points.csv": "90a9707361ef0631352d2b3d1214340ee78ee5cd163b23eabcb26ad12edad064"
+  },
+  "inputs": {
+    "cone": "79bb5d942511817477791d6527db8b2e13b26344a613530dd0a72b8a7e4eb22d",
+    "counts": "509a4e5b2c9913e340560d89ace54c1cf390569200f41612d6527ff99456935f",
+    "path": "dffda20ac442122b92f13b3382f8a3cd2d645dd74fac1061a576ff0735c3b0db",
+    "paths": "3c60a27b79314037ccc7e24a02b37baccd579809e8f04a6200faebad61fdb251"
+  }
+}

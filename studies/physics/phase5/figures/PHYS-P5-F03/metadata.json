@@ -1,0 +1,16 @@
+{
+  "caption": "Each tile reports the largest sharp separation in mK among distinct spectra. A cross means no spectrum and a dash means no eligible distinct pair. Tile spacings are categorical. The step curves are sufficient allowances among evaluated examples. Panel D shows multistart lower bounds for different pairs at each resolution, with 51 sampled temperatures.",
+  "dpi": 360,
+  "figure": "PHYS-P5-F03",
+  "hashes": {
+    "PHYS-P5-F03.pdf": "26908584ea68a8df909401a9f6d8a71a4d6e395e8d02d7130ce5bc9d8b7dcecd",
+    "PHYS-P5-F03.png": "55ba2fa76312739f119ae66711d71adb83c284a0f8afe226fe62821e1733c973",
+    "points.csv": "c6622c044bb31d1963b0deab08a45d0dd30b50168caee0fe3cc6bf86e3ea6a5b"
+  },
+  "inputs": {
+    "achieved_frontier": "35858323577b01e19b850bd9ae20ea8da1688cd8f79f0773af48d549d7c3f6d2",
+    "allowances": "229a312a97edee4bcdcd44799fa8bb17d99600fddf817bb8238ad332867ef302",
+    "continuous_verified": "e605e11ba7ff6f712c3b623ad08f90e6f3929d8a2e871bec29052b1d980d87d1"
+  },
+  "title": "How much sharp separation fits inside the two allowances?"
+}

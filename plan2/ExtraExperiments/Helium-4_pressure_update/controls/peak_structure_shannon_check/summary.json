@@ -1,0 +1,197 @@
+{
+  "peak_comparisons": [
+    {
+      "study": "multiplier_pilot",
+      "case": "half",
+      "method": "ascending",
+      "entropy_max_T_K": 0.7,
+      "target_ratio_at_entropy_max": 0.490912411533274,
+      "reconstructed_ratio_at_entropy_max": 0.2457193412582762,
+      "equal_height_crossing_T_K": 0.7819054698701836,
+      "peak_minus_equal_height_K": -0.08190546987018366,
+      "Shannon_target_at_entropy_max": 5.688998505433579,
+      "Shannon_reconstruction_at_entropy_max": 5.690532505936139
+    },
+    {
+      "study": "multiplier_pilot",
+      "case": "half",
+      "method": "descending",
+      "entropy_max_T_K": 0.7,
+      "target_ratio_at_entropy_max": 0.490912411533274,
+      "reconstructed_ratio_at_entropy_max": 0.2457193412582762,
+      "equal_height_crossing_T_K": 0.7819054698701836,
+      "peak_minus_equal_height_K": -0.08190546987018366,
+      "Shannon_target_at_entropy_max": 5.688998505433579,
+      "Shannon_reconstruction_at_entropy_max": 5.690532505936139
+    },
+    {
+      "study": "multiplier_pilot",
+      "case": "half",
+      "method": "pooled",
+      "entropy_max_T_K": 0.7,
+      "target_ratio_at_entropy_max": 0.490912411533274,
+      "reconstructed_ratio_at_entropy_max": 0.2457193412582762,
+      "equal_height_crossing_T_K": 0.7819054698701836,
+      "peak_minus_equal_height_K": -0.08190546987018366,
+      "Shannon_target_at_entropy_max": 5.688998505433579,
+      "Shannon_reconstruction_at_entropy_max": 5.690532505936139
+    },
+    {
+      "study": "multiplier_pilot",
+      "case": "actual",
+      "method": "ascending",
+      "entropy_max_T_K": 0.8,
+      "target_ratio_at_entropy_max": 2.986028302294248,
+      "reconstructed_ratio_at_entropy_max": 1.8251350026907938,
+      "equal_height_crossing_T_K": 0.7015944354920174,
+      "peak_minus_equal_height_K": 0.09840556450798266,
+      "Shannon_target_at_entropy_max": 5.935522407429578,
+      "Shannon_reconstruction_at_entropy_max": 5.938842022327561
+    },
+    {
+      "study": "multiplier_pilot",
+      "case": "actual",
+      "method": "descending",
+      "entropy_max_T_K": 0.8,
+      "target_ratio_at_entropy_max": 2.986028302294248,
+      "reconstructed_ratio_at_entropy_max": 1.8252959234860529,
+      "equal_height_crossing_T_K": 0.7015944354920174,
+      "peak_minus_equal_height_K": 0.09840556450798266,
+      "Shannon_target_at_entropy_max": 5.935522407429578,
+      "Shannon_reconstruction_at_entropy_max": 5.938844658606429
+    },
+    {
+      "study": "multiplier_pilot",
+      "case": "actual",
+      "method": "pooled",
+      "entropy_max_T_K": 0.8,
+      "target_ratio_at_entropy_max": 2.986028302294248,
+      "reconstructed_ratio_at_entropy_max": 1.8252959234860529,
+      "equal_height_crossing_T_K": 0.7015944354920174,
+      "peak_minus_equal_height_K": 0.09840556450798266,
+      "Shannon_target_at_entropy_max": 5.935522407429578,
+      "Shannon_reconstruction_at_entropy_max": 5.938844658606429
+    },
+    {
+      "study": "multiplier_pilot",
+      "case": "double",
+      "method": "ascending",
+      "entropy_max_T_K": 0.6,
+      "target_ratio_at_entropy_max": 0.3388206447375155,
+      "reconstructed_ratio_at_entropy_max": 0.15710677985141575,
+      "equal_height_crossing_T_K": 0.6556103254114353,
+      "peak_minus_equal_height_K": -0.05561032541143529,
+      "Shannon_target_at_entropy_max": 5.5221298964319745,
+      "Shannon_reconstruction_at_entropy_max": 5.526021698641558
+    },
+    {
+      "study": "multiplier_pilot",
+      "case": "double",
+      "method": "descending",
+      "entropy_max_T_K": 0.75,
+      "target_ratio_at_entropy_max": 3.2019532911840023,
+      "reconstructed_ratio_at_entropy_max": 1.9271425991009659,
+      "equal_height_crossing_T_K": 0.6556103254114353,
+      "peak_minus_equal_height_K": 0.09438967458856473,
+      "Shannon_target_at_entropy_max": 5.8796578960836445,
+      "Shannon_reconstruction_at_entropy_max": 5.883433439890187
+    },
+    {
+      "study": "multiplier_pilot",
+      "case": "double",
+      "method": "pooled",
+      "entropy_max_T_K": 0.6,
+      "target_ratio_at_entropy_max": 0.3388206447375155,
+      "reconstructed_ratio_at_entropy_max": 0.15651137112931704,
+      "equal_height_crossing_T_K": 0.6556103254114353,
+      "peak_minus_equal_height_K": -0.05561032541143529,
+      "Shannon_target_at_entropy_max": 5.5221298964319745,
+      "Shannon_reconstruction_at_entropy_max": 5.526018722395883
+    },
+    {
+      "study": "original_dense",
+      "case": "actual",
+      "method": "bspline",
+      "entropy_max_T_K": 0.7,
+      "target_ratio_at_entropy_max": 0.9806170014897699,
+      "reconstructed_ratio_at_entropy_max": 0.6410112354867119,
+      "equal_height_crossing_T_K": 0.7015944354920174,
+      "peak_minus_equal_height_K": -0.001594435492017432,
+      "Shannon_target_at_entropy_max": 5.726840818882608,
+      "Shannon_reconstruction_at_entropy_max": 5.728355784335452
+    },
+    {
+      "study": "original_dense",
+      "case": "actual",
+      "method": "chebyshev",
+      "entropy_max_T_K": 0.68,
+      "target_ratio_at_entropy_max": 0.7578472911237906,
+      "reconstructed_ratio_at_entropy_max": 0.4376099744714379,
+      "equal_height_crossing_T_K": 0.7015944354920174,
+      "peak_minus_equal_height_K": -0.02159443549201734,
+      "Shannon_target_at_entropy_max": 5.679671444639627,
+      "Shannon_reconstruction_at_entropy_max": 5.683678684107394
+    },
+    {
+      "study": "original_dense",
+      "case": "actual",
+      "method": "rbf",
+      "entropy_max_T_K": 0.71,
+      "target_ratio_at_entropy_max": 1.1021835283719865,
+      "reconstructed_ratio_at_entropy_max": 0.7317442182492555,
+      "equal_height_crossing_T_K": 0.7015944354920174,
+      "peak_minus_equal_height_K": 0.008405564507982577,
+      "Shannon_target_at_entropy_max": 5.750297986644216,
+      "Shannon_reconstruction_at_entropy_max": 5.752768218818875
+    }
+  ],
+  "Shannon": [
+    {
+      "case": "half",
+      "global_Shannon_max_T_K": 1.05,
+      "equal_peak_height_T_K": 0.7819054698701836,
+      "Shannon_055": 5.387915094641689,
+      "Shannon_075": 5.794695407204944,
+      "Shannon_increases_every_step_055_075": true,
+      "Shannon_slope_at_070_nats_per_K": 2.108984876032416
+    },
+    {
+      "case": "actual",
+      "global_Shannon_max_T_K": 0.94,
+      "equal_peak_height_T_K": 0.7015944354920174,
+      "Shannon_055": 5.394082738117914,
+      "Shannon_075": 5.840986934853123,
+      "Shannon_increases_every_step_055_075": true,
+      "Shannon_slope_at_070_nats_per_K": 2.3509494441534162
+    },
+    {
+      "case": "double",
+      "global_Shannon_max_T_K": 0.85,
+      "equal_peak_height_T_K": 0.6556103254114353,
+      "Shannon_055": 5.404547946167905,
+      "Shannon_075": 5.8796578960836445,
+      "Shannon_increases_every_step_055_075": true,
+      "Shannon_slope_at_070_nats_per_K": 2.431170917329073
+    }
+  ],
+  "definition": "H=-sum_i p_i ln(p_i); bin probabilities, not densities; fixed 0.015625 K bins over entire energy support",
+  "feature_definition": "Maximum density in 7\u201310 K divided by maximum density below 7 K. Fixed-grid height statistic, not an integrated population ratio.",
+  "no_new_fits": true,
+  "source_sha256": {
+    "population_multiplier_pilot/inputs/half.npz": "34e29a88a4459237254866b74416d62c2d174dff08f36c9e7d6447650c421f26",
+    "population_multiplier_pilot/results/paths/half_ascending.npz": "68ff196b0d6893f9dc0d12221fc981d641bbb623ec96da1d2702bf7787a80af7",
+    "population_multiplier_pilot/results/paths/half_descending.npz": "e3ac7cc3e20f0a2f92e9a4e09257ac7242d38277a51f83e504bfdb0b455d3834",
+    "population_multiplier_pilot/results/paths/half_pooled.npz": "abe1aaebc861a3e9cb60d92c467613a820592af11f54857dc3b9548287cbfcb4",
+    "population_multiplier_pilot/inputs/actual.npz": "451fc6a0be2348675fe4fefd3ef23426db0ef0094f6bd8d48b4d26f51d8a8adf",
+    "population_multiplier_pilot/results/paths/actual_ascending.npz": "0211a8ba737db96afbcdded1c8e5adb9364f9045f879f25c258a748456809391",
+    "population_multiplier_pilot/results/paths/actual_descending.npz": "940337cf86d735318c7235e6c2f695f5df05061aa747a22f00256a8e042f467a",
+    "population_multiplier_pilot/results/paths/actual_pooled.npz": "8c89986375818daf25565029ade0e74bdbfcc30b4463604009f28b4ec75e7111",
+    "population_multiplier_pilot/inputs/double.npz": "589524bc41c2f19b0f61ffc2c6789d3df83301c00322c2bdc16b4d99ef98dcf9",
+    "population_multiplier_pilot/results/paths/double_ascending.npz": "54c2ed0484d0636757f6f4513704bb888b23b568d3b3cbe7e7343ae7795736b7",
+    "population_multiplier_pilot/results/paths/double_descending.npz": "7c6b9c5787af58ea7f42541f9705b0aa86415593b3dd7cfeba3dba7da7027b76",
+    "population_multiplier_pilot/results/paths/double_pooled.npz": "a623237112a5ba4f172f255081cd975b540a5f152953e30ed1f684ebf11c281d",
+    "helium_rebirth_reproducible/occupation_minimum_variation_full/paths/w00625_zero_bspline.npz": "5ee0a0cb28b5dcb12ce6e70e19a2171d424bacc12a1598fee4b94ad4ce4c0852",
+    "helium_rebirth_reproducible/occupation_chebyshev_minimum_variation/paths/w00625_zero_chebyshev.npz": "01f484754eda95fef11883af0cac7beeae81bbea8996447a154495a6ac2ae5a3",
+    "helium_rebirth_reproducible/occupation_minimum_variation_full/paths/w00625_zero_rbf.npz": "17164c18a9207a33f55730252edf19a9befde7d69712b03e350995594787ef82"
+  }
+}

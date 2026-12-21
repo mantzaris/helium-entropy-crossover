@@ -1,0 +1,4 @@
+Basis,Peak,Next,n_+,Bound
+Spline,0.70,0.71,822,2.563
+Chebyshev,0.68,0.69,980,2.272
+Gaussian RBF,0.71,0.72,1075,1.957

@@ -1,0 +1,226 @@
+[
+  {
+    "sector": "phonon",
+    "method": "bspline",
+    "mode": "minimum-variation path",
+    "constraints": [
+      "mean",
+      "second",
+      "third",
+      "energy_window_7_10",
+      "log_state_density",
+      "upper_energy_shape"
+    ],
+    "states": 201,
+    "mean_native_TV_percent": 0.6849319426649755,
+    "maximum_native_TV_percent": 1.2630923440575803,
+    "entropy_max_among_available_states_K": 1.82,
+    "quality_at_070_K": [
+      1.0881229813248305,
+      1.0843214417447582,
+      16.439128074315672,
+      9.228034122528639,
+      69.96008501480672,
+      238.2251580306305
+    ]
+  },
+  {
+    "sector": "phonon",
+    "method": "chebyshev",
+    "mode": "minimum-variation path",
+    "constraints": [
+      "mean",
+      "second",
+      "third",
+      "energy_window_7_10",
+      "log_state_density",
+      "upper_energy_shape"
+    ],
+    "states": 197,
+    "mean_native_TV_percent": 0.3088538781574716,
+    "maximum_native_TV_percent": 3.697575980408838,
+    "entropy_max_among_available_states_K": 0.38,
+    "quality_at_070_K": [
+      0.301281728480749,
+      0.29881984062506617,
+      7.470941788737482,
+      22.79137431640865,
+      63.297033904458715,
+      106.21370100173056
+    ]
+  },
+  {
+    "sector": "phonon",
+    "method": "rbf",
+    "mode": "minimum-variation path",
+    "constraints": [
+      "mean",
+      "second",
+      "third",
+      "energy_window_7_10",
+      "log_state_density",
+      "upper_energy_shape"
+    ],
+    "states": 198,
+    "mean_native_TV_percent": 0.4314046369832694,
+    "maximum_native_TV_percent": 1.4710874047076228,
+    "entropy_max_among_available_states_K": 1.78,
+    "quality_at_070_K": [
+      0.46565355196195996,
+      0.4639732177249378,
+      6.201736154567023,
+      2.768225301581438,
+      66.6594226657091,
+      145.21291115269264
+    ]
+  },
+  {
+    "sector": "roton_maxon",
+    "method": "bspline",
+    "mode": "baseline pilot; not a selected temperature path",
+    "constraints": [
+      "mean",
+      "second",
+      "third",
+      "roton_mass",
+      "log_state_density",
+      "maxon_shape",
+      "tail_excess"
+    ],
+    "states": 9,
+    "mean_native_TV_percent": 3.6252561296112904,
+    "maximum_native_TV_percent": 8.401145127621804,
+    "entropy_max_among_available_states_K": 0.18,
+    "quality_at_070_K": null
+  },
+  {
+    "sector": "roton_maxon",
+    "method": "chebyshev",
+    "mode": "baseline pilot; not a selected temperature path",
+    "constraints": [
+      "mean",
+      "second",
+      "third",
+      "roton_mass",
+      "log_state_density",
+      "maxon_shape",
+      "tail_excess"
+    ],
+    "states": 200,
+    "mean_native_TV_percent": 0.5426013980013049,
+    "maximum_native_TV_percent": 2.1576503563577374,
+    "entropy_max_among_available_states_K": 0.3,
+    "quality_at_070_K": [
+      0.7170421669920947,
+      0.5190590072095521,
+      0.6915612399670702,
+      1.7658745629326011,
+      8.115147992587369,
+      5.671284995450465
+    ]
+  },
+  {
+    "sector": "roton_maxon",
+    "method": "rbf",
+    "mode": "minimum-variation path",
+    "constraints": [
+      "mean",
+      "second",
+      "third",
+      "roton_mass",
+      "log_state_density",
+      "maxon_shape",
+      "tail_excess"
+    ],
+    "states": 200,
+    "mean_native_TV_percent": 0.4985076306046227,
+    "maximum_native_TV_percent": 0.857938492889645,
+    "entropy_max_among_available_states_K": 2.08,
+    "quality_at_070_K": [
+      0.4317702533450263,
+      0.4025891325638053,
+      0.31869538895053395,
+      0.05730000221730869,
+      9.234928043144064,
+      8.207850460940612
+    ]
+  },
+  {
+    "sector": "all",
+    "method": "bspline",
+    "mode": "completed full-distribution control",
+    "constraints": [
+      "mean",
+      "second",
+      "third",
+      "roton_mass",
+      "log_state_density",
+      "maxon_shape",
+      "tail_excess"
+    ],
+    "states": 198,
+    "mean_native_TV_percent": 5.714291723892008,
+    "maximum_native_TV_percent": 9.97531591626779,
+    "entropy_max_among_available_states_K": 0.7,
+    "quality_at_070_K": [
+      2.8919388525439667,
+      2.887740154728336,
+      15.72427420339165,
+      32.955371242603015,
+      61.61924256407488,
+      21.953663530472834
+    ]
+  },
+  {
+    "sector": "all",
+    "method": "chebyshev",
+    "mode": "completed full-distribution control",
+    "constraints": [
+      "mean",
+      "second",
+      "third",
+      "roton_mass",
+      "log_state_density",
+      "maxon_shape",
+      "tail_excess"
+    ],
+    "states": 200,
+    "mean_native_TV_percent": 1.4428755163298876,
+    "maximum_native_TV_percent": 5.117984943693095,
+    "entropy_max_among_available_states_K": 0.68,
+    "quality_at_070_K": [
+      1.5870525117901408,
+      1.5825600832190743,
+      8.925076020308255,
+      33.47115748093824,
+      5.512679740734922,
+      0.7398840435088978
+    ]
+  },
+  {
+    "sector": "all",
+    "method": "rbf",
+    "mode": "completed full-distribution control",
+    "constraints": [
+      "mean",
+      "second",
+      "third",
+      "roton_mass",
+      "log_state_density",
+      "maxon_shape",
+      "tail_excess"
+    ],
+    "states": 193,
+    "mean_native_TV_percent": 1.2652712216603388,
+    "maximum_native_TV_percent": 4.5371964208135305,
+    "entropy_max_among_available_states_K": 0.71,
+    "quality_at_070_K": [
+      1.41302099888217,
+      1.4031703673086122,
+      6.588645352006293,
+      28.339478032175812,
+      15.16245166715693,
+      16.06404544821478
+    ]
+  }
+]

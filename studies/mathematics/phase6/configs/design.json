@@ -1,0 +1,73 @@
+{
+  "epoch": "Phase 6 after 2508ae1. Follow-up to known results. No new fits.",
+  "audit": "105fc2120ab8f24cd4a072600b9a15f2c921f2d31c82ca35f89067ab3997311b",
+  "beta_twentieths": [
+    1,
+    2,
+    4,
+    6,
+    8,
+    10,
+    13
+  ],
+  "field_twentieths": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "pmin": 0.05,
+  "spin": [
+    0.2,
+    6
+  ],
+  "sign": 1e-9,
+  "tv_sign": 1e-12,
+  "curvature": [
+    0.5,
+    1.5
+  ],
+  "dimension": 1930,
+  "units": "100 per atm or K, probability TV in [0,1]",
+  "scales_pct": [
+    90,
+    95,
+    100,
+    105,
+    110
+  ],
+  "center": 10000000000000000,
+  "cushion": "0.00000001",
+  "pressure_excluded": 250,
+  "coarse_grid": [
+    10,
+    120,
+    5
+  ],
+  "qualifying": [
+    30,
+    110
+  ],
+  "integration_allowance": "1e-10",
+  "cut": "1e-13",
+  "common": [
+    250,
+    1400
+  ],
+  "separate": [
+    725
+  ],
+  "separate90": [
+    705
+  ],
+  "jump_den": 100000
+}

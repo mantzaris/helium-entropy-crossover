@@ -1,0 +1,157 @@
+\documentclass[pdflatex,sn-mathphys-num]{sn-jnl}
+\usepackage{xcolor,graphicx,amsmath,amssymb,booktabs,microtype}
+\hypersetup{hidelinks}
+\raggedbottom
+\theoremstyle{thmstyleone}
+\newtheorem{theorem}{Theorem}
+\newtheorem{prop}{Proposition}
+\newcommand{\dd}{\,\mathrm{d}}
+\newcommand{\fig}[3]{\begin{figure}[tbp]\centering\includegraphics[width=\linewidth]{figures/#1.pdf}\caption{#2}\label{#3}\end{figure}}
+\setlength{\emergencystretch}{1.5em}
+\begin{document}
+\title{Supplementary material for\\ Identical calorimetry and distinct normal-fluid responses in isotropic excitation spectra}
+% ORCID https://orcid.org/0000-0002-1046-1068
+\author[1]{George-Rafael Domenikos}\email{georgios.rd@ntu.edu.sg}
+% ORCID https://orcid.org/0000-0002-0026-5725
+\author[2]{Alexander V. Mantzaris}\email{Alexander.Mantzaris@ucf.edu}
+\affil[1]{Early Mental Potential \& Wellbeing Research Centre, Nanyang Technological University, Clinical Sciences Building, 11 Mandalay Road, Singapore 308232}
+\affil[2]{Dr. Yvette Kanouff School of Data, Mathematical, and Statistical Sciences, University of Central Florida, 4000 Central Florida Blvd., Orlando, FL 32816, USA}
+\abstract{We give details of the radial change of variable and the numerical checks for the helium example. The calculation compares integration with the transformed Jacobian to independent quadrature following inversion at each new momentum. A difference formula avoids loss of precision when coincident anchors make the response very small. We state the endpoint conditions on the modified segment, the slope test used to screen deformations and the assumptions required for an energy-resolved moment comparison. The several branches of the composite are handled explicitly, including extra turns in the tabulated values. We also describe the distinction between material-point curvature and curvature of an energy difference at fixed wave number. The final sections give a reproducible construction with three moving inverse radii and details of the conditional stability test. Numerical agreement is evaluated in the frozen single-branch model throughout. Enforcing agreement at measured momenta sharply reduces the contrast between the two spectra. No experimental covariance or temperature-dependent renormalization is assumed in the comparison.}
+\keywords{Normal density, radial measures, inverse branches, numerical integration}
+\maketitle
+\renewcommand{\theequation}{S\arabic{equation}}
+\renewcommand{\thefigure}{S\arabic{figure}}
+\renewcommand{\thetable}{S\arabic{table}}
+\renewcommand{\thesection}{S\arabic{section}}
+
+\section{What the transformation preserves}
+% C01 C02
+With $E$ in kelvin and numerical wave number in \AA$^{-1}$, let $D=sB$. On a piecewise smooth radial segment the substitution $K^3=k^3+D(E(k))$ gives
+\begin{equation}
+ K^2\dd K=\left(k^2+\frac{1}{3}D'(E)E'(k)\right)\dd k .
+\end{equation}
+Endpoint matching is needed for gluing the map to the identity. For cancellation of the last term after weighting by an arbitrary continuous $F(E)$, the two endpoint energies must also give equal values of a primitive of $FD'$. Both above the support, both below it or a common endpoint energy are sufficient. Merely setting $D$ to zero at both endpoints is insufficient. For instance, a monotone traverse through a nonnegative bump gives $\int E D'(E)\dd E=-\int D(E)\dd E$, nonzero for a positive bump. On a strictly increasing spectrum the cumulative volume already gives $k(t)=[3\mu_0([0,t])]^{1/3}$.
+
+Once equality holds for continuous tests on compact support, equality of finite measures gives equality for Borel indicators, nonnegative measurable tests and signed integrable tests. This encompasses density of states as a measure, occupied energy counts, frozen heat, energy and entropy. Possible plateaus require no differentiation of the cumulative distribution. For the helium construction all changed energies are strictly positive. There is no singular low-energy subtraction.
+
+For a component $[\ell,r]$ of a regular sublevel set wholly in the modified segment, the first-order change in its enclosed fifth-power moment is
+\begin{equation}
+ sB(t)(r^2-\ell^2)/3 .
+\end{equation}
+Multiplication by $-\partial_t W(t/T)>0$ and integration over the energy band sums all such components. The derivative at zero has the sign of $B$ for a one-signed bump. For a changing sign this order argument need not apply. The exact finite change in the main text avoids any expansion in $s$.
+
+\section{Direct integration in two coordinates}
+% C05 C06
+The version-one ancillary files of Godfrin et al.~\cite{godfrin} provide the all-range composite and a separate measured table. We retain finite composite momentum and energy pairs and, independently, complete measured triplets of momentum, energy and uncertainty in the saturated-vapor-pressure columns. The latter selection has 1010 sites. The widths are used for a marginal comparison only.
+
+On each interpolation piece we split at turning points and every preimage of a support edge or an added energy anchor. For the first route we move all panel boundaries to their $K$ coordinates, place Gauss nodes in the resulting intervals and invert the transformation by 52 iterations of bisection in the segment. Outside it we use $K=k$. The energy is evaluated at the recovered $k$, while phase volume and momentum are evaluated at $K$. For the second route we place quadrature nodes in the old coordinate and multiply the radial measure by the transformed weight given above. In the normal integral only, there is an additional factor $K^2$.
+
+We use 8 and 16 nodes per piece for the direct calculation and 24 for the pullback. The maximum absolute relative heat mismatch between the original and transformed models is $5.56\times10^{-16}$ or less. The maximum disagreement between coordinate implementations is $8.89\times10^{-16}$ for heat and $1.56\times10^{-15}$ for density. These are observed numerical differences on this grid. Exact equality of the heat response has a separate analytic proof.
+
+\begin{table}[tbp]
+\caption{Reference heat per volume and normal density of the frozen model. The last two columns give relative changes of density in ppm. Amplitudes are in \AA$^{-3}$.}\label{tab:thermal}
+\centering\begin{tabular}{rrrrr}\toprule
+$T$ (K)&$c_V$ (J m$^{-3}$ K$^{-1}$)&$\rho_n$ (kg m$^{-3}$)&0.001&0.01\\\midrule
+0.35&123.01&0.000248&0.02350&0.23497\\
+0.50&353.75&0.001231&7.20376&72.02608\\
+0.60&666.04&0.005940&23.95316&239.49286\\
+0.70&1394.51&0.032203&30.72465&307.19660\\
+0.80&3194.95&0.131558&31.15215&311.47072\\
+0.85&4818.17&0.238071&30.57955&305.74561\\\bottomrule
+\end{tabular}\end{table}
+
+For small differences we use a third expression. Write $W_T(E)=W(E/T)$. Integration by parts on the old coordinate gives
+\begin{equation}
+ \frac{\Delta\rho_n}{A_T}
+ =-\int_a^b W_T'(E(k))E'(k)
+ \frac{k^5}{5}\left[\left(1+\frac{sB(E)}{k^3}\right)^{5/3}-1\right]\dd k ,
+ \label{eq:diff}
+\end{equation}
+where $A_T=10^{50}\hbar^2/(6\pi^2 k_B T)$. Evaluate the bracket as an exponential minus one of $5/3$ times a logarithm of one plus the argument, using the compensated elementary functions. This avoids subtraction of full density integrals. Replacing the product of $k^5/5$ and the bracket by $s k^2B/3$ gives a linear prediction of 307.252 ppm at 0.70 K and $s=0.01$~\AA$^{-3}$. The finite result in Table~\ref{tab:thermal} differs by about 0.056 ppm.
+
+\subsection{A third route using every component}
+At 0.70 K form the cumulative fifth-power change at each energy by summing
+\[
+ \frac15\sum_i\sigma_i k_i^5
+ \left[\left(1+sB(t)/k_i^3\right)^{5/3}-1\right].
+\]
+Here $\sigma_i=+1$ on increasing arms and $-1$ on decreasing arms. Evaluate the small difference with logarithm and exponential increments. Integrate against $-\partial_t W(t/T)$, splitting at the vertices, both band edges and all anchor levels. Compute the baseline directly in momentum. At 24 nodes per piece the relative changes in ppm for free, linearly pinned and quadratically pinned constructions are 307.196604, 2.881638 and 0.038720. Through 16 and 24 nodes all three routes agree within $10^{-7}$ ppm. With ten nodes the direct inversion for linear pinning differs from the cumulative method by $8.52\times10^{-7}$ ppm and fails this check. The six-node discrepancy is about $4.9\times10^{-4}$ ppm. The free-shear check above cannot set the quadrature order for all three cases.
+
+\subsection{Exhaustive branch count}
+Insert $1.5$ and $2.2$~\AA$^{-1}$ as segment ends. Sort the distinct knot and endpoint energies inside the band together with both band edges. For cubics insert every internal stationary energy, checking polynomial derivative roots on each knot interval. Count strict straddles of a midpoint by monotone pieces and compare with the distinct solutions of the piecewise polynomial equation, checking the derivative signs. On every open cell the count is constant. The 211 chord cells comprise 204 ordinary cells and seven exceptional cells grouped into five intervals (Table~\ref{tab:extra}). Internal vertex levels are evaluated separately. Equal energies at multiple vertices enter the partition once. In particular two horizontal chord pieces occur near 9.140879 and 10.201532 K. At equality include a flat piece in the sublevel set and compare the one-sided occupations at its ends. Tangent points and isolated equalities do not count as changes.
+
+\begin{table}[tbp]\centering
+\caption{Regular-level bands of extra crossings for chords. Endpoints are rounded, widths use unrounded values. Counts give segment and full dispersion. Hits use 201 levels from 8.71 to 10.29 K in steps of .0079 K.}\label{tab:extra}
+\begin{tabular}{rrrrr}\toprule
+Lower (K)&Upper (K)&Width (mK)&Counts&Hits\\\midrule
+8.78926203&8.79158293&2.32090&4/5&0\\
+10.02282230&10.03674772&13.92542&4/5&1\\
+10.10869574&10.10985619&1.16045&4/5&0\\
+10.19572962&10.20153188&5.80226&4/5&0\\
+10.27928215&10.29436803&15.08587&4/5&2\\\bottomrule
+\end{tabular}\end{table}
+
+The hits are 10.0293, 10.2821 and 10.2900 K. Two land in the last interval. Shape preservation retains the counts, including the flat pieces. The ordinary not-a-knot cubic has 232 cells, 34 exceptional, with twelve scan hits. A pair of equal knot values need not describe a flat cubic piece. These numerical partitions concern the specified interpolants.
+
+\section{Invertibility, support and interpolation}
+% C06 C07
+For a bump $[4u(1-u)]^n$ of energy width $h$, the largest derivative magnitude is
+\begin{equation}
+ \frac{4n}{h}\,(2n-1)^{-1/2}
+ \left(1-\frac{1}{2n-1}\right)^{n-1}.
+\end{equation}
+Include the gap multiplier if present. A sufficient lower bound on the derivative of $K^3$ with respect to $k^3$ is $1-|s|\max |B'|\max |E'|/(3a^2)$. We evaluate the extremal chord slopes or the one-sided slopes and internal stationary points of each piecewise quadratic derivative. A positive bound gives a strictly increasing coordinate since $K(a)=a>0$. All three interpolants pass through $|s|=0.03$~\AA$^{-3}$ for the standard bump. At $s=0.1$~\AA$^{-3}$ all fail the sufficient test, so no value is reported. Failure of this test alone does not imply a folded map.
+
+\begin{table}[tbp]
+\caption{Selected variations at 0.70 K. Entries use chords, $s=0.01$~\AA$^{-3}$ and power three unless stated otherwise. The last column is a model-to-model difference at the measured sites.}\label{tab:restr}
+\centering\begin{tabular}{lrr}\toprule
+Change & $\Delta\rho_n/\rho_n$ (ppm)& Max.\ $|\Delta E|$ (mK)\\\midrule
+Standard band 8.7--10.3 K&307.197&23.75\\
+8.7--9.5 K&194.917&12.03\\
+9.5--10.3 K&107.985&14.60\\
+10.3--11.1 K&46.289&23.15\\
+8.7--11.1 K&335.911&30.69\\
+Power two&357.184&23.78\\
+Power six&229.928&23.65\\
+Gap weight $h/1.6$&2.88164&0\\
+Gap weight $(h/1.6)^2$&0.03872&0\\\bottomrule
+\end{tabular}\end{table}
+
+At the standard amplitude the shape-preserving and ordinary cubic interpolants give 307.191 and 307.189 ppm. The same signs persist in the support and smoothness variations of Table~\ref{tab:restr}. For the original chords a scan at 10 mK spacing from 0.35 to 0.85 K has a largest positive contrast of 313.30 ppm. No search for a global maximum over deformations is implied.
+
+The numerical threshold test uses 201 equally spaced energies from 8.71 to 10.29 K. At 10.0293, 10.2821 and 10.2900 K four roots occur in the chosen segment. The radial volumes sum over successive pairs of roots. Replacing them by a single outer interval would incorrectly include a gap. The scalar two-arm recovery test is confined to the remaining levels.
+
+\section{Two different curvature restrictions}
+% C07
+Let $v=K'$ and $a_K=K''$. At a smooth point,
+\begin{align}
+ v&=\frac{3k^2+sB'E'}{3K^2},\\
+ a_K&=\frac{6k+s[B''(E')^2+B'E'']-6Kv^2}{3K^2},\\
+ \widetilde E''(K(k))&=\frac{E''}{v^2}-\frac{E'a_K}{v^3}.
+\end{align}
+We sample 41 centered subinterval points per split piece and compare the last quantity to $E''(k)$. For chords this test says nothing about jumps of slope at the nodes. Choosing the amplitude to give a sampled maximum difference of 10 K\,\AA$^2$ gives 5.410, 0.275 and 0.590 ppm for chords, shape-preserving cubics and ordinary cubics, respectively. In the pinned construction, the linearly scaled bump gives a very large sampled added curvature, about $1.31\times10^6$ K\,\AA$^2$ on chords. Quadratic scaling reduces it to about 927 K\,\AA$^2$.
+
+The fixed-momentum bound in the article has different hypotheses. Including the segment endpoints gives 332 distinct sites with a maximum gap of 0.008~\AA$^{-1}$. We choose $c$ as a weighted median of the squared upper endpoints, with weights $k_{i+1}^2(k_{i+1}-k_i)^3$. This is an explicit centering choice. We take the larger distance to $c$ at the two ends of each gap when forming the actual bound. No optimality of this choice for the bound is needed. The center is common across temperature. The result scales linearly with the stipulated curvature of the fixed-momentum difference and inversely with the density used for normalization.
+
+\section{Moment recovery and construction}
+% C03 C04 C08
+Classical signed moment recovery allows positive and negative branches \cite{gosse,runborg}. In the radial problem the physical signs alternate and the exponents are $3,5,7,\ldots$. The transformation to squared radius leaves a density $\sqrt{x}/2$ on the unit interval. If a level has fewer transitions than the maximum allowed, the sign argument in the article uses its actual number of changes. Layer integration of the resulting sublevel bound gives
+\begin{equation}
+ \int_0^{k_c}|E(k)-\widetilde E(k)|k^2\dd k
+ \le k_c^3 4^{1-1/m}\int_0^{E_{\max}}\delta(t)^{1/m}\dd t ,
+\end{equation}
+where $E_{\max}$ bounds both spectra. This step uses Tonelli's theorem for the absolute difference of indicators and $\delta(t)\le1$. Such a bound after inversion does not prescribe a regularization of noisy heat data \cite{hague}.
+
+The sign-polynomial step has direct precedents. Gosse and Runborg \cite{runborg} treat signed consecutive powers, including cancellation of common branches and a minimal representation (Theorems 1 and 2 of the preprint). Our radial integrals give odd powers starting at three. Wu and Yang \cite{wu2019}, in the second proof of Proposition 10, match the signs of two cumulative distribution functions' difference and integrate a primitive to control Wasserstein distance. With $\ell$ distinct support points in total their exponent is $1/(\ell-1)$. Moitra and Valiant \cite{moitra2010}, Lemma 20, use zero crossings of Gaussian mixture density differences to force moment separation under scale assumptions. We use the same separation principle on two sublevel indicators. The relevant count is the number of alternating nonzero runs, the metric is weighted symmetric difference, and the moment errors are already those of the indicators. The monic $L^1$ minimum on an interval is classical \cite{foucart2019}. The radial normalization, compression argument and matching small-interval construction in the article specify the resulting constant.
+
+For the synthetic example, $E'=5k^4-24k^2+17.5$. On the three monotone pieces cut by the two positive zeros we bracket the three inverse roots separately. Having changed $k_1$ to $y_1$, define
+\begin{equation}
+ A=k_1^3-k_2^3+k_3^3-y_1^3,\qquad
+ D=k_1^5-k_2^5+k_3^5-y_1^5 .
+\end{equation}
+Solve $(y_2^3+A)^{5/3}-y_2^5=D$ and set $y_3=(y_2^3+A)^{1/3}$. With $A>0$ the left side increases strictly for $y_2>0$. The sampled inverse arms remain ordered and their successive differences have signs $(+,-,+)$. Their respective maximum changes are 0.001312, 0.000128 and 0.000031. The construction uses a smooth analytic reference curve. A compactly supported perturbation with only two matched derivatives need not be analytic.
+
+Finally, for the sharpness test we center the rescaled interval at $1/2$ and take $h=2^{-3},\ldots,2^{-8}$. The interior nodes are the images of $\cos(j\pi/m)$, $1\le j<m$. Alternating exact interval primitives $x^{j+3/2}/(2j+3)$ give the normalized moment differences. The fitted log slopes for $m=1,\ldots,5$ over the four smallest widths differ from $m$ by less than 0.01. This is a numerical check of the cancellation mechanism, independent of the sharpness proof.
+For the sharp constant, solve the centered equations for $m=1,\ldots,6,8$ and $h=.002,.01,.04$. Recheck using signed interval primitives at 65 decimal digits. In every $m>1$ case the ratio $w^m/(4^{m-1}\delta)$ approaches one from below as $h$ decreases. This finite check supports the limiting calculation. For $m=1$ the ratio is exactly one.
+\bibliography{references}
+\end{document}

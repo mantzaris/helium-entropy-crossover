@@ -1,0 +1,138 @@
+\topic{A40 / Reading the experiment}{A source check that can fail}
+\sub{Three kinds of comparison}
+Donnelly and Barenghi \cite{donnelly,dbdata}, section 7, give adopted scales. Table 7.1 gives the individual $T_{90}$ and saturated-path entries. Greywall's original constant-volume observations \cite{greywall} and subsequent correction \cite{correction} underlie a different polynomial comparison in A25. Godfrin et al.\ \cite{godfrin}, Figs.~50--53, already discuss percent-scale differences in calculated thermodynamics. The present test asks if \emph{one} temperature-independent positive mode measure can meet every box. It does not claim the first observation of those discrepancies.
+\sub{Two parses of the reprint}
+The raw-order extraction reads 94 split lines, each carrying two entries, on printed page 1238. The included entries are column 2 lines 5--47 and column 3 lines 1--23, one based. Resolve the text layer's superscript minus using the visible page. Four exponents are $-1$, 37 are $-2$, and 25 are $-3$. Use J/(mol K) and multiply all mantissa digits by the signed power of ten. Index after sorting from 0 through 65. A second layout-based extraction agrees exactly on $T_i,Y_i$, source and width in every row. The table positions and row digests are in \code{source_crosswalk.csv}.
+\sub{Fractional convention in A40--A44}
+Here $h_i$ denotes the \emph{fraction} of $Y_i$ due to the path, whereas $h_i$ in A26--A27 denotes a dimensional correction. Take $V=27.578\,10^{-6}$ m$^3$/mol and the low-temperature approximation to the bulk modulus from A26. Interpolate the tabulated expansion coefficient on .05 K intervals in Table 1.2. In SI units with $c=59.83/8.314510$,
+\[
+ P=\exp(12.244+2.5\log T-c/T),\qquad
+ h=\frac{VT\alpha}{Y}\left[\frac{P}{T}(2.5+c/T)+145.14(238.3)^2\alpha\right].
+\]
+The independent decimal evaluation agrees with the archived path fractions within $2.5\,10^{-19}$. Freeze the archived decimal fractions for the certificate. This checks the conversion arithmetic only. Neither the saturation correction nor the relative thermometry is measured by this agreement.
+\take{The 1 mK thermometer discussion below about .33 K in Godfrin et al.\ lies outside these data. It supplies no justification for a fitted offset here. The corrected archive and raw joint error structure remain unavailable.}
+
+\topic{A41 / Source split}{A positive measure and overlapping failures}
+\sub{An implication of positivity}
+Absorb all heat prefactors into $\mu$. The nonnegative kernel is $f(x)=[x/(2\sinh(x/2))]^2$, with $f(0)=1$. For $\beta=1/T$,
+\[
+ F(\beta)=\frac{C_V(1/\beta)}{\beta^2}
+ =\frac{\mu(\{0\})}{\beta^2}
+ +\int_{(0,\infty)}E^2\sum_{k\ge1} k\,e^{-k\beta E}\dd\mu(E).
+\]
+The zero term uses $\beta^{-2}=\int_0^\infty x e^{-\beta x}\dd x$. Tonelli's theorem and H\"older's inequality give log convexity wherever finite and positive. A null measure fails all relevant lower boxes. For $T_i<T_j<T_k$ set $\lambda=T_i(T_k-T_j)/[T_j(T_k-T_i)]$. In inverse temperature the middle point is the $\lambda,1-\lambda$ combination of the ends.
+\sub{Every triple, once per specified subset}
+Let $B_i^\pm=T_i^2Y_i(1-h_i\pm L u_i)$. A positive value of
+\[
+ \log B_j^- -\lambda\log B_i^+-(1-\lambda)\log B_k^+
+\]
+excludes this $L$ when all three bounds are positive. The worst gap is monotone in $L$. For the 66 rows its maximum at one is .01066595 and the nearest sign is over $3.77\,10^{-5}$ from zero. The worst IDs 23, 25, 26 set the necessary multiplier $1.3512057503\ldots$. The arithmetic relaxation in A27 gives $1.2360519054\ldots$ under its own enlarged path uncertainty.
+\tab{\begin{tabularx}{\linewidth}{@{}Lrrr@{}}\toprule
+Full adopted widths&Failures&Triple floor&Worst log defect\\\midrule
+Zero path&143&1.351179&.01066371\\
+Estimated path&143&1.351206&.01066595\\
+Twice estimate&143&1.351233&.01066818\\
+Estimated, model offsets&0&.947754&$-.00158331$\\\bottomrule\end{tabularx}}
+\src{Each row uses 45,760 comparisons. Values rounded for display. Only the last row moves the model temperatures.}
+\rowref{Accounting}{See \code{source_tests.csv}, \code{failed_triples.csv} and \code{row_participation.csv}. The counts overlap. The 57 three-series failures are additional to the 83 and 3 two-series failures.}
+
+\topic{A42 / Separation over all energies}{Eight observations give a dual certificate}
+\sub{Normalize the inequality}
+Let $d$ be the last of the following eight zero-based IDs. Use $a_i$ equal to the displayed signed integers divided by $10^9$.
+\tab{\begin{tabularx}{\linewidth}{@{}Lrrrr@{}}\toprule
+Index&10&21&25&26\\
+$10^9 a_i$&102099375&$-4671143128$&30346404088&$-24974900955$\\\midrule
+Index&47&49&56&60\\
+$10^9 a_i$&2653980945&$-2787239464$&1086548752&$-377698260$\\\bottomrule\end{tabularx}}
+Write $c_i=a_iY_d/Y_i$, $R_i(E)=f(\beta_i E)/f(\beta_d E)$ and $H=\sum_i c_iR_i$. If $H\le0$, integrate against $f(\beta_d E)\dd\mu/Y_d$ to obtain $\sum a_i C_i/Y_i\le0$. Therefore
+\[
+ L\ \ge\ \frac{\sum a_i(1-h_i)}{\sum |a_i|u_i}
+ =\frac{1.378071815485775\ldots}{1.000004}
+ =1.3780663032\ldots .
+\]
+The sign uses the lower side of each positively weighted observation and the upper side for negative weights. No total-mass equality enters.
+\sub{A different proof between energy nodes}
+For complex $z$ use $R_i=(\beta_i/\beta_d)^2[\sinh(\beta_d z/2)/\sinh(\beta_i z/2)]^2$. At zero the ratio extends to 1. Every unit disk about a real energy is analytic after filling that hole. Since $\beta_d\le\beta_i<3<\pi$, both terms in
+$|\sinh(\beta z/2)|^2=\sinh^2(\beta\Re z/2)+\sin^2(\beta\Im z/2)$
+increase weakly with $\beta$ on $|\Im z|\le1$. Thus $|H|\le M=\sum|c_i|(\beta_i/\beta_d)^2<1211$ and $|H^{(j)}|/j!\le M$ by Cauchy.
+\sub{Close the compact part and the tail}
+At zero $H=-.0003928631\ldots$. On 51,200 cells of length $1/1024$ K the linear interpolation error is at most $M/(4\cdot1024^2)$. The largest outward node value plus this error is below $-.00010429$. For $E\ge50$ retain $c_d$, drop all other negative terms and replace each positive $R_i$ by $(\beta_i/\beta_d)^2\exp[-50(\beta_i-\beta_d)]$. The omitted squared ratio of one-minus-exponentials is at most one. The tail is below $-.3101$.
+\rowref{Falsification}{The derivative search found six positive interior stationary points through 50 K. The three interior peaks near 2.5375, 7.2625 and 11.4125 K are negative. The inequality relies on enclosures, independently of that search.}
+
+\topic{A43 / Rounded witnesses}{What each feasible measure establishes}
+\sub{Arithmetic contract}
+For $0\le x\le100$ bracket $e^{-x/512}$ by alternating Taylor sums through degrees 43 and 42. Round down and up in units of $10^{-100}$ and square nine times with directed integer divisions. A zero argument is handled exactly. For uniform grids enclose a single step, then propagate positive powers with directed products. For $x_i=e^{-\beta_i E}$ and $x_d=e^{-\beta_d E}$ the nonconstant part of $R_i$ is $x_i(1-x_d)^2/[x_d(1-x_i)^2]$, increasing in $x_i$ and decreasing in $x_d$. Reverse the endpoints for negative coefficients. Round each upper summand up at scale $10^{25}$ in A42.
+For a positive measure sum the atom weights times $f$ rounded down and up at scale $10^{40}$. Divide by exact $Y_i$ and test \emph{both} sides of the residual. Energies are kelvin and weights are J/(mol K). The search on half-kelvin energies from .5 to 18 fixes the sum near 299.987084 using the 3.6 inverse angstrom cutoff. This is only a proposal device.
+\tab{\begin{tabularx}{\linewidth}{@{}Lrrr@{}}\toprule
+Fixed temperatures&Numerator&Denominator&Certified interval\\\midrule
+Adopted&1.37807182&1.00000400&[1.3780663, 1.3785889]\\
+Uniform .02&1.37807182&1.34000030&[1.0284115, 1.0405184]\\
+Reserved .0025&1.37462669&.83250396&[1.6511953, 1.7304554]\\\bottomrule\end{tabularx}}
+\src{Rounded inputs shown only for orientation. For a common gain $|g|\le b$ replace $1-h$ by $1+g-h$, subtract $b|\sum a_i|$ in the dual numerator and use $u_i-b$ in the denominator. The displayed reserved example uses $g=-.0025$.}
+\sub{A last-digit discrepancy resolved}
+Our independently scaled half-kelvin search initially gave an upper limit of 1.37858893866. It cannot certify the smaller last digit in the review. Rechecking the author's separate rounded weights gives 1.37858885117 and does support the displayed interval. The eight occupied energies agree. The different linear solves need not find identical weights. Neither establishes grid optimality.
+\rowref{Witnesses}{\code{certificate.json}, \code{replay_atoms.json} and their 462 residuals each. The replay measure with offsets uses seven atoms and needs at most .96804991011. The 287 prior passes are only necessary tests.}
+
+\topic{A44 / A tighter independent result}{Closing the gap with four heat modes}
+\sub{Derive a candidate from the contact conditions}
+The first dual nearly touches zero at zero energy and three interior peaks. Keep exactly the eight signed observations from A42. Solve their eight residual equalities $C_i/Y_i=1-h_i-\mathrm{sign}(a_i)Lu_i$ for three positive energies, four weights and $L$, fixing the first energy at zero. There is no total-mass constraint. This step proposes the following measure.
+\tab{\begin{tabularx}{\linewidth}{@{}Lrrrr@{}}\toprule
+$E$ (K)&0&2.53635989&7.26780010&11.42285580\\
+Weight&.0016823322&.0470854091&5.085471969&152.027080341\\\bottomrule\end{tabularx}}
+\src{Use the full decimals in \code{contact.json}, including the positive weight at zero. The 66 interval checks use those weights. The largest inactive residual is below 1.360 widths.}
+Recover a candidate dual by imposing $H=0$ on the four atoms, $H'=0$ on the three interior atoms and signed width normalization one. The linear system can equivalently use the unnormalized heat sum since the divisor is positive and contact values vanish. Round its coefficients to 30 significant digits and decrease the last by $10^{-13}$. Check the signs, the normalization actually attained and the integrated inequality anew.
+\sub{A strict sign proof despite the tiny margin}
+On each of 1,600 panels of length $1/32$ K interpolate the modified $H$ at 13 equidistant nodes. By A42 the remainder is bounded by $M(1/32)^{13}<3.29\,10^{-17}$. Use both signed node endpoints at scale $10^{42}$, apply the exact rational inverse Bernstein collocation matrix with the endpoint chosen by each entry's sign, and round each upper control upward. Bisect ambiguous panels by de Casteljau averaging with upward rounding. The Bernstein hull covers the whole polynomial. Reuse the same analytic remainder on every child.
+The 1,623 accepted leaves need depth at most ten. Even with the remainder the largest upper control is below $-2.33\,10^{-14}$. The tail stays below $-.3087$. Every rounding step in the proof is independent of the nonlinear solver.
+\take{For the stated heat-only infimum, $1.37847144720798\le L_*\le1.37847144720810$. Only the arithmetic warrants this precision. This construction supplies neither a smooth radial branch nor a measured crossover.}
+\rowref{Verification}{\code{contact6.py}, \code{contact_cells.csv} and \code{contact_rows.csv}. The three-point floor is weaker because it uses fewer observations and only a necessary cone property.}
+
+\topic{A45 / Proof audit}{Where the local argument can break}
+\sub{Regularity before differentiation}
+Read A33 with a finite radial measure, finite occupied integrals and a smooth positive arm at $q>0$. Use a relatively compact energy interval $I$ in that arm, free of measured knots in its preimage. With sharp response require this arc inside the high winner, away from its edges. The finite knots can be avoided inside an open arc. A flat portion or a fully pinned interval need not supply one.
+Assume the two positive optimized values are jointly $C^1$ in temperature and all sufficiently small coefficients in the smooth families used, with simple interior root and valid active-center derivatives. A strictly isolated nondegenerate interior maximum of a smooth objective suffices locally by stationarity, compactness and the implicit function theorem. At a stable fixed boundary one can differentiate at that boundary. For a sharp contact, specify its one-sided branch and check regularity there. At a differentiability point an active affine minorant and the value have the same density derivative. A change of winner can destroy this property. A simple zero alone cannot justify differentiating through a tie.
+\sub{Rank and exact realization}
+The annihilator of the kernel of the finite moment map is the span of its components. Otherwise the alleged dependent functional could not factor through the image. The fundamental lemma then converts dependence to an identity of functions on $I$. A33 rules it out. For a chosen direction $h$, recover
+\[
+ q_h(E)^3/3=q_0(E)^3/3+\mathrm{sign}(q'_0)\int_{\inf I}^E h(v)\dd v .
+\]
+Compact support and zero mass restore the original function near both endpoints. Keep a positive density, smooth invertibility, fixed exterior and slack in every additional continuous inequality. This permits the inverse function theorem on finitely many selected directions. Exact sampled $C_V$ equalities follow by linearity.
+\sub{A counterexample to a detector extension}
+Use single 3 K windows filling $[0,3]$ and $[7,10]$, common positive Gaussian RMS, and let $D$ be the high minus low probability. At $T=1$, throughput proportional to $[f(5)-f(E)]/[n(E,1)D(E)]$ is smooth and positive on compact positive support, filling the simple zero at 5. Choose mass on both sides with mean $f(5)$. Every perturbation preserving mass and $C_V(1)$ preserves equality at 1. The root is simple by the increasing thermal score and the single sign change of $D$. This fixed efficiency defeats the extension to arbitrary intensity weights.
+
+\topic{A46 / Direct response tests}{A window probability with a measured sign convention}
+\sub{Occupancy before convolution}
+If the detected energy is $E+sZ$, the window probability at center $x$ is $F_Z((x+w/2-E)/s)-F_Z((x-w/2-E)/s)$. Here $w=1/64$ K and $s=.050$ K. Use standard normal, standard logistic rescaled by $\sqrt3/\pi$, Laplace scale $1/\sqrt2$ and the mixture $.8N(-.30,.80^2)+.2N(1.20,.80^2)$. Its mean is zero, its variance $.64+.8(.09)+.2(1.44)=1$, and its third moment .324. Reflection changes the last sign and the shift to $-.075533$ mK. Numerical integrations verify all first two moments and a positive displacement test.
+\sub{Separate integration and maximization}
+Push each nonflat momentum chord to the energy density $q(E)^2/|E'|$. Carry a flat interval as a mass $\Delta q^3/3$. For sharp windows check both boundaries, knot and translated contacts, admissible atom limits and stationary candidates on each open interval. Test the alternate side explicitly on an artificial atom. The actual restricted flat segments lie outside the sharp bands. A36 gives the complementary analytic isolation method.
+For blur locate candidates with a linearly deposited histogram and a convolution. Return to unbinned quadrature for all values and center derivatives. Expand derivative brackets around sampled maxima and retain endpoints. Split at both moving window edges for the Laplace cusp. Use 8 then 14 Gauss nodes and refine energy panels and search spacing. Check the sign of the ratio around each root at $\pm2\,10^{-10}$ K. Sum the two larger-of-refinement-or-$2\,10^{-7}$ mK allowances for each pair.
+\sub{Adverse numerical evidence}
+An initial short search bracket at 10 mK RMS changed the coarse root estimates by up to $2.2\,10^{-5}$ mK. Expanding it recovered the finer values. The Laplace replay shifted by $1.66\,10^{-5}$ mK on refinement and still differs from the split calculation by $1.93\,10^{-5}$ mK. Direct adaptive momentum integration at the four winning centers agrees within $1.3\,10^{-15}$ in relative mass. Retain a .000020 mK cross-method allowance for the shift.
+\take{At 19.9489 and 19.9589 mK Gaussian RMS the shifts are $+4.7821$ and $-4.7778$ in units of $10^{-5}$ mK. Both exceed the numerical allowance. The secant estimate is 19.953902 mK. No uniqueness in response width or rigorous global blur error is claimed.}
+
+\topic{A47 / Numerical limits}{Turning a near match into an interval claim}
+\sub{Two direct calculations}
+The independent repeat uses the same baseline and the same eleven columns. For the mixture the one-norms are .985744 and .987618. Its peak perturbations are .1094 and .1796 mK with maximum relative slope changes .01034 and .00381. All six curves, including the parents, retain the minimum, maximum and chord orientations. Profile the common energy and heat offsets by bisection on intersections of the per-row intervals. The limiting shared increments are about $+.02376\,\mu$eV and $-.0025$. Full residuals are retained in \code{joint_rows.csv}.
+\tab{\begin{tabularx}{\linewidth}{@{}Lrrrr@{}}\toprule
+Pair&Energy&Heat&A32 upper&New upper\\\midrule
+Sharp parent&3.31584&5.57801&.999792&.999799\\
+Contracted parent&3.31584&5.58564&.981170&.981201\\
+Mixture&3.31584&5.58344&.413332&.413336\\\bottomrule\end{tabularx}}
+\src{First two columns are required multiples of remaining widths. Last two are upper ppm rounded up. Only these chord spectra have the interval checks shown here.}
+\sub{A changed interpolation and quadrature rule}
+Use 160 panels in inverse temperature with degree-nine interpolation on the Chebyshev extrema. With $a=1/.85$, $\delta=a/2$ and panel length $h$, the Laplace representation gives $|F^{(10)}|/10!\le F(a-\delta)/\delta^{10}$ by the positive exponential series. Dropping the common prefactor, $F(a-\delta)\le q_{\max}^3/[3(a-\delta)^2]$. Thus the interpolation error is below $1.49\,10^{-16}$. Use 12-point Gauss on chords split at .08 K, A10 with power 24, and Bernstein control amplification below 348. Apply the ratio test both ways with .0002 ppm additional floating-point padding. That padding is empirical.
+\sub{Global sharp check}
+The A35 integer range sums and input hashes reproduced exactly at all resolutions. The finest opposing inequalities apply to the whole one-norm ball before observational cuts. Their positive margins readily cover endpoint decimal rounding. The sharp witness after cuts gives .499049 mK with .0000004 mK estimated error. Round the lower claim down to .499 mK. The strict .960 mK outer bound is conditional on the hashed arrays, chords, positive occupation and stated binary64 safeguards.
+\rowref{Scope}{No change of basis was made to improve agreement. The 18 crossed settings and six controls reproduced. The negative parent variants in A37 remain adverse evidence.}
+
+\topic{A48 / Evidence and next measurement}{Which uncertainty should be reduced?}
+\sub{Two experiments answer different questions}
+A traceably calibrated heat series with a specified path, density and repeated reference temperatures near .50 and .75 K would test cross-series reconciliation. Record common and relative thermometer errors, volume, pressure and correlations. The widths here are deterministic scenarios. The lower bound assumes one fixed nonnegative mode measure. Temperature-dependent dispersion, interactions and path errors can break that model.
+For the conditional shape question use the symmetric flank contrast of A38. A common origin cancels. Momentum calibration, a tilted resolution ellipse and correlated estimates of the three peak energies still affect it. The optimum is catalogue and response dependent. A precise measurement of the broad mass need not settle the local curvature.
+\sub{What the crossing means}
+The low band tracks occupied phonon-like excitations while the high band benefits from phase volume near the roton minimum. Competition between occupancy and density makes the optimized comparison informative. It is neither a phase transition nor a direct neutron intensity. A measured response needs the momentum acceptance, dynamic structure factor and branch weight, detailed balance, efficiency, line broadening, background and multiple scattering. Forward-fold the same response into both predictions before window selection. Re-estimate peak and root covariance with nuisance calibration shared, including winner changes. A Gaussian energy convolution alone leaves all these experimental steps open.
+\sub{Evidence boundary}
+The author review proposed the source split, eight-row certificate, shifted example and additional response tests. The independent calculations were frozen before opening the verification archive. The second contact certificate in A44 is a further inference from the same observations. Five supplied tables reproduced exactly. There is no independent new experiment. An isolated read-only model review informed the proof audit.
+Recomputing all 122 held-out residuals in A39 by centering and scaling within each training fold gave the same mixed changes. The uncalibrated median error remains 190.1 mK. The comparison uses related processed paths and provides no forecast validation.
+\take{The local theorem, positive-measure test and restricted examples are ready for author scrutiny. Do not infer an experimental diameter, detector reversal, independent rejection count or calibrated pressure forecast.}
+\rowref{Navigation}{The study README links the claim ledger, figure and table index, verification methods, discrepancies and instructions. Earlier calculation paths in A01--A39 refer to their own phases.}

@@ -1,0 +1,316 @@
+panel,series,x,y,x_label,y_label
+A,Target,0.62,0.2539054000770429,Temperature (K),High / low peak height
+A,Target,0.63,0.3084980246891344,Temperature (K),High / low peak height
+A,Target,0.64,0.37322478715433677,Temperature (K),High / low peak height
+A,Target,0.65,0.44972464940377777,Temperature (K),High / low peak height
+A,Target,0.66,0.5398693366268474,Temperature (K),High / low peak height
+A,Target,0.67,0.6457909455015789,Temperature (K),High / low peak height
+A,Target,0.68,0.7578472911237699,Temperature (K),High / low peak height
+A,Target,0.69,0.8654689547113418,Temperature (K),High / low peak height
+A,Target,0.7,0.9806170014897264,Temperature (K),High / low peak height
+A,Target,0.71,1.102183528372016,Temperature (K),High / low peak height
+A,Target,0.72,1.2263437550880194,Temperature (K),High / low peak height
+A,Target,0.73,1.3528516566884612,Temperature (K),High / low peak height
+A,Target,0.74,1.4791691478586682,Temperature (K),High / low peak height
+A,Target,0.75,1.6021720998274442,Temperature (K),High / low peak height
+A,Target,0.76,1.7180892376800307,Temperature (K),High / low peak height
+A,Target,0.77,1.822439578171823,Temperature (K),High / low peak height
+A,Target,0.78,1.9099689150850996,Temperature (K),High / low peak height
+A,Target,0.79,2.3639497163519634,Temperature (K),High / low peak height
+A,Target,0.8,2.986028302294237,Temperature (K),High / low peak height
+A,Spline,0.62,0.16402031259139668,Temperature (K),High / low peak height
+A,Spline,0.63,0.15899542499537614,Temperature (K),High / low peak height
+A,Spline,0.64,0.19042878194651192,Temperature (K),High / low peak height
+A,Spline,0.65,0.24856618558287485,Temperature (K),High / low peak height
+A,Spline,0.66,0.3596236054636813,Temperature (K),High / low peak height
+A,Spline,0.67,0.36982740651319995,Temperature (K),High / low peak height
+A,Spline,0.68,0.4528723316296434,Temperature (K),High / low peak height
+A,Spline,0.69,0.5574795227599458,Temperature (K),High / low peak height
+A,Spline,0.7,0.6410112354867119,Temperature (K),High / low peak height
+A,Spline,0.71,0.7804099092887439,Temperature (K),High / low peak height
+A,Spline,0.72,0.8926237436201082,Temperature (K),High / low peak height
+A,Spline,0.73,0.8749237250524704,Temperature (K),High / low peak height
+A,Spline,0.74,0.8639318281217127,Temperature (K),High / low peak height
+A,Spline,0.75,0.9866045727824898,Temperature (K),High / low peak height
+A,Spline,0.76,1.2820971767802298,Temperature (K),High / low peak height
+A,Spline,0.77,1.3793896045615768,Temperature (K),High / low peak height
+A,Spline,0.78,1.4069442769298772,Temperature (K),High / low peak height
+A,Spline,0.79,2.182052728894346,Temperature (K),High / low peak height
+A,Spline,0.8,2.567088996386888,Temperature (K),High / low peak height
+A,Chebyshev,0.62,0.1687860488280671,Temperature (K),High / low peak height
+A,Chebyshev,0.63,0.20762754320272386,Temperature (K),High / low peak height
+A,Chebyshev,0.64,0.20132394967662226,Temperature (K),High / low peak height
+A,Chebyshev,0.65,0.2629322769640084,Temperature (K),High / low peak height
+A,Chebyshev,0.66,0.3460539657678058,Temperature (K),High / low peak height
+A,Chebyshev,0.67,0.43373229313071004,Temperature (K),High / low peak height
+A,Chebyshev,0.68,0.4376099744714379,Temperature (K),High / low peak height
+A,Chebyshev,0.69,0.5713767283693988,Temperature (K),High / low peak height
+A,Chebyshev,0.7,0.641805549571713,Temperature (K),High / low peak height
+A,Chebyshev,0.71,0.8334324186790476,Temperature (K),High / low peak height
+A,Chebyshev,0.72,0.8620847124702606,Temperature (K),High / low peak height
+A,Chebyshev,0.73,0.9391456712173298,Temperature (K),High / low peak height
+A,Chebyshev,0.74,0.9286395721455184,Temperature (K),High / low peak height
+A,Chebyshev,0.75,0.9993778713720091,Temperature (K),High / low peak height
+A,Chebyshev,0.76,1.1274568696688465,Temperature (K),High / low peak height
+A,Chebyshev,0.77,1.181736529250121,Temperature (K),High / low peak height
+A,Chebyshev,0.78,1.297417748559823,Temperature (K),High / low peak height
+A,Chebyshev,0.79,1.5487286870887578,Temperature (K),High / low peak height
+A,Chebyshev,0.8,2.0123077182258458,Temperature (K),High / low peak height
+A,RBF,0.62,0.15517288699191528,Temperature (K),High / low peak height
+A,RBF,0.63,0.20040341815987806,Temperature (K),High / low peak height
+A,RBF,0.64,0.2674816823315612,Temperature (K),High / low peak height
+A,RBF,0.65,0.2990704378458342,Temperature (K),High / low peak height
+A,RBF,0.66,0.4391503059081933,Temperature (K),High / low peak height
+A,RBF,0.67,0.5069777030271122,Temperature (K),High / low peak height
+A,RBF,0.68,0.6256656468570189,Temperature (K),High / low peak height
+A,RBF,0.69,0.5969841092653191,Temperature (K),High / low peak height
+A,RBF,0.7,0.6908869420176095,Temperature (K),High / low peak height
+A,RBF,0.71,0.7317442182492555,Temperature (K),High / low peak height
+A,RBF,0.72,0.7789599645239562,Temperature (K),High / low peak height
+A,RBF,0.73,0.9240052704290161,Temperature (K),High / low peak height
+A,RBF,0.74,1.0231189534056988,Temperature (K),High / low peak height
+A,RBF,0.75,1.059755030299321,Temperature (K),High / low peak height
+A,RBF,0.76,1.1227319946790881,Temperature (K),High / low peak height
+A,RBF,0.77,1.30690509453278,Temperature (K),High / low peak height
+A,RBF,0.78,1.3151332476022501,Temperature (K),High / low peak height
+A,RBF,0.79,1.6085914194877398,Temperature (K),High / low peak height
+A,RBF,0.8,2.474897465091624,Temperature (K),High / low peak height
+B,7.8125 mK,0.1,0.6885759964942488,Pressure (atm),Crossing (K)
+B,7.8125 mK,1.0,0.7132098505349617,Pressure (atm),Crossing (K)
+B,7.8125 mK,2.0,0.7094339629230971,Pressure (atm),Crossing (K)
+B,7.8125 mK,2.5,0.6903259919162514,Pressure (atm),Crossing (K)
+B,7.8125 mK,3.0,0.6603037923027099,Pressure (atm),Crossing (K)
+B,7.8125 mK,4.0,0.6482146240881533,Pressure (atm),Crossing (K)
+B,7.8125 mK,5.0,0.6695882355439646,Pressure (atm),Crossing (K)
+B,7.8125 mK,6.0,0.6638015754538612,Pressure (atm),Crossing (K)
+B,7.8125 mK,7.0,0.6321444249698095,Pressure (atm),Crossing (K)
+B,7.8125 mK,8.0,0.6030432695950614,Pressure (atm),Crossing (K)
+B,7.8125 mK,9.0,0.6045323368367419,Pressure (atm),Crossing (K)
+B,7.8125 mK,10.0,0.6212758696386127,Pressure (atm),Crossing (K)
+B,7.8125 mK,11.0,0.6171119034476681,Pressure (atm),Crossing (K)
+B,7.8125 mK,12.0,0.5987333510633441,Pressure (atm),Crossing (K)
+B,7.8125 mK,13.0,0.5666084777992233,Pressure (atm),Crossing (K)
+B,7.8125 mK,14.0,0.5578046082462895,Pressure (atm),Crossing (K)
+B,7.8125 mK,15.0,0.5658035071687121,Pressure (atm),Crossing (K)
+B,7.8125 mK,16.0,0.5769025226345845,Pressure (atm),Crossing (K)
+B,7.8125 mK,17.0,0.5752944945040409,Pressure (atm),Crossing (K)
+B,7.8125 mK,18.0,0.5650273055116414,Pressure (atm),Crossing (K)
+B,7.8125 mK,19.0,0.5451888695726798,Pressure (atm),Crossing (K)
+B,7.8125 mK,20.0,0.5225654659575871,Pressure (atm),Crossing (K)
+B,15.625 mK,0.1,0.719911872731798,Pressure (atm),Crossing (K)
+B,15.625 mK,1.0,0.71605206064539,Pressure (atm),Crossing (K)
+B,15.625 mK,2.0,0.7096773886235361,Pressure (atm),Crossing (K)
+B,15.625 mK,2.5,0.6968502520914386,Pressure (atm),Crossing (K)
+B,15.625 mK,3.0,0.6887573546954484,Pressure (atm),Crossing (K)
+B,15.625 mK,4.0,0.6762815461099996,Pressure (atm),Crossing (K)
+B,15.625 mK,5.0,0.6701380783677264,Pressure (atm),Crossing (K)
+B,15.625 mK,6.0,0.6641101121962284,Pressure (atm),Crossing (K)
+B,15.625 mK,7.0,0.6441532550336322,Pressure (atm),Crossing (K)
+B,15.625 mK,8.0,0.6293922066099038,Pressure (atm),Crossing (K)
+B,15.625 mK,9.0,0.6243468164717957,Pressure (atm),Crossing (K)
+B,15.625 mK,10.0,0.6217680191458856,Pressure (atm),Crossing (K)
+B,15.625 mK,11.0,0.6174387313637225,Pressure (atm),Crossing (K)
+B,15.625 mK,12.0,0.6000269543138839,Pressure (atm),Crossing (K)
+B,15.625 mK,13.0,0.59017723109007,Pressure (atm),Crossing (K)
+B,15.625 mK,14.0,0.5813883578876998,Pressure (atm),Crossing (K)
+B,15.625 mK,15.0,0.5781930711765637,Pressure (atm),Crossing (K)
+B,15.625 mK,16.0,0.5773720800445235,Pressure (atm),Crossing (K)
+B,15.625 mK,17.0,0.5756466442019796,Pressure (atm),Crossing (K)
+B,15.625 mK,18.0,0.5652654935870339,Pressure (atm),Crossing (K)
+B,15.625 mK,19.0,0.5524189285031345,Pressure (atm),Crossing (K)
+B,15.625 mK,20.0,0.5440546742799521,Pressure (atm),Crossing (K)
+B,62.5 mK,0.1,0.7731654573649257,Pressure (atm),Crossing (K)
+B,62.5 mK,1.0,0.765426434178398,Pressure (atm),Crossing (K)
+B,62.5 mK,2.0,0.753161031516081,Pressure (atm),Crossing (K)
+B,62.5 mK,2.5,0.7450036033660473,Pressure (atm),Crossing (K)
+B,62.5 mK,3.0,0.7357210664629275,Pressure (atm),Crossing (K)
+B,62.5 mK,4.0,0.7221717993813811,Pressure (atm),Crossing (K)
+B,62.5 mK,5.0,0.7124490993786607,Pressure (atm),Crossing (K)
+B,62.5 mK,6.0,0.7008680536064048,Pressure (atm),Crossing (K)
+B,62.5 mK,7.0,0.6871087283948197,Pressure (atm),Crossing (K)
+B,62.5 mK,8.0,0.673111074806382,Pressure (atm),Crossing (K)
+B,62.5 mK,9.0,0.6645544352431559,Pressure (atm),Crossing (K)
+B,62.5 mK,10.0,0.6573062125049075,Pressure (atm),Crossing (K)
+B,62.5 mK,11.0,0.6487188214596772,Pressure (atm),Crossing (K)
+B,62.5 mK,12.0,0.6390487525992465,Pressure (atm),Crossing (K)
+B,62.5 mK,13.0,0.6283805152157287,Pressure (atm),Crossing (K)
+B,62.5 mK,14.0,0.6195882856979387,Pressure (atm),Crossing (K)
+B,62.5 mK,15.0,0.614263910083437,Pressure (atm),Crossing (K)
+B,62.5 mK,16.0,0.6088012634386044,Pressure (atm),Crossing (K)
+B,62.5 mK,17.0,0.6023937655204876,Pressure (atm),Crossing (K)
+B,62.5 mK,18.0,0.5951697692125234,Pressure (atm),Crossing (K)
+B,62.5 mK,19.0,0.5872030966376319,Pressure (atm),Crossing (K)
+B,62.5 mK,20.0,0.5785219323741346,Pressure (atm),Crossing (K)
+B,Aligned 15.625,0.1,0.7348034265561297,Pressure (atm),Crossing (K)
+B,Aligned 15.625,1.0,0.7346196078463717,Pressure (atm),Crossing (K)
+B,Aligned 15.625,2.0,0.7118714339179635,Pressure (atm),Crossing (K)
+B,Aligned 15.625,2.5,0.7204534941286181,Pressure (atm),Crossing (K)
+B,Aligned 15.625,3.0,0.6993805775902789,Pressure (atm),Crossing (K)
+B,Aligned 15.625,4.0,0.6918611626358032,Pressure (atm),Crossing (K)
+B,Aligned 15.625,5.0,0.6939849984890968,Pressure (atm),Crossing (K)
+B,Aligned 15.625,6.0,0.673149751006115,Pressure (atm),Crossing (K)
+B,Aligned 15.625,7.0,0.6684693655016873,Pressure (atm),Crossing (K)
+B,Aligned 15.625,8.0,0.6341064467974159,Pressure (atm),Crossing (K)
+B,Aligned 15.625,9.0,0.6562379344886324,Pressure (atm),Crossing (K)
+B,Aligned 15.625,10.0,0.6400975452831238,Pressure (atm),Crossing (K)
+B,Aligned 15.625,11.0,0.6222958032298426,Pressure (atm),Crossing (K)
+B,Aligned 15.625,12.0,0.6154393059751533,Pressure (atm),Crossing (K)
+B,Aligned 15.625,13.0,0.5928335155273726,Pressure (atm),Crossing (K)
+B,Aligned 15.625,14.0,0.5982825358814797,Pressure (atm),Crossing (K)
+B,Aligned 15.625,15.0,0.5805111238413959,Pressure (atm),Crossing (K)
+B,Aligned 15.625,16.0,0.5826363475784637,Pressure (atm),Crossing (K)
+B,Aligned 15.625,17.0,0.5774786269450083,Pressure (atm),Crossing (K)
+B,Aligned 15.625,18.0,0.5652849017306931,Pressure (atm),Crossing (K)
+B,Aligned 15.625,19.0,0.5615327411758346,Pressure (atm),Crossing (K)
+B,Aligned 15.625,20.0,0.5568912082659195,Pressure (atm),Crossing (K)
+C,0 bin,0.1,14.891553824331716,Pressure (atm),Fixed − sliding (mK)
+C,0 bin,1.0,18.56754720098175,Pressure (atm),Fixed − sliding (mK)
+C,0 bin,2.0,2.194045294427349,Pressure (atm),Fixed − sliding (mK)
+C,0 bin,2.5,23.603242037179562,Pressure (atm),Fixed − sliding (mK)
+C,0 bin,3.0,10.62322289483053,Pressure (atm),Fixed − sliding (mK)
+C,0 bin,4.0,15.57961652580364,Pressure (atm),Fixed − sliding (mK)
+C,0 bin,5.0,23.846920121370353,Pressure (atm),Fixed − sliding (mK)
+C,0 bin,6.0,9.039638809886563,Pressure (atm),Fixed − sliding (mK)
+C,0 bin,7.0,24.31611046805515,Pressure (atm),Fixed − sliding (mK)
+C,0 bin,8.0,4.714240187512098,Pressure (atm),Fixed − sliding (mK)
+C,0 bin,9.0,31.89111801683675,Pressure (atm),Fixed − sliding (mK)
+C,0 bin,10.0,18.32952613723815,Pressure (atm),Fixed − sliding (mK)
+C,0 bin,11.0,4.857071866120055,Pressure (atm),Fixed − sliding (mK)
+C,0 bin,12.0,15.412351661269419,Pressure (atm),Fixed − sliding (mK)
+C,0 bin,13.0,2.656284437302592,Pressure (atm),Fixed − sliding (mK)
+C,0 bin,14.0,16.894177993779902,Pressure (atm),Fixed − sliding (mK)
+C,0 bin,15.0,2.318052664832204,Pressure (atm),Fixed − sliding (mK)
+C,0 bin,16.0,5.26426753394027,Pressure (atm),Fixed − sliding (mK)
+C,0 bin,17.0,1.8319827430286484,Pressure (atm),Fixed − sliding (mK)
+C,0 bin,18.0,0.019408143659194188,Pressure (atm),Fixed − sliding (mK)
+C,0 bin,19.0,9.113812672700172,Pressure (atm),Fixed − sliding (mK)
+C,0 bin,20.0,12.836533985967403,Pressure (atm),Fixed − sliding (mK)
+C,¼ bin,0.1,6.269067196474243,Pressure (atm),Fixed − sliding (mK)
+C,¼ bin,1.0,27.99590347663372,Pressure (atm),Fixed − sliding (mK)
+C,¼ bin,2.0,10.783259895271513,Pressure (atm),Fixed − sliding (mK)
+C,¼ bin,2.5,17.891794002440786,Pressure (atm),Fixed − sliding (mK)
+C,¼ bin,3.0,2.6947155560838043,Pressure (atm),Fixed − sliding (mK)
+C,¼ bin,4.0,7.364700516160672,Pressure (atm),Fixed − sliding (mK)
+C,¼ bin,5.0,3.7107318174992576,Pressure (atm),Fixed − sliding (mK)
+C,¼ bin,6.0,3.708031830414571,Pressure (atm),Fixed − sliding (mK)
+C,¼ bin,7.0,13.010655723506792,Pressure (atm),Fixed − sliding (mK)
+C,¼ bin,8.0,38.65610125885976,Pressure (atm),Fixed − sliding (mK)
+C,¼ bin,9.0,9.05830438262556,Pressure (atm),Fixed − sliding (mK)
+C,¼ bin,10.0,1.3217189322232148,Pressure (atm),Fixed − sliding (mK)
+C,¼ bin,11.0,1.8560155913193155,Pressure (atm),Fixed − sliding (mK)
+C,¼ bin,12.0,21.07523600547112,Pressure (atm),Fixed − sliding (mK)
+C,¼ bin,13.0,11.068409163837,Pressure (atm),Fixed − sliding (mK)
+C,¼ bin,14.0,10.287017294145606,Pressure (atm),Fixed − sliding (mK)
+C,¼ bin,15.0,6.949316856898924,Pressure (atm),Fixed − sliding (mK)
+C,¼ bin,16.0,12.944261474169828,Pressure (atm),Fixed − sliding (mK)
+C,¼ bin,17.0,0.41211257320239447,Pressure (atm),Fixed − sliding (mK)
+C,¼ bin,18.0,0.3282463939905389,Pressure (atm),Fixed − sliding (mK)
+C,¼ bin,19.0,22.210008535105686,Pressure (atm),Fixed − sliding (mK)
+C,¼ bin,20.0,7.2017390947651805,Pressure (atm),Fixed − sliding (mK)
+C,½ bin,0.1,16.019074593778605,Pressure (atm),Fixed − sliding (mK)
+C,½ bin,1.0,4.4937956119084355,Pressure (atm),Fixed − sliding (mK)
+C,½ bin,2.0,14.512154551809985,Pressure (atm),Fixed − sliding (mK)
+C,½ bin,2.5,1.535296650586937,Pressure (atm),Fixed − sliding (mK)
+C,½ bin,3.0,14.849513533973123,Pressure (atm),Fixed − sliding (mK)
+C,½ bin,4.0,0.2624013441098194,Pressure (atm),Fixed − sliding (mK)
+C,½ bin,5.0,4.349616642671861,Pressure (atm),Fixed − sliding (mK)
+C,½ bin,6.0,0.23742402660253958,Pressure (atm),Fixed − sliding (mK)
+C,½ bin,7.0,2.4555273971278435,Pressure (atm),Fixed − sliding (mK)
+C,½ bin,8.0,18.643858576067096,Pressure (atm),Fixed − sliding (mK)
+C,½ bin,9.0,2.248134312493155,Pressure (atm),Fixed − sliding (mK)
+C,½ bin,10.0,1.7388564624417624,Pressure (atm),Fixed − sliding (mK)
+C,½ bin,11.0,0.2854152395896925,Pressure (atm),Fixed − sliding (mK)
+C,½ bin,12.0,3.3575648057145857,Pressure (atm),Fixed − sliding (mK)
+C,½ bin,13.0,18.217631290252555,Pressure (atm),Fixed − sliding (mK)
+C,½ bin,14.0,4.574586645431755,Pressure (atm),Fixed − sliding (mK)
+C,½ bin,15.0,22.179093377549087,Pressure (atm),Fixed − sliding (mK)
+C,½ bin,16.0,6.8521730392520075,Pressure (atm),Fixed − sliding (mK)
+C,½ bin,17.0,0.3421232595391954,Pressure (atm),Fixed − sliding (mK)
+C,½ bin,18.0,6.91264924964341,Pressure (atm),Fixed − sliding (mK)
+C,½ bin,19.0,7.936704254198901,Pressure (atm),Fixed − sliding (mK)
+C,½ bin,20.0,2.297622376550734,Pressure (atm),Fixed − sliding (mK)
+C,¾ bin,0.1,25.003946238526975,Pressure (atm),Fixed − sliding (mK)
+C,¾ bin,1.0,6.578665491829061,Pressure (atm),Fixed − sliding (mK)
+C,¾ bin,2.0,0.07103659389917638,Pressure (atm),Fixed − sliding (mK)
+C,¾ bin,2.5,9.124631342660505,Pressure (atm),Fixed − sliding (mK)
+C,¾ bin,3.0,24.055839773955423,Pressure (atm),Fixed − sliding (mK)
+C,¾ bin,4.0,36.581535827839296,Pressure (atm),Fixed − sliding (mK)
+C,¾ bin,5.0,13.723094187350181,Pressure (atm),Fixed − sliding (mK)
+C,¾ bin,6.0,1.808251077948353,Pressure (atm),Fixed − sliding (mK)
+C,¾ bin,7.0,8.090218816698469,Pressure (atm),Fixed − sliding (mK)
+C,¾ bin,8.0,11.168979029922422,Pressure (atm),Fixed − sliding (mK)
+C,¾ bin,9.0,10.311120225302117,Pressure (atm),Fixed − sliding (mK)
+C,¾ bin,10.0,9.392219512552868,Pressure (atm),Fixed − sliding (mK)
+C,¾ bin,11.0,0.6127625775448342,Pressure (atm),Fixed − sliding (mK)
+C,¾ bin,12.0,5.612607774679534,Pressure (atm),Fixed − sliding (mK)
+C,¾ bin,13.0,8.530289119649481,Pressure (atm),Fixed − sliding (mK)
+C,¾ bin,14.0,5.457116670239515,Pressure (atm),Fixed − sliding (mK)
+C,¾ bin,15.0,10.02800232218215,Pressure (atm),Fixed − sliding (mK)
+C,¾ bin,16.0,0.23330309568470042,Pressure (atm),Fixed − sliding (mK)
+C,¾ bin,17.0,0.6947417458054161,Pressure (atm),Fixed − sliding (mK)
+C,¾ bin,18.0,13.080125440715907,Pressure (atm),Fixed − sliding (mK)
+C,¾ bin,19.0,0.4478435054854346,Pressure (atm),Fixed − sliding (mK)
+C,¾ bin,20.0,13.663479582596395,Pressure (atm),Fixed − sliding (mK)
+D,Aligned,1.0,-0.18381870975803238,Upper pressure of adjacent pair (atm),Successive change (mK)
+D,Aligned,2.0,-22.74817392840822,Upper pressure of adjacent pair (atm),Successive change (mK)
+D,Aligned,2.5,8.582060210654664,Upper pressure of adjacent pair (atm),Successive change (mK)
+D,Aligned,3.0,-21.072916538339204,Upper pressure of adjacent pair (atm),Successive change (mK)
+D,Aligned,4.0,-7.519414954475723,Upper pressure of adjacent pair (atm),Successive change (mK)
+D,Aligned,5.0,2.1238358532935653,Upper pressure of adjacent pair (atm),Successive change (mK)
+D,Aligned,6.0,-20.83524748298182,Upper pressure of adjacent pair (atm),Successive change (mK)
+D,Aligned,7.0,-4.68038550442762,Upper pressure of adjacent pair (atm),Successive change (mK)
+D,Aligned,8.0,-34.362918704271436,Upper pressure of adjacent pair (atm),Successive change (mK)
+D,Aligned,9.0,22.131487691216535,Upper pressure of adjacent pair (atm),Successive change (mK)
+D,Aligned,10.0,-16.140389205508644,Upper pressure of adjacent pair (atm),Successive change (mK)
+D,Aligned,11.0,-17.801742053281224,Upper pressure of adjacent pair (atm),Successive change (mK)
+D,Aligned,12.0,-6.856497254689287,Upper pressure of adjacent pair (atm),Successive change (mK)
+D,Aligned,13.0,-22.60579044778066,Upper pressure of adjacent pair (atm),Successive change (mK)
+D,Aligned,14.0,5.449020354107104,Upper pressure of adjacent pair (atm),Successive change (mK)
+D,Aligned,15.0,-17.77141204008381,Upper pressure of adjacent pair (atm),Successive change (mK)
+D,Aligned,16.0,2.125223737067805,Upper pressure of adjacent pair (atm),Successive change (mK)
+D,Aligned,17.0,-5.1577206334554315,Upper pressure of adjacent pair (atm),Successive change (mK)
+D,Aligned,18.0,-12.193725214315165,Upper pressure of adjacent pair (atm),Successive change (mK)
+D,Aligned,19.0,-3.752160554858497,Upper pressure of adjacent pair (atm),Successive change (mK)
+D,Aligned,20.0,-4.6415329099150915,Upper pressure of adjacent pair (atm),Successive change (mK)
+D,Sliding,1.0,-3.8598120864080654,Upper pressure of adjacent pair (atm),Successive change (mK)
+D,Sliding,2.0,-6.374672021853822,Upper pressure of adjacent pair (atm),Successive change (mK)
+D,Sliding,2.5,-12.82713653209755,Upper pressure of adjacent pair (atm),Successive change (mK)
+D,Sliding,3.0,-8.092897395990173,Upper pressure of adjacent pair (atm),Successive change (mK)
+D,Sliding,4.0,-12.475808585448833,Upper pressure of adjacent pair (atm),Successive change (mK)
+D,Sliding,5.0,-6.143467742273145,Upper pressure of adjacent pair (atm),Successive change (mK)
+D,Sliding,6.0,-6.027966171498034,Upper pressure of adjacent pair (atm),Successive change (mK)
+D,Sliding,7.0,-19.956857162596208,Upper pressure of adjacent pair (atm),Successive change (mK)
+D,Sliding,8.0,-14.761048423728385,Upper pressure of adjacent pair (atm),Successive change (mK)
+D,Sliding,9.0,-5.045390138108119,Upper pressure of adjacent pair (atm),Successive change (mK)
+D,Sliding,10.0,-2.5787973259100427,Upper pressure of adjacent pair (atm),Successive change (mK)
+D,Sliding,11.0,-4.329287782163127,Upper pressure of adjacent pair (atm),Successive change (mK)
+D,Sliding,12.0,-17.41177704983865,Upper pressure of adjacent pair (atm),Successive change (mK)
+D,Sliding,13.0,-9.849723223813832,Upper pressure of adjacent pair (atm),Successive change (mK)
+D,Sliding,14.0,-8.788873202370207,Upper pressure of adjacent pair (atm),Successive change (mK)
+D,Sliding,15.0,-3.195286711136114,Upper pressure of adjacent pair (atm),Successive change (mK)
+D,Sliding,16.0,-0.8209911320402608,Upper pressure of adjacent pair (atm),Successive change (mK)
+D,Sliding,17.0,-1.7254358425438099,Upper pressure of adjacent pair (atm),Successive change (mK)
+D,Sliding,18.0,-10.38115061494571,Upper pressure of adjacent pair (atm),Successive change (mK)
+D,Sliding,19.0,-12.846565083899474,Upper pressure of adjacent pair (atm),Successive change (mK)
+D,Sliding,20.0,-8.364254223182321,Upper pressure of adjacent pair (atm),Successive change (mK)
+D,PCHIP,1.0,0.9678248950636403,Upper pressure of adjacent pair (atm),Successive change (mK)
+D,PCHIP,2.0,-8.033815445032122,Upper pressure of adjacent pair (atm),Successive change (mK)
+D,PCHIP,2.5,-11.836633303279998,Upper pressure of adjacent pair (atm),Successive change (mK)
+D,PCHIP,3.0,-11.035765159157386,Upper pressure of adjacent pair (atm),Successive change (mK)
+D,PCHIP,4.0,-12.875792835947086,Upper pressure of adjacent pair (atm),Successive change (mK)
+D,PCHIP,5.0,-2.1828121223631536,Upper pressure of adjacent pair (atm),Successive change (mK)
+D,PCHIP,6.0,-8.570733355377946,Upper pressure of adjacent pair (atm),Successive change (mK)
+D,PCHIP,7.0,-18.597955444446313,Upper pressure of adjacent pair (atm),Successive change (mK)
+D,PCHIP,8.0,-16.54848551739596,Upper pressure of adjacent pair (atm),Successive change (mK)
+D,PCHIP,9.0,-4.082617591167015,Upper pressure of adjacent pair (atm),Successive change (mK)
+D,PCHIP,10.0,-1.3042240684800754,Upper pressure of adjacent pair (atm),Successive change (mK)
+D,PCHIP,11.0,-6.299653529020399,Upper pressure of adjacent pair (atm),Successive change (mK)
+D,PCHIP,12.0,-12.980773225908848,Upper pressure of adjacent pair (atm),Successive change (mK)
+D,PCHIP,13.0,-13.319078044058852,Upper pressure of adjacent pair (atm),Successive change (mK)
+D,PCHIP,14.0,-9.109673460401368,Upper pressure of adjacent pair (atm),Successive change (mK)
+D,PCHIP,15.0,-1.846607105416842,Upper pressure of adjacent pair (atm),Successive change (mK)
+D,PCHIP,16.0,-0.543201967770246,Upper pressure of adjacent pair (atm),Successive change (mK)
+D,PCHIP,17.0,-4.095221613369837,Upper pressure of adjacent pair (atm),Successive change (mK)
+D,PCHIP,18.0,-8.231536038087128,Upper pressure of adjacent pair (atm),Successive change (mK)
+D,PCHIP,19.0,-11.609808412014644,Upper pressure of adjacent pair (atm),Successive change (mK)
+D,PCHIP,20.0,-10.0733797840733,Upper pressure of adjacent pair (atm),Successive change (mK)

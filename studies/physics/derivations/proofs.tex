@@ -1,0 +1,88 @@
+\topic{A01 / Units and replication}{One spectrum enters several distinct integrals}
+Use a single isotropic branch with degeneracy one. $q$ is wave number in inverse angstroms, $p=\hbar\,10^{10}q$ in SI, $E=\epsilon/\kb$ in kelvin and $T$ is the thermodynamic temperature. For source energies in meV multiply by $1.602176634\,10^{-22}/\kb$. The radial mode measure per cubic meter and the equilibrium occupation are
+\[
+ \dd\mu=Cq^2\dd q,\qquad C=10^{30}/(2\pi^2),\qquad
+ n(E,T)=(e^{E/T}-1)^{-1}.
+\]
+A physical momentum cutoff comes from each source. The $q=0$ endpoint is interpreted by its integrable limit. With $x=E/T$ the following are integrands against $\dd\mu$.
+\tab{\begin{tabularx}{\linewidth}{M{1.15in}M{2.05in}L}\toprule
+Quantity & Integrand & Unit and convention\\ \midrule
+Excitations $N$ & $n$ & $\mathrm{m}^{-3}$, no atom normalization\\
+Normal density $\rho_n$ & $p^2 n(1+n)/(3\kb T)$ & $\mathrm{kg\,m^{-3}}$, isotropic response\\
+Energy $U$ & $\kb E n$ & $\mathrm{J\,m^{-3}}$, thermal part\\
+Heat capacity $c_V$ & $\kb x^2n(1+n)$ & $\mathrm{J\,m^{-3}\,K^{-1}}$, fixed dispersion\\
+Entropy density & $\kb[xn-\log(1-e^{-x})]$ & $\mathrm{J\,m^{-3}\,K^{-1}}$, ideal modes\\ \bottomrule
+\end{tabularx}}
+For the frozen calculation $\partial_T U=c_V$. A changing spectrum contributes an extra energy derivative and generally also needs a consistent interaction energy. We use the varying source only as successive snapshots. The historical slope marker maximizes a centered difference of $\log\rho_n$ over the difference of $\log T$ at $T\pm0.02$ K.
+\sub{Numerical anchors at 0.70 K}
+\tab{\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr}\toprule
+atm or SVP & $N/10^{24}$ & $\rho_n$ & $U$ & $c_V$ & high $N$ (\%) & high $\rho_n$ (\%)\\ \midrule
+\thermoRows \bottomrule\end{tabular*}}
+The high sector begins at the sampled maximum in $[0.8,1.5]$ inverse angstroms. This table uses static spectra. The varying 2.50 atm reference gives 4.065018\% and 92.557847\%. The original SVP split for replication is 1.103 inverse angstroms. At 0.70 K a historical conversion using 27.5793 cubic centimeters per mole gives 0.03845948 J/(mol K). A09 uses a slightly different volume.
+\sub{Checks on the thermal weights}
+For $E=bq$, extend the low-temperature integral to infinity. Expand $n$ as $\sum_{j\ge1}e^{-jx}$ and $n(1+n)$ as $\sum j e^{-jx}$. This gives $N=2C\zeta(3)(T/b)^3$, $c_V=24C\kb\zeta(4)(T/b)^3$ and $\rho_n=8C(\hbar10^{10})^2\zeta(4)T^4/(\kb b^5)$. For a dilute full shell the count is $C e^{-\Delta/T}q_r^2\sqrt{\pi T/a}\,[1+T/(2a q_r^2)]$ up to cutoff tails, by the second Gaussian moment. Four fixtures span 0.035--0.28 K.
+\rowref{PHYS-E01}{audit.csv, powers.csv and thermo.csv. The coldest truncated acoustic tail gives floating-point overflow in the exponential and zero occupation there. The integrated coefficients satisfy the retained checks.}
+
+\topic{A02 / Order and existence}{A proof that allows a change of maximizing center}
+\proofhead{PHYS-T01. Sharp windows}
+Push $\mu$ into energy, with any fixed nonnegative common detection weight. Assume the resulting measure $\nu$ on $(0,\infty)$ is finite with $\int (1+E^{-1})\dd\nu<\infty$. A cutoff and a positive acoustic slope suffice, since $q^2 n$ is $O(q)$ at zero. Work on a compact positive temperature interval. For $w>0$ admissible in both bands set
+\[
+ H_T(x)=\int n(E,T)K(x-E)\dd\nu(E),\quad
+ K(z)=\Phi((z+w/2)/\sigma)-\Phi((z-w/2)/\sigma).
+\]
+For zero blur take $E\in(x-w/2,x+w/2]$. Define $A_i(T)$ as the supremum over $X_L=[w/2,5-w/2]$ or $X_H=[7+w/2,10-w/2]$, both assumed positive. For atom-free measures translation is continuous by dominated convergence. Compactness then gives maxima. For atoms a mixed continuous and discrete measure may have only a one-sided supremum. Use that value or a sequence of near-maximizers. For a finite center grid maxima exist. The bound by $\int|n_{T'}-n_T|\dd\nu$ gives uniform continuity in temperature, including at center switches.
+\[
+ \psi_T(E)=\partial_T\log n=\frac{E}{T^2(1-e^{-E/T})},\qquad
+ \psi_T(0+)=1/T .
+\]
+Its energy derivative has the sign of $1-(1+E/T)e^{-E/T}>0$. Thus $g=n(E,T_2)/n(E,T_1)=\exp\int_{T_1}^{T_2}\psi_t(E)\dd t$ is strictly increasing for $T_2>T_1$. Evaluate a high winner at $T_1$ again at $T_2$, and a low winner at $T_2$ again at $T_1$. Taking limits for approximate winners gives $A_H(T_2)/A_H(T_1)\ge g(7)$ and $A_L(T_2)/A_L(T_1)\le g(5)$. Therefore
+\[
+ R(T_2)-R(T_1)\ge\int_{T_1}^{T_2}[\psi_t(7)-\psi_t(5)]\dd t>0,\quad
+ R=\log(A_H/A_L).
+\]
+This proves uniqueness conditional on existence. Opposite endpoint signs imply one root. Two equal endpoint signs exclude it, except for an endpoint zero handled separately.
+\proofhead{PHYS-T02. Gaussian response}
+For $\sigma>0$ the convolution of the box with the Gaussian is positive and log-concave by marginalization of a jointly log-concave function. Its logarithm is real analytic. An affine segment would extend globally, impossible for this integrable even kernel. Hence $K(x_H-E)/K(x_L-E)$ is strictly increasing in $E$ for any allowed $x_H>x_L$.
+
+Normalize the low weights at $T_1$ to a probability $P$. The high weights have likelihood ratio proportional to that increasing function $h$. The difference of the two means of $g$ equals $\operatorname{Cov}_P(h,g)/\mathbb E_P h$. Twice the covariance is the average of $(h(E)-h(E'))(g(E)-g(E'))$ over independent draws. It is strictly positive unless only one energy is supported. Apply the same earlier-high and later-low comparison. For a single energy the ratio is constant.
+\rowref{Scope}{A common normalization cancels. Sharp support separation even permits distinct fixed measures in the two bands. The blurred proof needs ordered weights. Its strictness does not restore the sharp numerical slope bound.}
+
+\topic{A03 / Local expansion}{Two edges, an instrumental scale and a root bound}
+\sub{Conditioning of a crossing}
+For blur, replace $g$ in the covariance proof by $\psi_T$. This gives a strictly positive difference of the two fixed-center logarithmic derivatives on any compact set of temperatures and ordered centers. Continuity and compactness give a positive minimum $\lambda$ for that measure. The winner comparison transfers it to $R$. In the sharp case minimize the explicit integrand in A02. If $\sup |\widehat R-R|\le\eta$, any zero of $\widehat R$ in the same bracket lies within $\eta/\lambda$ of the true root by integration. Errors of at most $\delta<1$ in both relative masses allow $\eta=\log[(1+\delta)/(1-\delta)]$. A measured slope at one root cannot certify that minimum.
+\proofhead{PHYS-T03. Asymptotic shape}
+On monotone pieces the density in energy is $C\sum_j q_j^2/|E'(q_j)|$. At a turning point integrate in $q$ or take the pushforward, avoiding a pointwise infinity. With $E=bq$ the low peak at small $w,\sigma$ is $CwT^2M/b^3$, where $M=y_0^2/(e^{y_0}-1)$ and $2(1-e^{-y_0})=y_0$. The strictly concave residual starts at zero with positive slope and turns negative. Its positive zero is $1.59362426$.
+With $E=\Delta+a(q-q_r)^2$ locally, $a=E''(q_r)/2>0$, the two inverse branches give $Cq_r^2/\sqrt{a(E-\Delta)}$ to leading order. Put $s=\sigma/w$, $z=(x-\Delta)/w$ and $u=(E-\Delta)/w$. For interior optima, $w,\sigma\ll T$, a resolved well and a dominant shell,
+\[
+ A_H\sim Cq_r^2n(\Delta,T)\sqrt{w/a}\,\mathcal A(s),\quad
+ \mathcal A(s)=\sup_z\int_0^\infty
+ \frac{\Phi((z+1/2-u)/s)-\Phi((z-1/2-u)/s)}{\sqrt u}\dd u .
+\]
+At zero blur the decreasing density favors the interval $[0,1]$ in $u$, giving $z=1/2$ and amplitude 2. For $s>0$, substitute $u=v^2$ or average $2[\sqrt{(z+1/2-sZ)_+}-\sqrt{(z-1/2-sZ)_+}]$ over standard normal $Z$. The two integrals at shared optimized centers agree within $8\,10^{-12}$.
+\sub{Large blur compared with width}
+Set $z=sy$ and $u=sv$. Then $\sqrt s\,\mathcal A(s)$ is the supremum of a unit-mass local average, of width $1/s$, of $J(y)=\int_0^\infty v^{-1/2}\phi(y-v)\dd v$. This continuous bounded function vanishes at either infinity by splitting at $v=y/2$ for positive $y$ and using a Gaussian tail for negative $y$. Uniform continuity justifies the supremum limit.
+Numerically $J(y)=e^{-y^2/4}D_{-1/2}(-y)/\sqrt2$ by the parabolic cylinder integral. Direct integration gives $\sup J=1.02113658$ near $y=0.764952$. The scaled amplitudes at 16 and 64 are 1.021053 and 1.021131. At $s=1$ the unscaled amplitude is 1.000611 at $z=0.797593$.
+\rowref{Units}{The numerical $b$ has units K \AA, $a$ has units K \AA$^2$ and $q_r$ is in inverse angstroms. The Gaussian width is its standard deviation. The full width at half maximum is $2\sqrt{2\log2}\,\sigma$.}
+
+\topic{A04 / Scale dependence}{Corrections and noncommuting limits}
+\sub{Implicit sensitivities}
+The leading equation is $F=0$ with
+\[
+ F=\log\frac{q_r^2 b^3\mathcal A(\sigma/w)n(\Delta,T)}{M T^2\sqrt{aw}},
+ \quad D=T^2F_T=\Delta(1+n(\Delta,T))-2T .
+\]
+For a simple root at fixed $\sigma$, $\partial T_*/\partial\log w=T_*^2(1/2+\partial_{\log s}\log\mathcal A)/D$. At fixed $s$ only the $1/2$ remains. The sharp dilute value is $T_*^2/[2(\Delta-2T_*)]$. At large fixed blur compared with $w$ the two terms cancel to leading order. With pressure-independent response,
+\[
+ \frac{\dd T_*}{\dd P}=-\frac{T_*^2}{D}
+ [2q'_r/q_r+3b'/b-a'/(2a)-(1+n)\Delta'/T_*].
+\]
+Only differentiable parameters and an interior winner justify this formula. We use finite pressure contrasts given the interpolation spread.
+\sub{First corrections in a sharp window}
+Write $E-\Delta=ax^2+cx^3+dx^4+\cdots$, $x=q-q_r$. Invert in signed $y=\pm\sqrt{(E-\Delta)/a}$, so $x=y+Ay^2+By^3+\cdots$, $A=-c/(2a)$, $B=5c^2/(8a^2)-d/(2a)$. Expand $(q_r+x)^2\dd x/\dd y$ and the occupation, then integrate symmetrically. The leading shell mass is multiplied by
+\[
+ 1+\frac w3\left[\frac{1+6q_r A+3q_r^2B}{a q_r^2}-\frac{1+n(\Delta,T)}{T}\right]+O(w^2).
+\]
+Regular roots add $Cwn(\Delta,T)\sum_{\rm reg}q_j^2/|E'_j|+O(w^2)$. If $E=bq+c_3q^3$, the low density receives a relative $-5c_3E^2/b^3$ correction to first order. Symmetric smoothing adds $(w^2/24+\sigma^2/2)f''$ to a smooth peak density $f$. Center motion is higher order for a nondegenerate maximum. Across 114 constructed rows, shell relative errors fall from at most 1.59\% to 0.023\%, and acoustic errors from 1.61\% to 0.074\%. See \code{corrections.csv}.
+\proofhead{PHYS-T04. Sampled minima}
+At offset $\theta\in[0,1/2)$ from the closest node the first two slopes have magnitudes $a h_q(1\pm2\theta)$. A narrow sharp interval at the edge collects length $2w/[a h_q(1-4\theta^2)]$ until the next knot. At $\theta=1/2$ there is a full flat chord of length $h_q$. Holding $w$ fixed while $h_q\to0$ recovers $2\sqrt{w/a}$. Scaling $q$ by $h_q$ makes the remaining length divided by $h_q$ a function of $w/(a h_q^2),\sigma/(a h_q^2),\theta$. Five steps, five offsets and three blur ratios cover six decades. Neighboring log slopes use 0.1-decade increments.
+For $|x|^\nu$ the shell power is $1/\nu$ and an origin with $q^2\dd q$ gives $3/\nu$ for smooth nonzero weights. The acoustic Bose divergence changes the latter. Tests use $\nu=1,2,4$. A separate uniform-$q$ sine boundary gives upper-edge length $2\arccos(1-w)=2\sqrt{2w}(1+w/12+\cdots)$. This tests geometry alone.

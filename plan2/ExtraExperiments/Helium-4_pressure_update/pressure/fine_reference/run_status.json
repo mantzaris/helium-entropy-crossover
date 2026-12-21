@@ -1,0 +1,41 @@
+{
+  "completed_pressure_atm": [
+    2.5
+  ],
+  "completed_methods": [
+    "bspline",
+    "chebyshev",
+    "rbf"
+  ],
+  "other_final_pressure_paths": 0,
+  "planned_pressures_atm": [
+    2.5,
+    0.1,
+    1.0,
+    2.0,
+    3.0,
+    4.0,
+    5.0,
+    6.0,
+    7.0,
+    8.0,
+    9.0,
+    10.0,
+    11.0,
+    12.0,
+    13.0,
+    14.0,
+    15.0,
+    16.0,
+    17.0,
+    18.0,
+    19.0,
+    20.0
+  ],
+  "status": "Stopped after the reference passed",
+  "stage": "Chebyshev initial feasible-start linear program",
+  "pressure_atm": 0.1,
+  "temperature_K": 0.1,
+  "recorded_error": "RuntimeError: feasible-start LP: The HiGHS status code was not recognized. (HiGHS Status 15: model_status is Unknown; primal_status is Basic)",
+  "note": "The remaining pressures have no final fine-grid entropy curves in this run."
+}

@@ -1,0 +1,31 @@
+{
+  "source": "sector_entropy_comparison/inputs/all.npz",
+  "sha256": "451fc6a0be2348675fe4fefd3ef23426db0ef0094f6bd8d48b4d26f51d8a8adf",
+  "temperatures_K": [
+    0.55,
+    0.6,
+    0.65,
+    0.7,
+    0.75
+  ],
+  "total_excitations_per_m3": [
+    2.570317145712224e+24,
+    3.340692793449659e+24,
+    4.280575491576277e+24,
+    5.446746933179027e+24,
+    6.930878474633845e+24
+  ],
+  "pressure_atm": 2.5,
+  "native_bin_width_K": 0.015625,
+  "display_energy_range_K": [
+    0,
+    20
+  ],
+  "normalization_uses_full_energy_range_K": [
+    0.0,
+    27.75
+  ],
+  "data": "Original model-derived occupation reference targets; no multipliers or fitted reconstructions",
+  "no_fitting": true,
+  "no_rebinning": true
+}

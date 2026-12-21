@@ -1,0 +1,74 @@
+\def\doctitle{Inverse entropy / Technical appendix}
+\def\studytitle{Mathematical evidence and verification}
+\input{common.tex}
+\begin{document}
+\topic{00 / Evidence map}{Shared trace scores from maximizing distributions}
+\lead{This appendix gives proofs, witnesses, quantitative tests and failure conditions for the inverse problem. The general theory requires no spectrum. The helium checks use processed input arrays.}
+\sub{Notation and conventions}
+An observed state has an allowed finite support, a normalized vector $p$ and moment matrix $A=[\mathbf1,F]$. A compatible scalar generator makes this $p$ maximize $S_G(q)=\sum_i G(q_i)$ subject to $A^\top q=A^\top p$ and $q\ge0$. Each state has its own right hand side and multiplier. The same generator applies everywhere.
+Unless specified, $G(0)=G(1)=0$, $d=G'$ is absolutely continuous with $d(0)-d(1)=1$ and $\kappa=-d'\in[m,L]$ almost everywhere, $0<m<1<L$. The standard limits are $m=1/2$, $L=3/2$, $R=L-m$. Without absolute continuity, a singular derivative component could evade the almost-everywhere bounds. All normalizations refer to the generator, not to the sum of its state scores.
+\tab{\begin{tabularx}{\linewidth}{@{}M{1in}L@{}}\toprule
+Location&Verification route\\\midrule
+A01--A03&Normal cone, smooth existence, gap filling, sliced-box geometry and invisible tails.\\
+A04--A05&Exact bounds and residual support. Joint margin and forced order for incomparable states.\\
+A06--A07b&Original design, stability, gauge and separate sharp coefficients.\\
+A08--A10&Analytic witnesses, polynomial approximation, boundary examples and simultaneous sharpness.\\
+A11--A12&Support duality, identification and numerical safeguards.\\
+A13--A15&Independent checks, physical controls and Phase 3 replay.\\
+A16--A18&Majorization, two TV balls, curvature and sign witnesses.\\
+A19--A22&Arithmetic, saved helium paths, attribution and matched fits.\\\bottomrule\end{tabularx}}
+\sub{Evidence convention}
+The earlier proof chain is restated and extended here. The new exact arithmetic uses independent primitives. A formula verified on a grid is proved for all arguments only where the analytical construction covers the entire domain. The numerical solver and stress experiments are conditional on the supplied arrays and tolerances.
+\rowref{Supporting records}{The results directory contains the underlying arrays and interval endpoints. The Phase 3 novelty matrix and updated literature note separate prior results from the application.}
+\input{proofs.tex}
+
+\topic{A13 / Independent checks}{Five lost leaders and one existing tie set}
+\tab{\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}\toprule
+System & Original & Alternative & Polygon witness & Cone witness\\\midrule
+Graph 3&5&2&3.6444&3.9995\\
+Graph 7&3&6&0.6554&0.7786\\
+Graph 11&2&5&3.2326&3.4857\\
+Path 829020&4&3&0.0353&0.0781\\
+Path 829030&4&3&0.1851&0.1826\\
+Path 829038&3&4&0.2691&0.2991\\\bottomrule\end{tabular*}}
+\src{Zero-based indices and feasible signed advantages in millionths. Each column gives a lower bound from one generator. The sixth already has two possible tops at supplied derivatives. The change list also includes small case 15.}
+\sub{Independent formulation}
+With $a_i=D_i/h_i$, $b_i=B_i/h_i^2$, the cone conditions are $a_i^2\le 2b_i$ and $a_i^2\le2(a_i-b_i)$. Encode each as $\|(\sqrt2 a_i,z-1)\|\le z+1$. Here $z$ is $b_i$ or $a_i-b_i$. Recover the block locations, integrate independently and check every rival simultaneously. Four recorded-input cone runs ended as solved and two with reduced accuracy. The largest dual gap was $3.83\,10^{-7}$. It does not affect the positive primal witnesses. The maximum feasibility violation was $7.1\,10^{-15}$. All six remained positive after unit normalization and after rounding to ten or eight decimals and renormalizing. Margins do not establish invariance to arbitrary perturbations.
+\sub{Auditing normalization}
+The raw row sums missed one by at most $2.91\,10^{-12}$. An initial hinge comparison treated differences in these totals as possible order at the right endpoint. Normalizing each row for A removed eight indeterminate candidate margins. The other regimes retain the observed knot coordinates with the declared numerical tolerance. Only numerical statements about these data are intended.
+\sub{Inherited numerical record}
+The first small cone sweep had 12 failed attempts before equality whitening. After removing redundant directions and rescaling, 119 solved and one reduced-accuracy exit met the checks. The earlier 840 pair contrasts and 480 joint margins used supplied slopes. A fivefold graph multiplier stress produced 299 zero cells. Production graphs were interior. These controls are retained separately from the new matched sweep.
+\bad{Scope.}{A marginal pair reversal does not imply that the candidate can lead. Likewise, the upper bound on displacement need not be jointly attainable. An open sign remains open even if all feasible tops have been decided.}
+
+\topic{A14 / Experimental interpretation}{A physical control and realistic information}
+\sub{Spin grid and Shannon extension}
+Let $z=-3/2,-1/2,1/2,3/2$. Take $p_z\propto\exp(-b z^2+f z)$, $b=.05,.10,.20,.30,.40,.50,.65$ and $f=0,.05,\ldots,.60$. Retain the 87 tables with all cells at least $\delta=.05$. Order by $-\sum p\log p$ and compare neighbors with both physical moment columns. For $c=(1+\log(1/\delta))^{-1}$ set $\kappa=c/\max(u,\delta)$. Its integral is one, its extrema lie inside $[.2,6]$, and the generator with zero endpoint values equals $-cu\log u$ plus an affine term above the cutoff. Thus it is a single compatible control on the entire grid. The two apparent zero-width cases are permutations. Sorting the four log weights and subtracting the smallest yields identical lists for $(.05,.2),(.2,.1)$ and for the doubled pair.
+For a common generator on the ordinary energy branch, the tangent at the higher mean gives $S_l-S_h\le\lambda_h(U_l-U_h)-m\|p_l-p_h\|^2/2$. A positive energy multiplier protects the order. For a Gibbs table with a decreasing probability profile the energy slope of any compatible strictly decreasing derivative is positive. For two features the additional polarization term can offset the energy difference. An extra moment generally enlarges the multiplier span, weakening the inverse restriction for an unchanged observed table.
+\sub{What extra observations buy}
+Adding an observed optimizer intersects the feasible set. Observing the uniform distribution at its own moments adds no information. Replicating a known optimizer has the same effect. A calibrated comparison $S_p-S_q\ge c>0$ cuts the A04 fixed-slope interval to $[c,1/512]$ when feasible, leaving one possible leader. Equality at zero leaves two tied. Derivative readings describe a calibrated entropy model, not a direct neutron or calorimetric measurement.
+\sub{Asymmetry and noise}
+On a free gap split into lengths $a,b$, write excess masses $x,y$ with $x+y=D$. The worst conditional width divided by $R|b_i|$ is $\max[x(a-x)+y(b-y)]$ over the two capacities. The feasible choice $x=aD/h,y=bD/h$ gives at least half the original width. For equal lengths the optimizer has equal masses and achieves exactly half. Hence asymmetry alone does not break the free-gap midpoint result. With a fixed noisy answer or a binding endpoint use the full problem. The grid in \code{probe_grid.csv} checks 21 positions per gap, three systems and three errors. At error $.02$ the four-cell active gain is indistinguishable from zero. No general noisy midpoint rule is inferred.
+
+\topic{A14b / Extra observations}{Equilibria as probes of the derivative}
+\fig{MATH-P3-F05}{Recovered leader, compatible set and error in a count experiment. C shows exact energy-only controls added to the two four-cell targets. D uses observed probability knots on the graph systems.}
+Augment the four-cell problem with $r_v=\mathbf1/4+v(3,1,-1,-3)/32$ in order $v=0,1,2,1.5,.5,2.5$. The independently specified energy levels are $i=0,1,2,3$. Only the corresponding energy mean is imposed, in addition to normalization. A common quadratic generator fits every state. These six observations are constraints, not new rivals in the original comparison.
+The contrast width after zero through six added states is approximately $.012500,.012500,.011719,.003906,.003052,.003052,.002930$. The branch with the uniform optimizer supplies no information. The six observations remove about 76.56 percent of the initial width but retain both signs, as predicted by the interior-perturbation argument. This is a constructed numerical sequence. A direct calibrated comparison can resolve a sign without resolving the generator.
+\rowref{Computational record}{additional\_equilibria.csv contains the reconstructed widths and separate dual bounds. The largest inner--outer discrepancy is below $1.5\,10^{-10}$.}
+
+\topic{A15 / Reproduction}{From observations to the evidence tables}
+\sub{Matched systems}
+The first 120 systems use three to eight levels and two to six states. The 360 paths use nine states, three level counts, one or two energy powers, regular or irregular levels and 30 replicates per cell. A repeated endpoint is intentional on a subset. Planted curvature is $1+\delta(2u-1)$, $\delta=-.45,0,.45$. The 30 graph systems use degree and distance to an origin, piecewise constant curvature and eight levels. The 300 count systems replay seed 27019 after the same graph draws. Zeros caused by sampling are free coordinates. Recompute moments on the empirical table.
+For A the normalized hinge extrema bound the closure of strictly concave scores. Comparing sorted sums is equivalent to comparing hinge expectations because all piecewise linear concave functions are linear combinations of affine and nonnegative hinge terms. For B apply the curvature box without optimality. C demands exact joint optimality. D and E add exact or interval slopes at every knot including endpoints. F relaxes only stationarity. Incompatibility of count data is checked against the earlier minimum residual LP. The planted score on an incompatible table is a control, never a solution.
+\sub{Execution and verification}
+Run from the reviewed checkout in the locked Python environment. Each command below is relative to its root. The README gives exact environment variables, data access and optional cache isolation.
+\begin{itemize}
+\item \code{python studies/phase3_replay.py mathematics --replay} compares 24 recalculated files. The complete model collection requires the stored Phase 2 inputs. No raw helium spectrum enters this replay.
+\item \code{python -m pytest -q studies/mathematics/phase3/tests} runs seven independent test functions. The full collection also checks the historical studies.
+\item \code{python studies/phase3_build.py mathematics} rebuilds the historical report set. A22 gives the updated commands.
+\end{itemize}
+\sub{Separation of evidence}
+Previous application numbers come from the historical audit, continuation and helium tables. The new grid is a reanalysis of seen systems. The explicitly selected alternatives and analytic construction were known before the lock. The common-slope support formula is proved for the continuum, not estimated by sampling 257 budgets. Fresh gaps, design comparisons and the spin experiment are exploratory.
+\rowref{Limitations}{An earlier all-HiGHS run was interrupted after severe slowdown on large systems. The sparse run and an independent replay completed. The analytical arguments remain subject to normal human proof review.}
+\input{pressure.tex}
+\biblio
+\end{document}

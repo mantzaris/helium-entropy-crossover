@@ -1,0 +1,136 @@
+\documentclass[final,3p,times,nopreprintline]{elsarticle}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm,booktabs,microtype}
+\usepackage[hidelinks]{hyperref}
+\journal{Physica A}
+\newtheorem{theorem}{Theorem}
+\newtheorem{prop}{Proposition}
+\newcommand{\dd}{\,\mathrm{d}}
+\newcommand{\fig}[3]{\begin{figure}[tbp]\centering\includegraphics[width=\linewidth]{figures/#1.pdf}\caption{#2}\label{#3}\end{figure}}
+\setlength{\emergencystretch}{1.5em}
+\begin{document}
+\begin{frontmatter}
+\title{Supplementary material for\\ Entropy-order dependence of spectral maxima\\ in thermally occupied bosonic systems}
+% ORCID https://orcid.org/0000-0002-1046-1068
+\author[1]{George-Rafael Domenikos}\ead{georgios.rd@ntu.edu.sg}
+% ORCID https://orcid.org/0000-0002-0026-5725
+\author[2]{Alexander V. Mantzaris}\ead{Alexander.Mantzaris@ucf.edu}
+\address[1]{Early Mental Potential \& Wellbeing Research Centre, Nanyang Technological University, Clinical Sciences Building, 11 Mandalay Road, Singapore 308232}
+\address[2]{Dr. Yvette Kanouff School of Data, Mathematical, and Statistical Sciences, University of Central Florida, 4000 Central Florida Blvd., Orlando, FL 32816, USA}
+\begin{abstract}
+We specify the radial integration, the comparison of convex log power sums, the conditional-band approximation and spectral controls. We report the sensitivity of winning temperatures to changes in binning and distinguish a rigorous order comparison on fixed arrays from numerical optimization in temperature.
+\end{abstract}
+\begin{keyword}
+Entropy maxima \sep thermal occupation \sep numerical verification
+\end{keyword}
+\end{frontmatter}
+\thispagestyle{plain}
+\renewcommand{\theequation}{S\arabic{equation}}
+\renewcommand{\thefigure}{S\arabic{figure}}
+\renewcommand{\thetable}{S\arabic{table}}
+\renewcommand{\thesection}{S\arabic{section}}
+
+\section{Inputs and radial integration}
+% A01 A06
+The occupied spectra follow the earlier helium representation \cite{computation,dcl}. The pressure-dependent curves are separately supplied fits. An experimental dispersion and the physical interpretation of the elementary excitations are discussed by Godfrin et al.~\cite{godfrin}. The labels used here are $0.10,1,2,2.50,3,4,\ldots,20$ atm. The tabulated probabilities have 1930 energy slots. We take rows for 0.35 through 1.20 K, with both endpoints included. The entropy scan uses increments of $1/8$ from one to four, increments of $1/2$ from 4.5 to eight, then $10,12,16,24,32,50,100,\infty$. Logarithms are natural. The independent evaluator divides each row by its largest entry before raising it to a power and restores the scale analytically. At orders 1, 2 and infinity the differences from existing entropy records are below $2\times10^{-12}$ nats.
+
+For the separate 2.50 atm reconstruction the radial grid runs from 0 to 3~\AA$^{-1}$ in steps of 0.025~\AA$^{-1}$. For a piecewise cubic we identify real derivative roots and split at changes of monotonicity. We invert the entire monotone arm by bisection at multiples of $1/1024$ K. Joining those preimages to the radial grid makes each integration panel belong to a single fine bin. Five Gauss nodes per panel suffice to match all 420 archived peak locations after aggregation. The offset convention puts the first positive boundary at $(1-\phi)w$, $\phi=0,1/4,1/2,3/4$. For the local quadratic calculation the fit uses seven nodes about the roton minimum. We replace the central five values and slopes with the fitted parabola and use cubic Hermite interpolation.
+
+The frozen calculation integrates the Bose equilibrium occupation at each trial temperature with six nodes per panel. Starting with the 10 mK grid, we bracket each discrete local maximum by its neighbors, use bounded one-dimensional optimization and compare the resulting scores to the original grid values and both endpoints. A boundary can be a local rival. We count a tie at a gap of at most $10^{-12}$ nats and a near tie below $10^{-5}$ nats. Grid refinement does not guarantee exclusion of an arbitrarily narrow undetected extremum.
+
+\section{Replaying the order proof}
+% A04 A05
+For each temperature retain the positive weights as represented. Convert each binary64 number to integers over a shared power-of-two denominator. Let $h$ be the largest numerator and $S$ the sum of numerators. Write $B=10^{22}$. The logarithms of $h/S$ and $h/n_i$ follow by subtraction of enclosed logarithms. For a positive integer $N$ the replay takes the integer part of $B\log N$ using a correctly rounded 34-digit decimal logarithm. It subtracts one unit from this integer for the lower endpoint and adds two for the upper. Since the logarithm is below 1000, this covers rounding as well as truncation. This step and exact integer arithmetic specify the numerical assumptions of the proof.
+
+\begin{table}[tbp]\centering
+\caption{Checks of the global comparison. A candidate is a temperature row. A leaf is one completed order interval for one pressure.}\label{tab:checks}
+\begin{tabular}{lr}\toprule
+Quantity & Count\\\midrule
+Candidate pairs over all pressures & 80410\\
+One-signed ramp, earlier favored & 28897\\
+One-signed ramp, later favored & 11428\\
+Single allowed change in ramp sign & 36922\\
+Unresolved by ramp alone & 3163\\
+Unresolved among surviving rows & 82\\\midrule
+Bounded leaves with one remaining winner & 1345\\
+Bounded leaves with a unique switch & 323\\
+Unbounded leaves & 22\\\bottomrule
+\end{tabular}\end{table}
+
+Start with integer bounds on $Bn_i/h$ and square outwards for doubled powers. If endpoint bounds on $Bu_i$ are $[L_1,U_1]$ and $[L_2,U_2]$, the midpoint bounds are $\lfloor\sqrt{L_1L_2}\rfloor$ and $1+\lfloor\sqrt{U_1U_2}\rfloor$. Use nonnegative factors in the weighted mean of $\log(h/n_i)$. For each interval we try the chord of a row selected at its midpoint, and tangents to each rival at both ends and the midpoint. The choice of chord only affects efficiency. A rival must pass a strict bound to be discarded. For two survivors the derivative separation test is followed by strict endpoint evaluations. The checks also match the adjacent winners across intervals. Each leaf record gives the pressure, both order endpoints, the winner at each end in centikelvin, the number of remaining rows and the subdivision depth. No multiple ties or unresolved intervals occur. Changing even the least significant digits of the inputs requires replay.
+
+A separate floating evaluation solves the pair equations within switching intervals. The largest estimated switching order is 98.46. The final tail need not start so early. Its sufficient bound uses only the largest probability and can require doubling to 16384. The ramp test uses the sorted union of surprisal knots, with cumulative sums of signed probability integrated over successive spacings. Omitting values below $10^{-11}$ or $10^{-8}$ nats gives identical counts in Table~\ref{tab:checks}. These floating screens are outside the proof.
+
+\paragraph{Why infinity requires a qualification.}
+Take the warmer row $(.4,.4,.05,.05,.05,.05)$ and the colder row $(.4,.3,.3,0,0,0)$. The integrated surprisal difference is zero up to $\log(5/2)$. Its successive slopes are $.4$ up to $\log(10/3)$, $-.2$ up to $\log20$, and zero thereafter. It crosses down at $\log(160/27)$ and ends at $.4\log 8-.6\log 6<0$. Yet
+\[
+ \Delta M_3=.4^3+4(.05)^3-2(.3)^3=.0105.
+\]
+The warmer row loses strictly at three and ties at infinity because both maxima are $.4$. In the supplied arrays the tail test compares the largest masses strictly, so this ambiguity does not arise.
+
+\paragraph{Independent checks.}
+For each input, check its file digest and the digest of the 86 by 1930 binary64 slice starting at zero-based row 25, exclude nonfinite and negative masses, and normalize the positive entries by their exact dyadic sum. Verify contiguity of the dyadic order intervals, common endpoint winners, Shannon ordering by derivatives and the strict tail. Ten additional 55-digit comparisons of the two competitors at offsets $\pm10^{-8}$ about estimated switches agree with the orientation. These spot checks supplement the interval proof. Without input permission a reader can check the displayed examples and proof logic, but cannot reconstruct a certificate from a rounded table of winners alone.
+
+\fig{diagnostics}{Diagnostics of two sufficient descriptions. (a) Exact bin predictions for the normalized square-root edge (lines with markers) and leading-term estimates (crosses). The legend gives bins per band. At order two the missing constant alongside the logarithm is conspicuous. (b) Integrated surprisal differences for two pairs of temperatures. The small early excursion for the closer pair can be hidden on the scale set by the distant pair. The sign test uses all knots.}{fig:extra}
+
+\section{Slope, resolution and departures from the template}
+% A02 A03 A06
+Let $L_i=\log p_i$, $s_i=\partial_T L_i$. The expansion
+$H_{1+r}=H_1-r\operatorname{Var}_p(L)/2+O(r^2)$
+implies at Shannon stationarity
+\begin{equation}
+ H_{T\alpha}=-\tfrac12\sum_i p_i s_i(L_i-\langle L\rangle_p)^2 .
+\end{equation}
+Indeed $\langle s\rangle_p=0$ by normalization and $\langle sL\rangle_p=0$ by stationarity. We used temperature differences of $10^{-5}$ K and refit the optimum at orders separated from the central order by $2\times10^{-4}$. The largest slope discrepancy for the three interpolations and six finite orders was 1.36 mK per unit order. The negative sign is common to all 18 evaluations. The check at one uses nearby positive orders on both sides.
+
+\begin{table}[tbp]\centering
+\caption{Local slope for native-width frozen chords at 2.50 atm. The independent check differentiates refitted optimum temperatures. Units are mK per unit order.}\label{tab:slope}
+\begin{tabular}{lrrrrrr}\toprule
+Order & 1 & 1.5 & 2 & 3 & 5 & 10\\\midrule
+Mixed derivative & $-172.4$ & $-89.44$ & $-54.74$ & $-25.63$ & $-9.06$ & $-2.08$\\
+Refitted & $-173.3$ & $-89.44$ & $-54.75$ & $-25.62$ & $-9.07$ & $-2.08$\\\bottomrule
+\end{tabular}\end{table}
+
+The blur check deposits mass in cells of width $1/1024$ or $1/2048$ K. We convolve with cell-integrated Gaussian probabilities out to nine standard deviations, retain tails below zero, clip negative transform roundoff and normalize again. Widths $1,4,16$ times $1/256$ K, offsets zero and half a bin, two blur levels and two dispersion choices give 24 combinations per deposition grid. The Shannon-to-infinity shift on the 10 mK temperature grid ranges from 140 to 210 mK. The winning indices agree across deposition grids.
+
+To stress the band approximation let $u$ be uniform on four sites, and let $v$ place mass $\gamma$ on the first of those sites and split the remainder on two additional sites in proportions $0.7+d$ and $0.3-d$. Take $d=0$ or $0.25(t-1)$, $\gamma=0$ or 0.25, with optional replacement of 10\% of the whole law by a point on the second site. With log odds $6(t-1)$ we tested the ideal case, each change separately and all three together for $0.3\le t\le1.7$ in steps of 0.002. In all 35 order and model combinations the observed ideal-score loss satisfies the uniform regret bound. This check measures a deterministic perturbation. It supplies no probability for such disturbances in helium.
+
+\section{Controls and leading constants}
+% A07 A08
+The sound channel has $E=19k$ and weight $k^2$. A second channel adds $E=8.6+37(k-1.92)^2$ on both sides of the minimum with the same radial weight. Each extends to the last bin edge below 31 K. The separate one-dimensional chain has $E=(0.6^2+16\sin^2(k/2))^{1/2}$, $0\le k\le\pi$, uniform radial weight and temperatures from 0.1 to 6 in model units. Inverting analytic bin boundaries and using twelve Gauss nodes per piece gives upper-endpoint optima for the chain and sound controls across 42 settings each. The shell model has 42 interior optima. These comparisons do not imply endpoint saturation for other chain gaps or partitions.
+
+For a normalized power edge the coefficient multiplying $N^{1-\alpha}$ below the critical order is $\beta^\alpha/[1-\alpha(1-\beta)]$. At criticality it is $\beta^\alpha\log N$. Above it the convergent coefficient of $N^{-\alpha\beta}$ is the sum of powers of successive increments of $j^\beta$. We sum 65536 terms and use the integral of $\beta^\alpha x^{-\alpha(1-\beta)}$ for the remaining tail. At one we use $\log N-\log\beta+(\beta-1)/\beta$ and at infinity $\beta\log N$. These expressions implement the familiar generalized-dimension mechanism \cite{hp,ott}. We test $N=32,128,512,2048,8192$ and the seven displayed orders plus the critical order if different. Both peaks are clipped to $[0.05,1.5]$ in the reduced model. The large error near criticality in Fig.~\ref{fig:extra} reflects the slow approach to the limiting coefficient.
+\section{Where the conditional prediction loses accuracy}
+% A03
+The ten reserved labels give the errors in Table~\ref{tab:transfer}. The upper limit in the last row is obtained separately in each slice by finding every point within twice the largest absolute discrepancy of the two score curves from the ideal maximum. We report the mean of the greatest distances of these points from the ideal grid winner. At order one a temperature-independent prediction is already within 73 mK on average, so the additional shape information saves only 19 mK. At infinite order the saving is 150 mK.
+
+\begin{table}[htbp]\centering
+\caption{Mean absolute displacement and mean upper limit (mK) for the odd integer pressure labels. Each entry averages ten related model slices.}\label{tab:transfer}
+\begin{tabular}{lrrrrrrr}\toprule
+Order & 1 & 1.5 & 2 & 3 & 5 & 10 & $\infty$\\\midrule
+Constant temperature & 73 & 74 & 91 & 107 & 129 & 149 & 164\\
+Conditional shapes & 54 & 37 & 37 & 26 & 24 & 15 & 14\\
+Interpolation & 7.58 & 11.08 & 10.04 & 9.94 & 12.61 & 7.61 & 8.25\\
+Regret-based limit & 495 & 467 & 384 & 317 & 297 & 286 & 276\\\bottomrule
+\end{tabular}\end{table}
+
+\begin{table}[tbp]\centering
+\caption{Absolute errors in mK on ten held pressures (410 cases). Wins count strictly smaller pressure-mean error than the two-band model. The last column gives mean error when withholding 7 through 13 atm together (287 cases).}\label{tab:held}
+\begin{tabular}{lrrrrr}\toprule
+Estimator & Mean & Median & Worst & Wins & Block\\\midrule
+Constant 0.80 K &116.29&120&230&0&118.89\\
+Training median &55.32&55&160&3&47.91\\
+Two bands &26.98&30&90&--&22.93\\
+Regression &9.54&7.67&51.72&10&15.32\\
+Interpolation &9.23&10&53.33&10&7.65\\
+Rounded, exact &9.24&10&50&10&7.53\\
+Rounded, binary &9.22&10&50&10&7.53\\\bottomrule
+\end{tabular}\end{table}
+
+Each pressure contributes equally at each order. The grid optima are unique. For an even training count use the midpoint of the central observations. Refit after each change of split, leaving 15 training labels in the blocked check. Every interpolated pressure has a lower and upper training neighbor. For the exact grid variant, express the coordinates in hundredths of an atmosphere and hundredths of a kelvin and round the rational temperature in grid units to the nearest integer, ties to even. Rounding binary64 interpolants to two decimal places changes three predictions in the odd-label split. Table~\ref{tab:held} records both conventions. The small difference has no physical significance.
+
+The synthetic test isolates a different failure. Relative to the analytic disjoint prediction, the largest displacement in reduced units is 0.0010 for pure grid rounding, 0.0096 for the changing split, 0.0896 for the added point mass and 0.5284 for overlap alone. With all three changes the largest error is 0.1356. The nonadditivity is expected because a shared site can become the largest bin in both groups. The equalization of two distinct largest bins, used at infinite order, then has no reason to hold.
+
+\bibliographystyle{elsarticle-num}
+\bibliography{references}
+\end{document}

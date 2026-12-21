@@ -1,0 +1,59 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[letterpaper,left=.76in,right=.76in,top=.83in,bottom=.77in,headheight=22.5pt,headsep=15pt,footskip=26pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb}
+\usepackage{libertine}
+\usepackage[libertine]{newtxmath}
+\usepackage[scaled=.96]{sourcesanspro}
+\usepackage[final]{microtype}
+\usepackage{array,booktabs,tabularx,graphicx,xcolor,fancyhdr,enumitem}
+\usepackage{hyperref}
+\definecolor{ink}{HTML}{13354B}
+\definecolor{teal}{HTML}{007963}
+\definecolor{rust}{HTML}{A9421B}
+\definecolor{muted}{HTML}{465F70}
+\definecolor{pale}{HTML}{EAF5F3}
+\definecolor{line}{HTML}{B9C9D0}
+\hypersetup{colorlinks=true,urlcolor=teal,linkcolor=teal,citecolor=teal,pdfauthor={Helium crossover research record},pdftitle={\doctitle},pdfdisplaydoctitle=true}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 1pt minus 1pt}
+\setlength{\emergencystretch}{2em}
+\setlist[itemize]{leftmargin=15pt,topsep=2pt,partopsep=0pt,itemsep=3pt,parsep=0pt}
+\setlist[enumerate]{leftmargin=18pt,topsep=3pt,itemsep=4pt,parsep=0pt}
+\setlength{\abovedisplayskip}{5pt}
+\setlength{\belowdisplayskip}{5pt}
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.16}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\newcolumntype{M}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcommand{\smallcap}[1]{{\sffamily\bfseries\fontsize{9.2}{10.2}\selectfont\color{teal}\MakeUppercase{#1}}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\bfseries\color{ink}\small PHASE 5\hspace{.6em}\textcolor{teal}{/}\hspace{.6em} \doctitle}
+\fancyhead[R]{\small\sffamily\color{muted}19 DEC 2026}
+\fancyfoot[L]{\small\sffamily\color{muted}\studytitle\quad\textcolor{teal}{/}\quad Research record}
+\fancyfoot[R]{\sffamily\bfseries\color{ink}\thepage}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{line}\leaders\hrule height .55pt\hfill}}
+\newcommand{\topic}[2]{\clearpage\pdfbookmark[1]{#2}{sec#1}\smallcap{#1}\par\vspace{1pt}{\raggedright\sffamily\color{ink}\bfseries\fontsize{20.3}{22.1}\selectfont #2\par}\vspace{1pt}}
+\newcommand{\sub}[1]{\par\addvspace{5pt}{\sffamily\bfseries\color{ink}\fontsize{13.2}{14.2}\selectfont #1\par}\nobreak\vspace{-2pt}}
+\newcommand{\lead}[1]{\par{\sffamily\fontsize{13}{16}\selectfont\color{ink}#1\par}}
+\newcommand{\ver}[2]{\par\noindent\textcolor{teal}{\sffamily\bfseries #1}\quad #2\par}
+\newcommand{\bad}[2]{\par\noindent\textcolor{rust}{\sffamily\bfseries #1}\quad #2\par}
+\newcommand{\take}[1]{\par\begingroup\setlength{\fboxsep}{9pt}\noindent\colorbox{pale}{\parbox{\dimexpr\linewidth-18pt}{\sffamily\color{ink}\fontsize{11.2}{13.3}\selectfont #1}}\par\endgroup}
+\newcommand{\src}[1]{\par\smallskip{\footnotesize\sffamily\color{muted}#1\par}}
+
+\newcommand{\fig}[2]{\par\noindent\makebox[\linewidth][c]{\includegraphics[width=.99\linewidth]{figures/#1/#1.pdf}}\par\nobreak\vspace{-4pt}{\sffamily\small\color{muted}\textbf{\color{ink}#1}\enspace #2\par}\vspace{2pt}}
+\newcommand{\code}[1]{\texttt{\detokenize{#1}}}
+\newcommand{\tab}[1]{\par\begingroup\small\sffamily #1\par\endgroup}
+\newcommand{\R}{\mathbb R}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\pos}[1]{[#1]_+}
+\newcommand{\kb}{k_{\mathrm B}}
+\newcommand{\He}{\ensuremath{{}^{4}\mathrm{He}}}
+\newcommand{\rowref}[2]{\par{\sffamily\footnotesize\color{muted}\textbf{#1}\enspace #2\par}}
+\newcommand{\proofhead}[1]{\sub{#1}}
+\newcommand{\ind}{\mathbf 1}
+\input{numbers.tex}
+\renewcommand{\refname}{Selected primary sources}
+\newcommand{\biblio}{\clearpage\phantomsection\pdfbookmark[1]{Selected primary sources}{references}\begingroup\small\raggedright\nocite{*}\bibliographystyle{unsrt}\bibliography{library}\endgroup}

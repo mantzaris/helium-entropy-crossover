@@ -1,0 +1,14 @@
+{
+  "caption": "A uses two integral representations of the smooth edge. The coincident curves in C use synthetic steps in inverse angstroms, with geometry rescaled before comparison. At offset 1/2 the lowest chord is flat. D retains the earlier fixed-bin adverse control. Neither the smooth law nor the sampled correction has uniform accuracy across interpolants.",
+  "dpi": 310,
+  "files": {
+    "PHYS-F04.pdf": "4012ad3bed9e1b81e2b3f357fb51ce628af60a06d027edd6648bab1b5b1632dc",
+    "PHYS-F04.png": "efa0e8dfabe05026e72d7375725c67ca1b885e9cead8625466ed76f306015507",
+    "points.csv": "e6c6bc161fbf9d3cc5cf5657083261920fd4dd7d1c58f741d2fbce805cf4cf1f"
+  },
+  "inputs": {
+    "audit": "0f36e2573e87398e329be7475546638242c199833d36d4f17a40a898a240371d",
+    "fixtures": "ed14dc21daaaef1968260c314106a518c6513b02a57b548914bf52699722bb90",
+    "scaling": "76d90adc6d73b85f311b5c96686f78c72c986ade77df9125b87fd2101c856bc9"
+  }
+}

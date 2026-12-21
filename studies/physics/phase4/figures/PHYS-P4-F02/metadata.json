@@ -1,0 +1,13 @@
+{
+  "caption": "A uses the highest [7,10) K density divided by the maximum below 7 K in moving aligned target and forward bins at 2.50 atm. B\u2013D use the 0.35 K dispersion and whole windows within [0,5] and [7,10] K. B shows sliding widths and the zero-origin aligned grid. C gives fixed-grid shifts with left edges (j + phase) times 15.625 mK. D compares adjacent-pressure increments for that width with zero origin and two sliding interpolants. The dashed horizontal line at zero or one is a reference.",
+  "dpi": 310,
+  "files": {
+    "PHYS-P4-F02.pdf": "880e5d6b2db6b01b189492452b0f452270d60062c8088d107c89c34ed636b973",
+    "PHYS-P4-F02.png": "160db702aa2ecf972a04a5baf0a70c5411ef8e0020601524e68d79068d8157ef",
+    "points.csv": "22d7aca1ae8cc1531e1385a91de6d5c52ad1c0d34eb54abf4716d86b20c54303"
+  },
+  "inputs": {
+    "fine_forward": "a80c4a91ae1ee486986269306a494e2879a727742a20c27a14cbcb32022f9337",
+    "windows": "6c483d5ee73b123cea791b632432c6e4d2721907679aeb0bc170de65269d1aa1"
+  }
+}

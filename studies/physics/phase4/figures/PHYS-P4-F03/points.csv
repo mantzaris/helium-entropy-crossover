@@ -1,0 +1,731 @@
+panel,series,x,y,x_label,y_label
+A,Above 0.95,0.42,0.004164408827387491,Temperature (K),Sector share (%)
+A,Above 0.95,0.43,0.006314282187168014,Temperature (K),Sector share (%)
+A,Above 0.95,0.44,0.009382916546803557,Temperature (K),Sector share (%)
+A,Above 0.95,0.45,0.013683357913406441,Temperature (K),Sector share (%)
+A,Above 0.95,0.46,0.01960798997606185,Temperature (K),Sector share (%)
+A,Above 0.95,0.47,0.02764114782904953,Temperature (K),Sector share (%)
+A,Above 0.95,0.48,0.03837214535679144,Temperature (K),Sector share (%)
+A,Above 0.95,0.49,0.05250844162193702,Temperature (K),Sector share (%)
+A,Above 0.95,0.5,0.07088863844101612,Temperature (K),Sector share (%)
+A,Above 0.95,0.51,0.09449497341015962,Temperature (K),Sector share (%)
+A,Above 0.95,0.52,0.12446494970400823,Temperature (K),Sector share (%)
+A,Above 0.95,0.53,0.16210172573439197,Temperature (K),Sector share (%)
+A,Above 0.95,0.54,0.20888287506176145,Temperature (K),Sector share (%)
+A,Above 0.95,0.55,0.26646711810234275,Temperature (K),Sector share (%)
+A,Above 0.95,0.56,0.33669862518168064,Temperature (K),Sector share (%)
+A,Above 0.95,0.57,0.42160849332138145,Temperature (K),Sector share (%)
+A,Above 0.95,0.58,0.5234130091895189,Temperature (K),Sector share (%)
+A,Above 0.95,0.59,0.64450833172623,Temperature (K),Sector share (%)
+A,Above 0.95,0.6,0.7874612535915932,Temperature (K),Sector share (%)
+A,Above 0.95,0.61,0.9549957477263998,Temperature (K),Sector share (%)
+A,Above 0.95,0.62,1.14997505697352,Temperature (K),Sector share (%)
+A,Above 0.95,0.63,1.3753791606229586,Temperature (K),Sector share (%)
+A,Above 0.95,0.64,1.6342775411634147,Temperature (K),Sector share (%)
+A,Above 0.95,0.65,1.9297972841136015,Temperature (K),Sector share (%)
+A,Above 0.95,0.66,2.2650866724313024,Temperature (K),Sector share (%)
+A,Above 0.95,0.67,2.643274580701197,Temperature (K),Sector share (%)
+A,Above 0.95,0.68,3.0674261340527536,Temperature (K),Sector share (%)
+A,Above 0.95,0.69,3.540495267467244,Temperature (K),Sector share (%)
+A,Above 0.95,0.7,4.0652749883922175,Temperature (K),Sector share (%)
+A,Above 0.95,0.71,4.644346314406503,Temperature (K),Sector share (%)
+A,Above 0.95,0.72,5.280027017376033,Temperature (K),Sector share (%)
+A,Above 0.95,0.73,5.97432141753054,Temperature (K),Sector share (%)
+A,Above 0.95,0.74,6.7288725801094476,Temperature (K),Sector share (%)
+A,Above 0.95,0.75,7.544918310588043,Temperature (K),Sector share (%)
+A,Above 0.95,0.76,8.423252328033051,Temperature (K),Sector share (%)
+A,Above 0.95,0.77,9.364191956839331,Temperature (K),Sector share (%)
+A,Above 0.95,0.78,10.367553507391598,Temperature (K),Sector share (%)
+A,Above 0.95,0.79,11.432636383054675,Temperature (K),Sector share (%)
+A,Above 0.95,0.8,12.558216652000612,Temperature (K),Sector share (%)
+A,Above 0.95,0.81,13.742550557843833,Temperature (K),Sector share (%)
+A,Above 0.95,0.82,14.98338811687185,Temperature (K),Sector share (%)
+A,Above 0.95,0.83,16.277996597028004,Temperature (K),Sector share (%)
+A,Above 0.95,0.84,17.62319333625951,Temperature (K),Sector share (%)
+A,Above 0.95,0.85,19.01538703233452,Temperature (K),Sector share (%)
+A,Above 0.95,0.86,20.450626364285895,Temperature (K),Sector share (%)
+A,Above 0.95,0.87,21.92465455268411,Temperature (K),Sector share (%)
+A,Above 0.95,0.88,23.432968313192962,Temperature (K),Sector share (%)
+A,Above 0.95,0.89,24.970879568516157,Temperature (K),Sector share (%)
+A,Above 0.95,0.9,26.53357823880831,Temperature (K),Sector share (%)
+A,Above 0.95,0.91,28.11619450479288,Temperature (K),Sector share (%)
+A,Above 0.95,0.92,29.713859034524052,Temperature (K),Sector share (%)
+A,Above 0.95,0.93,31.321759853553043,Temperature (K),Sector share (%)
+A,Above 0.95,0.94,32.935194692832795,Temperature (K),Sector share (%)
+A,Above 0.95,0.95,34.54961797172719,Temperature (K),Sector share (%)
+A,Above 0.95,0.96,36.16068174922141,Temperature (K),Sector share (%)
+A,Above 0.95,0.97,37.76427022373855,Temperature (K),Sector share (%)
+A,Above 0.95,0.98,39.35652765137437,Temperature (K),Sector share (%)
+A,Above 0.95,0.99,40.93387971627907,Temperature (K),Sector share (%)
+A,Above 0.95,1.0,42.49304856004347,Temperature (K),Sector share (%)
+A,Above 0.95,1.01,44.031061895422475,Temperature (K),Sector share (%)
+A,Above 0.95,1.02,45.54525664672899,Temperature (K),Sector share (%)
+A,Above 0.95,1.03,47.03327774508409,Temperature (K),Sector share (%)
+A,Above 0.95,1.04,48.4930726488618,Temperature (K),Sector share (%)
+A,Above 0.95,1.05,49.922882303199806,Temperature (K),Sector share (%)
+A,Above 0.95,1.06,51.32122910374692,Temperature (K),Sector share (%)
+A,Above 0.95,1.07,52.68690256584598,Temperature (K),Sector share (%)
+A,Above 0.95,1.08,54.018943212220016,Temperature (K),Sector share (%)
+A,Above 0.95,1.09,55.31662524890214,Temperature (K),Sector share (%)
+A,Above 0.95,1.1,56.57943849586382,Temperature (K),Sector share (%)
+A,Above 0.95,1.11,57.80706998888993,Temperature (K),Sector share (%)
+A,Above 0.95,1.12,58.99938558801837,Temperature (K),Sector share (%)
+A,Above 0.95,1.13,60.15641190640586,Temperature (K),Sector share (%)
+A,Above 0.95,1.14,61.27831880273443,Temperature (K),Sector share (%)
+A,Above 0.95,1.15,62.36540258748866,Temperature (K),Sector share (%)
+A,Above 0.95,1.16,63.418070122451184,Temperature (K),Sector share (%)
+A,Above 0.95,1.17,64.43682388395634,Temperature (K),Sector share (%)
+A,Above 0.95,1.18,65.42224806465235,Temperature (K),Sector share (%)
+A,Above 0.95,1.19,66.37499573786148,Temperature (K),Sector share (%)
+A,Above 0.95,1.2,67.29577709469686,Temperature (K),Sector share (%)
+A,Above 0.95,1.21,68.18534874571792,Temperature (K),Sector share (%)
+A,Above 0.95,1.22,69.04450404756284,Temperature (K),Sector share (%)
+A,Above 0.95,1.23,69.8740644216747,Temperature (K),Sector share (%)
+A,Above 0.95,1.24,70.67487160849709,Temperature (K),Sector share (%)
+A,Above 0.95,1.25,71.44778081071873,Temperature (K),Sector share (%)
+A,Above 0.95,1.26,72.19365465017044,Temperature (K),Sector share (%)
+A,Above 0.95,1.27,72.91335789478501,Temperature (K),Sector share (%)
+A,Above 0.95,1.28,73.60775288472612,Temperature (K),Sector share (%)
+A,Above 0.95,1.29,74.2776955897364,Temperature (K),Sector share (%)
+A,Above 0.95,1.3,74.9240322507533,Temperature (K),Sector share (%)
+A,Below 0.95,0.42,99.99583559117261,Temperature (K),Sector share (%)
+A,Below 0.95,0.43,99.99368571781282,Temperature (K),Sector share (%)
+A,Below 0.95,0.44,99.99061708345319,Temperature (K),Sector share (%)
+A,Below 0.95,0.45,99.98631664208659,Temperature (K),Sector share (%)
+A,Below 0.95,0.46,99.98039201002393,Temperature (K),Sector share (%)
+A,Below 0.95,0.47,99.97235885217096,Temperature (K),Sector share (%)
+A,Below 0.95,0.48,99.96162785464321,Temperature (K),Sector share (%)
+A,Below 0.95,0.49,99.94749155837806,Temperature (K),Sector share (%)
+A,Below 0.95,0.5,99.92911136155898,Temperature (K),Sector share (%)
+A,Below 0.95,0.51,99.90550502658984,Temperature (K),Sector share (%)
+A,Below 0.95,0.52,99.875535050296,Temperature (K),Sector share (%)
+A,Below 0.95,0.53,99.83789827426561,Temperature (K),Sector share (%)
+A,Below 0.95,0.54,99.79111712493824,Temperature (K),Sector share (%)
+A,Below 0.95,0.55,99.73353288189766,Temperature (K),Sector share (%)
+A,Below 0.95,0.56,99.66330137481832,Temperature (K),Sector share (%)
+A,Below 0.95,0.57,99.57839150667863,Temperature (K),Sector share (%)
+A,Below 0.95,0.58,99.47658699081047,Temperature (K),Sector share (%)
+A,Below 0.95,0.59,99.35549166827377,Temperature (K),Sector share (%)
+A,Below 0.95,0.6,99.21253874640841,Temperature (K),Sector share (%)
+A,Below 0.95,0.61,99.0450042522736,Temperature (K),Sector share (%)
+A,Below 0.95,0.62,98.85002494302648,Temperature (K),Sector share (%)
+A,Below 0.95,0.63,98.62462083937704,Temperature (K),Sector share (%)
+A,Below 0.95,0.64,98.36572245883659,Temperature (K),Sector share (%)
+A,Below 0.95,0.65,98.0702027158864,Temperature (K),Sector share (%)
+A,Below 0.95,0.66,97.73491332756869,Temperature (K),Sector share (%)
+A,Below 0.95,0.67,97.35672541929881,Temperature (K),Sector share (%)
+A,Below 0.95,0.68,96.93257386594725,Temperature (K),Sector share (%)
+A,Below 0.95,0.69,96.45950473253275,Temperature (K),Sector share (%)
+A,Below 0.95,0.7,95.93472501160778,Temperature (K),Sector share (%)
+A,Below 0.95,0.71,95.3556536855935,Temperature (K),Sector share (%)
+A,Below 0.95,0.72,94.71997298262397,Temperature (K),Sector share (%)
+A,Below 0.95,0.73,94.02567858246947,Temperature (K),Sector share (%)
+A,Below 0.95,0.74,93.27112741989055,Temperature (K),Sector share (%)
+A,Below 0.95,0.75,92.45508168941195,Temperature (K),Sector share (%)
+A,Below 0.95,0.76,91.57674767196696,Temperature (K),Sector share (%)
+A,Below 0.95,0.77,90.63580804316067,Temperature (K),Sector share (%)
+A,Below 0.95,0.78,89.6324464926084,Temperature (K),Sector share (%)
+A,Below 0.95,0.79,88.56736361694533,Temperature (K),Sector share (%)
+A,Below 0.95,0.8,87.44178334799939,Temperature (K),Sector share (%)
+A,Below 0.95,0.81,86.25744944215616,Temperature (K),Sector share (%)
+A,Below 0.95,0.82,85.01661188312815,Temperature (K),Sector share (%)
+A,Below 0.95,0.83,83.722003402972,Temperature (K),Sector share (%)
+A,Below 0.95,0.84,82.37680666374048,Temperature (K),Sector share (%)
+A,Below 0.95,0.85,80.98461296766548,Temperature (K),Sector share (%)
+A,Below 0.95,0.86,79.5493736357141,Temperature (K),Sector share (%)
+A,Below 0.95,0.87,78.0753454473159,Temperature (K),Sector share (%)
+A,Below 0.95,0.88,76.56703168680704,Temperature (K),Sector share (%)
+A,Below 0.95,0.89,75.02912043148385,Temperature (K),Sector share (%)
+A,Below 0.95,0.9,73.4664217611917,Temperature (K),Sector share (%)
+A,Below 0.95,0.91,71.88380549520713,Temperature (K),Sector share (%)
+A,Below 0.95,0.92,70.28614096547594,Temperature (K),Sector share (%)
+A,Below 0.95,0.93,68.67824014644695,Temperature (K),Sector share (%)
+A,Below 0.95,0.94,67.0648053071672,Temperature (K),Sector share (%)
+A,Below 0.95,0.95,65.45038202827281,Temperature (K),Sector share (%)
+A,Below 0.95,0.96,63.83931825077859,Temperature (K),Sector share (%)
+A,Below 0.95,0.97,62.23572977626145,Temperature (K),Sector share (%)
+A,Below 0.95,0.98,60.643472348625636,Temperature (K),Sector share (%)
+A,Below 0.95,0.99,59.066120283720934,Temperature (K),Sector share (%)
+A,Below 0.95,1.0,57.50695143995653,Temperature (K),Sector share (%)
+A,Below 0.95,1.01,55.968938104577525,Temperature (K),Sector share (%)
+A,Below 0.95,1.02,54.454743353271006,Temperature (K),Sector share (%)
+A,Below 0.95,1.03,52.96672225491591,Temperature (K),Sector share (%)
+A,Below 0.95,1.04,51.5069273511382,Temperature (K),Sector share (%)
+A,Below 0.95,1.05,50.07711769680019,Temperature (K),Sector share (%)
+A,Below 0.95,1.06,48.67877089625308,Temperature (K),Sector share (%)
+A,Below 0.95,1.07,47.31309743415402,Temperature (K),Sector share (%)
+A,Below 0.95,1.08,45.981056787779984,Temperature (K),Sector share (%)
+A,Below 0.95,1.09,44.68337475109786,Temperature (K),Sector share (%)
+A,Below 0.95,1.1,43.42056150413618,Temperature (K),Sector share (%)
+A,Below 0.95,1.11,42.19293001111007,Temperature (K),Sector share (%)
+A,Below 0.95,1.12,41.00061441198163,Temperature (K),Sector share (%)
+A,Below 0.95,1.13,39.84358809359414,Temperature (K),Sector share (%)
+A,Below 0.95,1.14,38.72168119726557,Temperature (K),Sector share (%)
+A,Below 0.95,1.15,37.63459741251134,Temperature (K),Sector share (%)
+A,Below 0.95,1.16,36.581929877548816,Temperature (K),Sector share (%)
+A,Below 0.95,1.17,35.56317611604366,Temperature (K),Sector share (%)
+A,Below 0.95,1.18,34.577751935347656,Temperature (K),Sector share (%)
+A,Below 0.95,1.19,33.62500426213851,Temperature (K),Sector share (%)
+A,Below 0.95,1.2,32.70422290530314,Temperature (K),Sector share (%)
+A,Below 0.95,1.21,31.81465125428209,Temperature (K),Sector share (%)
+A,Below 0.95,1.22,30.95549595243716,Temperature (K),Sector share (%)
+A,Below 0.95,1.23,30.12593557832529,Temperature (K),Sector share (%)
+A,Below 0.95,1.24,29.32512839150292,Temperature (K),Sector share (%)
+A,Below 0.95,1.25,28.55221918928128,Temperature (K),Sector share (%)
+A,Below 0.95,1.26,27.806345349829552,Temperature (K),Sector share (%)
+A,Below 0.95,1.27,27.086642105215,Temperature (K),Sector share (%)
+A,Below 0.95,1.28,26.39224711527387,Temperature (K),Sector share (%)
+A,Below 0.95,1.29,25.722304410263597,Temperature (K),Sector share (%)
+A,Below 0.95,1.3,25.075967749246697,Temperature (K),Sector share (%)
+B,0.60 K,0.3,0.3226070500172483,Temperature (K),Score / accepted maximum
+B,0.60 K,0.31,0.3208350031296558,Temperature (K),Score / accepted maximum
+B,0.60 K,0.32,0.31973291302079615,Temperature (K),Score / accepted maximum
+B,0.60 K,0.33,0.323260213330157,Temperature (K),Score / accepted maximum
+B,0.60 K,0.34,0.32702421014182953,Temperature (K),Score / accepted maximum
+B,0.60 K,0.35,0.33031479781951817,Temperature (K),Score / accepted maximum
+B,0.60 K,0.36,0.3341647262172045,Temperature (K),Score / accepted maximum
+B,0.60 K,0.37,0.3377157197635025,Temperature (K),Score / accepted maximum
+B,0.60 K,0.38,0.3592281078207119,Temperature (K),Score / accepted maximum
+B,0.60 K,0.39,0.37570611669096243,Temperature (K),Score / accepted maximum
+B,0.60 K,0.4,0.3957655744170682,Temperature (K),Score / accepted maximum
+B,0.60 K,0.41,0.41178833687712396,Temperature (K),Score / accepted maximum
+B,0.60 K,0.42,0.4268991321186969,Temperature (K),Score / accepted maximum
+B,0.60 K,0.43,0.4518664962842426,Temperature (K),Score / accepted maximum
+B,0.60 K,0.44,0.476712331868399,Temperature (K),Score / accepted maximum
+B,0.60 K,0.45,0.5016903002460193,Temperature (K),Score / accepted maximum
+B,0.60 K,0.46,0.5264584352922114,Temperature (K),Score / accepted maximum
+B,0.60 K,0.47,0.5521583240038377,Temperature (K),Score / accepted maximum
+B,0.60 K,0.48,0.5858957690405969,Temperature (K),Score / accepted maximum
+B,0.60 K,0.49,0.6184209353984884,Temperature (K),Score / accepted maximum
+B,0.60 K,0.5,0.6506359137688669,Temperature (K),Score / accepted maximum
+B,0.60 K,0.51,0.6827026374984716,Temperature (K),Score / accepted maximum
+B,0.60 K,0.52,0.7183113897393234,Temperature (K),Score / accepted maximum
+B,0.60 K,0.53,0.7515553143089768,Temperature (K),Score / accepted maximum
+B,0.60 K,0.54,0.785890902128486,Temperature (K),Score / accepted maximum
+B,0.60 K,0.55,0.8208558890497233,Temperature (K),Score / accepted maximum
+B,0.60 K,0.56,0.8566698378957334,Temperature (K),Score / accepted maximum
+B,0.60 K,0.57,0.8904973136457139,Temperature (K),Score / accepted maximum
+B,0.60 K,0.58,0.911882713381399,Temperature (K),Score / accepted maximum
+B,0.60 K,0.59,0.9329617462038284,Temperature (K),Score / accepted maximum
+B,0.60 K,0.6,0.9550462589797075,Temperature (K),Score / accepted maximum
+B,0.60 K,0.61,0.9767975553995745,Temperature (K),Score / accepted maximum
+B,0.60 K,0.62,1.0,Temperature (K),Score / accepted maximum
+B,0.60 K,0.63,0.9930346721499794,Temperature (K),Score / accepted maximum
+B,0.60 K,0.64,0.9854220063476851,Temperature (K),Score / accepted maximum
+B,0.60 K,0.65,0.978919869136388,Temperature (K),Score / accepted maximum
+B,0.60 K,0.66,0.9744291577827154,Temperature (K),Score / accepted maximum
+B,0.60 K,0.67,0.9685890819526621,Temperature (K),Score / accepted maximum
+B,0.60 K,0.68,0.9542567968087536,Temperature (K),Score / accepted maximum
+B,0.60 K,0.69,0.933630409007644,Temperature (K),Score / accepted maximum
+B,0.60 K,0.7,0.9230898471639254,Temperature (K),Score / accepted maximum
+B,0.60 K,0.71,0.90306526787431,Temperature (K),Score / accepted maximum
+B,0.60 K,0.72,0.8821084643196829,Temperature (K),Score / accepted maximum
+B,0.60 K,0.73,0.8609931627515718,Temperature (K),Score / accepted maximum
+B,0.60 K,0.74,0.8386599430272679,Temperature (K),Score / accepted maximum
+B,0.60 K,0.75,0.8148885717521719,Temperature (K),Score / accepted maximum
+B,0.60 K,0.76,0.7933312185856227,Temperature (K),Score / accepted maximum
+B,0.60 K,0.77,0.7692283438245813,Temperature (K),Score / accepted maximum
+B,0.60 K,0.78,0.7441201029375626,Temperature (K),Score / accepted maximum
+B,0.60 K,0.79,0.7179964518260504,Temperature (K),Score / accepted maximum
+B,0.60 K,0.8,0.6941658671376008,Temperature (K),Score / accepted maximum
+B,0.60 K,0.81,0.668803144027385,Temperature (K),Score / accepted maximum
+B,0.60 K,0.82,0.6407256914892008,Temperature (K),Score / accepted maximum
+B,0.60 K,0.83,0.6160789688917978,Temperature (K),Score / accepted maximum
+B,0.60 K,0.84,0.5915675424422177,Temperature (K),Score / accepted maximum
+B,0.60 K,0.85,0.5652888186982529,Temperature (K),Score / accepted maximum
+B,0.60 K,0.86,0.5419423768373459,Temperature (K),Score / accepted maximum
+B,0.60 K,0.87,0.5156145520881573,Temperature (K),Score / accepted maximum
+B,0.60 K,0.88,0.4951245610862119,Temperature (K),Score / accepted maximum
+B,0.60 K,0.89,0.47269529838970126,Temperature (K),Score / accepted maximum
+B,0.60 K,0.9,0.45357870036601045,Temperature (K),Score / accepted maximum
+B,0.60 K,0.91,0.4336859604382576,Temperature (K),Score / accepted maximum
+B,0.60 K,0.92,0.4175012532062143,Temperature (K),Score / accepted maximum
+B,0.60 K,0.93,0.4032516496088298,Temperature (K),Score / accepted maximum
+B,0.60 K,0.94,0.38850440922635826,Temperature (K),Score / accepted maximum
+B,0.60 K,0.95,0.3742824777831111,Temperature (K),Score / accepted maximum
+B,0.60 K,0.96,0.3606391220680678,Temperature (K),Score / accepted maximum
+B,0.60 K,0.97,0.3480466604432539,Temperature (K),Score / accepted maximum
+B,0.60 K,0.98,0.3360535893839222,Temperature (K),Score / accepted maximum
+B,0.60 K,0.99,0.32991793566503336,Temperature (K),Score / accepted maximum
+B,0.60 K,1.0,0.32291084418653215,Temperature (K),Score / accepted maximum
+B,0.60 K,1.01,0.3285377946278931,Temperature (K),Score / accepted maximum
+B,0.60 K,1.02,0.3208409618594191,Temperature (K),Score / accepted maximum
+B,0.60 K,1.03,0.32603532492291665,Temperature (K),Score / accepted maximum
+B,0.60 K,1.04,0.32966805081493245,Temperature (K),Score / accepted maximum
+B,0.60 K,1.05,0.33466337197861756,Temperature (K),Score / accepted maximum
+B,0.60 K,1.06,0.344346255652236,Temperature (K),Score / accepted maximum
+B,0.60 K,1.07,0.3478548297754298,Temperature (K),Score / accepted maximum
+B,0.60 K,1.08,0.3560632852171886,Temperature (K),Score / accepted maximum
+B,0.60 K,1.09,0.3678347759651206,Temperature (K),Score / accepted maximum
+B,0.60 K,1.1,0.37682021512936287,Temperature (K),Score / accepted maximum
+B,_peak 0.60 K,0.62,1.0,Temperature (K),Score / accepted maximum
+B,0.70 K,0.3,0.4005097329011663,Temperature (K),Score / accepted maximum
+B,0.70 K,0.31,0.38777622233481274,Temperature (K),Score / accepted maximum
+B,0.70 K,0.32,0.37589144141873504,Temperature (K),Score / accepted maximum
+B,0.70 K,0.33,0.36434250868978885,Temperature (K),Score / accepted maximum
+B,0.70 K,0.34,0.3529848891078567,Temperature (K),Score / accepted maximum
+B,0.70 K,0.35,0.3407147178026796,Temperature (K),Score / accepted maximum
+B,0.70 K,0.36,0.32822036238258623,Temperature (K),Score / accepted maximum
+B,0.70 K,0.37,0.3166828216817367,Temperature (K),Score / accepted maximum
+B,0.70 K,0.38,0.30673466769123287,Temperature (K),Score / accepted maximum
+B,0.70 K,0.39,0.29641718516063703,Temperature (K),Score / accepted maximum
+B,0.70 K,0.4,0.28723409489955243,Temperature (K),Score / accepted maximum
+B,0.70 K,0.41,0.27663376479062796,Temperature (K),Score / accepted maximum
+B,0.70 K,0.42,0.2657751386325053,Temperature (K),Score / accepted maximum
+B,0.70 K,0.43,0.2614222252475092,Temperature (K),Score / accepted maximum
+B,0.70 K,0.44,0.255619813692699,Temperature (K),Score / accepted maximum
+B,0.70 K,0.45,0.24975191326821367,Temperature (K),Score / accepted maximum
+B,0.70 K,0.46,0.24406349505380523,Temperature (K),Score / accepted maximum
+B,0.70 K,0.47,0.23869535700959124,Temperature (K),Score / accepted maximum
+B,0.70 K,0.48,0.23808629712886417,Temperature (K),Score / accepted maximum
+B,0.70 K,0.49,0.237993280566634,Temperature (K),Score / accepted maximum
+B,0.70 K,0.5,0.23666680215353847,Temperature (K),Score / accepted maximum
+B,0.70 K,0.51,0.23643733621531504,Temperature (K),Score / accepted maximum
+B,0.70 K,0.52,0.23354835882352348,Temperature (K),Score / accepted maximum
+B,0.70 K,0.53,0.24175809780497542,Temperature (K),Score / accepted maximum
+B,0.70 K,0.54,0.24985263251103743,Temperature (K),Score / accepted maximum
+B,0.70 K,0.55,0.2591778073959846,Temperature (K),Score / accepted maximum
+B,0.70 K,0.56,0.26772815662032157,Temperature (K),Score / accepted maximum
+B,0.70 K,0.57,0.27789486267656643,Temperature (K),Score / accepted maximum
+B,0.70 K,0.58,0.3152085175909584,Temperature (K),Score / accepted maximum
+B,0.70 K,0.59,0.35166607196852584,Temperature (K),Score / accepted maximum
+B,0.70 K,0.6,0.39034322373700564,Temperature (K),Score / accepted maximum
+B,0.70 K,0.61,0.422109936041935,Temperature (K),Score / accepted maximum
+B,0.70 K,0.62,0.459134073937471,Temperature (K),Score / accepted maximum
+B,0.70 K,0.63,0.5135572774230608,Temperature (K),Score / accepted maximum
+B,0.70 K,0.64,0.5614561276553814,Temperature (K),Score / accepted maximum
+B,0.70 K,0.65,0.6150973671375186,Temperature (K),Score / accepted maximum
+B,0.70 K,0.66,0.6678194280117954,Temperature (K),Score / accepted maximum
+B,0.70 K,0.67,0.7312647785100844,Temperature (K),Score / accepted maximum
+B,0.70 K,0.68,0.7685320900798466,Temperature (K),Score / accepted maximum
+B,0.70 K,0.69,0.8064642549304878,Temperature (K),Score / accepted maximum
+B,0.70 K,0.7,0.8379505018834049,Temperature (K),Score / accepted maximum
+B,0.70 K,0.71,0.8713565047792632,Temperature (K),Score / accepted maximum
+B,0.70 K,0.72,0.909913545293798,Temperature (K),Score / accepted maximum
+B,0.70 K,0.73,0.9147075597068581,Temperature (K),Score / accepted maximum
+B,0.70 K,0.74,0.9265842683839084,Temperature (K),Score / accepted maximum
+B,0.70 K,0.75,0.9373407904449756,Temperature (K),Score / accepted maximum
+B,0.70 K,0.76,0.9454970517911495,Temperature (K),Score / accepted maximum
+B,0.70 K,0.77,0.9547223769090979,Temperature (K),Score / accepted maximum
+B,0.70 K,0.78,0.9649227603878437,Temperature (K),Score / accepted maximum
+B,0.70 K,0.79,0.9749085394830403,Temperature (K),Score / accepted maximum
+B,0.70 K,0.8,0.9841688070040191,Temperature (K),Score / accepted maximum
+B,0.70 K,0.81,0.991466556185542,Temperature (K),Score / accepted maximum
+B,0.70 K,0.82,0.9955262576303958,Temperature (K),Score / accepted maximum
+B,0.70 K,0.83,0.9975566150125385,Temperature (K),Score / accepted maximum
+B,0.70 K,0.84,0.997075869696142,Temperature (K),Score / accepted maximum
+B,0.70 K,0.85,1.0,Temperature (K),Score / accepted maximum
+B,0.70 K,0.86,0.9935301207179595,Temperature (K),Score / accepted maximum
+B,0.70 K,0.87,0.9955440544068708,Temperature (K),Score / accepted maximum
+B,0.70 K,0.88,0.9869201039036875,Temperature (K),Score / accepted maximum
+B,0.70 K,0.89,0.98145421405679,Temperature (K),Score / accepted maximum
+B,0.70 K,0.9,0.965957351915699,Temperature (K),Score / accepted maximum
+B,0.70 K,0.91,0.9534230733698982,Temperature (K),Score / accepted maximum
+B,0.70 K,0.92,0.9408989920042219,Temperature (K),Score / accepted maximum
+B,0.70 K,0.93,0.9272400089050621,Temperature (K),Score / accepted maximum
+B,0.70 K,0.94,0.9148960737854221,Temperature (K),Score / accepted maximum
+B,0.70 K,0.95,0.9025916101005278,Temperature (K),Score / accepted maximum
+B,0.70 K,0.96,0.8876105828124478,Temperature (K),Score / accepted maximum
+B,0.70 K,0.97,0.8738796472080215,Temperature (K),Score / accepted maximum
+B,0.70 K,0.98,0.8581460703988038,Temperature (K),Score / accepted maximum
+B,0.70 K,0.99,0.8430812847784571,Temperature (K),Score / accepted maximum
+B,0.70 K,1.0,0.828669515537179,Temperature (K),Score / accepted maximum
+B,0.70 K,1.01,0.812265975082063,Temperature (K),Score / accepted maximum
+B,0.70 K,1.02,0.7945495968861367,Temperature (K),Score / accepted maximum
+B,0.70 K,1.03,0.7763151783262253,Temperature (K),Score / accepted maximum
+B,0.70 K,1.04,0.7609794415087937,Temperature (K),Score / accepted maximum
+B,0.70 K,1.05,0.7399835853833594,Temperature (K),Score / accepted maximum
+B,0.70 K,1.06,0.723692933135728,Temperature (K),Score / accepted maximum
+B,0.70 K,1.07,0.7067450960603417,Temperature (K),Score / accepted maximum
+B,0.70 K,1.08,0.6871575845640064,Temperature (K),Score / accepted maximum
+B,0.70 K,1.09,0.6684361634376772,Temperature (K),Score / accepted maximum
+B,0.70 K,1.1,0.647025077163806,Temperature (K),Score / accepted maximum
+B,_peak 0.70 K,0.85,1.0,Temperature (K),Score / accepted maximum
+B,0.80 K,0.3,0.49908911830383973,Temperature (K),Score / accepted maximum
+B,0.80 K,0.31,0.4914969489831302,Temperature (K),Score / accepted maximum
+B,0.80 K,0.32,0.471862704175286,Temperature (K),Score / accepted maximum
+B,0.80 K,0.33,0.4522906219012372,Temperature (K),Score / accepted maximum
+B,0.80 K,0.34,0.4286765967245124,Temperature (K),Score / accepted maximum
+B,0.80 K,0.35,0.4075899134326494,Temperature (K),Score / accepted maximum
+B,0.80 K,0.36,0.38418320218769475,Temperature (K),Score / accepted maximum
+B,0.80 K,0.37,0.3774861046327725,Temperature (K),Score / accepted maximum
+B,0.80 K,0.38,0.37139284638302994,Temperature (K),Score / accepted maximum
+B,0.80 K,0.39,0.3641563141340898,Temperature (K),Score / accepted maximum
+B,0.80 K,0.4,0.35619308221989016,Temperature (K),Score / accepted maximum
+B,0.80 K,0.41,0.3484514295116428,Temperature (K),Score / accepted maximum
+B,0.80 K,0.42,0.4133570468039703,Temperature (K),Score / accepted maximum
+B,0.80 K,0.43,0.4753177768085585,Temperature (K),Score / accepted maximum
+B,0.80 K,0.44,0.5320231828445301,Temperature (K),Score / accepted maximum
+B,0.80 K,0.45,0.5748195170146791,Temperature (K),Score / accepted maximum
+B,0.80 K,0.46,0.6106447674525582,Temperature (K),Score / accepted maximum
+B,0.80 K,0.47,0.693556211459489,Temperature (K),Score / accepted maximum
+B,0.80 K,0.48,0.7659011725184744,Temperature (K),Score / accepted maximum
+B,0.80 K,0.49,0.8371052601012373,Temperature (K),Score / accepted maximum
+B,0.80 K,0.5,0.9174952905890965,Temperature (K),Score / accepted maximum
+B,0.80 K,0.51,1.0,Temperature (K),Score / accepted maximum
+B,0.80 K,0.52,0.9887557493620421,Temperature (K),Score / accepted maximum
+B,0.80 K,0.53,0.9773265337407535,Temperature (K),Score / accepted maximum
+B,0.80 K,0.54,0.9748214426862478,Temperature (K),Score / accepted maximum
+B,0.80 K,0.55,0.9666860651051521,Temperature (K),Score / accepted maximum
+B,0.80 K,0.56,0.9592752032685556,Temperature (K),Score / accepted maximum
+B,0.80 K,0.57,0.9538398292984844,Temperature (K),Score / accepted maximum
+B,0.80 K,0.58,0.946410648258403,Temperature (K),Score / accepted maximum
+B,0.80 K,0.59,0.9403527576573328,Temperature (K),Score / accepted maximum
+B,0.80 K,0.6,0.9334802892184391,Temperature (K),Score / accepted maximum
+B,0.80 K,0.61,0.9276413514046561,Temperature (K),Score / accepted maximum
+B,0.80 K,0.62,0.9313071236468798,Temperature (K),Score / accepted maximum
+B,0.80 K,0.63,0.9325679855064304,Temperature (K),Score / accepted maximum
+B,0.80 K,0.64,0.934534042163508,Temperature (K),Score / accepted maximum
+B,0.80 K,0.65,0.9357174241760825,Temperature (K),Score / accepted maximum
+B,0.80 K,0.66,0.9336174946734681,Temperature (K),Score / accepted maximum
+B,0.80 K,0.67,0.9364275935164696,Temperature (K),Score / accepted maximum
+B,0.80 K,0.68,0.9369464824990585,Temperature (K),Score / accepted maximum
+B,0.80 K,0.69,0.9370051036416313,Temperature (K),Score / accepted maximum
+B,0.80 K,0.7,0.9424274788779154,Temperature (K),Score / accepted maximum
+B,0.80 K,0.71,0.9484219580353518,Temperature (K),Score / accepted maximum
+B,0.80 K,0.72,0.9384473960442297,Temperature (K),Score / accepted maximum
+B,0.80 K,0.73,0.924379990418331,Temperature (K),Score / accepted maximum
+B,0.80 K,0.74,0.9179510970598012,Temperature (K),Score / accepted maximum
+B,0.80 K,0.75,0.9068934518955571,Temperature (K),Score / accepted maximum
+B,0.80 K,0.76,0.9081646640041686,Temperature (K),Score / accepted maximum
+B,0.80 K,0.77,0.8471926751314708,Temperature (K),Score / accepted maximum
+B,0.80 K,0.78,0.8117242485381181,Temperature (K),Score / accepted maximum
+B,0.80 K,0.79,0.7655419554408246,Temperature (K),Score / accepted maximum
+B,0.80 K,0.8,0.7215006510598876,Temperature (K),Score / accepted maximum
+B,0.80 K,0.81,0.6977291629308441,Temperature (K),Score / accepted maximum
+B,0.80 K,0.82,0.5963245559508945,Temperature (K),Score / accepted maximum
+B,0.80 K,0.83,0.510241856994485,Temperature (K),Score / accepted maximum
+B,0.80 K,0.84,0.47520922704327306,Temperature (K),Score / accepted maximum
+B,0.80 K,0.85,0.484100751775648,Temperature (K),Score / accepted maximum
+B,0.80 K,0.86,0.4824153863554973,Temperature (K),Score / accepted maximum
+B,0.80 K,0.87,0.4745338025079118,Temperature (K),Score / accepted maximum
+B,0.80 K,0.88,0.43979158280186165,Temperature (K),Score / accepted maximum
+B,0.80 K,0.89,0.4277517010153094,Temperature (K),Score / accepted maximum
+B,0.80 K,0.9,0.4097030319062813,Temperature (K),Score / accepted maximum
+B,0.80 K,0.91,0.3973541041795455,Temperature (K),Score / accepted maximum
+B,0.80 K,0.92,0.38058604912720173,Temperature (K),Score / accepted maximum
+B,0.80 K,0.93,0.372592894028128,Temperature (K),Score / accepted maximum
+B,0.80 K,0.94,0.34442240739841806,Temperature (K),Score / accepted maximum
+B,0.80 K,0.95,0.31107651136019226,Temperature (K),Score / accepted maximum
+B,0.80 K,0.96,0.2791074595737435,Temperature (K),Score / accepted maximum
+B,0.80 K,0.97,0.26743672480227204,Temperature (K),Score / accepted maximum
+B,0.80 K,0.98,0.2610919790981015,Temperature (K),Score / accepted maximum
+B,0.80 K,0.99,0.251525764348895,Temperature (K),Score / accepted maximum
+B,0.80 K,1.0,0.2426397354522397,Temperature (K),Score / accepted maximum
+B,0.80 K,1.01,0.23091833586967558,Temperature (K),Score / accepted maximum
+B,0.80 K,1.02,0.23089854185765077,Temperature (K),Score / accepted maximum
+B,0.80 K,1.03,0.23339690458385906,Temperature (K),Score / accepted maximum
+B,0.80 K,1.04,0.22937912919567202,Temperature (K),Score / accepted maximum
+B,0.80 K,1.05,0.226488686282114,Temperature (K),Score / accepted maximum
+B,0.80 K,1.06,0.2243708474127368,Temperature (K),Score / accepted maximum
+B,0.80 K,1.07,0.22064916748974306,Temperature (K),Score / accepted maximum
+B,0.80 K,1.08,0.21943152445004088,Temperature (K),Score / accepted maximum
+B,0.80 K,1.09,0.21703149252577653,Temperature (K),Score / accepted maximum
+B,0.80 K,1.1,0.21655634427130768,Temperature (K),Score / accepted maximum
+B,_peak 0.80 K,0.51,1.0,Temperature (K),Score / accepted maximum
+C,0.60 K,0.3,0.0838724560860731,Temperature (K),Target high / low height
+C,0.60 K,0.31,0.08348257846243973,Temperature (K),Target high / low height
+C,0.60 K,0.32,0.08715819186495326,Temperature (K),Target high / low height
+C,0.60 K,0.33,0.09116433381994776,Temperature (K),Target high / low height
+C,0.60 K,0.34,0.0952578403609058,Temperature (K),Target high / low height
+C,0.60 K,0.35,0.09946417022459081,Temperature (K),Target high / low height
+C,0.60 K,0.36,0.10384213924633807,Temperature (K),Target high / low height
+C,0.60 K,0.37,0.10836823178785232,Temperature (K),Target high / low height
+C,0.60 K,0.38,0.1130183067702441,Temperature (K),Target high / low height
+C,0.60 K,0.39,0.1177677255944896,Temperature (K),Target high / low height
+C,0.60 K,0.4,0.12259146224837186,Temperature (K),Target high / low height
+C,0.60 K,0.41,0.12746421399176644,Temperature (K),Target high / low height
+C,0.60 K,0.42,0.13236049955254964,Temperature (K),Target high / low height
+C,0.60 K,0.43,0.13725475194364545,Temperature (K),Target high / low height
+C,0.60 K,0.44,0.14212140590962333,Temperature (K),Target high / low height
+C,0.60 K,0.45,0.14693497380842993,Temperature (K),Target high / low height
+C,0.60 K,0.46,0.1516701201493271,Temperature (K),Target high / low height
+C,0.60 K,0.47,0.15630172668242645,Temperature (K),Target high / low height
+C,0.60 K,0.48,0.16080495398010272,Temperature (K),Target high / low height
+C,0.60 K,0.49,0.1648760753061787,Temperature (K),Target high / low height
+C,0.60 K,0.5,0.16451080972790602,Temperature (K),Target high / low height
+C,0.60 K,0.51,0.16424700543935417,Temperature (K),Target high / low height
+C,0.60 K,0.52,0.16410387330423207,Temperature (K),Target high / low height
+C,0.60 K,0.53,0.16410037484013842,Temperature (K),Target high / low height
+C,0.60 K,0.54,0.16425519963587712,Temperature (K),Target high / low height
+C,0.60 K,0.55,0.1645867402110741,Temperature (K),Target high / low height
+C,0.60 K,0.56,0.1651130719392855,Temperature (K),Target high / low height
+C,0.60 K,0.57,0.16585193452888045,Temperature (K),Target high / low height
+C,0.60 K,0.58,0.16682071191986925,Temperature (K),Target high / low height
+C,0.60 K,0.59,0.16803642091906257,Temperature (K),Target high / low height
+C,0.60 K,0.6,0.16951569177108355,Temperature (K),Target high / low height
+C,0.60 K,0.61,0.1712747584652591,Temperature (K),Target high / low height
+C,0.60 K,0.62,0.17332944580194587,Temperature (K),Target high / low height
+C,0.60 K,0.63,0.17574404672907176,Temperature (K),Target high / low height
+C,0.60 K,0.64,0.17853677145452262,Temperature (K),Target high / low height
+C,0.60 K,0.65,0.18172170265170465,Temperature (K),Target high / low height
+C,0.60 K,0.66,0.18531313157430895,Temperature (K),Target high / low height
+C,0.60 K,0.67,0.18932552253105467,Temperature (K),Target high / low height
+C,0.60 K,0.68,0.19074753097419248,Temperature (K),Target high / low height
+C,0.60 K,0.69,0.18796628317262154,Temperature (K),Target high / low height
+C,0.60 K,0.7,0.18465570623658828,Temperature (K),Target high / low height
+C,0.60 K,0.71,0.18078372918489813,Temperature (K),Target high / low height
+C,0.60 K,0.72,0.17599429951809692,Temperature (K),Target high / low height
+C,0.60 K,0.73,0.17060685472868975,Temperature (K),Target high / low height
+C,0.60 K,0.74,0.16460867011204874,Temperature (K),Target high / low height
+C,0.60 K,0.75,0.15798727891100528,Temperature (K),Target high / low height
+C,0.60 K,0.76,0.1507304390967897,Temperature (K),Target high / low height
+C,0.60 K,0.77,0.14282608954894607,Temperature (K),Target high / low height
+C,0.60 K,0.78,0.13426231841828432,Temperature (K),Target high / low height
+C,0.60 K,0.79,0.14902544748612706,Temperature (K),Target high / low height
+C,0.60 K,0.8,0.16915197605832036,Temperature (K),Target high / low height
+C,0.60 K,0.81,0.19053244739768055,Temperature (K),Target high / low height
+C,0.60 K,0.82,0.2051086142698428,Temperature (K),Target high / low height
+C,0.60 K,0.83,0.2161530507581777,Temperature (K),Target high / low height
+C,0.60 K,0.84,0.2043335958990863,Temperature (K),Target high / low height
+C,0.60 K,0.85,0.191743623308854,Temperature (K),Target high / low height
+C,0.60 K,0.86,0.17841572760401006,Temperature (K),Target high / low height
+C,0.60 K,0.87,0.16433817258586247,Temperature (K),Target high / low height
+C,0.60 K,0.88,0.14949892961433245,Temperature (K),Target high / low height
+C,0.60 K,0.89,0.17094553735682927,Temperature (K),Target high / low height
+C,0.60 K,0.9,0.20331146641443243,Temperature (K),Target high / low height
+C,0.60 K,0.91,0.224645363384841,Temperature (K),Target high / low height
+C,0.60 K,0.92,0.2234225472105263,Temperature (K),Target high / low height
+C,0.60 K,0.93,0.20562361005144447,Temperature (K),Target high / low height
+C,0.60 K,0.94,0.18700498576185745,Temperature (K),Target high / low height
+C,0.60 K,0.95,0.16756484213314812,Temperature (K),Target high / low height
+C,0.60 K,0.96,0.18231852803903312,Temperature (K),Target high / low height
+C,0.60 K,0.97,0.22403147107262503,Temperature (K),Target high / low height
+C,0.60 K,0.98,0.24662155054687113,Temperature (K),Target high / low height
+C,0.60 K,0.99,0.22747869849955304,Temperature (K),Target high / low height
+C,0.60 K,1.0,0.20491426799762302,Temperature (K),Target high / low height
+C,0.60 K,1.01,0.1814218637629262,Temperature (K),Target high / low height
+C,0.60 K,1.02,0.20376025317170332,Temperature (K),Target high / low height
+C,0.60 K,1.03,0.24935413584564187,Temperature (K),Target high / low height
+C,0.60 K,1.04,0.2551781334044498,Temperature (K),Target high / low height
+C,0.60 K,1.05,0.22916543476527915,Temperature (K),Target high / low height
+C,0.60 K,1.06,0.2021086804190513,Temperature (K),Target high / low height
+C,0.60 K,1.07,0.2126467764415761,Temperature (K),Target high / low height
+C,0.60 K,1.08,0.2655895510738189,Temperature (K),Target high / low height
+C,0.60 K,1.09,0.26820072823520696,Temperature (K),Target high / low height
+C,0.60 K,1.1,0.23801753981593501,Temperature (K),Target high / low height
+C,0.70 K,0.3,0.44778631904272825,Temperature (K),Target high / low height
+C,0.70 K,0.31,0.44570480006209007,Temperature (K),Target high / low height
+C,0.70 K,0.32,0.46532851137631004,Temperature (K),Target high / low height
+C,0.70 K,0.33,0.4867168735902403,Temperature (K),Target high / low height
+C,0.70 K,0.34,0.5085716539390701,Temperature (K),Target high / low height
+C,0.70 K,0.35,0.5310287644492455,Temperature (K),Target high / low height
+C,0.70 K,0.36,0.5544022012139774,Temperature (K),Target high / low height
+C,0.70 K,0.37,0.5785663923424993,Temperature (K),Target high / low height
+C,0.70 K,0.38,0.6033924141199462,Temperature (K),Target high / low height
+C,0.70 K,0.39,0.6287486689895432,Temperature (K),Target high / low height
+C,0.70 K,0.4,0.6545014671288449,Temperature (K),Target high / low height
+C,0.70 K,0.41,0.680515609673846,Temperature (K),Target high / low height
+C,0.70 K,0.42,0.7066549037191755,Temperature (K),Target high / low height
+C,0.70 K,0.43,0.7327826469953158,Temperature (K),Target high / low height
+C,0.70 K,0.44,0.758762082256884,Temperature (K),Target high / low height
+C,0.70 K,0.45,0.7844567883550055,Temperature (K),Target high / low height
+C,0.70 K,0.46,0.809731062664551,Temperature (K),Target high / low height
+C,0.70 K,0.47,0.8344502517542794,Temperature (K),Target high / low height
+C,0.70 K,0.48,0.8584810622246827,Temperature (K),Target high / low height
+C,0.70 K,0.49,0.8802011029803385,Temperature (K),Target high / low height
+C,0.70 K,0.5,0.8782309421894764,Temperature (K),Target high / low height
+C,0.70 K,0.51,0.8767965008993058,Temperature (K),Target high / low height
+C,0.70 K,0.52,0.8759989596321247,Temperature (K),Target high / low height
+C,0.70 K,0.53,0.87593794300082,Temperature (K),Target high / low height
+C,0.70 K,0.54,0.876711380984503,Temperature (K),Target high / low height
+C,0.70 K,0.55,0.8784153577061672,Temperature (K),Target high / low height
+C,0.70 K,0.56,0.8811439887193241,Temperature (K),Target high / low height
+C,0.70 K,0.57,0.8849893083773297,Temperature (K),Target high / low height
+C,0.70 K,0.58,0.8900411507678626,Temperature (K),Target high / low height
+C,0.70 K,0.59,0.8963870795402992,Temperature (K),Target high / low height
+C,0.70 K,0.6,0.90411227709485,Temperature (K),Target high / low height
+C,0.70 K,0.61,0.9132994882976024,Temperature (K),Target high / low height
+C,0.70 K,0.62,0.9240289495287475,Temperature (K),Target high / low height
+C,0.70 K,0.63,0.9366388841853657,Temperature (K),Target high / low height
+C,0.70 K,0.64,0.9512213380116801,Temperature (K),Target high / low height
+C,0.70 K,0.65,0.967845969611983,Temperature (K),Target high / low height
+C,0.70 K,0.66,0.9865831719725217,Temperature (K),Target high / low height
+C,0.70 K,0.67,1.0075038851306595,Temperature (K),Target high / low height
+C,0.70 K,0.68,1.0145241980227082,Temperature (K),Target high / low height
+C,0.70 K,0.69,0.9990261244096873,Temperature (K),Target high / low height
+C,0.70 K,0.7,0.980617001489727,Temperature (K),Target high / low height
+C,0.70 K,0.71,0.9591182629395415,Temperature (K),Target high / low height
+C,0.70 K,0.72,0.9326344319005299,Temperature (K),Target high / low height
+C,0.70 K,0.73,0.9028541658180032,Temperature (K),Target high / low height
+C,0.70 K,0.74,0.8697020113236719,Temperature (K),Target high / low height
+C,0.70 K,0.75,0.8331037501742222,Temperature (K),Target high / low height
+C,0.70 K,0.76,0.7929862473041869,Temperature (K),Target high / low height
+C,0.70 K,0.77,0.7492772427895371,Temperature (K),Target high / low height
+C,0.70 K,0.78,0.70190520915368,Temperature (K),Target high / low height
+C,0.70 K,0.79,0.7786595232525713,Temperature (K),Target high / low height
+C,0.70 K,0.8,0.8841270262996402,Temperature (K),Target high / low height
+C,0.70 K,0.81,0.9961211517865771,Temperature (K),Target high / low height
+C,0.70 K,0.82,1.071611796083212,Temperature (K),Target high / low height
+C,0.70 K,0.83,1.128063000788192,Temperature (K),Target high / low height
+C,0.70 K,0.84,1.06225457046567,Temperature (K),Target high / low height
+C,0.70 K,0.85,0.9921330472625282,Temperature (K),Target high / low height
+C,0.70 K,0.86,0.9178649069418463,Temperature (K),Target high / low height
+C,0.70 K,0.87,0.839380107693296,Temperature (K),Target high / low height
+C,0.70 K,0.88,0.7566072266785975,Temperature (K),Target high / low height
+C,0.70 K,0.89,0.8667209003723627,Temperature (K),Target high / low height
+C,0.70 K,0.9,1.0354633522744365,Temperature (K),Target high / low height
+C,0.70 K,0.91,1.145063261793149,Temperature (K),Target high / low height
+C,0.70 K,0.92,1.133985261880297,Temperature (K),Target high / low height
+C,0.70 K,0.93,1.034153085483412,Temperature (K),Target high / low height
+C,0.70 K,0.94,0.9296829468117873,Temperature (K),Target high / low height
+C,0.70 K,0.95,0.8205539260050936,Temperature (K),Target high / low height
+C,0.70 K,0.96,0.8927280686597568,Temperature (K),Target high / low height
+C,0.70 K,0.97,1.1094580256847197,Temperature (K),Target high / low height
+C,0.70 K,0.98,1.2237946158240667,Temperature (K),Target high / low height
+C,0.70 K,0.99,1.1150149108412755,Temperature (K),Target high / low height
+C,0.70 K,1.0,0.9876517296017486,Temperature (K),Target high / low height
+C,0.70 K,1.01,0.8550162774633762,Temperature (K),Target high / low height
+C,0.70 K,1.02,0.9653856750800275,Temperature (K),Target high / low height
+C,0.70 K,1.03,1.2008732889068645,Temperature (K),Target high / low height
+C,0.70 K,1.04,1.2236976952034708,Temperature (K),Target high / low height
+C,0.70 K,1.05,1.0762084457268477,Temperature (K),Target high / low height
+C,0.70 K,1.06,0.9227995786980466,Temperature (K),Target high / low height
+C,0.70 K,1.07,0.9720271694509928,Temperature (K),Target high / low height
+C,0.70 K,1.08,1.2449273445513966,Temperature (K),Target high / low height
+C,0.70 K,1.09,1.2487285020113568,Temperature (K),Target high / low height
+C,0.70 K,1.1,1.0773084191225815,Temperature (K),Target high / low height
+C,0.80 K,0.3,1.5176292634119644,Temperature (K),Target high / low height
+C,0.80 K,0.31,1.510574615473031,Temperature (K),Target high / low height
+C,0.80 K,0.32,1.5770829381299662,Temperature (K),Target high / low height
+C,0.80 K,0.33,1.6495719799124275,Temperature (K),Target high / low height
+C,0.80 K,0.34,1.7236417907961754,Temperature (K),Target high / low height
+C,0.80 K,0.35,1.7997529961112082,Temperature (K),Target high / low height
+C,0.80 K,0.36,1.8789697771627338,Temperature (K),Target high / low height
+C,0.80 K,0.37,1.960866534573404,Temperature (K),Target high / low height
+C,0.80 K,0.38,2.0450063020523435,Temperature (K),Target high / low height
+C,0.80 K,0.39,2.130943041462368,Temperature (K),Target high / low height
+C,0.80 K,0.4,2.218223610433288,Temperature (K),Target high / low height
+C,0.80 K,0.41,2.306389734767302,Temperature (K),Target high / low height
+C,0.80 K,0.42,2.394979748770707,Temperature (K),Target high / low height
+C,0.80 K,0.43,2.48353023193131,Temperature (K),Target high / low height
+C,0.80 K,0.44,2.571577542050914,Temperature (K),Target high / low height
+C,0.80 K,0.45,2.6586591329229106,Temperature (K),Target high / low height
+C,0.80 K,0.46,2.7443148419000667,Temperature (K),Target high / low height
+C,0.80 K,0.47,2.8280880013250886,Temperature (K),Target high / low height
+C,0.80 K,0.48,2.9095264821386624,Temperature (K),Target high / low height
+C,0.80 K,0.49,2.9831312512585293,Temperature (K),Target high / low height
+C,0.80 K,0.5,2.9764429799629166,Temperature (K),Target high / low height
+C,0.80 K,0.51,2.971567071160559,Temperature (K),Target high / low height
+C,0.80 K,0.52,2.968845681796535,Temperature (K),Target high / low height
+C,0.80 K,0.53,2.968615571839508,Temperature (K),Target high / low height
+C,0.80 K,0.54,2.9712076241211975,Temperature (K),Target high / low height
+C,0.80 K,0.55,2.9769463224551855,Temperature (K),Target high / low height
+C,0.80 K,0.56,2.986149327190316,Temperature (K),Target high / low height
+C,0.80 K,0.57,2.9991270859085524,Temperature (K),Target high / low height
+C,0.80 K,0.58,3.0161824234275016,Temperature (K),Target high / low height
+C,0.80 K,0.59,3.0376102987432096,Temperature (K),Target high / low height
+C,0.80 K,0.6,3.0636974255726144,Temperature (K),Target high / low height
+C,0.80 K,0.61,3.0947220790967176,Temperature (K),Target high / low height
+C,0.80 K,0.62,3.130953854445779,Temperature (K),Target high / low height
+C,0.80 K,0.63,3.1735362825033593,Temperature (K),Target high / low height
+C,0.80 K,0.64,3.2227784725433666,Temperature (K),Target high / low height
+C,0.80 K,0.65,3.2789134666615922,Temperature (K),Target high / low height
+C,0.80 K,0.66,3.342176587100495,Temperature (K),Target high / low height
+C,0.80 K,0.67,3.4128048026365674,Temperature (K),Target high / low height
+C,0.80 K,0.68,3.4362831489391517,Temperature (K),Target high / low height
+C,0.80 K,0.69,3.3833998373508116,Temperature (K),Target high / low height
+C,0.80 K,0.7,3.3206036367858798,Temperature (K),Target high / low height
+C,0.80 K,0.71,3.2472853103034516,Temperature (K),Target high / low height
+C,0.80 K,0.72,3.1570237433689052,Temperature (K),Target high / low height
+C,0.80 K,0.73,3.0555328599944724,Temperature (K),Target high / low height
+C,0.80 K,0.74,2.9425527955402453,Temperature (K),Target high / low height
+C,0.80 K,0.75,2.8178277932218387,Temperature (K),Target high / low height
+C,0.80 K,0.76,2.681105703123559,Temperature (K),Target high / low height
+C,0.80 K,0.77,2.5321372913948053,Temperature (K),Target high / low height
+C,0.80 K,0.78,2.370675771068089,Temperature (K),Target high / low height
+C,0.80 K,0.79,2.6296732989311513,Temperature (K),Target high / low height
+C,0.80 K,0.8,2.9860283022942364,Temperature (K),Target high / low height
+C,0.80 K,0.81,3.3644106817643573,Temperature (K),Target high / low height
+C,0.80 K,0.82,3.6189792082637746,Temperature (K),Target high / low height
+C,0.80 K,0.83,3.8089183493955483,Temperature (K),Target high / low height
+C,0.80 K,0.84,3.5843917982408047,Temperature (K),Target high / low height
+C,0.80 K,0.85,3.345137604460686,Temperature (K),Target high / low height
+C,0.80 K,0.86,3.091715830912915,Temperature (K),Target high / low height
+C,0.80 K,0.87,2.8238850275129113,Temperature (K),Target high / low height
+C,0.80 K,0.88,2.5413991628945243,Temperature (K),Target high / low height
+C,0.80 K,0.89,2.9121784626108544,Temperature (K),Target high / low height
+C,0.80 K,0.9,3.4818439778922,Temperature (K),Target high / low height
+C,0.80 K,0.91,3.850930486753948,Temperature (K),Target high / low height
+C,0.80 K,0.92,3.8108799747678384,Temperature (K),Target high / low height
+C,0.80 K,0.93,3.469884459636672,Temperature (K),Target high / low height
+C,0.80 K,0.94,3.113025922845746,Temperature (K),Target high / low height
+C,0.80 K,0.95,2.740227330185742,Temperature (K),Target high / low height
+C,0.80 K,0.96,2.981207546937275,Temperature (K),Target high / low height
+C,0.80 K,0.97,3.7124568356578878,Temperature (K),Target high / low height
+C,0.80 K,0.98,4.096512079294217,Temperature (K),Target high / low height
+C,0.80 K,0.99,3.724215744608587,Temperature (K),Target high / low height
+C,0.80 K,1.0,3.2887626127845664,Temperature (K),Target high / low height
+C,0.80 K,1.01,2.8352657381710387,Temperature (K),Target high / low height
+C,0.80 K,1.02,3.204430863578149,Temperature (K),Target high / low height
+C,0.80 K,1.03,3.998172748905696,Temperature (K),Target high / low height
+C,0.80 K,1.04,4.070975375849788,Temperature (K),Target high / low height
+C,0.80 K,1.05,3.566366367966933,Temperature (K),Target high / low height
+C,0.80 K,1.06,3.041504445642741,Temperature (K),Target high / low height
+C,0.80 K,1.07,3.2044723666547794,Temperature (K),Target high / low height
+C,0.80 K,1.08,4.124008729343037,Temperature (K),Target high / low height
+C,0.80 K,1.09,4.131308220216358,Temperature (K),Target high / low height
+C,0.80 K,1.1,3.544676433642587,Temperature (K),Target high / low height
+D,Shannon,0.1,209.94725348394695,Pressure (atm),Peak − target crossing (mK)
+D,Shannon,1.0,229.03454869804375,Pressure (atm),Peak − target crossing (mK)
+D,Shannon,2.0,239.08642831068983,Pressure (atm),Peak − target crossing (mK)
+D,Shannon,3.0,186.54565388351418,Pressure (atm),Peak − target crossing (mK)
+D,Shannon,4.0,193.47599953925655,Pressure (atm),Peak − target crossing (mK)
+D,Shannon,5.0,216.01776091583912,Pressure (atm),Peak − target crossing (mK)
+D,Shannon,6.0,183.17995134389696,Pressure (atm),Peak − target crossing (mK)
+D,Shannon,7.0,184.7946495094369,Pressure (atm),Peak − target crossing (mK)
+D,Shannon,8.0,173.13631433354982,Pressure (atm),Peak − target crossing (mK)
+D,Shannon,9.0,169.10079913318876,Pressure (atm),Peak − target crossing (mK)
+D,Shannon,10.0,181.91680917781815,Pressure (atm),Peak − target crossing (mK)
+D,Shannon,11.0,186.6075636375405,Pressure (atm),Peak − target crossing (mK)
+D,Shannon,12.0,139.37687139788747,Pressure (atm),Peak − target crossing (mK)
+D,Shannon,13.0,141.1262918986538,Pressure (atm),Peak − target crossing (mK)
+D,Shannon,14.0,164.92064993460875,Pressure (atm),Peak − target crossing (mK)
+D,Shannon,15.0,113.47350391455102,Pressure (atm),Peak − target crossing (mK)
+D,Shannon,16.0,109.94599015752726,Pressure (atm),Peak − target crossing (mK)
+D,Shannon,17.0,129.54188238953623,Pressure (atm),Peak − target crossing (mK)
+D,Shannon,18.0,137.75901566231917,Pressure (atm),Peak − target crossing (mK)
+D,Shannon,19.0,128.60854574648516,Pressure (atm),Peak − target crossing (mK)
+D,Shannon,20.0,149.5201601845656,Pressure (atm),Peak − target crossing (mK)
+D,Rényi 2,0.1,159.947253483947,Pressure (atm),Peak − target crossing (mK)
+D,Rényi 2,1.0,129.03454869804375,Pressure (atm),Peak − target crossing (mK)
+D,Rényi 2,2.0,89.08642831068991,Pressure (atm),Peak − target crossing (mK)
+D,Rényi 2,3.0,136.54565388351415,Pressure (atm),Peak − target crossing (mK)
+D,Rényi 2,4.0,93.47599953925656,Pressure (atm),Peak − target crossing (mK)
+D,Rényi 2,5.0,116.01776091583915,Pressure (atm),Peak − target crossing (mK)
+D,Rényi 2,6.0,83.179951343897,Pressure (atm),Peak − target crossing (mK)
+D,Rényi 2,7.0,84.79464950943694,Pressure (atm),Peak − target crossing (mK)
+D,Rényi 2,8.0,123.13631433354976,Pressure (atm),Peak − target crossing (mK)
+D,Rényi 2,9.0,119.10079913318872,Pressure (atm),Peak − target crossing (mK)
+D,Rényi 2,10.0,81.91680917781807,Pressure (atm),Peak − target crossing (mK)
+D,Rényi 2,11.0,86.60756363754041,Pressure (atm),Peak − target crossing (mK)
+D,Rényi 2,12.0,89.37687139788741,Pressure (atm),Peak − target crossing (mK)
+D,Rényi 2,13.0,91.12629189865373,Pressure (atm),Peak − target crossing (mK)
+D,Rényi 2,14.0,64.92064993460878,Pressure (atm),Peak − target crossing (mK)
+D,Rényi 2,15.0,63.47350391455109,Pressure (atm),Peak − target crossing (mK)
+D,Rényi 2,16.0,59.945990157527326,Pressure (atm),Peak − target crossing (mK)
+D,Rényi 2,17.0,79.5418823895363,Pressure (atm),Peak − target crossing (mK)
+D,Rényi 2,18.0,87.75901566231926,Pressure (atm),Peak − target crossing (mK)
+D,Rényi 2,19.0,78.60854574648523,Pressure (atm),Peak − target crossing (mK)
+D,Rényi 2,20.0,49.52016018456562,Pressure (atm),Peak − target crossing (mK)
+D,Min-entropy,0.1,-40.05274651605306,Pressure (atm),Peak − target crossing (mK)
+D,Min-entropy,1.0,-20.96545130195626,Pressure (atm),Peak − target crossing (mK)
+D,Min-entropy,2.0,-10.913571689310174,Pressure (atm),Peak − target crossing (mK)
+D,Min-entropy,3.0,-13.454346116485883,Pressure (atm),Peak − target crossing (mK)
+D,Min-entropy,4.0,-6.524000460743529,Pressure (atm),Peak − target crossing (mK)
+D,Min-entropy,5.0,-33.98223908416087,Pressure (atm),Peak − target crossing (mK)
+D,Min-entropy,6.0,-16.820048656102983,Pressure (atm),Peak − target crossing (mK)
+D,Min-entropy,7.0,-15.205350490563042,Pressure (atm),Peak − target crossing (mK)
+D,Min-entropy,8.0,-26.863685666450255,Pressure (atm),Peak − target crossing (mK)
+D,Min-entropy,9.0,-30.899200866811306,Pressure (atm),Peak − target crossing (mK)
+D,Min-entropy,10.0,-18.083190822181905,Pressure (atm),Peak − target crossing (mK)
+D,Min-entropy,11.0,-13.39243636245957,Pressure (atm),Peak − target crossing (mK)
+D,Min-entropy,12.0,-10.623128602112564,Pressure (atm),Peak − target crossing (mK)
+D,Min-entropy,13.0,-8.873708101346246,Pressure (atm),Peak − target crossing (mK)
+D,Min-entropy,14.0,-35.0793500653912,Pressure (atm),Peak − target crossing (mK)
+D,Min-entropy,15.0,-36.52649608544889,Pressure (atm),Peak − target crossing (mK)
+D,Min-entropy,16.0,-40.05400984247265,Pressure (atm),Peak − target crossing (mK)
+D,Min-entropy,17.0,-20.458117610463677,Pressure (atm),Peak − target crossing (mK)
+D,Min-entropy,18.0,-12.240984337680727,Pressure (atm),Peak − target crossing (mK)
+D,Min-entropy,19.0,-21.39145425351474,Pressure (atm),Peak − target crossing (mK)
+D,Min-entropy,20.0,-0.4798398154343131,Pressure (atm),Peak − target crossing (mK)

@@ -1,0 +1,4 @@
+- Three historical helium curves give a 4.43 mK endpoint spread at 10 mJ.
+- A heat median minimizes worst-case heat error for fixed endpoints.
+- A simulated fixed reference cuts maximum error to 0.599 mK for that pulse.
+- At 0.1% reading error the same site meets 1 mK in four of twelve settings.

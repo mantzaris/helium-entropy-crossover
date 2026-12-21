@@ -1,0 +1,46 @@
+panel,series,x,y,x_label,y_label
+A,360 paths,0,50.55555555555556,Information regime,Unique winner (%)
+A,360 paths,1,74.44444444444444,Information regime,Unique winner (%)
+A,360 paths,2,99.16666666666667,Information regime,Unique winner (%)
+A,360 paths,3,99.72222222222223,Information regime,Unique winner (%)
+A,360 paths,4,99.44444444444444,Information regime,Unique winner (%)
+A,360 paths,5,86.94444444444444,Information regime,Unique winner (%)
+A,30 graphs,0,23.333333333333332,Information regime,Unique winner (%)
+A,30 graphs,1,63.333333333333336,Information regime,Unique winner (%)
+A,30 graphs,2,90.0,Information regime,Unique winner (%)
+A,30 graphs,3,100.0,Information regime,Unique winner (%)
+A,30 graphs,4,100.0,Information regime,Unique winner (%)
+A,30 graphs,5,83.33333333333333,Information regime,Unique winner (%)
+A,120 small,0,56.666666666666664,Information regime,Unique winner (%)
+A,120 small,1,67.5,Information regime,Unique winner (%)
+A,120 small,2,71.66666666666667,Information regime,Unique winner (%)
+A,120 small,3,72.5,Information regime,Unique winner (%)
+A,120 small,4,72.5,Information regime,Unique winner (%)
+A,120 small,5,71.66666666666667,Information regime,Unique winner (%)
+B,Reversible,0,1778.0,Information regime,"Pairs out of 12,960"
+B,Reversible,1,696.0,Information regime,"Pairs out of 12,960"
+B,Reversible,2,225.0,Information regime,"Pairs out of 12,960"
+B,Reversible,3,147.0,Information regime,"Pairs out of 12,960"
+B,Reversible,4,170.0,Information regime,"Pairs out of 12,960"
+B,Reversible,5,442.0,Information regime,"Pairs out of 12,960"
+B,Unresolved,0,0.0,Information regime,"Pairs out of 12,960"
+B,Unresolved,1,1.0,Information regime,"Pairs out of 12,960"
+B,Unresolved,2,21.0,Information regime,"Pairs out of 12,960"
+B,Unresolved,3,44.0,Information regime,"Pairs out of 12,960"
+B,Unresolved,4,36.0,Information regime,"Pairs out of 12,960"
+B,Unresolved,5,1.0,Information regime,"Pairs out of 12,960"
+C,Reconstructed advantage,0,3.9995071309251173,Zero-based graph or path ID,Feasible advantage × 10⁶
+C,Reconstructed advantage,1,0.7785730574694227,Zero-based graph or path ID,Feasible advantage × 10⁶
+C,Reconstructed advantage,2,3.485705068972944,Zero-based graph or path ID,Feasible advantage × 10⁶
+C,Reconstructed advantage,3,0.07806177920732793,Zero-based graph or path ID,Feasible advantage × 10⁶
+C,Reconstructed advantage,4,0.1825716909875652,Zero-based graph or path ID,Feasible advantage × 10⁶
+C,Reconstructed advantage,5,0.2990891291299036,Zero-based graph or path ID,Feasible advantage × 10⁶
+D,C · one,0,60.0,Number of levels,Unique out of 60
+D,C · one,1,60.0,Number of levels,Unique out of 60
+D,C · one,2,60.0,Number of levels,Unique out of 60
+D,C · two,0,57.0,Number of levels,Unique out of 60
+D,C · two,1,60.0,Number of levels,Unique out of 60
+D,C · two,2,60.0,Number of levels,Unique out of 60
+D,F · two,0,48.0,Number of levels,Unique out of 60
+D,F · two,1,49.0,Number of levels,Unique out of 60
+D,F · two,2,36.0,Number of levels,Unique out of 60

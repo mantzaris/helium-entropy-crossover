@@ -1,0 +1,32 @@
+{
+  "range_K": [
+    0.1,
+    2.1
+  ],
+  "shared_valid_states": 192,
+  "shared_valid_triples": 187,
+  "metric": "Absolute second difference normalized by each curve range over shared states; only the same complete triples used for all methods. Includes genuine broad curvature as well as numerical corners; not a scientific-quality ranking.",
+  "methods": [
+    {
+      "method": "bspline",
+      "total_relative_cornering": 1.3648930952619254,
+      "median_relative_corner": 0.0011042897448188748,
+      "RMS_relative_corner": 0.028370269208720014,
+      "largest_relative_corner": 0.3115820408086175
+    },
+    {
+      "method": "chebyshev",
+      "total_relative_cornering": 1.0197381245378818,
+      "median_relative_corner": 0.0024702990091688653,
+      "RMS_relative_corner": 0.011135385143698419,
+      "largest_relative_corner": 0.08286612629044045
+    },
+    {
+      "method": "rbf",
+      "total_relative_cornering": 1.3227761897904198,
+      "median_relative_corner": 0.002021379331920887,
+      "RMS_relative_corner": 0.0154505921574134,
+      "largest_relative_corner": 0.0956487941926159
+    }
+  ]
+}

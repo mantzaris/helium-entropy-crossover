@@ -1,0 +1,31 @@
+# Mathematical record for C
+
+Use \(d\mu_j(E)=E_\#(k^{2+2j}\,dk)\), where the symbol before the subscript denotes the energy map. The input k is numerical in inverse ångströms. With \(n=(e^{E/T}-1)^{-1}\), the frozen isochoric volumetric heat is \(10^{30}k_B\int (E/T)^2 n(1+n)d\mu_0/(2\pi^2)\). Landau's isotropic normal density is \(10^{50}\hbar^2\int n(1+n)d\mu_1/(6\pi^2 k_BT)\) in kg/m³. Temperatures are in kelvin. Assume finite cutoff, continuous bounded nonnegative energy, acoustic start and positive energy away from zero. The density requires \(\int E^{-2}d\mu_1<\infty\). A linear sound arm suffices.
+
+## From a curve to a measure
+
+After removing constants and dividing the density by T, both transforms use \(g(z)=[z/(2\sinh(z/2))]^2\) at \(z=E/T\), against \(\mu_0\) or \(E^{-2}\mu_1\). On compact energy support the transform is analytic along the positive inverse-temperature axis and around zero. Use \(g(z)=-z^2[d/dz](e^z-1)^{-1}\). The coefficient at \(z^{2j}\) is \(-(2j-1)B_{2j}/(2j)!\) for j≥1, nonzero by the zeta identity, and the constant is one. Equality on any open interval implies equality of all even moments. Polynomials in the squared energy are uniformly dense on the nonnegative support by change of variable. Recover \(\mu_1\) by multiplication by \(E^2\). This continuation proof gives no noisy inversion guarantee.
+
+## Shear and sign
+
+Let \(K^3=k^3+D(E(k))\) inside a segment and identity elsewhere, with \(D=sB\) compactly supported strictly below both endpoint energies, positive radicand and absolutely continuous increasing K. On the segment use piecewise smooth E and bounded derivative of D. The difference for a continuous test F is one third the endpoint difference of a primitive of \(F D'\). This is zero when both endpoints lie on the same side of the support, or for a closed energy excursion. Vanishing D at the two endpoints alone is insufficient. Continuous tests determine finite measures, hence the result extends to integrable weights. A sublevel component with endpoints l,r adds zero cubic volume and changes fifth volume by
+\[
+[(r^3+D)^{5/3}-(l^3+D)^{5/3}-r^5+l^5]/5.
+\]
+The derivative in D is positive. Sum over every component at the level, including extra turns. For regular levels outside the support nothing moves. Continuity from above extends the volume statement to atoms. Since the kernel \(n(1+n)\) is strictly decreasing, integration by parts gives strict normal response of the sign of s for a nonnegative bump positive on occupied regular levels. The first derivative uses \(B(r^2-l^2)/3\). Unmodified neighborhoods of the minimum, acoustic end and cutoff preserve all corresponding local features. On the empirical chord model an effective mass at a nonsmooth minimum is a fit, not an intrinsic second derivative.
+
+## A sharp finite-branch principle
+
+Rescale \(x=(k/K_{\rm cut})^2\), \(d\lambda=\sqrt{x}dx/2\). The sublevel moments become \(K_{\rm cut}^{-(3+2j)}\mu_j([0,t])=\int_A x^j d\lambda\). Suppose two candidate sets start occupied and have at most m internal boundary changes each, for almost every t. Between nonzero runs of opposite difference signs both indicators must flip, and at least one flip initiates the first run. Thus the number d of sign changes is at most m−1. Choose a polynomial of degree d with one linear factor per separating gap, signed so its product with the difference is nonnegative. Its coefficient norm is at most \(2^d\). If all m moment errors are at most δ, then
+\[
+\lambda(A\triangle B)\le d h +2^d\delta/h^d
+\]
+by excluding h-neighborhoods of the d roots. At δ=0 this gives uniqueness. At \(h=\delta^{1/(d+1)}\) it gives a uniform exponent 1/m for δ≤1. Integrating over t recovers an energy-map L1 bound by layer cake. Known common boundaries with identical orientations can be removed from the flip budget since the indicators coincide on each side. These arguments do not assume an equal number of turns for two competing spectra.
+
+The exponent is optimal at the single-level set stage. On \([x_0-h,x_0+h]\) put the indicator difference equal to the sign of \(U_{m-1}((x-x_0)/h)\) up to overall sign, zero elsewhere. Start the pair occupied, open with one flip, swap at each interior zero, close with one flip, each using m in total. The weighted difference volume is of order h. Under \(u=\cos\theta\), the sign factor is that of \(\sin(m\theta)\). The integrands \(u^jdu\) give sine modes of order at most j+1. For j<m−1 their integrals vanish by sine orthogonality. Taylor expansion of \(x^{j+1/2}\) about the interior center leaves errors \(O(h^m)\) for each retained moment. These sets are realizable at a regular level by continuous curves. This sharpness example concerns a level, without simultaneous sharpness over all energy levels.
+
+For m simple inverse branches the Jacobian of the first r moments consists of columns \(\pm k_i^2(1,k_i^2,\ldots,k_i^{2r-2})^\top\). Every r-column minor is nonzero for distinct positive radii. On a compact regular band perturb any m−r free arms by small smooth bumps and solve for the others using the implicit function theorem with a uniform neighborhood by compactness. C¹ smallness preserves the derivative signs and strict separation. Vanishing near band boundaries permits gluing. This constructs a functional ambiguity for r<m, including three arms and two thermal curves. With a known simple arm of the same orientation the remaining two are unique when the total budget is three. A local rank assertion alone would not prove either statement.
+
+## Anchor inequality
+
+If the difference at the same k is zero at every anchor, has absolutely continuous derivative with second derivative bounded by M on each gap, and is nonzero only where both energies exceed a, its absolute value is bounded by \(M(k-k_i)(k_{i+1}-k)/2\). This follows by two comparisons with a quadratic. In the normal integral subtract \(c\int k^2\Delta[n(1+n)]dk=0\) for equal measures. Take the maximum of \(|k^2-c|\) and \(k^2\) per gap. Integrate the parabola to get the cubic gap penalty in bound.py. This controls a physically specified fixed-k difference. The separate numerical curvature diagnostic compares material points and does not impose this hypothesis.

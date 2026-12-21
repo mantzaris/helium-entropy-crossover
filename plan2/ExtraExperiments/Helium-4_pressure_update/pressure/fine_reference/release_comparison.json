@@ -1,0 +1,56 @@
+{
+  "git_commit": "601f6a6472ff1352e9b9ebb0dae6ba6842c641d9",
+  "methods": {
+    "bspline": {
+      "fresh_path_sha256": "5ee0a0cb28b5dcb12ce6e70e19a2171d424bacc12a1598fee4b94ad4ce4c0852",
+      "github_file": "occupation_minimum_variation_full/paths/w00625_zero_bspline.npz",
+      "github_file_sha256": "5ee0a0cb28b5dcb12ce6e70e19a2171d424bacc12a1598fee4b94ad4ce4c0852",
+      "exact_fields": [
+        "beta",
+        "forward",
+        "quality",
+        "entropy",
+        "baseline_beta",
+        "baseline_quality",
+        "baseline_entropy",
+        "caps",
+        "available"
+      ],
+      "comparison": "All values, array shapes, dtypes and missing-value locations agree."
+    },
+    "chebyshev": {
+      "fresh_path_sha256": "01f484754eda95fef11883af0cac7beeae81bbea8996447a154495a6ac2ae5a3",
+      "github_file": "occupation_chebyshev_minimum_variation/paths/w00625_zero_chebyshev.npz",
+      "github_file_sha256": "01f484754eda95fef11883af0cac7beeae81bbea8996447a154495a6ac2ae5a3",
+      "exact_fields": [
+        "beta",
+        "forward",
+        "quality",
+        "entropy",
+        "baseline_beta",
+        "baseline_quality",
+        "baseline_entropy",
+        "caps",
+        "available"
+      ],
+      "comparison": "All values, array shapes, dtypes and missing-value locations agree."
+    },
+    "rbf": {
+      "fresh_path_sha256": "17164c18a9207a33f55730252edf19a9befde7d69712b03e350995594787ef82",
+      "github_file": "occupation_minimum_variation_full/paths/w00625_zero_rbf.npz",
+      "github_file_sha256": "17164c18a9207a33f55730252edf19a9befde7d69712b03e350995594787ef82",
+      "exact_fields": [
+        "beta",
+        "forward",
+        "quality",
+        "entropy",
+        "baseline_beta",
+        "baseline_quality",
+        "baseline_entropy",
+        "caps",
+        "available"
+      ],
+      "comparison": "All values, array shapes, dtypes and missing-value locations agree."
+    }
+  }
+}

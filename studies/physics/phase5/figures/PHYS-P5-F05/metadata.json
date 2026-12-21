@@ -1,0 +1,19 @@
+{
+  "caption": "The mixture is fixed before crossing the width, kernel and interpolation choices. Its sharp ordering reverses in all 18 combinations. Panel C shows means and ranges over three representations at 0 and 50 mK RMS. The enclosure applies to the entire specified linear-chord curvature family, before applying heat or dispersion cuts.",
+  "dpi": 360,
+  "figure": "PHYS-P5-F05",
+  "hashes": {
+    "PHYS-P5-F05.pdf": "764f95b99dd998a8e18e116da157a52f73710362de5d9d27ad29c96b5b6f03d9",
+    "PHYS-P5-F05.png": "d37d1de7a67a01bf0f33e1595d4a69bcb8e7add529951299501d3fb8c898322d",
+    "points.csv": "4cea87eb52394ffd7fcfd38a00a14036b883f546667409714f494bd82acf30d2"
+  },
+  "inputs": {
+    "crossed": "8f4a3fd5b61be670c157d4c96c9df65e93d9739e34555bb4c7374e50b2153e4f",
+    "flanks": "576d5d758d3453f759c7faa95796403eaa251ce1737b0d9b380c830db9be7d33",
+    "robust_contact": "7e53475248aa58c9aa0a7d3f6961ed092f54dbe0e15e6d895876b5b83be31c0d",
+    "robust_profile": "a0849ff05f55004973f44a93825ac2eec5f1084dc33eb77c0d6006665c4806a2",
+    "shifts": "331bf14a50a2f0cf03b84b194fd5477a39f489db3caa94eadfb15f7580d731c2",
+    "tube": "fd23ce80f91c3cdf5c118ddb7cfd23be734c571d2a3697798b7744030c20c04a"
+  },
+  "title": "A reversal persists under a local curvature restriction"
+}

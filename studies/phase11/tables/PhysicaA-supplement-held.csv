@@ -1,0 +1,8 @@
+Estimator,Mean,Median,Worst,Wins,Block
+Constant 0.80 K,116.29,120,230,0,118.89
+Training median,55.32,55,160,3,47.91
+Two bands,26.98,30,90,--,22.93
+Regression,9.54,7.67,51.72,10,15.32
+Interpolation,9.23,10,53.33,10,7.65
+"Rounded, exact",9.24,10,50,10,7.53
+"Rounded, binary",9.22,10,50,10,7.53

@@ -1,0 +1,1 @@
+{"split_K":7,"reference_K":0.8,"tie_nat":1e-12,"near_nat":1e-5,"sigma_K":[0.01,0.05],"orders":[1,1.5,2,3,5,10,"inf"],"pressure_atm":2.5}

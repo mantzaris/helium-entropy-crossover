@@ -1,0 +1,113 @@
+\topic{A16 / New application}{Keep the generator fixed while the state changes}
+\lead{A fitted maximum compares two function--distribution pairs. A fixed ranking instead compares the distributions using the same function. This distinction can be tested without solving the full inverse problem.}
+\sub{Inputs and quantifiers}
+George-Rafael Domenikos supplied the pressure fits, the pressure-dependent libraries' coefficient traces and a 2.50 atm repeat of the earlier calculation \cite{dcl,domenikosdata}. The coarse target and forward arrays used by that optimizer were unavailable. We independently integrate the target from the supplied dispersion, then test a conditional statement about every normalized forward vector in two separate TV balls. No assumption is made that a generator in the comparison class produced either fit.
+
+For each pressure and representation take all strict local score maxima in $.30$--$1.10$ K with both immediate neighbors accepted. Select the highest and preserve ties. On the 50 mK grid there are 101 local peaks and 61 selected peaks on 63 paths, with no top ties. Each pair uses the peak and the next grid sample. Two absent peaks contribute no comparison. The fine-grid comparison uses a 10 mK step and is separate.
+\sub{Order before reconstruction}
+Write $P_k=\sum_{i\le k}p_i^\downarrow$ for the peak target and $Q_k$ for the later one. Normalize each vector and append zeros to the common alphabet. If $P_k\ge Q_k$ at every rank, $p$ majorizes $q$. For strictly concave $G$ this implies $S_G(q)>S_G(p)$ unless the vectors are permutations. Indeed, $q$ is a convex mixture of permutations of $p$. Strict Jensen inequality applies to at least one coordinate unless all those vectors agree.
+
+Represent each nonnegative binary float by an integer over a common power of two within its row. If row totals are $s_p,s_q$, compare $s_q\sum_{i\le k}a_i-s_p\sum_{i\le k}b_i$ as integers. Check the final zero and all proper prefixes. This tests the normalized represented input exactly. The smallest nonzero prefix difference among selected raw comparisons is about $2.7\,10^{-36}$. Quadrature and experimental precision require separate treatment.
+\tab{\begin{tabularx}{\linewidth}{@{}Lrrrr@{}}\toprule
+Coarse pairs&Selected&Peak dominates&Prefixes cross&TV rise, default\\\midrule
+Cubic spline&20&7&13&5\\
+Chebyshev&20&20&0&18\\
+Gaussian RBF&21&18&3&18\\
+All selected&61&45&16&41\\
+All qualifying&101&53&48&43\\\bottomrule\end{tabularx}}
+\src{The 61 selected rows refer to 46 distinct pressure--temperature pairs. The raw and cut targets give the same order classifications. Check \code{majorization.csv}, \code{bound_counts.csv} and the companion pressure masks.}
+
+\topic{A17 / Curvature and uncertainty}{A sufficient comparison over two TV balls}
+\sub{Trace identity and direction}
+Let $a,b$ be probability vectors at the peak and the later sample. For $C_x(u)=\sum_i(x_i-u)_+$, absolute continuity of $G'$ gives
+\[
+ G(x)=G(0)+G'(0)x-\int_0^1\kappa(u)(x-u)_+\,\dd u,\qquad
+ S_G(b)-S_G(a)=\int_0^1\kappa(u)[C_a(u)-C_b(u)]\,\dd u.
+\]
+Here $G(0)=G(1)=0$, $\kappa=-G''\in[m,L]$ almost everywhere and $\int\kappa=1$. Unit mass cancels the linear term. Zeros add nothing. A positive difference means a rise after the peak. All terms use dimensionless probabilities.
+
+\sub{Extremizers with a specified number of coordinates}
+Let $\operatorname{TV}(a,p)=\|a-p\|_1/2\le e$ and $\operatorname{TV}(b,q)\le f$. For sorted $q$, add up to $f$ to the largest coordinate and remove that amount from the smallest, exhausting the tail in order. Stop at a point mass. The resulting $q^+$ has top sums $\min(1,Q_k+f)$ for $k\ge1$. These dominate every feasible $b$ since the change on any subset is bounded by TV.
+
+Flatten $p$ to $p^-$ by clipping entries above $h$ and raising entries below $\ell$. The amounts removed and added are each $e$, capped by TV to the uniform law. In the saturated case use the uniform law. To see minimality, let $j$ be the last clipped rank and $s$ the last rank before the raised tail. Every feasible sorted prefix is at least $P_k-e$ and the cumulative polygon is concave. It therefore dominates the chord from $(0,0)$ to $(j,P_j-e)$, the original prefixes lowered by $e$ through rank $s$, and the chord to $(N,1)$. These are precisely the flattened prefixes. Uniformity gives minimality in the saturated case. Zero radius gives the original vector.
+
+This specializes the steepest and flattest approximations of Horodecki, Oppenheim and Sparaciari \cite{hos}, Lemma 1. Their distance parameter is full $\ell_1$ distance $\delta$. The shifted mass is $\delta/2$, equal to our TV radius. The extremal distributions themselves are established results.
+\sub{A lower bound and a check on its sign}
+Since $C_x(u)=\max_{0\le k\le N}(X_k-ku)$, write $D=C_{p^-}-C_{q^+}$. Then $C_a-C_b\ge D$ pointwise. With $A=\int D_+$ and $B=\int(-D)_+$,
+\[
+ \boxed{S_G(b)-S_G(a)\ \ge\ mA-LB.}\qquad
+ A-B=\tfrac12(\|p^-\|_2^2-\|q^+\|_2^2).
+\]
+\src{Both hinge differences vanish at 0 and 1. The second identity follows by integrating each triangular hinge. A nonpositive lower bound alone leaves the sign unresolved.}
+
+\topic{A18 / Endpoint normalization}{When the bound is attained and when signs can change}
+\sub{Construct an admissible rule}
+Let $s_-,s_+$ be the lengths on which $D$ is negative and positive. To attain the pointwise minimum take $\kappa=L$ on $D<0$ and $m$ on $D>0$. The remaining normalization fits on the zero set exactly when
+\[
+ s_-\le \frac{1-m}{L-m}\le 1-s_+ .
+\]
+Use a constant value on that set to make $\int\kappa=1$, or no adjustment when its length is zero. Put $G'(0)=\int_0^1(1-u)\kappa(u)\dd u$ and $G(0)=0$. Integrate twice as in A17. This gives $G(1)=0$ and the required slope drop. The construction permits curvature jumps and has absolutely continuous derivative. It imposes no inverse moment equations. When the test fails the inequality still holds. The unit-curvature quadratic $G(x)=x(1-x)/2$ is always admissible in both boxes.
+\sub{A two-sided test}
+Outer radii give uniform lower bounds. For a feasible example, first reduce both radii by all numerical allowances and round down. Then take the two extremal distributions inside these smaller balls. Charge the center error back by the triangle inequality. If the normalization condition fails use the quadratic. Repeat with the states interchanged and reverse the sign to find a positive example. The functions and distributions may differ between examples. No single generator is asserted to realize an entire pressure path.
+
+All 20 remaining default comparisons admit both signs under these relaxed constraints. A quadratic already exhibits the negative sign for 19. All 16 crossing-prefix cases and four of the 45 target dominances fall in this unresolved group before witness construction. In the remaining case, Chebyshev at 2 atm from .55 to .60 K, the extremal quadratic gives about $+8.7\,10^{-5}$. Concentrating curvature on the negative part instead gives about $-5\,10^{-6}$. The reversed construction gives about $+5.58\,10^{-4}$. This is an instance where the sign of the quadratic alone would mislead. With $[.2,6]$ the remaining 30 comparisons also admit both signs.
+\sub{Unknown trailing support}
+A dimension-independent alternative uses $C_a\ge(C_p-e)_+$, keeping the same $C_{q^+}$ for the later state. Clipping only the top realizes the first envelope for $u>0$ in the limit of arbitrarily diffuse extra cells. Its mass deficit prevents treating it as a finite feasible probability vector. The extra-cell check gives the same 41 and 31 strict signs. The still looser replacement $C_b\le C_q+f$ retains 40 and 23. Conservative bounds can differ in resolving power.
+\rowref{Evidence}{\code{two_sided.csv}, \code{second_method.csv}, \code{dimension_check.csv}. These sign witnesses are conditional on the stated TV model. They do not identify the missing reconstructions.}
+
+\topic{A19 / Numerical checks}{How much error can a fixed ranking withstand?}
+\fig{MATH-P4-F01}{A and C use the default fixed lower bound for $S_G(\mathrm{later})-S_G(\mathrm{peak})$. B scales both native TV radii. D displays feasible signs for the 20 other pairs. A and D have symmetric logarithmic axes beyond one displayed unit. Two absent peaks stay out of the denominator.}
+\tab{\begin{tabularx}{\linewidth}{@{}Lrrrr@{}}\toprule
+Curvature and count&$1$&$1.25$&$1.5$&$2$\\\midrule
+$[.5,1.5]$, selected rows of 61&41&40&37&34\\
+Distinct pairs with any positive row of 46&26&25&24&23\\
+$[.2,6]$, selected rows of 61&31&26&20&11\\
+Distinct pairs with any positive row of 46&21&18&15&9\\\bottomrule\end{tabularx}}
+\sub{Which comparisons recur?}
+The 41 positive comparisons span 20 pressures and all have target dominance. Four other target orders lose this protection once reconstruction is allowed. All 28 at .40 K, representing 15 distinct pressures, survive. At 14, 15 and 20 atm all methods agree. The Chebyshev peak baseline timed out at 14 and 15 atm. Their nine default lower bounds range from $9.22\,10^{-5}$ to $1.79\,10^{-4}$. The smallest positive bound across the full survey is $2.62\,10^{-5}$. These are repeated comparisons of a common physical target with different reported error radii.
+\src{The wider box retains 3 spline, 13 Chebyshev and 15 RBF cases. See \code{bounds.csv} for signed areas and \code{bound_counts.csv} for each method, pressure, peak temperature and distinct-pair convention.}
+
+\topic{A20 / Arithmetic and data}{What was checked independently?}
+\sub{Native probabilities and reported errors}
+Integrate the Bose-weighted radial measure on each piecewise linear dispersion chord, splitting at every $1/64$ K edge. Use 1,930 cells, ordered by energy before sorting. Compare raw targets and the result of dropping entries below $10^{-13}$ and renormalizing. Native TV in percent is divided by 100. At 2.50 atm, direct half-$\ell_1$ on the stored cut target and the forward arrays agrees with the recorded metric. The overlapping $1/16$ K fitting windows have a different norm. The original coarse native arrays are absent. The coarse inference requires the stated half-$\ell_1$ guarantee on compatible cells.
+\sub{Rounding and exact areas}
+On $Q=10^{16}$ integer units, floor $Qp_i$ using exact binary ratios, then distribute the remaining units to the largest remainders. The represented center error in TV is at most $N/(2Q)$. Compute the actual discrepancy. Round outer radii up after adding it and a $10^{-10}$ integration allowance. The cut run also charges the deleted mass. The two-sided check charges deletion explicitly against both conventions and adds $10^{-15}$ for percentage conversion. The largest removed mass over the entire regenerated grid is below $5.23\,10^{-12}$. For fine targets the robustness calculation additionally charges half the forward mass defect.
+
+Integrate the piecewise affine difference between successive probability knots with integer slopes. Split each sign change exactly. On width $h$ with endpoint values $a>0,-b<0$, the positive and negative areas are $ha^2/[2(a+b)]$ and $hb^2/[2(a+b)]$. Check the squared-norm identity. The strict floor is $10^{-12}$. All 41 default signs persist over added TV cushions from zero to $10^{-4}$. Explicit inward and outward checks to $10^{-6}$ still resolve all rows in the two-ball model.
+\sub{Independent methods and limits}
+An isolated calculation used higher-precision energy integration, an alternate momentum quadrature and a reverse rational hinge sweep without the $10^{16}$ projection. On 202 raw and cut rows it agrees on peak choice, order and the classifications for both curvature ranges. Lower bounds differ by at most $4.1\,10^{-12}$. The 12- and 24-node radial comparison on 684 supplied states differs by less than $2.2\,10^{-16}$ TV, without a changed cutoff mask. This is numerical evidence for the allowance, not interval arithmetic on a physical spectrum.
+
+A separate replay used top clipping, $10^{-8}$ padding and a $10^{-12}$ probability lattice for its rational check. Signs agree. Tests include a small curvature LP, simplex enumeration, zeros, permutations, ties, crossover of prefix sums and a sign change with expanding radii.
+\src{The independently saved results preceded this replay. See \code{slack.csv}, \code{second_method.csv}, \code{fine_audit.csv} and the shared verification record.}
+
+\topic{A21 / Saved forward arrays}{Changing the state and changing the rule}
+\fig{MATH-P4-F02}{A--B give the signed generator contribution divided by total change in the original gauge. C evaluates the normalized saved forward pair at each maximum and 10 mK later. D changes the chord and midpoint normalization on the .45--1.05 K sample. Symbols overlap where results agree.}
+Let $Y_{ij}=S_{G_i}(r_j)$ for successive states 0 and 1. Changing the distribution first gives $Y_{01}-Y_{00}$, then $Y_{11}-Y_{01}$ for the generator. Changing the generator first gives $Y_{10}-Y_{00}$, then $Y_{11}-Y_{10}$. Average the two paths componentwise and sum only over consecutive accepted states. The signed generator ratios on rise and fall are $99.24/100.57$, $78.60/108.08$ and $80.12/105.28$ percent in spline, Chebyshev and RBF order. The distribution contribution remains positive during each fall.
+\sub{The strongest direct test}
+The three default fixed lower bounds for the normalized saved pairs are $2.564$, $2.273$ and $1.958$ in units of $10^{-5}$. All survive the wide box. Only Chebyshev has full forward majorization. TV radii alone resolve none of these three finer pairs. The actual distributions provide information lost in the error summaries.
+\src{The signed decomposition is descriptive. For cap $A=c+f(1-c)$ above observed support $c$, subtract $uG(A)/A$ and divide by $G(A/2)-G(A)/2$. The resulting window maxima are .45, .89 and .84--.85 K. A window endpoint is not a strict local peak.}
+
+\topic{A21b / Path audit}{From archived coefficients to the substitute fits}
+\sub{What is observable at 2.50 atm?}
+The release contains three paths on 201 temperatures from .10 to 2.10 K. The supplied scores, seven coefficients and availability masks match at all positions, with 198, 200 and 193 accepted samples and 192 in common. The strongest local maxima occur at .70, .68 and .71 K. Archived forward sums differ from one by at most $1.87\,10^{-9}$. Use those arrays as stored for replay, and divide each by its sum for the separate mathematical test. At the original 1,776-cell extent the integrated targets lose less than $10^{-12}$ of mass. Tail zeros allow comparison on a common alphabet.
+
+Re-evaluate each library with a separate basis construction and the archived extrapolation convention. The maximum discrepancy in accepted scores is below $1.5\,10^{-14}$. Recalculate all six quality measures, including regional mass-normalized errors and peak errors. The largest discrepancy is below $4.6\,10^{-13}$ percentage points and no released cap is exceeded. Both phase orders telescope. We checked 581 consecutive accepted intervals and 4,067 basis-term contributions. Across 1,464 rows of the earlier identifiability comparison, gaps stay below $6.1\,10^{-11}$. Both $J$ normalizations make all three .50 K to raw-peak totals negative on the saved reconstructions. Attributing a fixed fraction of the rise to a physical mechanism would be unjustified.
+\sub{Controlled alternative when the original solver is absent}
+For each pressure retrain each library using the project's seven-feature projection with equal weight per anchor and per retained bin within an anchor. The anchors are .10 K apart from .10 K. Use $p_i\ge10^{-13}$, renormalize, use aligned 15.625 mK bins and 62.5 mK windows at 50\% overlap. Fit .10--1.20 K from a central feasible point and in both temperature directions. The two smoothed window objectives use $10^{-5}$ and $10^{-7}$, SLSQP tolerance $10^{-10}$ and the caps in A22.
+
+Select the best validated baseline by window then native TV. Retain nearby coefficients and convex interpolants only within twice its six errors, limiting both TV metrics to 9.999\%. Minimize successive integrated squared changes on $[0,1]$ by a shortest path, then two staggered block passes with 16 iterations and tolerance $10^{-9}$. Require moment, normalization and stationarity defects below $10^{-8},10^{-10},10^{-7}$ respectively. The shape check samples curvature and refines local minima. This is a numerical validation criterion.
+\bad{Stopping matters.}{Of 1,242 coarse starting attempts, 57 failed to yield a validated iterate. Only 276 reported success at both smoothing stages. The corresponding fine counts are 95 failures and 231 double successes in 1,998 attempts. Retained paths include iteration-limited candidates.}
+\src{Use \code{refit_stages.csv} and \code{dense_refit_stages.csv}. Code 9 denotes an iteration limit. Two final spline samples are absent, .20 K on the coarse baseline setting and .19 K on the fine grid.}
+
+\topic{A22 / Substitute optimizations}{Changing the grid changes the path problem}
+\fig{MATH-P4-F03}{Matched fits with the project solver at 2.50 and 15 atm. Each library uses 12 anchors. Crosses below zero mark rejected states. Missing values break lines. The new coarse and fine paths are separate optimizations.}
+\tab{\begin{tabularx}{\linewidth}{@{}Lcc@{}}\toprule
+Highest eligible maximum (K)&2.50 atm&15 atm\\\midrule
+50 mK, 12 anchors, 24 iterations&1.10 / .55 / .65&.35 / .40 / .40\\
+50 mK, 21 anchors, 24 iterations&.65 / .55 / .55&.55 / .40 / .40\\
+50 mK, 12 anchors, 60 iterations&.90 / .50 / .55&.50 / .40 / .40\\
+10 mK, 12 anchors, 24 iterations&.80 / .62 / .71&.56 / .47 / .47\\\bottomrule\end{tabularx}}
+\src{Order is spline, Chebyshev and RBF. Each cap applies to each smoothing stage. The 21-anchor variant extends training to 2.10 K. Five-state blocks span .20 or .04 K. Feasibility tests do not establish optimizer convergence.}
+\sub{A control against simple downsampling}
+Keeping every fifth archived score puts all three peaks at .70 K and retains at least 99.58\% of the respective maxima. The retrained paths differ. The 15 atm exact decimal location is not portable across optimizers and grids. These tests do not replace the missing original code.
+\rowref{Replay}{The original path experiments use the Phase 4 reproduction environment. A27--A30 give the follow-up.}

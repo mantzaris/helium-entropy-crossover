@@ -1,0 +1,19 @@
+\topic{A11 / Audit trail}{How to challenge the result}
+\sub{Reproduce from the repository root}
+Use Python 3.12. Extend the original environment with \code{studies/requirements-cone.lock}. Set a single BLAS thread. The study README gives the full command sequence and isolated output option. A replay reads the sealed protocol and never replaces it. The original phase-one inputs are needed only for the archive audit and application.
+\begin{itemize}
+\item \code{python studies/mathematics/run.py all --resume --synthetic-only} replays the sharp bounds, design and synthetic tests.
+\item \code{python -m pytest -q studies/mathematics/tests} checks degeneracy, moment faces, permutations and corrupted certificates.
+\item \code{python studies/mathematics/run.py verify --reports} checks table dimensions, tolerances, claims, figure paths and document integrity.
+\end{itemize}
+\ver{Replay.}{An isolated output run reproduced all 34 primary mathematical result files byte for byte, including the conic retries and full-grid residual diagnostics. The working study retains the original failure records. The code records elapsed time, environment and dependency hashes outside the release.}
+\sub{Selected sources and closest overlaps}
+\begin{enumerate}
+\item \href{https://arxiv.org/abs/2604.24802v1}{Domenikos, Chew and Leong, \emph{Thermoinformational State Construction} (2026), v1}. Supplementary assumptions 5.2 and 5.5. Compare the separate \href{https://github.com/RDomenikos/Generative-Entropy-Superfluid-Helium/tree/601f6a6472ff1352e9b9ebb0dae6ba6842c641d9}{archived implementation}.
+\item \href{https://doi.org/10.3390/e23070911}{Zozor and Bercher, Entropy 23, 911 (2021)}, Section 2.2. Inverse order and level conditions. Earlier \href{https://doi.org/10.1109/21.44019}{Kesavan and Kapur} record consulted at index level.
+\item \href{https://arxiv.org/abs/1502.05666}{Taylor, Hendrickx and Glineur, \emph{Smooth Strongly Convex Interpolation}}, Theorem 4. See also Lieb and Loss, \emph{Analysis}, Theorem 1.14 for the bathtub principle.
+\item \href{https://doi.org/10.1007/s10994-013-5365-4}{Robust ordinal regression in preference learning and ranking}, Section 4.2. Extreme rankings go beyond independent pairwise comparisons.
+\item \href{https://doi.org/10.1287/opre.2022.0382}{Chan, Mahmood and Zhu, \emph{Inverse Optimization}}. Identification and noisy decisions. \href{https://arxiv.org/abs/0906.1216}{Canosa, Rossignoli and Portesi} give the thermal majorization context.
+\end{enumerate}
+\bad{Priority remains open.}{The search log in \code{literature/novelty.csv} distinguishes theorem-level comparisons from index-only access. No exhaustive citation census was possible. The central prospective contribution is the sharp calibrated ranking problem and its explicit certificates.}
+\rowref{Scope}{Research review only. No claim that a more general entropy or a learning algorithm is uniquely identified.}

@@ -1,0 +1,5 @@
+Order,1,1.5,2,3,5,10,\infty
+Constant temperature,73,74,91,107,129,149,164
+Conditional shapes,54,37,37,26,24,15,14
+Interpolation,7.58,11.08,10.04,9.94,12.61,7.61,8.25
+Regret-based limit,495,467,384,317,297,286,276

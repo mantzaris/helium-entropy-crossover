@@ -1,0 +1,14 @@
+{
+  "caption": "Enumeration of 145 constructed SVP spectra at 15.625 mK width. A heat capacity alone, B also normal density, C sound, D four flank energies, E gap, F all. D in the lower right varies a single probe at 0.2 mK pair tolerance. Singular values use the declared coefficient scales. Only the finite dictionary has been exhausted.",
+  "dpi": 310,
+  "files": {
+    "PHYS-P3-F02.pdf": "e93bf3dfa8b6a3b70bde91236f6693f389dbbcc2500a67138ed57df45556bf4f",
+    "PHYS-P3-F02.png": "a9c9859334f8a081925c1fd9733136ef06a847a520caee262b853c112b796918",
+    "points.csv": "aa71d8d4c648eac3e7cbd8a280f5772593d637aaf53024f485eec3e2e9f4b16a"
+  },
+  "inputs": {
+    "diameter": "75c2b2c4fe5eb3dfd75f610f38bee80bcad2a1486a35f8406319231528db0847",
+    "one_probe": "9f0182cfe9c15184c490de330740142861b27738c617f7f54dcb052c54f460a9",
+    "singular": "819d6cf78503d239a83f76e45b6a2ee3fc80e419aa8c8bffc061981ddfb7878a"
+  }
+}

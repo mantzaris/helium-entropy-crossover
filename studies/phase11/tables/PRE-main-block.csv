@@ -1,0 +1,10 @@
+Left knot,Block length,Position
+0,1/2,Left
+1,b_*,Left
+3,0,Empty
+5,3b_*,Right
+7,1,Left
+9,2-3b_*,Right
+11,2,Full
+13,2-b_*,Left
+15,17/2,Left

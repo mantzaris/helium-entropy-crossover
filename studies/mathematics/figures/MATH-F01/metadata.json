@@ -1,0 +1,12 @@
+{
+  "caption": "A common generator for each sign preserves every sampled slope. The simple perturbation gives \u00b11/2048. Moving excess curvature in all four contrast gaps attains \u00b11/512 under the fixed derivatives. These are exact constructed examples.",
+  "dpi": 310,
+  "files": {
+    "MATH-F01.pdf": "f1e6a55b1b4968be48db74ec62a2fe29918d935819d622448f36f20b558e2566",
+    "MATH-F01.png": "55fc1f5c6ed0a09a713be123c915182a43c63ac6f6f32bf29a6e6dff675de746",
+    "points.csv": "5f06c2f6c7ddd6deabea86afe4a344c41d9b02aa65852cbb44f859b0ef382f3a"
+  },
+  "inputs": {
+    "fixtures": "4bef28f698188a523cae9620f5c951d7bfe01405bcd27c5e2c87ad20b0439d21"
+  }
+}

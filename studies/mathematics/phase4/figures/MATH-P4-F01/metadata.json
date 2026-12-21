@@ -1,0 +1,13 @@
+{
+  "caption": "A and C show lower bounds on the dimensionless later-minus-peak trace entropy over separate native TV balls under curvature [0.5, 1.5]. Two paths have no eligible peak. B counts strict positive bounds across the two curvature boxes. D gives constructive examples of both signs for the 20 other pairs, with no inverse moment constraints. A and D use a symmetric log scale beyond one plotted unit. Shared pressure rows are dependent.",
+  "dpi": 310,
+  "files": {
+    "MATH-P4-F01.pdf": "97be86352f70befb6e07351f592c61461a56e23078da0df387e46e373015a2f0",
+    "MATH-P4-F01.png": "016252114c02e0488249fa4b62c1c906d5b20bc1ff09e5c4fef375d1a3076eff",
+    "points.csv": "5edca8d9404a9a53ecef3a38c8668f4f2abd0da5efd1c7b37c0bf79b347a3454"
+  },
+  "inputs": {
+    "bounds": "b270924d93a6cd88a8815a5844f2a0491c58c6b6cc2bd35dfe8e7ef781d86efb",
+    "two_sided": "95e2bb7a4e6c634fe7ca48c5ad02ce21b1bede2e7d14e58647a47574b2cab6e4"
+  }
+}

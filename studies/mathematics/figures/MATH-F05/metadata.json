@@ -1,0 +1,15 @@
+{
+  "caption": "Designs use a mathematical slope oracle. In C the quantity is reduction of a relaxed capacity bound, not a guaranteed gain in the graph problem. D uses 100 paired perturbations per radius. The generators can remain rank-reversing after the maximizing tables move.",
+  "dpi": 310,
+  "files": {
+    "MATH-F05.pdf": "b8174312bdb84f60ff942b8b6329e04d9edb9cb645191f49c267b74481e2cf87",
+    "MATH-F05.png": "5fb463cbbafc266767497c8dcf9c50566bf8be2d5e3abb32fafa8bed31a21487",
+    "points.csv": "1fa5865c3bbf05c97736a3f0a1ea505e0c2497d8ff60103299bf152df41fea33"
+  },
+  "inputs": {
+    "mesh": "50f5dfa63d862b146de5c1937a6d3e347a5056391af7a12810ec478f8106100c",
+    "perturb": "ea88ae8496449617535a65d00cab379f1c33741f84bc1ee90c008038b8360e1d",
+    "probes": "fc9ba03ff71f51cbf8fdc322cf98e34727333f4376e59664b0c0c6b1e04a49ae",
+    "reserved_design": "b5c5efc0a20c6a3dcbfdaf7c1dc68f020bda487f0067efc7d3112dedf0ca4cff"
+  }
+}

@@ -1,0 +1,197 @@
+\documentclass[pdflatex,sn-mathphys-num]{sn-jnl}
+\usepackage{xcolor,graphicx,amsmath,amssymb,booktabs,microtype}
+\hypersetup{hidelinks}
+\raggedbottom
+\theoremstyle{thmstyleone}
+\newtheorem{theorem}{Theorem}
+\newtheorem{prop}{Proposition}
+\newcommand{\dd}{\,\mathrm{d}}
+\newcommand{\fig}[3]{\begin{figure}[tbp]\centering\includegraphics[width=\linewidth]{figures/#1.pdf}\caption{#2}\label{#3}\end{figure}}
+\setlength{\emergencystretch}{1.5em}
+\begin{document}
+\title{Identical calorimetry and distinct normal-fluid responses in isotropic excitation spectra}
+% ORCID https://orcid.org/0000-0002-1046-1068
+\author[1]{George-Rafael Domenikos}\email{georgios.rd@ntu.edu.sg}
+% ORCID https://orcid.org/0000-0002-0026-5725
+\author[2]{Alexander V. Mantzaris}\email{Alexander.Mantzaris@ucf.edu}
+\affil[1]{Early Mental Potential \& Wellbeing Research Centre, Nanyang Technological University, Clinical Sciences Building, 11 Mandalay Road, Singapore 308232}
+\affil[2]{Dr. Yvette Kanouff School of Data, Mathematical, and Statistical Sciences, University of Central Florida, 4000 Central Florida Blvd., Orlando, FL 32816, USA}
+\abstract{A nonmonotone dispersion can assign the same excitation energy to several wave numbers. We ask which of those wave numbers can be recovered from thermal response functions. For a bounded isotropic branch, an exact heat-capacity curve determines the radial energy distribution. We construct a localized transformation that preserves this distribution while changing the normal density with a definite sign at every positive temperature in the model. The normal-density curve supplies a second radial moment. We prove that the first $m$ successive even momentum weights determine the dispersion when almost every energy level has at most $m$ crossings and the initial occupation of the sublevel set is known. Fewer weights allow smooth deformations on regular bands with more inverse branches. For normalized sublevel moments we give the optimal single-level exponent $1/m$ and its sharp constant. This estimate applies after moment inversion. An illustration using a helium-4 dispersion gives a 307 parts-per-million normal-density contrast at 0.70 K. Enforcing coincidence at measured wave numbers reduces it to 2.88 or 0.039 parts per million in two specified families. In the chord model five narrow energy intervals require four interior boundaries instead of two. The construction distinguishes exact nonuniqueness from the much more restrictive question of experimental detectability.}
+\keywords{Superfluid helium, normal density, inverse dispersion, calorimetry, moment problem}
+\maketitle
+
+\section{What is missing from a density of states?}
+An acoustic dispersion that increases strictly with wave number can be reconstructed from its integrated density of states if the radial phase volume is known. The occupied radii at a given threshold form a ball, and its volume gives its radius. In superfluid helium the maxon and roton change this geometry. A sphere and a separated shell may contribute at the same energy. A volume measurement then leaves open where the shell lies.
+
+The inversion of heat capacity for a density of states has both analytic and regularized numerical formulations \cite{ming,hague}. The measured elementary excitations of helium have also been used to calculate the specific heat and normal density in the forward direction \cite{godfrin}. Our question comes after energy inversion. If the density of states were known exactly, what freedom would remain to assign energies to momenta, and which further observation could remove it?
+
+There are close mathematical precedents. In the Abel problem for isoperiodic potentials a common displacement of inverse branches preserves their separation \cite{abel}. Finite Markov moment problems recover step boundaries from signed power sums \cite{gosse,runborg}. Sign-matching polynomials also occur in moment comparisons for mixtures and discrete distributions \cite{moitra2010,wu2019}. We adapt that argument to sublevel indicators. The volume coordinate, observable weights and admissible level sets matter here. In particular an isotropic radial shear can have a definite effect on the normal density although every energy-only statistic is unchanged.
+
+We give a localized construction, a global uniqueness theorem and a matching local obstruction. The accompanying stability bound is stated in terms of errors \emph{after} sublevel moments have been recovered. This qualification is important because continuation from a measured temperature interval is ill-conditioned. An example using the helium dispersion shows how imposing momentum anchors can greatly diminish an exact model ambiguity.
+
+\section{Thermal observables and energy inversion}
+% C01
+Let $k$ be the numerical wave number in \AA$^{-1}$ and $E(k)=\epsilon(k)/k_B$ in K. We assume one temperature-independent isotropic excitation per wave vector on $0\le k\le k_c$. The dispersion is continuous, bounded and nonnegative, with $E(0)=0$ and positive energy away from the origin. Define the radial measures by
+\begin{equation}
+ \mu_j(A)=\int_0^{k_c}{\bf1}_{A}(E(k))\,k^{2+2j}\dd k,\qquad j=0,1,\ldots .
+ \label{eq:meas}
+\end{equation}
+For $n(z)=(e^z-1)^{-1}$ write $W(z)=n(z)[1+n(z)]$ and $g(z)=z^2W(z)$. The frozen isochoric heat per volume and the Landau normal mass density \cite{godfrin} are
+\begin{align}
+ c_V(T)&=\frac{10^{30} k_B}{2\pi^2}\int g(E/T)\dd\mu_0(E),\label{eq:cv}\\
+ \rho_n(T)&=\frac{10^{50}\hbar^2}{6\pi^2 k_BT}
+                 \int W(E/T)\dd\mu_1(E).\label{eq:rho}
+\end{align}
+These yield J m$^{-3}$ K$^{-1}$ and kg m$^{-3}$, respectively. The inverse length conversion is cubed in the mode count and squared again for momentum. The factor $1/3$ in the second expression is the angular average of a squared direction cosine. We assume $\int E^{-2}\dd\mu_1<\infty$, as holds for a linear sound arm.
+
+\begin{prop}\label{prop:thermal}
+For the continuous frozen branch on a known finite radial interval, with bounded nonnegative energy, an exact $c_V$ curve on any open interval of positive temperatures determines $\mu_0$. If $E>0$ for $k>0$ and $\int E^{-2}\dd\mu_1<\infty$, an exact $\rho_n$ curve determines $\mu_1$.
+\end{prop}
+\begin{proof}
+Set $\beta=1/T$. After removing constants, $c_V$ and $\rho_n/T$ both take the form $\int g(\beta E)\dd\nu(E)$ with $\nu=\mu_0$ and $E^{-2}\mu_1$, respectively. These are finite measures of compact support. The function $g(z)=[z/(2\sinh(z/2))]^2$ has a removable singularity at zero. Its integral is real analytic on the positive axis and in a neighborhood of zero. Equality on the given interval therefore extends to the power series at zero. The constant coefficient is one and the coefficient of $z^{2j}$ is $-(2j-1)B_{2j}/(2j)!$ for $j\ge1$, nonzero by the even zeta values. This follows by differentiating the series for $n$. Equality of all even moments implies equality of the measures since polynomials in $E^2$ are uniformly dense in continuous functions of nonnegative $E$ on a compact interval. Multiplication by $E^2$ recovers $\mu_1$ in the second case.
+\end{proof}
+
+For a strictly increasing branch, $\mu_0([0,t])=k(t)^3/3$ inside its range. The same data for a shell bounded by $\ell(t)$ and $r(t)$ give only $(r^3-\ell^3)/3$ after subtracting any known exterior contribution. The additional weight in Eq.~\eqref{eq:rho} gives $(r^5-\ell^5)/5$. This simple distinction guides the construction.
+
+\section{A radial shear with a strict response sign}
+% C02
+On the segment $[a,b]$, $a>0$, take a continuous dispersion with finitely many piecewise $C^1$ monotone pieces, allowing flat portions. Both endpoint energies must lie above a compact band $J\subset(0,\infty)$. Let $B$ be a continuously differentiable nonnegative bump supported on $J$. Within the segment define
+\begin{equation}
+ K(k)^3=k^3+sB(E(k)),\qquad \widetilde E(K(k))=E(k),
+ \label{eq:shear}
+\end{equation}
+using the identity outside. The amplitude $s$ has the units of $k^3$. We require positive radicand and an increasing, piecewise smooth map with derivative bounded away from zero. For $a>0$ these hold at sufficiently small $|s|$ if the slopes are bounded.
+
+\begin{theorem}\label{thm:sign}
+Under these segment and integrability assumptions, take $B\ge0$ of class $C^1$ supported in $J$, and $s$ such that the radicand on the segment is positive and $K'$ has a positive lower bound there on each smooth piece. The resulting increasing map in Eq.~\eqref{eq:shear} preserves $\mu_0$. If a set of regular levels of positive length with $B(t)>0$ has nonempty open sublevel components in the segment, then $\widetilde\rho_n(T)-\rho_n(T)$ has the sign of $s$ for every $T>0$ in the frozen model.
+\end{theorem}
+\begin{proof}
+For a continuous energy test $F$, substitution gives
+\begin{equation}
+ \Delta\int F\dd\mu_0=\frac{s}{3}\int_a^b F(E(k)) B'(E(k)) E'(k)\dd k .
+\end{equation}
+The last integral is the difference of a primitive of $F B'$ evaluated at the endpoint energies. It vanishes because both energies are above the band. Continuous tests determine the measure, so equality also holds for integrable tests.
+
+At a regular level $t$ inside the band, each sublevel component in the segment has two endpoints $\ell<r$. Its contribution to the change of $\mu_1([0,t])$ is
+\begin{equation}
+ \frac{(r^3+D)^{5/3}-(\ell^3+D)^{5/3}-r^5+\ell^5}{5},
+ \qquad D=sB(t).
+ \label{eq:sign}
+\end{equation}
+At $D=0$ this is zero. Its derivative is $[(r^3+D)^{2/3}-(\ell^3+D)^{2/3}]/3>0$. All components contribute with the same sign. Outside the support the sublevel endpoints are unchanged. The cumulative difference vanishes at the extremes. Integration by parts against the strictly decreasing $W(t/T)$ now gives the stated sign, including strictness under the positive-length condition.
+\end{proof}
+
+The first variation of the cumulative moment is $\sum B(t)(r^2-\ell^2)/3$. It emphasizes the width of the shell in squared momentum. Neither the acoustic slope nor the roton gap, the local dispersion about the minimum or the cutoff needs to change. A local effective mass defined by a smooth minimum is then unchanged. An effective mass obtained by fitting across a wider interval need not be. Every normalized energy histogram, including the mass of every sliding energy window, is identical because its integrals use only $\mu_0$. This equality holds even with unlimited calorimetry. Ambiguity caused by finitely many heat readings is a distinct inverse problem.
+
+\section{How many momentum weights suffice?}
+% C03 C04
+For a threshold $t$ consider the indicator of $\{k:E(k)\le t\}$. A crossing means an internal change of this indicator, ignoring null sets. A tangential contact alone does not contribute. Assume that almost every threshold has at most $m$ changes for each candidate and the two indicators start in the same state at the origin. For the acoustic spectra considered here they start occupied at positive thresholds.
+
+\begin{theorem}\label{thm:global}
+Let $m\ge1$ be an integer. Compare continuous nonnegative dispersions on the same finite $[0,k_c]$. For almost every threshold assume both indicators are step functions up to null sets, with the same initial state and at most $m$ internal changes each. Equality of $\mu_0,\ldots,\mu_{m-1}$ determines the dispersion in this class. More quantitatively, put $x=(k/k_c)^2$, $\dd\lambda=\sqrt{x}\dd x/2$ and let $A,B$ be the two sublevel sets in $x$. Define
+\begin{equation}
+ \delta(t)=\max_{0\le j<m}
+ \left|\int_0^1 x^j({\bf1}_A-{\bf1}_B)\dd\lambda\right|.
+ \label{eq:delta}
+\end{equation}
+At such a level write $w=\lambda(A\triangle B)$. If the indicator difference is nonzero, let $d$ count changes of sign after zero portions are deleted. Then $d\le m-1$ and
+\begin{equation}
+ w^{d+1}\le 4^d\delta(t),\qquad
+ w\le 4^{1-1/m}\delta(t)^{1/m}.
+ \label{eq:stability}
+\end{equation}
+For the single-level problem the exponent and its uniform constant in the second inequality are sharp.
+\end{theorem}
+\begin{proof}
+A nonzero run requires at least one crossing from the common initial state. Passing from a positive to a negative run or conversely requires a change in both indicators. Thus $1+2d\le2m$ unless the difference vanishes. Choose one root in each separating gap, allowing a shared boundary as a root. A product $P$ of the corresponding linear factors, with a suitable overall sign, has the sign of the difference wherever it is nonzero away from the roots. Its coefficient norm in $\ell^1$ is at most $2^d$.
+
+Write $S=A\triangle B$. The integral of $|P|$ over $S$ against $\lambda$ is at most $2^d\delta(t)$. Compress gaps by $F(x)=2\lambda(S\cap[0,x])$. This map is 1-Lipschitz since the density is at most $1/2$, and it sends $2{\bf1}_S\dd\lambda$ to Lebesgue measure on $[0,2w]$. Replacing each root $z_i$ by $F(z_i)$ can only reduce the corresponding distance. Thus
+\begin{equation}
+ 2^d\delta(t)\ \ge\ \frac12\int_0^{2w}\prod_{i=1}^d|u-F(z_i)|\dd u
+ \ \ge\ \frac{w^{d+1}}{2^d}.
+\end{equation}
+The last step is the monic minimum in $L^1$, proved in Appendix~\ref{app:sharp}. Since $w\le1/3$, the first estimate implies the second. With no sign change $w$ equals the absolute zeroth error, covering $m=1$. The case $w=0$ is immediate.
+
+The normalized moments in Eq.~\eqref{eq:delta} are the cumulative measures divided by $k_c^{3+2j}$. Agreement at almost every level implies agreement of the maps almost everywhere by integrating the indicator differences over $t$, and hence everywhere by continuity.
+\end{proof}
+
+This is a weighted, ordered-boundary version of a moment argument. It permits different counts. Coalescing boundaries have no minimum separation requirement. For a plateau, count changes of the indicator with the plateau included at its energy, rather than counting points of equality. An isolated contact makes no change. Even if the hypotheses fail on exceptional levels, the almost-everywhere argument still applies. Without a common initial state, two opposite half-intervals cut at a median of $\lambda$ already have equal mass for $m=1$. It gives no stability estimate from errors in temperature curves to errors in Eq.~\eqref{eq:delta}. The map from thermal data to sublevel moments is an additional step.
+
+\subsection{Why fewer weights can fail}
+Suppose a compact regular energy band has $m$ separated, positive, smooth inverse radii $k_i(t)$, with nonzero derivatives. For the first $r$ moments the Jacobian in these radii has columns
+\begin{equation}
+ \sigma_i k_i^2(1,k_i^2,\ldots,k_i^{2r-2})^{\mathsf T},
+ \qquad \sigma_i\in\{-1,1\},
+\end{equation}
+where $\sigma_i$ records the orientation. Every $r$-column minor is a nonzero multiple of a Vandermonde determinant. Keep all exterior contributions and orientations fixed. For $1\le r<m$ perturb $m-r$ arms by smooth functions supported strictly inside the band. The implicit function theorem solves for the remaining arms while preserving the signed radial moments. Compactness and separation permit a common small neighborhood, and local solutions agree there by uniqueness. Sufficiently small $C^1$ perturbations preserve order and derivative signs. They vanish near both band ends, so the inverse functions glue to the old ones and define a genuine dispersion. This establishes functional nonuniqueness, beyond a count of unknowns.
+
+For $r=0$ arbitrary small interior deformations are possible. For two arms surrounding a single occupied component, subtract the known exterior and fix $A=r^3-\ell^3>0$. The remaining quantity $(\ell^3+A)^{5/3}-\ell^5$ increases strictly for $\ell>0$, so one scalar solve recovers both radii. For three arms the pair of curves leaves a free function. If one common inverse arm and its orientation are known, its crossing uses one change in each indicator without initiating or reversing a nonzero difference. Removing it from the crossing budget reduces the required number of moments by one. In particular a known acoustic arm and two exact thermal curves suffice in a three-arm region. A single acoustic slope provides less information than the whole arm.
+
+\section{Helium illustration and constraints}
+% C05 C06
+We use the all-range saturated-vapor-pressure composite accompanying the dispersion study of Godfrin et al.~\cite{godfrin}. We connect its 1727 nodes by chords through $k_c=3.6$~\AA$^{-1}$ and convert meV to kelvin by the ratio $1.602176634\times10^{-22}\,\mathrm{J}/k_B$. For $1.5\le k\le2.2$~\AA$^{-1}$ choose
+\begin{equation}
+ u=\min(1,\max(0,(E-8.7)/1.6)),\qquad B(E)=[4u(1-u)]^3 .
+ \label{eq:bump}
+\end{equation}
+Energies in this expression are numerical in K. The segment endpoints have energies 12.047 and 11.783 K, both above the upper band edge. For $|s|=0.01$~\AA$^{-3}$ a conservative lower bound on $\dd(K^3)/\dd(k^3)$ is 0.8247. Figure~\ref{fig:disp} shows how a small displacement in momentum can produce a visible fixed-momentum energy change.
+
+\fig{dispersion}{Composite and sheared dispersions at $s=0.01$~\AA$^{-3}$. (a) Only the shaded energy range within the displayed segment is modified. (b) Energy difference evaluated at fixed momentum by inversion of the map. Dots sample the calculated difference at measured wave numbers. They are not residuals of a fit.}{fig:disp}
+
+At 0.70 K the model gives $c_V=1394.51$ J m$^{-3}$ K$^{-1}$ and $\rho_n=0.032203$ kg m$^{-3}$. The relative changes of normal density are $+30.725$ and $+307.197$ parts per million (ppm) for $s=0.001$ and 0.01~\AA$^{-3}$. At the latter magnitude a negative shear gives $-307.308$ ppm. Integrating directly in the transformed coordinate after numerical inversion agrees with a Jacobian calculation to within $1.6\times10^{-15}$ relative at six tested temperatures. The exact identity follows from Theorem~\ref{thm:sign}, independently of those checks.
+
+\fig{response}{(a) Sublevel volume $V_0=\int_{1.5}^{2.2}{\bf1}_{E\le t}k^2\dd k$ for the composite and the positive 0.01~\AA$^{-3}$ shear. Coincident symbols are expected. (b) Signed density change in the frozen model. Legend values are $s$ in \AA$^{-3}$. The change becomes small at low temperature because the modified band is gapped.}{fig:response}
+
+The 201-level check encounters four crossings in the segment at just three levels. Splitting at every distinct vertex energy resolves five exceptional intervals covering 0.03829491 K, or 2.3934\% of the band by length (Fig.~\ref{fig:counts}). There are four interior and five full-curve crossings there. Elsewhere at regular levels there are two and three, respectively. The usual two-boundary inversion after subtraction of the exterior works only in the latter case. Its earlier check at 198 sampled levels recovered the inner radius within $5\times10^{-13}$~\AA$^{-1}$. The response sum in Eq.~\eqref{eq:sign} includes every component in either case.
+
+\fig{crossings}{Energy intervals with an additional sublevel component in the modified segment. (a) Full band. (b,c) Enlargements of the five chord intervals. Upper ticks mark sampled levels and dots mark chord hits. Vertical strokes mark intervals narrower than 3 mK in (a). The shape-preserving cubic (PCHIP) retains the chord counts. An ordinary cubic adds turns, so the interval lengths depend on interpolation.}{fig:counts}
+
+The ordinary cubic has eleven exceptional intervals covering 0.103236 K. Its narrowest is about $1.85\times10^{-8}$ K wide. Such features of interpolated data should not be identified with additional physical branches without independent evidence. The supplemental table gives exact scan coverage for the chord partition.
+
+\subsection{Coincidence at measured momenta}
+% C07
+The associated measured table provides 1010 momenta with finite reported widths. Even before deformation, the composite lies outside 111 of those marginal widths, with maximum absolute residual 5.20 widths. A positive 0.01~\AA$^{-3}$ shear moves 155 model energies by more than $10^{-10}$ K, with a maximum change of 23.75 mK or 1.46 reported widths. The number outside becomes 112. These comparisons have no joint coverage interpretation.
+
+We next impose exact coincidence between the two model curves at the measured sites. Split the energy band at every distinct interior energy taken there by the original segment. Use Eq.~\eqref{eq:bump} rescaled to each gap and multiply it by $(h/1.6)^p$, where $h$ is the numerical gap width in K. With 153 gaps and $p=1,2$, the 0.70 K changes fall to 2.882 and 0.0387 ppm. The first choice controls the bump slope but can require large curvature. The second controls its second derivative as well. Neither choice bounds the curvature of the entire empirical spectrum.
+
+\fig{anchors}{(a) Response for the unrestricted shear, the two gap scalings and a sampled limit of 10 K\,\AA$^2$ on added curvature at corresponding material points. Interpolation choices separate markedly in the last case. (b) A different calculation bounds the response for coincident anchors and a 10 K\,\AA$^2$ bound on curvature of the difference at fixed momentum. Centering uses equality of the radial energy measures.}{fig:anchors}
+
+A useful bound applies to any equal-measure pair with common anchors $k_i$. Suppose the fixed-$k$ energy difference has absolutely continuous derivative with $|\Delta E''|\le M$ on each gap, is zero outside the anchored region, and both energies exceed $E_a$ wherever they differ. Comparison with a parabola bounds $|\Delta E|$ by $M(k-k_i)(k_{i+1}-k)/2$. Since $\int k^2\Delta W\dd k=0$, the factor $k^2$ multiplying this integrand in the normal response can be replaced by $k^2-c$ for any constant $c$. With $A_T$ the prefactor in Eq.~\eqref{eq:rho} and $G_T=|W'(E_a/T)|/T$,
+\begin{equation}
+ |\Delta\rho_n|\le\frac{A_TG_TM}{12}
+ \sum_i k_{i+1}^2(k_{i+1}-k_i)^3
+       \max_{j=i,i+1}|k_j^2-c| .
+ \label{eq:anchor}
+\end{equation}
+The derivative magnitude decreases with energy. Integrating the quadratic bound proves Eq.~\eqref{eq:anchor}. For $E_a=8.7$ K, $M=10$ K\,\AA$^2$ and the measured sites plus segment endpoints, the bound at 0.70 K is 14.43 ppm for $c=0$ and 2.389 ppm for $c=3.0625$~\AA$^{-2}$, normalized by the reference density (Fig.~\ref{fig:anchors}). This is a conditional estimate. Sampled material-point curvature is a different restriction.
+
+\section{A smooth three-arm example}
+% C08
+In dimensionless units take $E(k)=k[(k^2-4)^2+1.5]$ on $[0,3]$. The derivative has two positive zeros and levels $4\le t\le8$ have three simple inverse radii. Increase $k_1^3$ by $0.0005[4u(1-u)]^3$ with $u=(t-4)/4$. Solve for the other arms by preserving the signed third and fifth powers with signs $(+,-,+)$. This bump glues with two continuous derivatives. The local theorem also permits infinitely differentiable bumps.
+
+\fig{branches}{(a) Changes of the three inverse radii of the analytic reference curve. The first two enclosed moments are preserved, but the third changes. (b) Largest normalized moment error for alternating intervals centered as a group at $x=1/2$, with boundaries at rescaled cosine nodes. Slopes approach $m$. Appendix~\ref{app:sharp} uses a different family near $x=1$ to attain the optimal constant. The example concerns recovery at a level and imposes no condition on the noise of a thermal measurement.}{fig:branches}
+
+At 401 sampled levels, the maximum absolute residuals of the two enclosed moments are $4.2\times10^{-15}$ and $2.5\times10^{-14}$ or smaller. The seventh-power moment divided by seven changes by as much as 0.00194, while the first radius changes by up to 0.00131 (Fig.~\ref{fig:branches}). The implicit construction establishes existence for sufficiently small perturbations. The grid calculation checks a particular amplitude.
+
+\section{Experimental meaning and conclusions}
+A normal-density measurement can break a degeneracy that cannot be resolved by more precise energy-only information. Its power depends on the number of unknown inverse branches. Two exact curves determine a shell with known exterior, whereas three free arms require additional information. An independently resolved arm over a three-crossing band can supply that information. After energy inversion, a third weight $k^6\dd k$ would suffice for three free boundaries. In the exceptional intervals four boundaries remain even with the acoustic branch fixed. The successive-weight criterion there calls for both $k^6\dd k$ and $k^8\dd k$ in addition to the first two weights. We know of no direct thermal measurements providing these higher moments.
+
+For the helium illustration the most consequential change is caused by specifying which momenta are fixed. The large free contrast is reduced by several orders of magnitude under one plausible regularity scaling. A precision experiment would need the covariance of the dispersion data, control of temperature-dependent spectrum changes and a response calibration at the scale of the remaining difference. Converting normal density into a second-sound prediction additionally requires consistent entropy, heat capacity, total density and a justified hydrodynamic regime. We leave that conversion open.
+
+The exact result is therefore a distinction between information about energies and information about radii. The first fixes the radial volume of all sublevel sets. The second resolves progressively more of their geometry. The number of branches sets a sharp obstruction in the unrestricted regular class, and closeness to a turning point limits the stability of reconstruction even after the energy measures are known.
+
+\begin{appendices}
+\section{Sharpness for one sublevel set}\label{app:sharp}
+Let $d=m-1$. The classical monic $L^1$ extremal polynomial on $[-1,1]$ is $2^{-d}U_d$ \cite{foucart2019}. We recall the argument to fix the normalization. Indeed, with $u=\cos\theta$, the sign of $U_d(u)$ is that of $\sin((d+1)\theta)$. For $j<d$ the product $\sin\theta\cos^j\theta$ has only lower sine frequencies. The sign therefore annihilates all lower degrees under integration in $u$. Testing any monic polynomial against this sign gives the same value $2^{-d}\int|U_d|=2^{1-d}$, attained in absolute integral by the stated polynomial. Scaling proves the lower bound used above.
+
+To see why the constant is sharp, take $c=1-2h$ and $x=c+hu$, $-1<u<1$. Let $s_z$ alternate between $-1$ and $1$ at $d$ ordered interior roots $z_i$, ending positive. Outside the interval set the indicator difference to zero. Starting occupied, flip one indicator at the left edge, both at each root and the other at the right edge. Choose the first flip to give the required sign. Each indicator uses $m$ changes. Continuous dispersions realize these crossings at one regular level.
+
+Prescribe raw errors $(-1)^{d-j} b h^{d+1}$ for $0\le j\le d$. Expanding centered moments gives the equivalent system
+\begin{equation}
+ \int_{-1}^1 u^j s_z(u)\frac{\sqrt{c+hu}}{2}\dd u
+ =(-1)^{d-j}(1+c)^j b h^{d-j}.
+\end{equation}
+At $h=0$ use the roots of $U_d$ and $b=4^{-d}$. The first $d$ equations have an invertible root Jacobian (a Vandermonde matrix with nonzero signed column factors), and only the last equation has a nonzero derivative in $b$. The implicit function theorem gives ordered roots and positive $b$ for small $h>0$. Thus $w/h\to1$ and $\delta/h^m\to4^{1-m}$, attaining the limiting constant. For $m=1$ equality holds directly. This sharpness concerns one level, with no assertion about errors in the original thermal curves.
+\end{appendices}
+\bibliography{references}
+\end{document}

@@ -1,0 +1,6 @@
+Object,Score peak,Exchange bracket,Exchange
+Moving target,---,.70--.71,.701594
+Spline,.70,.75--.76,.750453
+Chebyshev,.68,.75--.76,.750049
+Gaussian RBF,.71,.73--.74,.737667
+Frozen sliding,---,---,.696850

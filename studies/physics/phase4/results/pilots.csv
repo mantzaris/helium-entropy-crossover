@@ -1,0 +1,13 @@
+control,method,accepted,grid,start,end,global_t,local,num_local,missing,max_regional_pct
+population_only_pilotfixed_060,rbf,6,7,50,90,65,,,70,50.08121327343251
+population_only_pilotfixed_070,rbf,7,7,50,90,65,,,,50.989965993298917
+population_only_pilotfixed_080,rbf,7,7,50,90,80,,,,48.357190739777344
+population_multiplier_pilotactual_ascending,rbf,6,7,60,90,80,,,50,43.587970798464426
+population_multiplier_pilotactual_descending,rbf,6,7,60,90,80,,,50,43.587970798464426
+population_multiplier_pilotactual_pooled,rbf,6,7,60,90,80,,,50,43.587970798464426
+population_multiplier_pilotdouble_ascending,rbf,7,7,50,90,60,,,,67.610506303284652
+population_multiplier_pilotdouble_descending,rbf,7,7,50,90,75,,,,67.482058412940688
+population_multiplier_pilotdouble_pooled,rbf,7,7,50,90,60,,,,67.610506303284652
+population_multiplier_pilothalf_ascending,rbf,6,7,50,90,70,,,60,52.145479972997066
+population_multiplier_pilothalf_descending,rbf,6,7,50,90,70,,,60,52.145479972997066
+population_multiplier_pilothalf_pooled,rbf,6,7,50,90,70,,,60,52.145479972997066

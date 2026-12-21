@@ -1,0 +1,146 @@
+\topic{A23 / Spin control}{Which observations does a reversal explain?}
+\fig{MATH-P3-F03}{Historical calculation. A is the energy-only branch. B and C each impose just the two displayed equilibrium tables per comparison. D is a narrower-class compatibility check. See MATH-P6-F01 for all-table feasibility. Negative lower endpoints in B allow reversal.}
+\sub{Specify the experiment before counting}
+In A14 the exponents have integer numerators $-B(2z)^2+2F(2z)$ over 80, with $b=B/20$ and $f=F/20$. Of 91 settings, 87 meet the cell floor. Sort by decreasing Shannon score. Keep original order within the two equal multisets. Use $S_i-S_{i+1}$ for each zero-based comparison. The earlier scores and ordering agree to $2\,10^{-14}$ in nats. The fitted trace scores have a different scale.
+\tab{\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}\toprule
+Equilibria required&Both signs&Positive only&Tied\\\midrule
+Pair alone&72&12&2\\
+All 87&32&52&2\\\bottomrule\end{tabular*}}
+The 12 protected signs persist by inclusion. Of the original 72, exactly 40 now have strictly positive lower bounds. Cases 10 and 36 are permutations. For case 50 compare $(b,f)=(.5,.1)$ and $(.4,.4)$, for 68 compare $(.5,.45)$ and $(.05,.55)$. Their positive Shannon gaps are $.002250966$ and $.006695791$ nats. The sign certificates use the same moment columns and curvature limits in both rows.
+\rowref{Scope}{The physical ensemble generates the observations. The inverse class allows other explanations. Joint compatibility with all observed tables is imposed separately for each contrast.}
+
+\topic{A24 / Signed certificates}{Certifying the spin order without trusting a solver}
+\sub{Finite support calculation}
+Use $m=1/5,L=6,R=29/5$, $n=(1,-3,3,-1)$, $x$ the sorted common knots with endpoints, and $D(x)=\int_0^x\kappa$. On each gap $I$ let $h=|I|$, $r=\Delta D/h$. The rows $B$ are 1 and $\sum_{p_i>t}n_i$ for each table, constant on $I$. Thus $\sum_I B_I h r=(1,0,\ldots,0)$ by stationarity. Repeated probabilities add their coefficients. There are 316 distinct internal knots and 80 nonzero independent stationarity rows for all 87. Preserve physical cell order in $n$.
+For $\sigma=\pm1$, set $K=\sigma(C_q-C_p)$ with $C$ as in A17. Move excess curvature to the more favorable end of each gap. With $K_c$ the midpoint value, the exact objective to maximize is the sum of
+\[
+ hK_c r+\frac{|K'|h^2}{2R}(r-m)(L-r),\qquad m\le r\le L.
+\]
+This concave quadratic supplies proposals. Blend by $10^{-7}$ toward a strictly feasible reference with curvature $.2/u$ between the extreme probabilities and constant elsewhere to normalize. Only its interval means are used. Repair cumulative drops by rational elimination of the stationarity equations. Check the repaired numbers independently.
+\sub{Existence at the true Gibbs probabilities}
+Store integer cumulative drops over $J$ and prices over $U=10^{28}$. Two distinct rational exponential bounds enclose each probability within $2/U$ of its stored knot. Equal normalized exponents up to permutation certify equal knots. All distinct intervals are disjoint. Endpoints, $D(0)=0,D(1)=1$ and $n^\top D(p)=0$ hold exactly. Put curvature 6 on a block of length $(5\Delta D-h)/29$ and $1/5$ elsewhere. Strict length tests include $\pm4/U$ in $h$. At true knots, change the block lengths by at most $4/(29U)$ and keep the same end. The drop constraints therefore stay exact.
+The hinge changes by at most $16/U$ uniformly. Each of at most 317 blocks moves its two endpoints by less than $3/U$ each. Since $|K|\le1$ at the true inputs, the loss is at most $(16+6R\cdot317)/U<10^{-19}$. Subtract $10^{-19}$ from the rational integrated primal.
+\sub{One-sided dual and input rounding}
+For any prices $\lambda$ put $W=K-\lambda^\top B$. An upper bound is $\lambda_0+\int(mW+RW_+)$. Integrate affine pieces split at exact zeros. Each of at most 80 step rows has total jump at most eight. With $|\lambda_j|<10^6$, the change is at most $6(16+2\cdot80\cdot8\cdot10^6)/U<10^{-15}$. Add $10^{-15}$. The largest side gap is $1.074\,10^{-9}$ for pairs and $1.894\,10^{-10}$ for all tables. The sign floor is $10^{-9}$, far below all nonzero margins.
+\rowref{Reader}{\code{spincheck.py} verifies all 336 sides with integer and rational operations. It bounds positive exponentials by series with geometric tails and checks Shannon order by the series for $\log x=2\operatorname{atanh}[(x-1)/(x+1)]$ after binary range reduction.}
+
+\topic{A25 / Noiseless design}{The endpoint constraint can move a probe}
+\sub{Exact budget theorem}
+Start with exact $G_0'(x)=1/2-x$ at all table knots and endpoints and any additional initial knots. Assume $G_0$ is compatible, $m+L=2$, $m<1<L$, and no further value constraints. Let $h_i$ be the gaps and $b_i$ the differences in counts above each gap. A probe returns an exact derivative at one point. Minimize the worst possible final contrast diameter over strategies with $k$ probes. With $k_i$ nonnegative integers the optimum is
+\[
+ W_k=\frac{R}{4}\min_{t\in\{b_i\}}\ \min_{\sum_i k_i=k}\sum_i\frac{|b_i-t|h_i^2}{1+k_i}.
+\]
+\sub{Lower bound against adaptation}
+Answer every query with the quadratic slope. This path is feasible for every strategy. Write $d_{ij}$ for the final sublengths. The A02 increments have centers at the quadratic increments, with radii $R d_{ij}^2/8$. Their deviations sum to zero. Maximize the centered contrast, then reflect deviations for the minimum. The balance price from A03 gives width $(R/4)\min_t\sum_{ij}|b_i-t|d_{ij}^2$. A weighted median is a minimizer and can be chosen among the original counts. Since $\sum_j d_{ij}^2\ge h_i^2/(1+k_i)$, no adaptive strategy beats $W_k$.
+\sub{Matching upper bound}
+At any fixed price $t$ the gain from adding one more point to gap $i$ is proportional to $|b_i-t|h_i^2/[(1+k_i)(2+k_i)]$. Each list is decreasing. Take the largest available gain until the budget is spent. This selects the largest $k$ gains from the union, breaking ties consistently. Compare the finitely many prices. Within each gap use equal spacing for the chosen allocation. Whatever the answers, increment widths cannot exceed the quadratic widths. The difference of two feasible increment vectors sums to zero, so its contrast is bounded at the chosen price. This proves attainment without adaptation. It does not prove submodularity of arbitrary fixed locations.
+\sub{Two failure tests}
+For $p=(.9,.1)$ and $q=(.5,.5)$ the two active gaps have lengths $.4$ and counts $-1,+1$. Initially $t=0$ works and the width is $.08$. Split the first at $.3$. The two tails of length $.1$ cannot absorb the imbalance at both extrema. A price of 1 gives $(.02+2\cdot.08)/4=.045$, below the uncentered $.06$.
+Add the initial grid $.10,.15,\ldots,.90$. With 64 new readings, the best active-only result is $1/500$ at $t=0$. For $t=\pm1$ the untouched tails alone cost $.005$. Allowing eight readings per tail and six in each of eight gaps on one side gives $1/504$ at $t=-1$. The other side follows by symmetry. Check all prices in \code{exact6.py}.
+
+\topic{A25b / Design controls}{Which older design statements survive?}
+\fig{MATH-P3-F04}{The earlier fixed-slope comparisons remain valid on their stated examples. A uses the four-cell case. B includes finite polygon errors in the presence of noise. C approaches the mesh and derivative-error constants together. D uses the planted top two states of 30 graphs.}
+\sub{Four equal active gaps}
+Each of the four active gaps in A04 has length $1/16$. The unused interval $[15/32,1]$ can restore balance in the active-gap plans displayed here. At a nonzero price $\pm1$, the alternate allocation cannot improve the four-cell optimum. Indeed the necessary coefficient $\sum_i h_i\sqrt{|b_i-t|}$ is at least $3/4$ from the zero-count gaps alone. Cauchy gives width at least $(3/4)^2/[4(9+k)]$, exceeding the active strategy. Distributing the probes evenly over four gaps costs at most $1/[64(k+1)]$. At $k=0$ use the exact $1/256$. With four midpoint readings the width is $1/512$.
+\sub{Noisy and empirical controls}
+The original graph experiment used known leaders to choose readings. One targeted slope left 33 possible leaders across 30 graphs, three left 30. Its design uses information absent in a general inverse problem. Under uncertain readings, the quadratic answer still supplies a lower bound but subgap means are no longer fixed. A07b and A10 give stability estimates. The noiseless theorem does not transfer without further work.
+
+\topic{A26 / Anchoring}{Evaluating an anchor differs from measuring its slope}
+\sub{Two sharp answers}
+Use A04 with exact quadratic slopes at the original knots and endpoints. Normalize at $a=.5$ by subtracting the chord and dividing by $D=G(1/4)-G(1/2)/2$. The numerator $N=S_G(p)-S_G(q)$ is unchanged because the masses agree. All probabilities are below $a$. Strong concavity implies $D\ge ma^2/8>0$.
+\tab{\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}\toprule
+Information at $1/4,1/2$ & $|N|$ attained & $D$ there & extrema of $N/D$\\\midrule
+Extra quadratic slopes&$1/512$&$125/4096$&$\pm8/125$\\
+Values used in ratio only&$1/512$&$499/16384$&$\pm32/499$\\\bottomrule\end{tabular*}}
+Earlier code supplied the two extra slopes. Adding names to the grid for function evaluation alone does not add these data. The numerical difference is small but the two experiments have different feasible sets.
+\sub{A one-dimensional primal and dual proof}
+Use $y=32u$, $E=32(G'-G'_0)$. Then $|E'|\le1/2$, $E$ vanishes at measured knots and $\int E=0$. Let $b(y)$ be the A04 count difference, $a(y)=1/2$ below 8, $-1/2$ from 8 to 16, and zero above. For sign $s$ and proposed positive radius $\tau$,
+\[
+ 1024(sN-\tau D)=-32\tau+\int_0^{32}(sb-\tau a)E\,\dd y .
+\]
+On each gap $[l,r]$ between measured knots set $H(y)=\int_y^r(sb-\tau a)$. Integration by parts gives $\int HE'$. Subtract any constant $c$ from $H$ since $\int_l^r E'=0$. Thus the integral is at most $\tfrac12\int_l^r|H-c|$.
+Use $c=H(l)/2$ in ordinary gaps. When the two extra slopes are absent use $\tau/4$ on $[7,9]$ and 0 on $[15,32]$. Split each piece at zero after centering. For each row and both signs the sum of these triangle and trapezoid areas with factor $1/2$ is exactly $32\tau$. Choose $E'=\operatorname{sign}(H-c)/2$ except at ties. Each nonterminal gap returns to zero. The final free piece has $H=c=0$. Bring $E$ to zero over the next unit length and cancel its total integral with a tent of adjustable height on the remaining interval. Its available area is length squared divided by eight, exceeding the required correction. This attains the stated $N,D$ and both endpoints.
+\sub{Independent arithmetic}
+The four rational integrations and tent capacity tests are in \code{anchors.csv} and \code{exact6.py}. The A08 analytic contrast also agrees to $10^{-75}$ in absolute difference between the integrated curvature kernel and the trigonometric antiderivative at 80 decimal places. The exact sign comes from A08. The residual witnesses and prices agree on 161 exact budgets including the saturation point. A04 proves the continuum between them.
+
+\topic{A27 / Simultaneous comparisons}{A support test for a graph of requested orders}
+\sub{A relaxed theorem independent of optimality}
+For each sample $v$ let $x_v$ range in its own TV ball in a finite simplex. Use a single $G$ as in A17, with $0<m<1<L$. Edges $(v,w)$ request $S_v\ge S_w$. One vector per vertex must serve every incident edge. No smoothness or sharing between different vertices is required. Let $\mathcal S$ be the attainable vector of all scores.
+For fixed $\kappa$, A17 gives both endpoint scores at the steepest and flattest states. Every intermediate score is attained by continuity along the segment between these states, which remains in the ball. The product of the resulting intervals is attainable since balls are independent. Its lower and upper endpoints are linear functionals of $\kappa$ by the endpoint gauge. Thus the joint set of curvatures and score vectors is convex and compact in weak-star times ordinary topology. Indeed the curvature box with unit integral is weak-star compact, the constraints are integrals of bounded kernels and scores are bounded. Projecting gives compact convex $\mathcal S$.
+\sub{One mixture proves impossibility}
+Write $\lambda$ for nonnegative edge weights summing to one, $w_v$ for total weight leaving $v$ minus that entering it. By bilinear minimax the greatest simultaneous advantage equals
+\[
+ \max_{S\in\mathcal S}\min_{(v,j)}(S_v-S_j)
+ =\min_{\lambda}\max_{S\in\mathcal S}\sum_v w_v S_v .
+\]
+For each positive $w_v$ take the flattest allowed vector $r_v$, for a negative one the steepest. Ignore zero coefficients. The choice is best for every common curvature. Since $\sum w_v=0$, the common affine term cancels. Set $D=-\sum_v w_v C_{r_v}$ and $\alpha=(1-m)/R$. The inner maximum is exactly
+\[
+ m\int D+R\min_t\left\{\alpha t+\int(D-t)_+\right\}.
+\]
+To prove this, write $\kappa=m+Rf$, $0\le f\le1$, $\int f=\alpha$. For any $t$, $\int Df\le\alpha t+\int(D-t)_+$. Put $f=1$ above an upper quantile with mass $\alpha$, zero below, splitting its level set as needed. This attains equality.
+\sub{Interpretation}
+Nonnegative optimum is equivalent to a simultaneous weak ordering. Strict positivity is equivalent to strict margins on the finite edge set. Any one negative mixture bound rules out even ties. Taking $t=0$ gives a valid upper bound without using normalization. A collection of separate positive scores cannot prove joint feasibility. For the disjoint peak stars below, one peak and its rivals can be put at their favorable extrema for every edge simultaneously. Requiring moments, optimality or cross-path shared states can retain exclusions while removing witnesses.
+
+\topic{A28 / Coarse survey}{Reconstructing each decision and its denominator}
+\sub{Selection and independent arithmetic}
+Read the accepted flags, scores and TV percentages as decimals, then compare with the original survey table. In the coarse set 63 paths of 23 rows contribute 1,449 observations, of which 1,435 are accepted. Keep only strict local maxima between .30 and 1.10 K with both immediate neighbors accepted. Select the greatest, checking uniqueness at $10^{-12}$. At 18 atm Chebyshev and 19 atm spline the accepted maxima lie at .25 and .15 K, respectively, and there is no qualifying local maximum. Each of the other 61 selected peaks maximizes the accepted scores from .10 through 1.20 K. No interpolation bridges a missing state.
+\tab{\begin{tabularx}{\linewidth}{@{}Lrrr@{}}\toprule
+Sample unit&Count&Target dominance&Forced next rise\\\midrule
+Every local peak and its neighbor&101&53&43\\
+One peak per eligible coarse path&61&45&41\\\bottomrule\end{tabularx}}
+Of the 61, the other 16 target pairs have crossing partial sums. All 20 non-forced next comparisons admit both signs in the error model. Repeating after the $10^{-13}$ cut keeps the counts. The three fine paths never enter either row.
+\sub{Regions, rounding and the sign floor}
+Each reconstructed state has 1,930 nonnegative entries. Normalize its binary values by their exact dyadic sum. Compute integer prefixes and test dominance by cross multiplication, omitting only the final equality. For the TV tests distribute $10^{16}$ units by floored shares and largest remainders. Use the exact full-support transfer and clipping of A17, allowing fractional cap and floor levels. Check normalization, order, TV and nonnegativity. Restore original labels by undoing the sorting permutation. Dividing the supplied percentage by 100 gives radius $e$.
+Quantization is below $2.49\,10^{-14}$ in TV. Dropping cells below $10^{-13}$ removes less than $5.17\,10^{-12}$ mass. Add the assumed $10^{-10}$ numerical allowance and a decimal reserve. In the whole-path audit their sum is below $10^{-8}$. For that audit round scaled radii $se+10^{-8}$ upward for exclusions and $se-10^{-8}$ downward for constructions in units of $10^{-16}$. The triangle inequality justifies both containments conditional on the center allowance. The cushion cannot validate the physical error model.
+\sub{All accepted competitors}
+The historical next-only replay keeps the smaller A20 row-dependent cushion. Each full-path scale contributes 1,328 comparisons. For each one, compute the exact positive and negative areas in A17. A strict lower bound above $10^{-12}$ favors the rival. Two more selected peaks fail than with next-only comparison.
+\tab{\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}\toprule
+Path&Peak (K)&Decisive rival (K)&Next bound&Best bound\\\midrule
+6 atm Chebyshev&.35&.70&$-.00049044$&$.00062368$\\
+16 atm spline&1.05&.65&$-.01452553$&$.00100926$\\\bottomrule\end{tabular*}}
+\src{Bounds in normalized score units, rounded. The 43 full-path exclusions span 28 pressure and peak-temperature pairs. A nonpositive lower bound cannot certify possibility.}
+
+\topic{A29 / Constructive sharpness}{Matching witnesses and obstructions at five scales}
+\sub{Strict examples at inward radii}
+Use the flattest peak and steepest rivals. An initial curvature $k_0$ with jumps $\Delta_j$ at $a_j$ gives
+\[
+ G(x)=d_0 x-\tfrac12\left(k_0 x^2+\sum_j \Delta_j(x-a_j)_+^2\right),\qquad
+ 2d_0=k_0+\sum_j\Delta_j(1-a_j)^2 .
+\]
+Thus $G(0)=G(1)=0$. After the listed interior jumps switch to the indicated constant at $.25$. In each case $\int\kappa=1$ and every constructed probability is below $.25$.
+\tab{\begin{tabularx}{\linewidth}{@{}M{1.14in}rLr@{}}\toprule
+Example&$k_0$&Jumps before .25&Tail\\\midrule
+Common&$3/2$&$-1$ at .00250, $+1$ at .01400&$1273/1500$\\
+Separate&$1/2$&$+1$ at .00725&$843/1000$\\
+90 percent alternative&$1/2$&$+1$ at .00705&$12641/15000$\\\bottomrule\end{tabularx}}
+At nominal radii the common example wins strictly on 17 paths by at least $.00007936$. The 2 atm Chebyshev fit wins separately by more than $.00000220$. These minima examine all rivals. At 90 percent the 12 atm spline admits both separate examples. The audit used .00705, our first successful alternative used .00725.
+\sub{Dual contradiction at outward radii}
+Let $D_1=S(.55)-S(.70)$ for 2 atm Chebyshev and $D_2=S(1.10)-S(.55)$ for 5 atm spline, temperatures in K. At favorable outer extrema take $H_j=C_{\rm rival}-C_{\rm peak}$. Integrate $4H_1+H_2$, with positive and absolute negative areas $P,N$. A27 at $t=0$ gives
+\[
+ (4D_1+D_2)/5\le(3P-N)/10<-0.00011961.
+\]
+Thus at most 17 can win. At 90 percent use instead 12 atm spline (.50 versus .60) and 17 atm spline (.85 versus .55), with weights 25 and 7. No single generator puts both on top. The outward bounds and inner examples meet in every row.
+\tab{\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rrrrrr@{}}\toprule
+Radius (\%)&Next forced&Excluded&Separate&One rule&Weighted upper ($10^{-6}$)\\\midrule
+90&42&45&16&15&$-1.818$\\
+95&42&44&17&17&$-152.234$\\
+100&41&43&18&17&$-119.619$\\
+105&41&43&18&17&$-79.140$\\
+110&40&43&18&17&$-34.699$\\\bottomrule\end{tabular*}}
+\src{61 selected per row. Last column rounded to nearest, using the nominal weights except at 90. At 95 the 2 atm exception already fails separately. The lower witness at 95 and upper bound at 110 bracket every coordinatewise intermediate choice by set inclusion. This proves the entire plateau.}
+
+\topic{A30 / Verification record}{How to distinguish evidence from a replay}
+\sub{Sequence of checks}
+Independent programs and initial results were sealed before opening the two mathematics scripts in the author archive. The comparison numbers and suggested weights were already known. An isolated read-only model reviewer checked the mathematical reasoning. This was an adversarial calculation on shared definitions and data. It supplies neither a human referee report nor outside experimental validation.
+\tab{\begin{tabularx}{\linewidth}{@{}M{1.32in}L@{}}\toprule
+Record&What was repeated\\\midrule
+Finite examples&Exact affine integration, piecewise primal witnesses, 161 residuals, four anchor extrema, three joint margins and 51 design budgets. Separate LP check at fixed slopes.\\
+Spin&336 primal and dual bounds and 336 polygon and 336 conic controls. Read all certificates again with separate standard-library arithmetic. Check the 86 comparisons against the archived LP with sign reversed.\\
+Retrospective grid&Recount the 36 group-by-regime summaries. Keep all 25 failed numerical attempts. These are earlier solver rows, not fresh samples.\\
+TV paths&Test both masks on 101 local peaks, then all 6,640 coarse rivals across five scales. Repeat three saved fine pairs at both widths. Compare 305 path decisions and bounds, 61 crossing labels and 122 pressure errors.\\
+Replay&The two designated scripts reproduced all five stored CSVs. Repeating the path script on the confirmation tree reproduced its four tables identically. The independent 24 primary files and four comparison records also reproduced byte for byte.\\\bottomrule\end{tabularx}}
+\sub{Discrepancies with consequences}
+For spin the author script maximizes the second score minus the first. Its reversal support coincides with the negative of our lower endpoint. Its coarser LP brackets intersect the certified intervals within $10^{-10}$. The largest reconstructed residual is $3.75\,10^{-15}$. Our separate gap-cone control for case 26, negative objective with all tables, failed the $10^{-8}$ screen at $5.80\,10^{-8}$. An orthogonal basis reduced it to $1.07\,10^{-12}$. The raw failure stays recorded. Thirty-five all-table quadratic proposals returned reduced accuracy. The rational tests settle the signs independently.
+For paths the largest absolute difference between matching displayed certificate margins or rival bounds is below $1.1\,10^{-15}$. The two choices at 90 percent both succeed. Their difference has no effect on attainability. Only the supported arrays enter the direct fine check. The original coarse forward states and solver cannot be verified here.
+\sub{Evidence trail}
+Read the study decision, claim ledger and discrepancy record before reusing an illustration. The ledger uses physical PDF page numbers. Section labels such as A25b denote topics. The reproduction guide separates package-only checks from regeneration with authorized files. Pressure regression belongs to the physical study. No new pressure fits enter these counts.

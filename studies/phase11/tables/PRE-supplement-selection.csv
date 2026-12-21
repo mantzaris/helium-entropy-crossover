@@ -1,0 +1,6 @@
+Unit,Count,Dominance,Forced rise
+Selected spline,20,7,5
+Selected Chebyshev,20,20,18
+Selected Gaussian radial basis,21,18,18
+All selected,61,45,41
+All qualifying local maxima,101,53,43

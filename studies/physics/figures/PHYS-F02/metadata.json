@@ -1,0 +1,15 @@
+{
+  "caption": "The 2.50 atm frozen model compares all centers whose boxes fit in [0,5] and [7,10] K. Legends give Gaussian standard deviation. Panels A\u2013C use 1/64 K. B overlays total and sector-only heights. C pools heights before root finding. D divides the strongest outside competitor by a winning height at the root. The spread reflects origin and convention, with no inferred sampling distribution.",
+  "dpi": 310,
+  "files": {
+    "PHYS-F02.pdf": "ba55c24b98fb832b0b89d67141c1071fce77fa88d8db9d28f6b0f828d341c283",
+    "PHYS-F02.png": "46ad52cbc101c3f5595ee0896b0cb0d9f2a3c3b75de9ae41e51896517b564f18",
+    "points.csv": "f413722886fb48ed67b6a20bef4c343fe1f2d6fa620e6f888b0b39c95d638e51"
+  },
+  "inputs": {
+    "envelope": "7b8a9ccb586c1feee6375c809352e2c449a186f4bc9b996f4f7179903e77e8b1",
+    "origins": "5862454cb4ce399ed5f173bfa050747fdafe367ad26f3b3186d01178b61addee",
+    "roots": "b331d51e5935ff8d35b49cf21e6626cb100acc2f7f1f88e2d105b51d8f713b93",
+    "trajectories": "45f5c6535b5cdeff6bd584f5478e8f27fa09862c489ec0517debca5656b8f0ad"
+  }
+}

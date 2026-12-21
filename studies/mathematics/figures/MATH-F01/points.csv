@@ -1,0 +1,101 @@
+panel,series,x,y,x_label,y_label
+A,"p   mean 0.875, second 1.50",0.0,0.40625,Outcome index,Probability
+A,"p   mean 0.875, second 1.50",1.0,0.34375,Outcome index,Probability
+A,"p   mean 0.875, second 1.50",2.0,0.21875,Outcome index,Probability
+A,"p   mean 0.875, second 1.50",3.0,0.03125,Outcome index,Probability
+A,"q   mean 0.875, second 1.75",0.0,0.46875,Outcome index,Probability
+A,"q   mean 0.875, second 1.75",1.0,0.28125,Outcome index,Probability
+A,"q   mean 0.875, second 1.75",2.0,0.15625,Outcome index,Probability
+A,"q   mean 0.875, second 1.75",3.0,0.09375,Outcome index,Probability
+B,positive,0.0,1.0,Probability × 32,Curvature
+B,positive,1.0,1.5,Probability × 32,Curvature
+B,positive,2.0,0.5,Probability × 32,Curvature
+B,positive,3.0,1.0,Probability × 32,Curvature
+B,positive,4.0,1.0,Probability × 32,Curvature
+B,positive,5.0,1.0,Probability × 32,Curvature
+B,positive,6.0,1.0,Probability × 32,Curvature
+B,positive,7.0,1.0,Probability × 32,Curvature
+B,positive,8.0,1.0,Probability × 32,Curvature
+B,positive,9.0,1.0,Probability × 32,Curvature
+B,positive,10.0,1.0,Probability × 32,Curvature
+B,positive,11.0,1.0,Probability × 32,Curvature
+B,positive,12.0,1.0,Probability × 32,Curvature
+B,positive,13.0,1.0,Probability × 32,Curvature
+B,positive,14.0,1.0,Probability × 32,Curvature
+B,positive,15.0,0.5,Probability × 32,Curvature
+B,positive,16.0,1.5,Probability × 32,Curvature
+B,positive,17.0,1.0,Probability × 32,Curvature
+B,positive,18.0,1.0,Probability × 32,Curvature
+B,positive,19.0,1.0,Probability × 32,Curvature
+B,negative,0.0,1.0,Probability × 32,Curvature
+B,negative,1.0,0.5,Probability × 32,Curvature
+B,negative,2.0,1.5,Probability × 32,Curvature
+B,negative,3.0,1.0,Probability × 32,Curvature
+B,negative,4.0,1.0,Probability × 32,Curvature
+B,negative,5.0,1.0,Probability × 32,Curvature
+B,negative,6.0,1.0,Probability × 32,Curvature
+B,negative,7.0,1.0,Probability × 32,Curvature
+B,negative,8.0,1.0,Probability × 32,Curvature
+B,negative,9.0,1.0,Probability × 32,Curvature
+B,negative,10.0,1.0,Probability × 32,Curvature
+B,negative,11.0,1.0,Probability × 32,Curvature
+B,negative,12.0,1.0,Probability × 32,Curvature
+B,negative,13.0,1.0,Probability × 32,Curvature
+B,negative,14.0,1.0,Probability × 32,Curvature
+B,negative,15.0,1.5,Probability × 32,Curvature
+B,negative,16.0,0.5,Probability × 32,Curvature
+B,negative,17.0,1.0,Probability × 32,Curvature
+B,negative,18.0,1.0,Probability × 32,Curvature
+B,negative,19.0,1.0,Probability × 32,Curvature
+C,positive,0.0,0.5,Probability × 32,Derivative
+C,positive,1.0,0.46875,Probability × 32,Derivative
+C,positive,2.0,0.421875,Probability × 32,Derivative
+C,positive,3.0,0.40625,Probability × 32,Derivative
+C,positive,4.0,0.375,Probability × 32,Derivative
+C,positive,5.0,0.34375,Probability × 32,Derivative
+C,positive,6.0,0.3125,Probability × 32,Derivative
+C,positive,7.0,0.28125,Probability × 32,Derivative
+C,positive,8.0,0.25,Probability × 32,Derivative
+C,positive,9.0,0.21875,Probability × 32,Derivative
+C,positive,10.0,0.1875,Probability × 32,Derivative
+C,positive,11.0,0.15625,Probability × 32,Derivative
+C,positive,12.0,0.125,Probability × 32,Derivative
+C,positive,13.0,0.09375,Probability × 32,Derivative
+C,positive,14.0,0.0625,Probability × 32,Derivative
+C,positive,15.0,0.03125,Probability × 32,Derivative
+C,positive,16.0,0.015625,Probability × 32,Derivative
+C,positive,17.0,-0.03125,Probability × 32,Derivative
+C,positive,18.0,-0.0625,Probability × 32,Derivative
+C,negative,0.0,0.5,Probability × 32,Derivative
+C,negative,1.0,0.46875,Probability × 32,Derivative
+C,negative,2.0,0.453125,Probability × 32,Derivative
+C,negative,3.0,0.40625,Probability × 32,Derivative
+C,negative,4.0,0.375,Probability × 32,Derivative
+C,negative,5.0,0.34375,Probability × 32,Derivative
+C,negative,6.0,0.3125,Probability × 32,Derivative
+C,negative,7.0,0.28125,Probability × 32,Derivative
+C,negative,8.0,0.25,Probability × 32,Derivative
+C,negative,9.0,0.21875,Probability × 32,Derivative
+C,negative,10.0,0.1875,Probability × 32,Derivative
+C,negative,11.0,0.15625,Probability × 32,Derivative
+C,negative,12.0,0.125,Probability × 32,Derivative
+C,negative,13.0,0.09375,Probability × 32,Derivative
+C,negative,14.0,0.0625,Probability × 32,Derivative
+C,negative,15.0,0.03125,Probability × 32,Derivative
+C,negative,16.0,-0.015625,Probability × 32,Derivative
+C,negative,17.0,-0.03125,Probability × 32,Derivative
+C,negative,18.0,-0.0625,Probability × 32,Derivative
+C,observed,1.0,0.46875,Probability × 32,Derivative
+C,observed,3.0,0.40625,Probability × 32,Derivative
+C,observed,5.0,0.34375,Probability × 32,Derivative
+C,observed,7.0,0.28125,Probability × 32,Derivative
+C,observed,9.0,0.21875,Probability × 32,Derivative
+C,observed,11.0,0.15625,Probability × 32,Derivative
+C,observed,13.0,0.09375,Probability × 32,Derivative
+C,observed,15.0,0.03125,Probability × 32,Derivative
+D,two-pair witness,-1.0,-1.0,Sign of perturbation,"$2048\,[S(p)-S(q)]$"
+D,two-pair witness,0.0,0.0,Sign of perturbation,"$2048\,[S(p)-S(q)]$"
+D,two-pair witness,1.0,1.0,Sign of perturbation,"$2048\,[S(p)-S(q)]$"
+D,sharp extremizer,-1.0,-4.0,Sign of perturbation,"$2048\,[S(p)-S(q)]$"
+D,sharp extremizer,0.0,0.0,Sign of perturbation,"$2048\,[S(p)-S(q)]$"
+D,sharp extremizer,1.0,4.0,Sign of perturbation,"$2048\,[S(p)-S(q)]$"

@@ -1,0 +1,14 @@
+{
+  "caption": "A uses majorization, B adds numerical curvature limits to the generator class, C also requires common exact optimality, D supplies exact slopes, E supplies slopes to 0.0001 and F relaxes C by 0.0001 without slopes. Paths 829020, 829030 and 829038 appear by suffix. The last already admits two tops in D. Conclusions are numerical on the stored systems.",
+  "dpi": 310,
+  "files": {
+    "MATH-P3-F02.pdf": "dc72d30695dde7ccb16e5b5b6d3cd37c6fd644a51ca06e0e4edfffc28f2f0791",
+    "MATH-P3-F02.png": "ceb1839022c4de93e3c80bf409f2aef30e66856b334aa4fe6a09acc00299a228",
+    "points.csv": "f25b8e0504d57fbea8da0da062d8ad46a68f675a0eb06a469578e91805e02af2"
+  },
+  "inputs": {
+    "conic_check": "9e7dd8017ae7e26657d84e69e2e41f22a1713e50bf79d0f243a72ba32a38fa13",
+    "dimension_grid": "8736b6b6a2ffb145cebd7dddd9c81b01cd461a4cf1d3244be54342fba15e3140",
+    "summary": "4e2eae396f19c9866f20e05fce3a6ce1276979d409bff1dcf563ab77a47cefe3"
+  }
+}

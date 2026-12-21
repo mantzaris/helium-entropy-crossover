@@ -1,0 +1,14 @@
+{
+  "caption": "A shows integrated sector occupation at the 0.95 inverse angstrom split at 2.50 atm. B and C use the supplied 2.50 atm population interventions with separate RBF retraining at each anchor. Lines break at rejected scores. Symbols show selected maxima. D compares fixed target statistics on the 21 coarse paths with the same moving-bin crossing. Min-entropy and the crossing use the same highest bins.",
+  "dpi": 310,
+  "files": {
+    "PHYS-P4-F03.pdf": "cd3fd97ed789bb34aee068659397d3488d1aa7370a5713c625685ff2bdc2ce66",
+    "PHYS-P4-F03.png": "43ed5bd3fcd00af574cdc9831ce959d82125021b7178c195ad2c5bcfbf1a3295",
+    "points.csv": "390c42ea14f3b7d21a0f6a7e0e90689660221bc5e07fc608b41db564c1267aea"
+  },
+  "inputs": {
+    "anchor_controls": "93d744428dbf775540d1f62606d6b90b20f9ca8b4a8dbb0eda3dd12511373aa1",
+    "paired_fixed": "c31d1ef439ae30bb3d26612704d8987cdc481fcc2a42e66536d09785424af9db",
+    "sector_check": "ef3f9e8ce375ba4835723fc6589f3222bc6204763cb736530bbfbf7e419fb259"
+  }
+}

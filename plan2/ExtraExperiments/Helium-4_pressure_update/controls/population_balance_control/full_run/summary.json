@@ -1,0 +1,69 @@
+[
+  {
+    "case": "all",
+    "mode": "Existing completed reference",
+    "states": 193,
+    "mean_TV_percent": 1.2652712216603388,
+    "max_TV_percent": 4.5371964208135305,
+    "global_max_T_K": 0.71,
+    "maximum_in_050_110_T_K": 0.71,
+    "missing_T_K": [
+      0.3,
+      0.31,
+      0.32,
+      0.34,
+      0.35,
+      0.36,
+      0.38,
+      0.39
+    ],
+    "max_cap_excess": 0.0
+  },
+  {
+    "case": "fixed_060",
+    "mode": "Selected minimum-variation path",
+    "states": 193,
+    "mean_TV_percent": 2.7377298525021647,
+    "max_TV_percent": 9.963463133799927,
+    "global_max_T_K": 0.62,
+    "maximum_in_050_110_T_K": 0.62,
+    "missing_T_K": [
+      2.03,
+      2.04,
+      2.05,
+      2.06,
+      2.07,
+      2.08,
+      2.09,
+      2.1
+    ],
+    "max_cap_excess": 0.0
+  },
+  {
+    "case": "fixed_070",
+    "mode": "Selected minimum-variation path",
+    "states": 199,
+    "mean_TV_percent": 3.098530354656593,
+    "max_TV_percent": 9.98756023788256,
+    "global_max_T_K": 0.85,
+    "maximum_in_050_110_T_K": 0.85,
+    "missing_T_K": [
+      2.09,
+      2.1
+    ],
+    "max_cap_excess": 0.0
+  },
+  {
+    "case": "fixed_080",
+    "mode": "Selected minimum-variation path",
+    "states": 200,
+    "mean_TV_percent": 3.472975768507648,
+    "max_TV_percent": 9.838930654552417,
+    "global_max_T_K": 0.51,
+    "maximum_in_050_110_T_K": 0.51,
+    "missing_T_K": [
+      0.23
+    ],
+    "max_cap_excess": 0.0
+  }
+]

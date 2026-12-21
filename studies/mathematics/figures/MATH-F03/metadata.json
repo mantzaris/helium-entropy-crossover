@@ -1,0 +1,14 @@
+{
+  "caption": "The middle concatenation S beats A and B separately but cannot beat their average. Four strict orders are possible. Panel D uses a different incomparable pair. Its certified upper bound changes sign after adding the observed optimality constraints.",
+  "dpi": 310,
+  "files": {
+    "MATH-F03.pdf": "4bf57c2977f2891f8b33293382de3ffd659e105b2964edeb969c572419017ce6",
+    "MATH-F03.png": "eba233d4705a327e2f6d73f4621ce2f9ef166120c7ee1292e2979710f82408a8",
+    "points.csv": "177f103bca5d4009134414a8f0009d69d29bf8120dd68d5057c8c8119b6420bf"
+  },
+  "inputs": {
+    "joint": "7da38b1f11a2ccf417d24deae90a54c098fb608cf260d69567b0d512624d6984",
+    "orders": "4fb956285d35f1e3ade1d3c7a19c5e065ef48aa540885662a3ca7267b429cf05",
+    "protection": "cbc4870bab0518d05ee6127edd4fb5d2bea92eb232db417ea56376a1fabe6856"
+  }
+}

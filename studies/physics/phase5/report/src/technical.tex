@@ -1,0 +1,105 @@
+\def\doctitle{Helium spectra / Technical appendix}
+\def\studytitle{Physical evidence and verification}
+\input{common.tex}
+\begin{document}
+\topic{00 / Evidence map}{Resolving occupied excitations in liquid helium}
+\lead{This appendix establishes the domain of the peak observable, the finite-data obstruction, the numerical construction and the conditions needed for an experimental test.}
+\sub{Principal object}
+All energies in formulas are expressed as temperatures in kelvin. At each temperature maximize the occupied spectral mass in one energy window wholly in $[0,5]$ K and another of the same width in $[7,10]$ K. Let $R$ be the log of the high maximum divided by the low maximum. Use a crossing in $[.35,1.20]$ K when bracketed. This is a two-band comparison. It need not locate the absolute maximum over every possible energy. RMS blur and integration width are different quantities.
+\tab{\begin{tabularx}{\linewidth}{@{}M{1.05in}L@{}}\toprule
+Location&What is established\\\midrule
+A01--A02&Units, physical measures and single crossing for separated sharp windows or a common Gaussian response.\\
+A03--A04&Conditioning, finite-resolution edge scaling and the effect of approximating a smooth bowl by chords.\\
+A05--A06&General response order, counterexamples, perturbation mechanism and the two-spectrum comparison.\\
+A07--A08&Exact continuum data, a local finite-observation theorem and a declared quantitative family.\\
+A09--A10&Optimization, propagation of heat-capacity errors, direct validation and uniform-temperature bounds.\\
+A11--A12&Integration algorithms, withheld samples, energy uncertainty and controls.\\
+A13--A15&Experimental mapping, stress results and earlier execution.\\
+A16--A18&Pressure inputs, missing states, paired errors and tracking.\\
+A19--A22&Reconstructed heights, moving windows, populations and prior replay.\\
+A23--A25&Dispersion and calorimetry, conversions, calibration provenance.\\
+A26--A28&Necessary heat inequalities, thermometer uncertainty and joint losses.\\
+A29--A32&Feasible sets, counts, lower bounds and continuous thermal checks.\\
+A33--A35&Simultaneous local freedom and the restricted global enclosure.\\
+A36--A39&Root verification, robustness, design and independent replay.\\\bottomrule\end{tabularx}}
+\sub{Evidence boundary}
+A01--A22 preserve earlier results in their original scope. A23--A39 give the new tests and supersede earlier interpretations. Predictions on seen spectra remain model checks. The analytic theorems do not certify the interpolation, line shape, instrumental normalization or admissible family. Amplitude pairs use positive minus negative. Survey errors are fitted minus target temperature.
+\rowref{Physical constants}{Exact SI values of $k_{\rm B}$ and $h$ are used. Energy transfer on the neutron loss side is positive. Temperatures are absolute. SVP denotes saturated vapor pressure.}
+\input{proofs.tex}
+
+\topic{A11 / Independent integration}{Contacts, center searches and root checks}
+\sub{Sharp windows}
+The original engine splits at every change of monotonicity, integrates occupied weight cumulatively along each branch and inverts at window edges. A flat chord contributes an atom. Initial SVP results missed two one-sided contacts. Corrected reference roots at widths $2,4,16$ divided by 256 K are $.7217373,.7295636,.7688157$ K. Viewer roots were unaffected. The original negative controls remain in the earlier records.
+The new engine takes every chord separately. For nonzero slope, partition its energy image at all sampled edges, trial contacts and trial contacts plus $w$. Integrate $q(E)^2 |dq/dE| n(E,T)$ by Gauss quadrature, sum by energy cell, then difference the cumulative integral. Add flat masses $(q_r^3-q_l^3)n/3$ by sorted atomic sums. Evaluate both left and right limits at coincident edges, excluding inadmissible approaches at the lower band boundary. Retain contacts and refine competing interior maxima with direct clipped momentum integrals. Center ties and near-identical contact values are numerical limits, with a $2\,10^{-13}$ K comparison tolerance.
+\sub{Positive blur}
+Subdivide by energy variation, project Gauss masses to a temporary fine grid and convolve by FFT for peak localization. Refine local peaks above 94 percent of the grid maximum by a bounded scalar search on the original weighted quadrature nodes. Check both boundaries. Gaussian tails extend at least eleven standard deviations from the window edges. The Laplace control uses a longer cutoff. With roots bracketed, use Brent iteration to $2\,10^{-10}$ K. A localization grid cannot certify global optimality on every conceivable spectrum.
+\tab{\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrr@{}}\toprule
+Test&Roots&Largest difference (mK)\\\midrule
+Native vs branch engine, five widths and four blurs&40&0.000000044\\
+PCHIP vs finer integration&8&0.00249\\
+Smooth bowl vs finer integration&8&0.00259\\
+Laplace vs finer integration&8&0.00132\\
+Skew mixture and stride five, combined&16&0.00063\\\bottomrule\end{tabular*}}
+\sub{Response variants}
+Laplace uses scale $\sigma/\sqrt2$. Logistic uses $\sqrt3\sigma/\pi$. The skew control mixes Gaussians with probabilities $.8,.2$, means $-.30\sigma,1.20\sigma$ and common standard deviation $.80\sigma$. All have zero mean and variance $\sigma^2$. Every sampled sign bracket is refined. No scan excludes an arbitrarily narrow unobserved tangency. All 25 detected slopes are negative, from about $-.53$ to $-.078$ mK per mK.
+\rowref{Files}{resolution\_checks.csv, reversal.csv, crossings.csv and mechanism.csv. Center positions and local log slopes are retained for each side.}
+
+\topic{A12 / Validation by withholding}{The inferred curvature depends on representation}
+\sub{Seen viewer pressures}
+Reuse the sealed Phase 2 forecasts at 11 pressure coordinates and three widths. The sampled model integrates the fitted chordal parabola with Bose variation and acoustic background. The simple comparison uses the dilute sharp formula at zero blur and the smooth-shell blurred amplitude at 20 mK. Both receive the same nominal response. Compare against new numerical roots computed with 64 subdivisions per viewer interval for smooth alternatives. The small change from the historical PCHIP median is discretization. Keep the historical values for its gate.
+For the limited cubic, clip the two endpoint slopes of every cell to lie between zero and three times its signed secant, reversing the interval for negative slopes. The cubic derivative is nonnegative in increasing coordinates throughout this square of endpoint ratios, as can be checked at the four vertices. A cubic spline without this restriction is a separate model. Local polynomial fits use physical distance from the sampled minimum out to .126 inverse angstroms. Blend them over radii .055 to .115 with a quintic step. Reject a nonconvex central quartic in favor of a quadratic. Rules do not use crossing outcomes.
+\tab{\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}\toprule
+Median energy RMSE (mK)&Every fifth&Center block&Flanks&Analytic test\\\midrule
+Linear&10.521&83.766&49.428&4.366\\
+PCHIP&1.610&72.898&14.644&1.717\\
+Limited cubic&.966&68.142&5.541&1.282\\
+Quadratic&2.872&30.067&14.040&2.063\\
+Quartic&.259&6.855&.300&$<.001$\\
+Unrestricted cubic&.257&.373&.140&.009\\\bottomrule\end{tabular*}}
+\sub{Pressure-mask checks}
+For each original valid mask, withhold every fifth retained point at rotating phase, or remove half-widths .012, .030 and .060 around 1.82 and 1.92 inverse angstroms. Fit only surviving entries. The acoustic extension uses a Hermite join with the reference ultrasound slope. The alternate local fit uses distance in momentum, inverse-standard-error weights and a convex central polynomial within radius .14. Taper to PCHIP from .070 to .125. Center at 1.92 for the known SVP reference and at the retained minimum for actual pressure holdouts. No index filter spans an unobserved interval.
+\bad{Adverse transfer.}{In the external columns median holdout energy RMSE was 21.34, 18.83, 19.39 and 13.95 mK for linear, PCHIP, local quadratic and local quartic. Better energy RMSE alone failed to establish a 10 mK crossing accuracy. The synthetic quartic control favors a correctly specified local fit by construction.}
+
+\topic{A13 / Instrument model}{From neutron events to occupied phase volume}
+\sub{Observation equation}
+For transfer $u$ in kelvin and the loss convention, detailed balance gives $S(q,-u)=e^{-u/T}S(q,u)$ in an isotropic equilibrium sample. In the zero-linewidth one-branch limit,
+\[
+ S(q,u)=Z(q)\{[1+n_q]\delta(u-E_q)+n_q\delta(u+E_q)\}+S_{\rm rest}.
+\]
+Here $Z$ absorbs the per-mode matrix element and chosen normalization. With finite linewidth require the full profile to obey detailed balance. Multiplying a symmetric broadened loss line by a constant evaluated at its center is generally approximate. For a detector cell $j$ write
+\[
+ \mathbb E Y_j=B_j+\tau\int \dd q\,\dd u\,
+ {\cal R}_j(q,u){\cal A}(q,u)\eta(q,u)(k_f/k_i)\,S(q,u).
+\]
+The acceptance includes scattering geometry, flux and the Jacobian to the experimental coordinates. The response can couple momentum and energy. Debye--Waller factors, multiple scattering and multiphonon intensity require explicit treatment. Reweight gain events using $Cq^2$ divided by their calibrated transfer factors and line strength only where coverage and response permit stable recovery. A convolved detector histogram cannot simply be divided by a line weight after averaging.
+\sub{Precision requirement}
+Compare $D=\log(H_-/L_-)-\log(H_+/L_+)$ at the mean of the two root temperatures for each blur. If four independent net window counts have the same expectation $N$ and background ratio $r$, equal-duration blank subtraction gives variance $N(1+2r)$ per window. A delta-method three-standard-error comparison requires $N\ge36(1+2r)/D^2$. Equivalent loss counts multiply the required gain count by $e^{\Delta/T}$. A single calibrated alternative, unequal exposures, overlap, center searches, calibration covariance and backgrounds change this estimate.
+\sub{Momentum and linewidth}
+Local Gaussian propagation adds $(E'\sigma_q)^2$ to energy variance when response axes are uncorrelated. At $a\simeq33$ K \AA$^2$, $w=1/64$ K the characteristic flank slope is $2\sqrt{aw}\simeq1.44$ K \AA. Allocating 5 mK entirely to momentum spread allows about $.0035$ inverse angstroms there. For the acoustic slope near 18 K \AA\ the allowance is $.00028$. Exactly at the minimum the leading mean shift is $a\sigma_q^2$ and the standard deviation is $\sqrt2a\sigma_q^2$. These scales cannot be inferred from elastic energy resolution alone.
+\rowref{Literature check}{Andersen et al. reported sub-microelectronvolt backscattering resolution at temperatures down to 0.8 K. This supports a local feasibility scale. It supplies neither both bands nor a calibrated measurement of the present crossing.}
+
+\topic{A14 / Follow-up tests}{What a smooth control can and cannot validate}
+\fig{PHYS-P3-F05}{First-order and finite response, denser heat-capacity checks, correlated noise and a known smooth minimum. The axes refer to different experiments. Panels C and D use fixed 15.625 mK width.}
+The reference dispersion contains 42 flat neighboring chords. The smooth counterfactual replaces only the central bowl with $8.60+33u^2-14u^3+51u^4$ K for $u=q-1.917$ in inverse angstroms, retaining the external mask and acoustic completion outside the test zone. With a center hole of up to .060 inverse angstroms, maximum root errors were below .001 mK for the matching quartic, .480 mK for quadratic and 57.38 mK for PCHIP. These are specification controls.
+For independent synthetic errors using the reported marginal energy scales, 48 runs per method gave median absolute errors of 53.66, 12.76 and 13.43 mK for PCHIP, local quadratic and local quartic. One common standardized perturbation changed those medians to 1.96, 14.38 and 13.02 mK. These are intentionally different dependence structures. No likelihood over them is assumed.
+\bad{Calibration stress.}{Permitting one multiplicative gain per calorimetric curve changes the 100 ppm sharp dictionary diameter from 22.251 to 22.362 mK. A pointwise temperature envelope is a different uncertainty model.}
+
+\topic{A15 / Sources and replay}{How to reproduce the physical evidence}
+\sub{Input provenance}
+The viewer supplies 121 nodes at .025 inverse angstrom spacing over 0 to 3. Pressure codes are hundredths of an atmosphere. The eleven frozen cases use the .35 K slice. Separate varying calculations read the input temperatures. All pressure labels had been seen before the present lock. The calculation contains no independent pressure forecast verified on a new experimental curve.
+The Godfrin v1 ancillary all-range file has 1,727 finite momentum entries through 3.6 inverse angstroms. Energies are converted from meV with $1.602176634\,10^{-22}/k_{\rm B}$. It combines inferred low-momentum data and neutron information. Only 34 entries have numeric uncertainties in this complete table. The separate UTF-16 multibar file pairs seven incomplete columns with errors. Its pressure labels are in bar. The pressure inputs are neither interchangeable with the viewer nor independent of the SVP compilation.
+\sub{Bulk comparisons}
+The corrected Greywall comparison uses a transcribed constant-volume expression at nominal 27.578 cubic centimeters per mole. At .70 K the earlier SVP model gave .038458 versus .039036 J/(mol K), a difference of $-1.482\%$. The correction, calibration and missing raw covariance limit interpretation. Derived heat capacities from the same observed spectrum do not test recovery independently. No temperature-matched independent normal-density series with appropriate error structure was established. The nearest torsional and acoustic comparisons have different temperature or observable coverage.
+\sub{Reproduction from the checkout}
+\begin{itemize}
+\item Verify the 14 inherited source digests with \code{python scripts/verify_sources.py}. Use the environment recorded in the README and original lock files.
+\item \code{python studies/phase3_replay.py physics --replay} recomputes the 26 result files in a separate tree. The retained source spectra are locally required.
+\item \code{python -m pytest -q studies/physics/phase3/tests} checks analytic controls, branch contacts, all sign-change brackets, the diameter and adverse evidence.
+\item \code{python studies/phase3_build.py physics} rebuilds the historical report set. See A22 for the update.
+\end{itemize}
+\ver{Audit.}{The primary and independent numerical trees agreed byte for byte. Repetition checks determinism. The separate branch and direct integration comparisons address algorithmic error. Neither establishes the detector model.}
+\rowref{Ownership}{The main crossing uses no entropy generator. The companion study owns fixed-generator rankings. A16--A22 compare the proposed score with physical markers.}
+\input{pressure.tex}
+\input{joint.tex}
+\biblio
+\end{document}

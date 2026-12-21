@@ -1,0 +1,67 @@
+\def\doctitle{Inverse entropy / Technical appendix}
+\def\studytitle{Mathematical evidence and verification}
+\input{common.tex}
+\begin{document}
+\topic{00 / Evidence map}{Inverse entropy and sharp score bounds}
+\lead{This appendix contains the proofs, exact witness recipes, numerical specification and checks for the inverse-entropy findings. The finite mathematical results do not depend on helium.}
+\sub{Definitions used throughout}
+A state supplies a finite, normalized probability vector on its allowed coordinates. The entropy is $S_G(p)=\sum_iG(p_i)$, $d=G'$ and $\kappa=-G''$ almost everywhere. Except where explicitly relaxed, $G\in C^{1,1}[0,1]$, $G(0)=G(1)=0$, $0<m\le\kappa\le L$ and $\int_0^1\kappa=1$. Each state supplies its own feature matrix and moments. The shared rule is the default. Independent and coupled rules appear as controls.
+\sub{Dependency and priority map}
+\tab{\begin{tabularx}{\linewidth}{@{}M{.63in}LL@{}}\toprule
+Proof&Depends on&Contribution and status\\\midrule
+A01&Polyhedral normal cone&Standard optimality and two checks on proposed claims.\\
+A02&Green kernel and rearrangement&Established interpolation with constructive gap filling.\\
+A03&A01--A02&Trace reduction, constant contrasts and a strict-interior criterion.\\
+A04&A01--A03&Four-cell sharp formula and matching dual certificate.\\
+A05&A01--A04&Joint exclusion and an exact protected order.\\
+A06&A02--A03&Minimax query in the slack case and a sharp dimension-free mesh constant.\\
+A07&A01 and concavity&Regret, moment stability and a discrete path premium.\\
+A07b&A03 and A06&Separate sharp coefficients for derivative noise and mesh spacing.\\
+A08--A10&A01--A07&Algorithms, synthetic evidence, full archive and limits.\\
+A11&All&Provenance, literature and reproduction.\\\bottomrule\end{tabularx}}
+\sub{How to read the evidence}
+Rational claims are checked independently of solver statuses. Numerical optima include residuals and upper estimates. A boundary sign inferred from floating point alone is unresolved. Independent repeats on synthetic paths describe that design only. The score order is a dimensionless model property.
+\take{The strongest analytic step is a matched support bound for a family of residual tolerances. The strongest negative result is that common optimality, including complete slope information at observed probabilities, can leave opposite strict orders.}
+\input{proofs.tex}
+
+\topic{A08 / Computational checks}{Cones, balances and numerical failures}
+\sub{A continuous class with finite variables}
+For gap length $h_i$, scale $a_i=D_i/h_i$ and $b_i=B_i/h_i^2$. The two inequalities become $a_i^2\le2b_i$ and $a_i^2\le2(a_i-b_i)$. Use ordinary cones $\|(\sqrt{2}a_i,z-1)\|_2\le1+z$ for both right-hand variables $z=b_i,a_i-b_i$. These imply $0\le a_i\le1$. The integral constraint is $\sum h_i a_i=(1-m)/(L-m)$. Absorb $d(0)$ into the intercept. Each derivative difference is now the cumulative sum of $-h_i[m+(L-m)a_i]$.
+For the piecewise linear trace kernel $K_s(t)=\sum_j[\min(p_{sj},t)-p_{sj}t]$, gap $i$ contributes $mh_i(K_l+K_r)/2+(L-m)h_i[K_r a_i-(K_r-K_l)b_i]$. This avoids differencing tiny primal ordinates. For a candidate impose all rival inequalities with one common margin. The solver stores knot values, derivative levels, high-curvature starts and lengths, multipliers and prices.
+\sub{An independent upper estimate}
+Take the linear constraint prices. Make inequality prices nonnegative and renormalize the rival mixture to unit mass. Each residual coefficient $u a_i+v b_i$ is bounded above by $\int_0^1[u+v(1-y)]_+\dd y$. For a positive-coordinate full-rank feature block $F$, a multiplier residual $w$ contributes at most $(1+\eps)\|w^\top F^+\|_1$ after intercept centering. This follows from the derivative range. If rank is insufficient the estimate is marked unavailable. Reintegrate the primal interval construction separately. These are numerical checks. The exact signs in A04--A05 use fractions.
+\sub{Failures and recovery}
+The initial conic system returned \nFail{} failures in 120 cases, with additional weak solutions. An SVD of the equality row block dropped singular values below $10^{-12}$ relative, checked the projected right side and mapped prices back. All 120 returned, including \nWeak{} approximate status. Largest checked gap was $\maxGap\times10^{-10}$, largest reconstructed violation $\maxRes\times10^{-14}$. The original failures remain in \code{small_cone.csv}. The fixed-slope LP first lost tiny coefficients in a scaled sum. Expressing centered increments in common units restored an all-ones balance. No tolerance was widened.
+\rowref{Numerical record}{HiGHS via SciPy 1.15.2, Clarabel 0.11.1, one thread per worker. Benchmark tolerances $10^{-9}$ and $10^{-11}$. The cone representation uses sparse solver matrices with a dense small-system assembly.}
+
+\topic{A09 / Synthetic tests}{Recovery when the truth is available}
+\sub{MATH-E01--E03. Planted distributions}
+Choose curvature $\kappa=1+\delta(2u-1)$, $\delta=-.45,0,.45$. Its derivative is $d(u)=1/2-\delta/6-(1-\delta)u-\delta u^2$. Invert the quadratic stably by rationalizing the smaller root, choose the intercept by a normalization root and clip only at the KKT boundary. The tables are not rounded for tying. We verify the true slopes, moments and all interval inclusions. Independent SLSQP starts use a null-space perturbation. Maximum planted score discrepancy was $\fitMax\times10^{-15}$.
+Of 120 systems with 3--8 outcomes and 2--6 states, \nSmall{} gave a single fixed-slope candidate. All \nPair{} pair contrasts and \nJoint{} candidate margins were checked against separate upper calculations. For each of 20 nonmonotone mean controls the null vector $(1,-2,1)$ gives $\eps\ge m(2p_1-p_0-p_2)/4>0$ with zero-based indexing. Empty sets were not ranked.
+\tab{\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rrrrrr@{}}\toprule
+Levels&Paths&Forced (\%)&Mean width $\times10^6$&Single top&Rank bound\\\midrule
+\pathRows\bottomrule\end{tabular*}}
+\src{Nine states per path. Equal and irregular energy grids, one and two nonconstant moments, 30 seeds per condition. The last column averages the worst outer rank displacement. Margins near zero remain possible ties.}
+The first ten runs form the pilot and are included. Symmetric, displaced and repeated-endpoint multipliers rotate with the curvature sign. Central uniform maximizers occur in the one-moment symmetric design. Additional quadratic multipliers generate crossing Lorenz curves. A single numerical winner in \nUnique{} paths reflects extra derivative information and planted path geometry. Even treating the designs as one binomial population, a rate estimated from only 30 paths can have a standard error up to 9.13 percentage points.
+\sub{MATH-E04--E05. Graph and noise}
+Degree and distance to a specified origin on 30 geometric graphs were withheld from the initial examples. Interior curvature changes at $.071,.149,.37$. Original paths had no zero cells. Fivefold multipliers, added as a stress test, produced \faceCount{} zeros in \nFace{} of 270 tables. The one-sided conditions passed.
+\tab{\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rrrrrr@{}}\toprule
+Counts&Draws&Hits&Mean $\eps$&Tight class&Wide class\\\midrule
+\countRows\bottomrule\end{tabular*}}
+\src{Counts use the first three graph paths in rotation. Moments are recomputed. The hit uses the true entropy on the empirical distributions, a favorable oracle. Tight and wide curvature ranges are $[.9,1.1]$ and $[.1,3]$.}
+
+\topic{A10 / Application audit}{Targets, fitted solutions and incompatible scales}
+\sub{MATH-E06. What was held fixed}
+The archived 2.50 atm application uses 1,776 energy bins at 15.625 mK. Normalize the archived counts, remove probabilities below $10^{-13}$ and normalize on that mask. Recompute the seven features on the archived density of states. The first three powers of energy divided by 15, the 7--10 K indicator, log mode fraction, Gaussian at 13.5 K and scaled excess above 15 K accompany an intercept. Keep zeros of the fitted solution inside the mask.
+For each of the 61 archived states from 0.45 to 1.05 K plus 1.10 K, test targets and separately normalized stored forward solutions using self moments. Omitted fitted mass was zero. Raw normalization error reached $1.8655\times10^{-9}$. Unit correction changed the tested moments relative to targets by up to $1.42\times10^{-8}$. No projected point was relabeled as the original fit.
+\tab{\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rrrrrr@{}}\toprule
+$T$ (K)&Bins&Fit zeros&Target $10^3\eps$&Fit $10^3\eps$&Moment gap\\\midrule
+\archiveRows\bottomrule\end{tabular*}}
+Bound $\kappa$ by $.5$ and $1.5$, fix $d(0)=0$ temporarily and $d(1)=-1$, and minimize the maximum KKT error under adjacent derivative drop bounds. Linear interpolation then integrates to a generator after endpoint subtraction. Across 124 solves the estimates span $[\epsMin,\epsMax]\times10^{-3}$. Largest inequality violation was below $10^{-9}$. These are estimates on the represented knots. They give no zero-residual ranking. A separately generated quadratic evaluation is diagnostic only.
+\sub{Exact inherited obstruction and the price of continuation}
+Reconstructed feature differences for two positive rational alternatives at 0.70 K cancel exactly on represented numbers. Strictly ordered derivatives would have to retain a nonzero weighted sign. The seven-pair TV floor is \minTv\%. The packed alternative gives 0.0319823\%. Both are small relative to achieved error. The count 516 comes from the original certificate inventory.
+For $a=0.1752397864$ add $\delta_s[(1-a)^3u-(u-a)_+^3]$ with nonnegative amplitude. Below $a$ the derivative addition is constant. With unit mass the score addition is $(1-a)^3\delta_s$. Segmented quadrature gives costs $2.96114\times10^{-5}$ before, $9.73703\times10^{-6}$ forced and $1.01418\times10^{-6}$ best in the enlargement. The upper region contributes \tailPart\% of the old penalty. It does not measure score uncertainty. The old graph gives six native candidates and one coarse at 1\% excess. The graph and functional families differ.
+\src{The anchor at the cap cancels continuation up to mass error. Larger caps enter changed curvature. The endpoint slope range of the archived rule is about 0.022--0.043, not one.}
+
+\input{references.tex}
+\end{document}

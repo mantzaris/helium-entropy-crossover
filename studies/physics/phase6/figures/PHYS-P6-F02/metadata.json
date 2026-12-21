@@ -1,0 +1,8 @@
+{
+  "caption": "Nominal estimated path. G, W and P denote the three series. Row counts appear on the left. A gives three-point lower bounds and verified positive examples. The shaded region ends at nominal widths. B labels zero-based IDs. Overlapping failures share observations.",
+  "figure": "PHYS-P6-F02",
+  "inputs": "source_tests replay_upper row_participation",
+  "points": 73,
+  "script": "src/figures6.py",
+  "title": "Conflict arises across series"
+}

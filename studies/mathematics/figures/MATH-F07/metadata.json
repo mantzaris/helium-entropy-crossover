@@ -1,0 +1,13 @@
+{
+  "caption": "The two examples use uniform tables with different support sizes. Panels A\u2013C vary the slope error with h equal to the square of twice the observation radius. D uses exact derivatives with a uniform mesh. Each constant is sharp separately as the dimensions increase. A large uncertainty in magnitude can coexist with a fixed sign.",
+  "dpi": 310,
+  "files": {
+    "MATH-F07.pdf": "30ebd5496a78d9f34fcb4c5045ec0f821cd6b3a6f71df55336db1130e41b31b6",
+    "MATH-F07.png": "181fdd3c570d8bf99ed40ebfe8d45092326b71ecbf28d42dfbf47ebd8ace9ba2",
+    "points.csv": "0586269065487f6b73683ade25b119dc1e4c103fa1213779540af930e6c3d1e3"
+  },
+  "inputs": {
+    "noise_mesh": "80a182922a619e7eaa461feb296b3c632664d24d0679c4bed504856151040d30",
+    "slope_trace": "bf2a062f8ba6d85f65246cd87df308d5dfac6ebf13ba9ee2ed61ff11b16c0ad8"
+  }
+}

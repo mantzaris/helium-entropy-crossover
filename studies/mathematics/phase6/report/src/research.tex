@@ -1,0 +1,129 @@
+\def\doctitle{Inverse entropy / Research report}
+\def\studytitle{Physical Review E research assessment}
+\input{common.tex}
+\begin{document}
+\topic{01 / Author review}{Which entropy rankings survive an inverse fit?}
+\lead{Knowing which distributions maximize an entropy need not determine which one scores higher. Requiring one function to explain additional equilibria can settle an order that the original two observations leave open.}
+\sub{Recommended focus for Physical Review E}
+Estimate the set of attainable scores from a finite list of maximizing probability tables. Require a single concave scalar function, specified physical moments and explicit curvature bounds. Report a contrast interval, or a margin against every rival simultaneously. A fitted rule evaluated at its own training points cannot supply these limits by itself.
+\tab{\begin{tabularx}{\linewidth}{@{}M{1.21in}L@{}}\toprule
+Evidence&What the calculation establishes\\\midrule
+Sharp example&Two four-cell equilibria allow $[-1/160,1/160]$. Even prescribing every quadratic knot slope leaves $[-1/512,1/512]$. Analytic generators give both signs.\\
+Joint constraint&One ten-cell candidate beats each rival separately but has best common margin $-3/40000$. A second example forces an order despite crossing majorization sums.\\
+Spin equilibrium&In 86 neighboring comparisons, fitting just the two tables leaves 72 reversible. Fitting all 87 leaves 32. Forty acquire a protected order, and two are permutation ties. Signed witnesses and upper bounds verify every case.\\
+Reconstruction&In a separate, relaxed helium test, 41 of 61 selected maxima fail at the next step and 43 fail against some sample. Eighteen can be attained separately and 17 together, conditional on the reported error balls.\\
+Design&Endpoint balance can make a reading in a gap with zero count difference useful. A centered allocation rule solves the noiseless quadratic design problem.\\\bottomrule
+\end{tabularx}}
+\sub{Three different inferential targets}
+An identified value is the same for every compatible function. An order can be fixed while the value varies. A possible winner needs one function placing it at least level with every rival. Feasibility comes first. Rejecting every function gives no ranking.
+\bad{Scope.}{The spin calculation uses a physical grid. The helium peak test allows independent state errors without an equilibrium constraint. Neither frequency estimates a population probability. All follow-up tests use previously seen data.}
+\rowref{Reading guide}{Pages 2--5 develop the inverse problem. Pages 6--7 cover design and spin. Pages 8--10 treat helium. Page 11 gives the author decisions. Appendix A01--A30 records proofs, computations and qualifications.}
+
+\topic{02 / From the original application}{Feasibility before comparison}
+\lead{A forward fit answers whether a generator can explain one equilibrium. Inverting a family of equilibria requires a single consistent scalar derivative where the probability values overlap.}
+\sub{The original warning}
+The helium archive suggested a link between a fitted entropy maximum and a spectral crossover. Independent exact checks gave 516 order obstructions to a differentiable strictly concave trace explanation under the specified features. The later bounded-curvature audit gave positive minimum residuals in all 124 scale-specific checks, about $0.000627$ to $0.009298$. Empty compatible sets have no scientific ranking.
+A separate continuation experiment could move a fitted raw maximum to 0.90 K. For one archived radial-basis budget the cost fell 67.12\% relative to the original path, but exceeded the enlarged-family optimum by $8.72\,10^{-6}$. The comparison depends on both the reference family and treatment of unobserved probabilities. The earlier reserved mismatch of at least 0.12944 K against a 0.020 K target rules out using those peaks as a validated tracking law.
+\sub{An inverse question that can be answered}
+A state $s$ supplies $p_s$, allowed cells and $A_s=[\mathbf1,F_s]$. Hold $A_s^\top q=A_s^\top p_s$ and $q\ge0$. Seek one $G$ such that each $p_s$ maximizes $S_G(q)=\sum_iG(q_i)$. Set $G(0)=G(1)=0$, $d(0)-d(1)=1$ for $d=G'$ and $0<m\le-G''\le L$ almost everywhere. Require absolute continuity of $d$. Use $m=.5,L=1.5$ unless indicated.
+At positive entries $d(p_{si})=(A_s\lambda_s)_i$ and at free zeros $d(0)\le(A_s\lambda_s)_i$. Remove structural exclusions. A feasible normal direction proves sufficiency by the supporting inequality. Strong concavity gives uniqueness, even when multipliers are nonunique.
+\sub{From a continuum to finite data}
+Sort all probabilities and endpoints. A gap of length $h$ with mean curvature $k$ permits an increment of $G$ centered on $h(d_l+d_r)/2$ with radius $h^2(k-m)(L-k)/(2(L-m))$. Place a block of excess curvature at either end to attain the extremes. The increments must sum to zero. All score differences are linear in those increments, so two finite optimizations give a sharp interval.
+\take{A missing probability interval can change raw levels. A common linear term cancels in normalized-table contrasts. Absolute calibration and a shared generator are substantive assumptions.}
+
+\topic{03 / Exact limits}{An ambiguity that survives analyticity}
+\fig{MATH-P3-F01}{Four-cell comparison. Both analytic perturbations leave all stationarity data intact. The attainable interval grows as the permitted stationarity residual increases, then saturates.}
+For $i=0,1,2,3$ use features $(1,i,i^2)$, $p=(13,11,7,1)/32$ and $q=(15,9,5,3)/32$. The means are $7/8$. The second moments are $3/2$ and $7/4$. Each state has its own feasible moment set. The common null vector $(1,-3,3,-1)$ is orthogonal to both probability tables. The quadratic $G_0=u(1-u)/2$ gives each score $171/512$.
+For uniform stationarity tolerance $\eps$, the sharp contrast radius is $(8-10b^2)/1024$ with $b=(4-256\eps)_+/10$. A matching support inequality and block construction prove the full curve. At $\eps=0$ the radius is $1/160$. Giving every quadratic knot slope leaves radius $1/512$.
+\ver{Analytic test.}{Add or subtract the integral of $\sin(2\pi t)\cos(16\pi t)/(36\pi)$ from zero to $u$. The contrast is $\mp0.000379407389209$. A08 proves the sign. A26 checks it by two integrations. The sharp endpoints can be approached by polynomials with the same data. Continuous curvature cannot attain the required jumps.}
+
+\topic{04 / Joint inference}{What does hiding the derivatives cost?}
+\fig{MATH-P3-F02}{The same systems enter all six regimes. A uses majorization, B bounded curvature, C shared optimality, D exact slopes, E noisy slopes, F relaxed optimality. C in the lower left shows feasible alternative margins.}
+\tab{\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}\toprule
+Unique winners&A&B&C&D&E&F\\\midrule
+120 small systems&68&81&86&87&87&86\\
+360 paths&182&268&357&359&358&313\\
+30 graph systems&7&19&27&30&30&25\\\bottomrule\end{tabular*}}
+Shared optimality adds 97 uniquely identified systems over curvature alone on the 390 larger cases. Five of the 389 unique D cases lose uniqueness in C. The two paths and three graphs flagged in the earlier review account for all five. Path 829038 already admits both winners in D. Small system 15 supplies one further change.
+\bad{Sensitivity to fit quality.}{F permits an absolute residual of $10^{-4}$ without slope data. It loses 44 unique path winners relative to C. E instead keeps exact optimality and observes each slope to $10^{-4}$. The experiments do not equate these two errors.}
+
+\topic{05 / What can be certified?}{A ranking can be stable when its level is unknown}
+\sub{Two instructive exceptions}
+With a strictly interior compatible curvature, a contrast of two normalized tables is fixed only if the positive coordinate multisets agree. One can vary increments in two non-saturated gaps while preserving both the observed slopes and endpoint balance. Any unequal count profile then changes the score. A sign may still be protected.
+For $(1,2,3,10)/16$ and $(1,1,5,9)/16$ the sorted partial sums cross. Without stationarity the first can win by $1/512$. Give each state its own probability vector as a feature alongside the intercept. These engineered features are a proof device. A rational combination of the optimality equations bounds the contrast above by $-83/13824$. No majorization argument alone can give this conclusion.
+A second construction has a state that can defeat either rival separately by $0.0002375$. Its best simultaneous margin is $-0.000075$ at the given slopes. A strict averaging inequality excludes it throughout the full class. One compatible function must support the entire comparison.
+\sub{Observation errors and structural limitations}
+Historical multinomial draws replay the original seed and all 300 empirical paths. Recomputed moments mean the feasible sets change. Even the known scoring formula selects the planted top only 29, 67 and 89 times out of 100 at sample sizes $10^3,10^4,10^5$. All fail C, D and E before ranking. Under the prespecified count tolerance $.003$, respectively 0, 58 and 100 are compatible in F. Of these 0, 50 and 77 have one candidate.
+\sub{What the grid establishes}
+At eight levels, C identifies all 60 one-moment and 57 of 60 two-moment paths. At 32 and 128 levels it identifies every top in these strata. With two moments, F counts fall to 48, 49 and 36. A fixed residual becomes large relative to typical coordinate differences as the number of cells grows. The late decline warrants a test under dimension-scaled tolerance. Support changes, repeated coordinates and multiplier dimension also matter.
+\ver{Checks.}{Every candidate has a joint margin enclosure. The 25 failed solver attempts remain counted. No final winner classification is open at the specified tolerance. Pairwise signs remain unresolved in some cases. Rank displacements are bounded, with separate witness and exclusion columns.}
+\rowref{Evidence}{A11--A14 and the complete machine-readable comparisons, including incompatible systems and rounded observations.}
+
+\topic{06 / Measurement design}{Where should the next slope be measured?}
+\fig{MATH-P6-F04}{Noiseless design with quadratic initial readings. A uses the four-cell pair. B and D compare $(.9,.1)$ with $(.5,.5)$. C is a separate three-cell example. In D a count difference of zero still permits learning through normalization. Bars show one optimal allocation.}
+Write $h_i$ for each probability gap and $b_i$ for the difference in counts above it. If $R=L-m$ and the limits are symmetric about one, the smallest worst-case width for $k$ extra slope readings is
+\[
+ \frac{R}{4}\min_{t\in\{b_i\}}\min_{\sum k_i=k}
+ \sum_i \frac{|b_i-t|h_i^2}{1+k_i}.
+\]
+For each price $t$, allocate integers $k_i\ge0$ by the largest remaining decrease and divide each gap equally. The quadratic answer path forces this worst case even under adaptation. The original uncentered rule needs enough capacity for balance after refinement. With a reading at $.3$ in B, the exact width is $.045$ against $.06$ if balance is ignored. See A06, A10 and A25.
+\ver{Noisy observations.}{With mesh $h$ and uniform derivative error $\eps$, the diameter is at most $4\eps+Rh/2$. Both leading terms are jointly sharp along a refining sequence. The noiseless allocation need not remain optimal. These are calibrated slope readings within a model.}
+
+\topic{07 / Statistical mechanics}{Additional equilibria protect 40 spin comparisons}
+\fig{MATH-P6-F01}{The 86 contrasts use decreasing Shannon order, first state minus second. All 87 constraints apply anew to each comparison. B omits permutation ties. Triangles change classification, circles retain both signs, open squares stay protected. C--D use zero-based indices. The largest inner to outer distance is below $1.1\,10^{-9}$ in unscaled score units.}
+For $z=\pm1/2,\pm3/2$, consider $p_z\propto\exp(-b z^2+f z)$, observing both mean $z^2$ and polarization $z$. On an ordinary single-energy branch a positive multiplier at higher energy protects its entropy advantage. With both moments the polarization term can offset the energy term.
+\sub{Pairwise fitting changes the feasible set}
+Allow curvature in $[.2,6]$. Each of 72 pair-only reversals uses a generator explaining both tables. Intersecting all 87 stationarity conditions leaves 32 reversible and 52 protected, with the same two ties. Each reversal can use its own function subject to all 87 observations. The grid has a common compatible extension of scaled Shannon entropy. Ten pair problems fail in the narrower default class.
+\ver{Example.}{Case 68 used to illustrate a reversal. It becomes protected when the other tables are imposed. Case 50 retains both signs. The physical Shannon ranking itself is unchanged. A14 and A23--A24 give the model and certificates.}
+
+\topic{08 / Helium application}{A falling fitted score and a rising fixed entropy}
+\lead{At 15 atm all three fitted paths turn down after 0.40 K. A fixed trace generator with the default curvature must rank the next sample higher, even allowing for the reported reconstruction errors.}
+\sub{A comparison that survives the fit uncertainty}
+George-Rafael Domenikos supplied a pressure survey using the generative-entropy framework of Domenikos, Chew and Leong. Each pressure and representation has a learned library. The coefficients can change with temperature. The location of a maximum therefore compares different functions evaluated on different states. The decline after a selected maximum is automatic. Its compatibility with a common function is a separate question.
+
+Write $p,q$ for the target probability vectors at .40 and .45 K. In the regenerated targets, the decreasing partial sums of $p$ dominate those of $q$. A strictly concave fixed trace entropy consequently rises. This alone says nothing about the unknown reconstructed vectors $a,b$ used to evaluate the fitted scores.
+\tab{\begin{tabularx}{\linewidth}{@{}Lrrr@{}}\toprule
+15 atm, .40 to .45 K&Native TV at .40&Native TV at .45&Fixed lower bound\\\midrule
+Cubic spline&0.296\%&0.447\%&$1.627\,10^{-4}$\\
+Chebyshev&0.324\%&0.357\%&$1.702\,10^{-4}$\\
+Gaussian RBF&0.208\%&0.355\%&$1.766\,10^{-4}$\\\bottomrule\end{tabularx}}
+\src{Values are rounded for display. Bounds on $S_G(b)-S_G(a)$ use the full reported budgets, a common 1,930-cell alphabet, zero endpoints, unit derivative drop and $1/2\le -G''\le3/2$. At 15 atm the Chebyshev baseline at the peak timed out with a retained iterate. The other two paths have no timeouts. See A16--A18.}
+\sub{What can be concluded without the coarse reconstructions?}
+Flatten the peak as far as its TV budget permits and concentrate the later vector. The resulting hinge difference prices the most adverse change under a common curvature. The sign survives in 41 of 61 selected comparisons. In the remaining 20, admissible reconstructions and fixed generators can produce either sign in the TV model. Moment constraints could remove those examples.
+
+At 2.50 atm the saved forward arrays are available. All three immediate declines after the fine-grid maxima have positive fixed-class lower bounds on those normalized arrays. The test uses the actual distributions. Repeating the optimization with our own solver changes some peak locations, so the archived peaks describe the supplied paths.
+\take{The obstruction concerns a common scalar rule. The fitted method allows the rule to move. Its maximum need not be the maximum of any fixed entropy in the stated class. Neither test requires or establishes inverse optimality.}
+\rowref{Evidence}{A19--A22 give the numerical checks, decomposition by evaluation order, matched substitute fits and limits. The physical study evaluates the proposed spectral marker separately.}
+
+\topic{09 / Helium application}{Which peaks survive the entire sampled path?}
+\fig{MATH-P6-F02}{Coarse paths only, with independent TV balls. A uses all 63 paths, including two without a qualifying peak. Squares and diamonds are exclusions. Circles and the triangle are attainable examples. B compares every accepted rival with the peak, highlighting the strongest. C reports survivors after each test. Lines connect the five sensitivity calculations.}
+\sub{The comparison set matters}
+On 61 paths the highest qualifying local maximum is also the highest accepted score over the full sampled range. The 45 target majorizations and 41 forced next-sample rises are distinct. Searching the entire accepted path excludes two more peaks. At 6 atm, the Chebyshev fit peaks at .35 K but .70 K wins for every allowed fixed rule. At 16 atm the spline peak at 1.05 K loses to .65 K. The rival may occur earlier in temperature.
+\ver{Result.}{Full-path exclusions number 6 of 20 splines, 19 of 20 Chebyshev fits and 18 of 21 radial-basis fits. For all 18 remaining paths we have strict peak witnesses. The earlier count of 43 in 101 comparisons used all qualifying local maxima and tested just the next sample.}
+\bad{Conditional.}{The coarse solver and its forward arrays were unavailable. Radii are supplied errors around regenerated targets. The test omits continuity between samples, shared states across fits, moments and inverse optimality.}
+
+\topic{10 / One rule across paths}{Seventeen locations can coexist, eighteen cannot}
+\fig{MATH-P6-F03}{A shows part of each curvature profile. B compares peak advantage against the best accepted rival under two explicit rules in the inner balls. C--D show weighted hinge differences in the outer balls. Shading uses a coarse display grid. The bounds use every breakpoint and are rounded for display.}
+\sub{Why the failed eighteenth path is decisive}
+One rule gives a strict maximum at all but one of the individually possible locations. The 2 atm Chebyshev exception has its own strict witness. Exchanging the two rules in B only tests those examples. To exclude every rule, combine that peak's advantage over .70 K with a spline advantage at 5 atm over .55 K. The weighted average at weights four and one is below $-0.00011961$ even for the most favorable states and curvature. Thus even ties cannot rescue all 18.
+\ver{Sensitivity.}{The maximum stays 17 if every radius separately lies between 95 and 110 percent of its nominal value. At 90 percent, a different pair of splines gives 15 simultaneous out of 16 separate possibilities. These are deterministic changes of the assumed regions.}
+\bad{No prediction.}{All five spectral bracket hits lie among the 18 possible paths. Thirteen other possible paths miss. This is a retrospective overlap on related spectra. The physical study retains the failed marker and the mixed pressure regression control.}
+
+\topic{11 / Scope and authorship decisions}{What belongs in the mathematics contribution}
+\sub{Closest precedents and attribution}
+George-Rafael Domenikos supplied the helium pressure fits and associated controls. The construction of Domenikos, Chew and Leong \cite{dcl,domenikosdata} motivates asking whether observations can share an entropy. Flexible generators may legitimately change with temperature in that construction. Our fixed-rule counterfactual imposes an additional restriction.
+Inverse entropy has an established literature \cite{kesavan,zozor}. The gap inequalities specialize smooth strongly convex interpolation \cite{taylor}. Robust ordinal regression distinguishes necessary and possible rankings. Optimal recovery treats noisy data. Thermal majorization supplies a canonical control. Horodecki, Oppenheim and Sparaciari \cite{hos} supply the extremal distributions for approximate majorization. Their distance convention is converted in A17. No priority claim follows from this comparison.
+\sub{Contribution and placement}
+The transferable result is a constructive attainable set for normalized trace contrasts under partial optimality information. It distinguishes isolated reversals from common winners, includes measured slopes and imperfect stationarity, and leads to a testable dependence on the number of observed equilibria.
+\tab{\begin{tabularx}{\linewidth}{@{}M{1.04in}L@{}}\toprule
+Destination&Recommended evidence\\\midrule
+Main text&Analytic reversal and sharp envelope (P3-F01), joint counterexample, spin narrowing (P6-F01), one direct 2.50 atm comparison and the whole-path summary (P6-F02) with the TV premise explicit.\\
+Appendix&Interpolation and smooth approximation, probe design (P6-F04), spin bounds and shared-function contradiction (P6-F03).\\
+Supplement&Solver controls, synthetic regimes, count failures, separate 90 percent certificate and uncertainty arithmetic.\\
+Archive&Continuation costs, alternative starts, timeouts, substitute fits and pressure-grid changes.\\
+Exclude&Unique physical entropy, a single rule reversing all 32 pairs, and any inferred thermodynamic transition or forecast.\\\bottomrule\end{tabularx}}
+\sub{What the authors still need to judge}
+Decide how prominently to feature the derivative design and conditional helium example. Confirm the interpretation of slope calibration and admissible support. Review the finite-dimensional separation and strict-slack hypotheses. Give appropriate credit and confirm data permissions before distributing any additional inputs.
+\take{Ready for manuscript preparation as a finite inverse problem. The results can stand without a physical prediction or an unconditional statement about the missing coarse arrays.}
+\biblio
+\end{document}

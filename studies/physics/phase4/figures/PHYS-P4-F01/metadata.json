@@ -1,0 +1,14 @@
+{
+  "caption": "A\u2013C show the largest eligible fitted score peak in orange, other strict maxima as plus signs and missing peaks as crosses at n/a. Rings mark inclusive hits. Grey bars span adjacent target height-ratio samples around one. The line joins ratio interpolants for moving spectra in aligned 15.625 mK bins. D shows the signed difference in temperature. The 21 pressures exclude the fine reference. Symbols can coincide.",
+  "dpi": 310,
+  "files": {
+    "PHYS-P4-F01.pdf": "142e53c0bde38223cbf179376dedcc6deb3b64ca8ca081a60f19e09a6cae4899",
+    "PHYS-P4-F01.png": "f4f79e49970eeefbde804e03dab0aadb938dd74372e0361bb1a142f3351169bc",
+    "points.csv": "c7928f4274907cf91bcd867e5948c401fbe09cee298cd9dc64f8c8c8907fdb06"
+  },
+  "inputs": {
+    "paired": "d4d41ff3b8a036253bb0673cc6fec5b7b5437e62d42e5311f1bc39dd4d31fd41",
+    "paths": "a756acb83d996cff541a23043ea446d7adcc9c8d95028bdd651a1b7e9de270e3",
+    "target_brackets": "73f8806ad6a2c91053b52e7246cdf2a38982909dd9181ce594d61639d0cd4aff"
+  }
+}

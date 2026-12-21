@@ -1,0 +1,171 @@
+\def\doctitle{Helium spectra / Technical appendix}
+\def\studytitle{Physical definitions, proofs and numerical checks}
+\input{common.tex}
+\begin{document}
+\topic{00 / Evidence map}{Resolution in an occupied helium spectrum}
+\lead{This appendix defines a spectral observable, establishes its domain of validity and records the tests that could have invalidated it. No learned entropy or fitted temperature marker enters the physical prediction.}
+\sub{Core result and scope}
+For a fixed one-branch spectrum we compare the largest equal-width occupied masses in two separated energy bands. The log ratio increases strictly under the conditions in A02. A common Gaussian response preserves the order even with overlapping true energies. A sign bracket is still necessary. For a model of liquid \He\ at 2.50 atm and a sharp $1/64$ K window, the calculated crossing is \nativeTemp~K. Direct evidence for this equality in a calibrated instrument was not found.
+
+\tab{\begin{tabularx}{\linewidth}{M{.73in}M{2.20in}L}\toprule
+Section & Question & Primary record in the study\\ \midrule
+A01 & What is measured by a thermal integral? & audit, thermo, powers\\
+A02--A03 & Why can the peaks cross only once? & proofs, counter, atoms, fixtures\\
+A03--A04 & What is the expected width law? & corrections, scaling, exponents, sine\\
+A05 & Does a search miss a better center? & enclosures, convergence, integration fixtures\\
+A06 & What changes with origin and blur? & origins, envelope, roots, trajectories, bands\\
+A07 & Can geometry predict pressure shifts? & geometry and forecast locks, pressure, transfer\\
+A08 & Do missing-data methods transfer? & masks, completions, roton fits, tail\\
+A09 & Does heat capacity locate a peak? & bulk, matched, deformation\\
+A10 & What would an instrument test? & gain, calibration, counts, stability\\
+A11--A12 & Which controls fail, and how to replay? & PHYS-F08, claim register and literature inventory\\ \bottomrule\end{tabularx}}
+
+\sub{How to read the evidence}
+The archived 0.35 K viewer is a processed model. Its eleven pressure labels had already been used. The extended saturated-vapor-pressure dispersion is an external reconstruction. Separate columns report excitation energies with gaps in momentum coverage. Their local fits and the calculated bulk integrals address different questions. The detector trials and deformations are synthetic.
+
+\take{The main positive result is a conditional forward prediction. The cleanest negative result is that interpolation can reverse which approximation wins. A second negative result is the sensitivity of measured-column transfer to smoothing. Both survive the independent replay.}
+\src{Coordinates, full uncertainty tables and eight vector figures accompany this appendix. Every tabular file named here is in the results directory unless designated a configuration or a source.}
+\input{proofs.tex}
+
+\topic{A05 / Numerical validation}{How the search found a missed endpoint}
+\sub{Independent evaluation paths}
+Split the dispersion at sign changes of its slope, flat cells and the sector cut. For cubic representations add derivative roots. Invert on each monotone piece, accumulating $q^2n$ by cell. Integrate partial cells directly. A decreasing branch reverses its primitive. For a sharp interval subtract the cumulative masses at its ends. For a blurred one average the sharp answer over normal displacements. The check splits at translated knots and uses a cosine substitution at the subinterval endpoints. Extending the range from 10 to 14 standard deviations also tests padding. At 10 the missing probability is below $1.6\,10^{-23}$.
+
+The second path splits momentum at inverse images of both window edges and, with blur, at two-standard-deviation steps out to twelve. Integrate the Gaussian CDF difference directly, evaluating in the nearer tail. Order 16, 32 and 64 Gauss--Legendre estimates were compared with adaptive integration on a subset. The paths share the dispersion representation. They use different integration variables and treat broadening independently.
+
+\sub{Search, refinement and an explicit upper bound}
+A preliminary energy scan uses step $1/1024$ K. For final frozen roots the search includes boundaries, translated knots and a finer search near competitive maxima. The candidate thresholds are 99.5\% for sharp and 84\% for blurred windows. Smooth candidates are refined in momentum. Candidate ties count distinct centers after rounding to $10^{-7}$ K within $10^{-9}$ relative height. These are numerical flags. They do not classify continuous plateaus.
+
+For sharp windows, all centers in $[l,r]$ satisfy
+\[
+ H_T(x)\le F_T(r+w/2)-F_T(l-w/2),
+\]
+where $F_T$ is the cumulative occupied mass. Start with 256 intervals, bisect every interval whose bound can still beat the candidate, and stop once all upper bounds agree to $10^{-4}$ relative. At 24 peak positions covering SVP and 2.50, 12.50 and 20 atm, all three primary widths and both bands, the largest remaining relative excess was $\boundSize\,10^{-5}$. This is an envelope in floating point at the reported roots. It does not certify the blurred continuum or all temperatures.
+
+\bad{Failure and repair.}{The first envelope exposed a larger one-sided limit beside a flat SVP cell. At the exact contact the left endpoint excludes an atom. Checking both sides at 64 floating-point spacings changes the fine root from 0.722250 to 0.721737 K and the native root from 0.730425 to 0.729564 K. No viewer root changed. The original calculation is preserved at 07e5f54. Both evaluations and the recovery tests were repeated.}
+\sub{What numerical precision means here}
+On the selected five width and blur combinations at each of four sources, root drift was at most $\maxConverge\,10^{-11}$ K. The largest relative mass diagnostic was $\maxMass\,10^{-13}$. Adaptive integration warned on a nearly degenerate subinterval. Direct, cumulative and order checks agreed. On the separate synthetic fixtures, the preliminary approximate scan alone could err by 0.74\%. It is not used as a final frozen mass. Initial vectorized and scalar cubic searches agreed to $8\,10^{-13}$ K on the 55 common cases before contact revision.
+\rowref{PHYS-T14}{The central finite difference in $U$ agreed with $c_V$ within $2.89\,10^{-9}$ relative. Moving the sector cut changed the full integrals by at most $4.5\,10^{-16}$ relative. Deleting a neighborhood is a separate experiment.}
+
+\topic{A06 / Matched definitions}{What changed relative to the original bins?}
+\sub{Recover the earlier observable first}
+The historical 2.50 atm calculation uses the sliced dispersion, high and low momentum sectors independently, fixed bins from zero, and the first zero linearly interpolated in log peak ratio. At 0.70 and 0.71 K the ratios on the log scale were $-0.020806$ and $0.096024$, giving 0.701781 K. With $\sigma=0.05$ K the 0.79--0.80 K bracket gives 0.791360 K. The SVP historical value is 0.732810 K against the earlier 0.75338 K smooth estimate. The original fine-to-coarse range was about 0.72837--0.81276 K. Unrounded audit discrepancies are below $10^{-9}$ in the corresponding units.
+
+\sub{Native width, zero phase and the frozen 2.50 atm viewer}
+\tab{\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rrrrrr}\toprule
+$\sigma$ (mK)& fixed sector & fixed total & moving sector & moving total & interaction (mK)\\ \midrule
+\phaseRows \bottomrule\end{tabular*}}
+All four central columns are in K. Interaction is the moving total-minus-sector difference less its fixed counterpart. At zero phase restricting the original frozen sector search to the two bands leaves the displayed roots unchanged. At zero blur moving the sector selector costs $-23.643$ mK, changing the selector at fixed bins costs $-0.118$ mK and the interaction adds $0.040$ mK. A positive phase $\phi$ puts edges at $(j-\phi)w$. The 128 native offsets cover the full cycle without duplicating its endpoint.
+
+\sub{Matched sharp-window integrations and the sealed forecast}
+\tab{\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr}\toprule
+Source & $k$ & linear & PCHIP & joined & prediction & error (mK)\\ \midrule
+\svpRows \bottomrule\end{tabular*}}
+The error is prediction minus linear integration. The joined alternative uses a fitted minimum inside 0.051 inverse angstroms and cubic Hermite cells with common first derivatives. Both secondary models were checked at all 45 settings per reference. The SVP cutoff for this secondary search retains extra cells beyond the last energy below $10+12\sigma$ K. This affects the two-band search only.
+
+\sub{Response and alternate feature definitions}
+The main grid uses $k=1,2,4,8,16$ and $\sigma=0,5,20,50$ mK. The two references add $\sigma/w=1/4,1/2,1,2,4$. For the sharp and 50 mK native cases, move each band edge by $\pm0.25$ and $\pm0.50$ K or use $\Delta\pm1$ K for the high range. At 20 atm the raised 7.5 K boundary loses the minimum under both kernels. Leakage hides the failure at positive blur. Other tested root movements are negligible.
+\rowref{PHYS-T05, T09, T15}{Negative recorded energies are allowed. Discarding them while retaining the same positive windows cannot change their masses. A common renormalization also cancels in the ratio. The clipping table quantifies losses for the two references.}
+
+\topic{A07 / Frozen comparison}{A pressure-level test with no fitted crossing}
+Fit the slope $b$ by least squares through the origin up to 0.10 inverse angstroms. Fit a quadratic within 0.076 inverse angstroms of the sampled minimum. The sensitivity grid uses slope cutoffs 0.075, 0.10, 0.125 and well half-spans 0.051, 0.076, 0.101. At 2.50 atm the central fit gives $b=19.854$, $q_r=1.92875$, $\Delta=8.57081$ and $a=37.407$. The native predicted temperature across these fits spans 0.69596--0.70267 K. Alternative fits are sensitivity tests.
+
+First solve the smooth Bose equation in A04. On the measured spacing $h_q$ sample the fitted quadratic, integrate its chords with $n(E,T)/n(\Delta,T)$ evaluated at the preliminary root, and maximize the resulting weighted length. Multiply by $q_r^2$ and add $w\Delta^2/b^3$ for the regular branch. With this coefficient fixed, solve against $MwT^2/b^3$ using the full Bose factor at the gap. Geometry and all 290 forecasts were sealed at 9640b31.
+\tab{\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rrrrrrrr}\toprule
+atm & fine (K)& native (K)& coarse (K)& dilute & model & shift & shift error\\ \midrule
+\pressureRows \bottomrule\end{tabular*}}
+Final four columns are in mK. The first two of these are within-pressure medians of absolute errors. Shift is coarse minus fine. The last column is signed prediction minus integration. Median absolute shift error is \shiftScore~mK, worst \maxShift~mK. The fixed 0.70 K baseline scores \fixedScore~mK. All 33 sharp roots were bracketed.
+\tab{\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr}\toprule
+Interpolation & pressures & dilute (mK) & model (mK) & worst (mK) & wins\\ \midrule
+\transferRows \bottomrule\end{tabular*}}
+At 5, 20 and 50 mK Gaussian blur the same aggregated linear-model errors were 0.525, 0.668 and 0.531 mK. The blur-corrected smooth approximation scored 1.915, 1.492 and 3.782 mK. At zero blur the chord model without regular background scores 1.025 mK, close to the full result. There is little evidence here for a universal background correction.
+
+\bad{Inherited negative test.}{The original adaptive-score shift tracked direction in four cases. At 17.50 atm it was censored. The median mismatch lay between 0.12944 and 0.15570 K against 0.020 K. At 12.50 atm the shifts were 0.270 and 0.06876 K. A wider search produced a $-0.05$ K shift in the censored case. That sensitivity cannot alter the original decision.}
+\rowref{PHYS-T07--T08}{The development labels were 0.10, 2.50, 5, 10, 15 and 20 atm. All others here were previously reserved. We used direct labels in the processed viewer. The source does not supply a full independent acquisition mask.}
+
+\topic{A07b / Geometry and uncertainty}{Pressure inputs and reconstruction sensitivity}
+\lead{A small fit residual describes the observed nodes. It need not constrain a derivative or a narrow peak between those nodes.}
+\sub{Central geometry locked before full integration}
+\tab{\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrr}\toprule
+Source & $b$ & $q_r$ & $\Delta$ & $a$ & low RMS & well RMS & root range\\ \midrule
+\geoRows \bottomrule\end{tabular*}}
+SVP denotes the all-range reconstruction. Other rows are viewer pressures in atm. Units are K \AA\ for $b$, inverse angstroms for $q_r$, K for $\Delta$ and K \AA$^2$ for $a$. The last three columns use mK. The two root-mean-square residuals are computed inside the central fit windows. The final column is the largest within-width range among linear, PCHIP and joined roots at $k=2,4,16$ with zero blur. The alternative interpolants determine a sensitivity range, without a sampling interpretation.
+\sub{Three reasons the error can change}
+\ver{Dispersion sampling.}{The viewer samples 121 momenta between 0 and 3 inverse angstroms. At 2.50 atm $a h_q^2$ is about 23.4 mK, exceeding the native width of 15.625 mK. Sampling is part of this numerical regime. The nominal SVP step is much smaller, but local flattening and the fitted curvature still matter. At SVP the prediction misses the native sharp root by about 13 mK.}
+\ver{Finite resolution.}{At 2.50 atm the $\sigma=0.05$ K model displays a smaller change with width, yet its native crossing is higher than the sharp one. Gaussian clipping at zero removes about 0.051\% of the full mass at 0.70 K. A center-dependent acceptance, unlike a common normalization, can change the comparison.}
+\bad{Dependence across pressures.}{There are eleven nominal viewer settings, a common interpolation pipeline and no independently estimated between-pressure covariance. Confidence intervals obtained by treating kernels or settings as independent observations would have no justified sampling interpretation. We report pressure-wise error summaries and separate deterministic alternatives.}
+\sub{What is available for replication}
+The geometry file holds all nine fits per source. The forecast file contains the six nested approximations for each frozen setting. Each primary root row records the endpoint signs, residual, local slope, positions, peak masses, sector fractions and largest outside competitor. The separate trajectory table records the temperature lattice. For varying spectra, the saved positions refer to the lower bracketing slice. No derivative of an unobserved continuous-temperature interpolation was inferred.
+\rowref{Inputs}{configs/geometry.csv, configs/forecast.csv and results/fit\_spread.csv, interpolants.csv, smooth.csv, clipping.csv, roots.csv and trajectories.csv.}
+
+\topic{A08 / External dispersion}{What can be recovered from seven pressure masks?}
+\sub{Source and eligibility}
+Godfrin et al., Physical Review B 103, 104516 (2021), report cold measurements below 0.1 K. Their SVP dispersion uses ultrasound below 0.15 inverse angstroms and a combined range up to 0.30. It is an inferred zero-temperature input for our occupation calculation. Using the same source's calculated thermodynamics checks normalization. It cannot independently validate a new spectral equality.
+
+The Latin-1, two-header, three-column all-range file has 1,727 finite momentum rows. From 0 to 3.6 inverse angstroms there are 1,722 steps of 0.002, one of 0.006 and three of 0.05. Only 34 energy uncertainties are numeric. The 42 flat cells and numerous small slope changes require explicit treatment. The UTF-16, three-header pressure file has 1,050 rows per column beginning at 0.15. Finite energies and their errors are paired. Missing entries are masked. We retain the reported bar labels, using $1~\mathrm{atm}=1.01325$ bar only for scale conversion. The reported zero-pressure column is kept separate from the complete SVP reconstruction. No gauge offset is inferred.
+
+\tab{\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rrrrrrr}\toprule
+bar & missing & $q_r$ & $\Delta$ (K) & $a$ & local SD (mK) & filter max (mK)\\ \midrule
+\maskRows \bottomrule\end{tabular*}}
+Each quadratic uses 77 measured energy entries within 0.076 inverse angstroms of a minimum located on a smoothed curve. The formal vertex SD uses independent quoted errors and the delta method. A shared calibration can dominate it. The instrument paper anchors its energy scale to an earlier roton measurement. In 1,000 independent-channel and 1,000 common-shift scenarios per pressure the alternative fit centers on the raw local minimum. All fitted curvatures remained positive with an interior vertex.
+
+\sub{Recovery experiment}
+Sample the complete SVP dispersion on each available pressure grid. Pass only retained pairs and an ultrasound slope into either completion. One uses a Hermite join from zero, an end slope from 16 observations restricted to 75--125\% of the acoustic slope and shape-preserving internal interpolation. The other holds the slope to 0.06, uses a Hermite bridge, then a clamped-to-natural spline with linear replacements in gaps. Require positive energy away from zero, monotone acoustic fill and no extension past the final point. Hash all 36 reconstructions before scoring.
+
+For nominal slopes the worst root errors were 1.955 and 0.743 mK. Varying the first slope by 2\% raises the maximum to \maskScore~mK. Across this primary set the worst discrepancies at 0.70 K were 3.70\% in low mass, below printing precision in high mass, 0.88\% in count, 0.31\% in normal density and 0.19\% in heat capacity. Removing 0.15--0.30 on the first mask raises the root discrepancy to 7.8 mK. Removing the interval $1.92\pm0.07$ raises it to \holeScore~mK.
+
+\bad{Failure.}{A 35-observation cubic Savitzky--Golay filter followed by weighted monotone projections on the three branches changes the reference. Both methods exceed 10 mK after this step. The smoother can bridge missing spans in index space. The 84 completed-column rows are scenario outputs only.}
+
+\topic{A09 / Inverse thermodynamics}{Why the full curve and a finite grid differ}
+\sub{A conditional tail bound}
+For a missing radial interval $[Q,Q']$ with known energy floor $D>0$ the count and any window contribution are at most $C(Q'^3-Q^3)n(D,T)/3$. For the seven truncated SVP masks with $Q'=3.6$ and the actual SVP floor, the worst bound at 0.70 K is 0.382\% of total count versus an integrated 0.0065\%. At 1.20 K the ceiling reaches 38.4\%. A pressure-specific floor or support beyond the measured region cannot be inferred from SVP. The bound is conditional.
+\sub{Empirical comparison}
+Recomputed 357 rows of the prior constant-volume comparison. Use the archived pressure-to-volume polynomial in bar, $V$ in cubic centimeters per mole and $c_V V\,10^{-6}$ in J/(mol K). Convert the indexed Greywall correction from mJ. For nominal SVP, $V=27.578$ and $T=0.70$ K give 0.038458 against 0.039036, a relative difference of $-1.482\%$. Shifting the fit argument by $-3$ and $+3$ mK gives $+0.944\%$ and $-3.859\%$. Original calibrated points and full equation verification are missing. No isobaric correction is inferred without expansivity and compressibility.
+
+\proofhead{PHYS-T12. Constructing a near-null perturbation}
+At 2.50 atm changing the fitted curvature by $\pm25\%$ and compensating the sound slope by $+1.862\%$ or $-1.593\%$ preserves $c_V$ at 0.70 K while separating native crossings by 26.81 mK. Deviations elsewhere reach 4.77\%. A stronger case redistributes energy on the high-$q$ side of the reconstructed SVP maxon. Let $v=(E-\min_{\rm well}E)/0.060$. On that side set
+\[
+ E_\gamma=E+0.060\,\gamma v e^{-v}(1-cv)\quad\text{in K}.
+\]
+Retain the low branch. Solve for $c$ using only the original $c_V(0.85)$, check every nodal slope sign and integrate new piecewise linear curves. The shift column is maximum absolute energy change in mK.
+\tab{\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rrrrrr}\toprule
+$\gamma$ & $c$ & shift & fine (K) & native (K) & coarse (K)\\ \midrule
+\pairRows \bottomrule\end{tabular*}}
+At $\gamma=\pm0.65$ the largest pairwise relative heat-capacity difference over 51 temperatures is \pairDiff~ppm. The native roots differ by \pairShift~mK. The $\pm3$ mK pointwise fit envelope contains both curves. Neither covariance nor a single common calibration shift is inferred. These alternative spectra may be discriminated by resolved neutron data.
+
+\sub{What an ideal continuous curve could determine}
+For compact positive energy support including the acoustic limit and a finite mode measure, $c_V/\kb$ integrates $f(\beta E)$ with $f(x)=x^2e^x/(e^x-1)^2$, $\beta=1/T$. This is real analytic. Exact equality on an open temperature interval extends to a neighborhood of $\beta=0$. The series has constant one and nonzero even coefficients $-(2j-1)B_{2j}/(2j)!$, by differentiating the Bernoulli generating function. All even moments therefore agree. Polynomials in $E^2$ are dense on a compact nonnegative interval by the change of variable $E\mapsto E^2$. This identifies the energy measure in principle, with no guarantee of stable recovery from finitely many noisy data.
+
+\topic{A10 / Measurement model}{What a detector would have to establish}
+\sub{Resolve the energy-transfer sign before comparing spectra}
+Let positive $\omega$ denote energy lost by the neutron, with $\hbar\omega/\kb$ written as $u$ in kelvin. In a one-mode model with narrow intrinsic line profile $\ell_q$, branch weight $Z_q$, acceptance and kinematic factor $a$, channel response $D_j$ and background $B_j$, an expected count has the form
+\[
+ \mathbb E C_j=B_j+\tau\int \dd q\,\dd u\ a(q,u)D_j(q,u)\,
+ \big\{ Z_q[(1+n_q)\ell_q(u-E_q)+n_q\ell_q(u+E_q)]+S_{\rm cont}(q,u)\big\}.
+\]
+The narrow-line form is schematic. A finite-width spectral model should satisfy detailed balance at each transfer, $S(q,-u)=e^{-u/T}S(q,u)$. Near $E=8.57$ K and $T=0.70$ K this gives only 4.8 gain events per million comparable loss events before efficiency, background or differing acceptance. Even 100 ideal gain events would require roughly 21 million matched losses. Occupation requires a calibrated branch weight and radial weighting or a justified inverse response. The two bands also require coverage of low momentum.
+\sub{A width scale from the source instrument}
+Godfrin et al. give elastic full widths 0.07, 0.12, 0.23 and 0.92 meV for four incident energies. Treating these as constant Gaussian widths gives $\sigma=0.345,0.591,1.133,4.534$ K. At native width the SVP model roots are 0.945, 0.988, 1.034 and 1.083 K. At the broadest setting high-$q$ attribution falls to 54\%. Only the band comparison survives. These are illustrative stresses. The actual response depends on energy transfer and momentum, so these values cannot predict the instrument's observed peak crossover.
+
+\sub{PHYS-T13. Counts in overlapping windows}
+For the frozen viewer at 2.50 atm use disjoint $1/512$ K recorded cells, eight per box. Form all moving sums of a common Poisson realization on each band. Nominal $N$ sets the expected population over the full distribution at each of eleven temperatures spaced by 0.01 K around the noiseless root. The simulation is centered on known truth. A half-count guards the log and the first upcrossing is interpolated. Gaussian trials convolve before drawing. Quantiles are signed errors in mK, with no absent cases.
+\tab{\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rrrrrrr}\toprule
+$\sigma$ (mK)& $N$ & trials & multiple & median $|e|$ & 2.5\% & 97.5\%\\ \midrule
+\countRows \bottomrule\end{tabular*}}
+The first 200 trials are prefixes of each set of 1,000. Selection raises the maximum relative to its expected-best fixed center by about $1.06\,10^{-3}$ of nominal count in the sharp low-count case. Selection and the finite channel lattice both contribute. No correction was fitted.
+
+A separate seed-271223 propagation used 0.2\% Gaussian energy-scale and 5\% relative blur errors. All 2,000 draws stayed within the lookup limits of 1\% and 20\%. At 20 mK blur the separate central 95\% ranges were $[-2.73,2.93]$ mK for scale and $[-4.46,3.91]$ mK for blur. The scaling identity rescales widths and temperature with energy and assumes the same interior lobe remains allowed. These are scenarios, without a fitted joint experimental covariance.
+
+\topic{A11 / Controls and falsification}{Where the physical argument stops}
+\fig{PHYS-F08}{A compares ideal lines with a two-lobed response and a background. B tests model perturbations one at a time. C uses the normalized des Cloizeaux--Pearson boundary under a specified mathematical measure. D illustrates detailed balance before acceptance losses.}
+\begingroup\small\setlength{\parskip}{3.8pt}
+\sub{An explicit reversal}
+Take atoms of weights 1 and $10^4$ at 1 and 8 K, with centers at those energies and narrow windows. A response consisting of offsets $-7$ and $+7$ K of equal probability exchanges the recorded lines and halves each. The log ratio is exactly the negative of the ordinary one. Adding 200 units of fixed background to the high channel separately can make the ratio decrease. A time-varying high-channel efficiency can produce any positive ratio by suitable multiplication. Under blur distinct sector measures can reverse the order by concentrating the nominal high channel at the lower true energy. Fixed common acceptance preserves order unless it degenerates.
+
+\sub{Stress the model assumptions}
+At $+5\%$ perturbation, the sound slope, gap, curvature, high-sector weight and blur changed the integrated root by $-9.35,+41.51,+1.54,-3.24,+1.94$ mK respectively. Blur is varied about 20 mK. All other tests use sharp windows. A quintic blending function rejoins the dispersion locally. All 30 interventions preserved the turning structure. Curvature showed the largest forecast discrepancy, 1.79 mK. Single-sector controls have missing roots. A third synthetic peak can dominate both competitors even where their ratio crosses one.
+\bad{A numerical false alarm.}{A mixed coarse and refined trajectory at 20 atm and $k=1$ contained a negative step. Recomputing every slice consistently gave a minimum positive step of 0.038 in log ratio. The original trajectory is retained alongside the repeat. This check does not extend the fixed-measure theorem to a temperature-varying spectrum.}
+\rowref{Evidence}{counter.csv, atoms.csv, controls.csv, interventions.csv, sine.csv, gain.csv and anomaly.csv.}
+\endgroup
+\input{references.tex}
+\end{document}

@@ -1,0 +1,10 @@
+Quantity,Count
+Candidate pairs over all pressures,80410
+"One-signed ramp, earlier favored",28897
+"One-signed ramp, later favored",11428
+Single allowed change in ramp sign,36922
+Unresolved by ramp alone,3163
+Unresolved among surviving rows,82
+Bounded leaves with one remaining winner,1345
+Bounded leaves with a unique switch,323
+Unbounded leaves,22

@@ -1,0 +1,15 @@
+{
+  "caption": "A compares planned and sequential placements at quadratic responses. B brackets the gain by an inner polygon and its dual correction. C holds the ratio of observation error to mesh fixed as the mesh shrinks. D uses each graph\u2019s planted top and runner-up to select knots, an oracle design.",
+  "dpi": 310,
+  "files": {
+    "MATH-P3-F04.pdf": "a85239beaa2bc799ffacd1619f7a42f23a14706d2c85fbd4ef44fb24e200cdda",
+    "MATH-P3-F04.png": "73e5ce96ceaa318fea98fa1ed3b6988f49f44a0d07ef5a57a2b38486b1c6a57a",
+    "points.csv": "9f3c896a483b9f524c939b06a7d3c23199f9297606ce3ce6c184c2612112a843"
+  },
+  "inputs": {
+    "design": "246fc599529b8f4a3e46491f7d52d84467b28b2e588ca027b3fc3ad2dec1d614",
+    "graph_probes": "009ca188d72c76c49756ccc1e02b83c5e78af201b0dd09dbff520841cf7b788d",
+    "joint_noise": "e637bb94a825407228db04d3f970df6323870f3e2d0ddcf31bf4670b973ed5a5",
+    "probe_grid": "55c24dbc65dcc1838fdf125f720c8c26d143c091a1fde50b9c8527199fa1afa7"
+  }
+}

@@ -1,0 +1,98 @@
+GENERATIVE ENTROPY FOR SUPERFLUID HELIUM-4
+Dr. George-Rafael Domenikos  |  Pressure analysis  |  19 December 2026
+
+Reference for the earlier single-pressure work
+https://github.com/RDomenikos/Generative-Entropy-Superfluid-Helium/tree/601f6a6472ff1352e9b9ebb0dae6ba6842c641d9
+
+Which measurements are being compared?
+
+The occupation model integrates the processed neutron-scattering-based dispersion
+over 0 to 3 inverse angstroms using q^2 dq / (2 pi^2), with wave number converted
+to SI. The occupation factor is 1 / [exp((epsilon/kB)/T) - 1]. A 32-point
+Gauss-Legendre rule is applied after splitting segments at energy-bin crossings.
+Pressure selects a dispersion slice. The thermodynamic comparison uses the
+Brooks and Donnelly reference published by NIST. These populations are modeled
+from the dispersion and the specified occupation law. The explorer evaluates
+that model on a denser set of states than the entropy survey.
+
+Energy is expressed as epsilon/kB in kelvin. Native bins are 0.015625 K wide.
+The centered 0.0625 K observation windows have a 0.03125 K stride. The weights
+conserve probability when the windows overlap. Entropy is evaluated once per
+underlying energy bin using the forward reconstruction. At a given pressure,
+the seven functions Phi_j are shared across the fit temperatures for each
+representation. G_T(u) = sum_j beta_j(T) Phi_j(u). S(T) = sum_i G_T(p_i).
+Here p_i is a reconstructed bin probability. Across pressures the functions are
+learned again. Compare the shapes and positions of the score curves. Raw score
+magnitudes have a representation-specific scale.
+
+Files in this directory
+
+  scores_and_betas.csv
+    One row for every requested method and temperature in each reported series.
+    There are 1,449 rows from the pressure survey and 603 from the fine repeat.
+    Blank fitted fields and accepted=0 mark missing states. Within a series,
+    pressure and method, normalized = score / largest accepted score over its
+    entire fitted range. Both TV errors are percentages. The seven beta columns
+    follow the library feature names and give raw coefficients. Features are mean
+    scaled energy, second and third raw moments, mass in the 7 to 10 K region,
+    log state density, maxon shape and excess energy above 15 K. The fit uses
+    x = (epsilon/kB)/15 for the scaled energy. The maxon feature is a Gaussian
+    centered at 13.5 K with a width parameter of 0.7 K.
+
+  method_summary.csv
+    One row per method and pressure. global_max_K uses the entire fitted range.
+    local_peak_K uses the highest qualifying local maximum from 0.30 to 1.10 K
+    inclusive, with a valid sample on each side. A blank means no qualifying
+    local maximum. This rule follows the completed pressure survey. Multiple
+    local maxima can exchange rank. Mean and maximum TV use accepted fits.
+
+  histogram_heights.csv and peak_comparison.csv
+    Additional diagnostics computed directly from the saved target histograms.
+    The low-energy height is the largest target probability density below 7 K.
+    The roton-window height is the largest from 7 K inclusive to 10 K exclusive.
+    Divide the latter by the former, then find adjacent samples with a ratio
+    below one and at least one. The crossing estimate uses linear interpolation
+    of this ratio within the recorded bracket. For precision, use the bracket
+    alongside the estimate. The equality is between heights, which depend on
+    energy-bin width and alignment. Absolute counts are integrated over bins
+    and reported in excitations per cubic metre. No new entropy fits were run
+    for this diagnostic.
+
+  original_survey/
+    Original 0.05 K survey report, peak and trace tables, and earlier figures.
+    The two survey tables use the original variable names. The separate
+    six-isobar illustration includes the earlier 2.5 atm fine-grid curve.
+    unresolved.csv records entire missing pressure-method paths. There are
+    none. Fourteen individual temperatures lack an accepted fit. The separate
+    stage_status.csv lists worker exits and baseline outcomes. A bounded solve
+    could retain its best validated iterate. Seventy-seven saved baselines
+    reached their time limit, as did three candidate tasks and 72 refinement
+    blocks. Fitted states are counted using the final acceptance masks.
+    In the survey, the 300-second budget applied to individual stages.
+
+  fine_reference/
+    anchor_check.json and release_comparison.json document the exact 2.5 atm
+    replication. The method counts are 198 spline, 200 Chebyshev and 193 RBF.
+    The original note compares the 192 temperatures shared by all three.
+    The same maxima occur when all accepted temperatures per method are used.
+    run_status.json records the stop at the next pressure. Only 2.5 atm has
+    final fine-grid results here. The 0.1 atm survey curve comes from the
+    separate completed 0.05 K experiment.
+
+Protocol differences
+
+  The survey trained on 12 states and fitted 23 per pressure, 0.10 to 1.20 K.
+  The replication trained on 21 and fitted 201, 0.10 to 2.10 K. Both use direct
+  generator fitting, native and window TV limits of twice the baseline error
+  capped at 9.999 percent, and separate regional and peak-height limits.
+  The least-change objective compares successive generators over probability
+  u from zero to one. The five-temperature refinement blocks span 0.20 K in
+  the survey and 0.04 K in the repeat. The fine repeat also regenerated its
+  coarse starting fits and used the archived work order and stopping counts
+  for ten earlier partial refinements. A resumed control used a longer wall
+  budget for ordinary refinement blocks. No score shape was imposed.
+  Only the fine repeat directly tests reproduction of the original solution.
+
+The sampled dispersion grid is a processed model. The full histogram display
+includes high-temperature points that can approach or exceed the superfluid
+boundary at elevated pressure. The pressure survey stops at 1.20 K.

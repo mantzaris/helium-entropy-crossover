@@ -1,0 +1,34 @@
+panel,series,x,y,x_label,y_label
+A,Generator first,1,99.19707268469625,Representation,Generator / total change (%)
+A,Generator first,2,78.10255367481902,Representation,Generator / total change (%)
+A,Generator first,3,79.93946744502995,Representation,Generator / total change (%)
+A,Generator last,1,99.29024878441395,Representation,Generator / total change (%)
+A,Generator last,2,79.08778570933389,Representation,Generator / total change (%)
+A,Generator last,3,80.29851448074695,Representation,Generator / total change (%)
+A,Mean,1,99.24366073455509,Representation,Generator / total change (%)
+A,Mean,2,78.59516969207645,Representation,Generator / total change (%)
+A,Mean,3,80.11899096288843,Representation,Generator / total change (%)
+B,Generator first,1,100.67940430257931,Representation,Generator / total change (%)
+B,Generator first,2,109.04811112021903,Representation,Generator / total change (%)
+B,Generator first,3,105.9013128418907,Representation,Generator / total change (%)
+B,Generator last,1,100.4691767538489,Representation,Generator / total change (%)
+B,Generator last,2,107.11028351990973,Representation,Generator / total change (%)
+B,Generator last,3,104.65585658796005,Representation,Generator / total change (%)
+B,Mean,1,100.57429052821412,Representation,Generator / total change (%)
+B,Mean,2,108.07919732006435,Representation,Generator / total change (%)
+B,Mean,3,105.27858471492534,Representation,Generator / total change (%)
+C,"[0.5, 1.5]",1,2.563857888540433,Representation,Fixed difference × 10⁵
+C,"[0.5, 1.5]",2,2.2728150839290975,Representation,Fixed difference × 10⁵
+C,"[0.5, 1.5]",3,1.9579600431753816,Representation,Fixed difference × 10⁵
+C,"[0.2, 6]",1,0.8134988780569858,Representation,Fixed difference × 10⁵
+C,"[0.2, 6]",2,0.9091260321709492,Representation,Fixed difference × 10⁵
+C,"[0.2, 6]",3,0.7704120913118526,Representation,Fixed difference × 10⁵
+D,Raw,1,0.7,Representation,Window maximum (K)
+D,Raw,2,0.68,Representation,Window maximum (K)
+D,Raw,3,0.71,Representation,Window maximum (K)
+D,"J, f = 0.1",1,0.45,Representation,Window maximum (K)
+D,"J, f = 0.1",2,0.89,Representation,Window maximum (K)
+D,"J, f = 0.1",3,0.84,Representation,Window maximum (K)
+D,"J, f = 0.3",1,0.45,Representation,Window maximum (K)
+D,"J, f = 0.3",2,0.89,Representation,Window maximum (K)
+D,"J, f = 0.3",3,0.85,Representation,Window maximum (K)

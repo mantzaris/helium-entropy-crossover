@@ -1,0 +1,54 @@
+{
+  "seed": 271223,
+  "pressures": [
+    10,
+    250,
+    500,
+    1000,
+    1500,
+    2000,
+    125,
+    375,
+    750,
+    1250,
+    1750
+  ],
+  "pressure_unit": "0.01 atm; P=0 denotes distinct external SVP only",
+  "reference": "all pre-seen viewer, 0.35 K frozen; repeat given slices 0.35:0.01:1.2, Godfrin v1 SVP static 0–3.6 A^-1",
+  "primary": [
+    2,
+    4,
+    16
+  ],
+  "k": [
+    1,
+    2,
+    4,
+    8,
+    16
+  ],
+  "sigma_K": [
+    0,
+    0.005,
+    0.02,
+    0.05
+  ],
+  "s": [
+    0.25,
+    0.5,
+    1,
+    2,
+    4
+  ],
+  "width": "k/256 K",
+  "centers": "both sectors; window entirely in [0,5] or [7,10] K, common kernel; include all extrema, competitive third flagged",
+  "sensitivity": "change individual band limits ±.25 and .5; compare fitted shell +/-1 and low band. fixed bins phases {0,.25,.5,.75}, 32/128 native",
+  "interp": "linear primary; PCHIP and local C1 curvature join secondary",
+  "training": "no target T. b through origin first 0.10 A^-1 (0.075 and 0.125 secondary); quadratic fit ±0.076 around sampled minimum. chords on fitted parabola; predict leading sharp/blur mass including Bose variation and acoustic background at roton. compare uncorrected sharp dilute + ideal Bose.",
+  "primary_prediction": "sampled fitted quadratic plus locally linear acoustic background and Bose variation at edge; no switch fit. Score across eleven equally weighted viewer pressures.",
+  "numerical": "0.1 mK reference, relative 1e-7 above 1e-12 of total, 1e-8 repartition. Gaussian sigma full tails to numerical mass tolerance.",
+  "decision": "first upcrossing 0.35–1.20 K; withhold nonbracket, ambiguity or third dominance as global. Median absolute sharp error by pressure then median <=.010 K AND 25% reduction from dilute. report shift errors, no shift, fixed .70. Missing-data transfer requires max abs <=.010 K for 7 masks x 3 widths, each method separately; no censor replacement.",
+  "masks": "only retained interpolated SVP samples and ultrasound slope. PCHIP + clamped acoustic join vs cubic spline with acoustic constraint, scenario ±2 percent slope. extra contiguous holes. use no measured pressure transfer points after failure.",
+  "uncertainty": "1000 draws native spectral calibration and synthetic Poisson events with overlapping windows from disjoint counts, inspect 200; seed fixed. No covariance inferred; no new blind observation.",
+  "stress": "amplitude, curvature, gap, sound slope and blur at 1,2,5 percent; no multiple-root inference from a discrete T lattice."
+}

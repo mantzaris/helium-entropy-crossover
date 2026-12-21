@@ -1,0 +1,8 @@
+{
+  "caption": "87 spin-3/2 tables, 86 adjacent pairs in decreasing Shannon order. Curvature [0.2, 6]. B omits permutation ties. Circles keep both signs, triangles lose the reversal, open squares remain protected. C and D give outer endpoints rounded to plot precision. Inner uncertainty below 1.1e-9 score units. One reversing function may be chosen per comparison.",
+  "figure": "MATH-P6-F01",
+  "inputs": "results/spin_intervals.csv",
+  "points": 92,
+  "script": "src/figures6.py",
+  "title": "Common equilibrium constraints in the spin ensemble"
+}

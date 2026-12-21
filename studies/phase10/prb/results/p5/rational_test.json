@@ -1,0 +1,20 @@
+{
+  "differential_threshold_mK": 0.8701414987012684,
+  "ids_zero_based": [
+    23,
+    25,
+    26
+  ],
+  "lower": 1.2360519054175563,
+  "lower_denominator": 564367236172054233980562020,
+  "lower_numerator": 697587197625707623266572899,
+  "middle_path_fraction": 0.001,
+  "opposite_0": 1.3512056673076003,
+  "opposite_0.5": 1.149158983931488,
+  "opposite_1": 0.9477535983644295,
+  "opposite_2": 0.5468917561707953,
+  "opposite_3": 0.1486692264158281,
+  "relative_threshold_mK": 1.740282997402537,
+  "weight_denominator": 5700087,
+  "weight_numerator": 2150848
+}

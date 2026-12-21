@@ -1,0 +1,57 @@
+
+Physica A. Errors in mK on the same held labels.
+      flat_mK  forecast   median  linear  interp  rounded
+atm
+1.0    44.390    27.317  120.732  14.178  16.560   16.829
+3.0    57.561    37.805   88.537  11.921  13.333   13.171
+5.0    63.171    25.854   63.902   5.878   6.463    6.585
+7.0    79.024    24.390   40.732   5.633  14.634   13.902
+9.0   106.098    19.024   10.732   8.703  10.732   11.220
+11.0  131.951    20.000   15.122  12.055   3.902    3.415
+13.0  145.122    36.585   28.293   6.415   7.561    7.561
+15.0  164.634    31.707   47.805   4.094   3.293    3.659
+17.0  183.415    18.293   66.585   4.969   4.512    4.146
+19.0  187.561    28.780   70.732  21.536  11.341   11.707
+Mean errors {'flat_mK': 116.2927, 'forecast': 26.9756, 'median': 55.3171, 'linear': 9.5383, 'interp': 9.2332, 'rounded': 9.2195}
+Pressure labels where interpolation wins 10
+Certificate summary (the separate interval replay checks the inequalities) 1690 leaves, 323 downward switches
+Finite-order loss at order 3 coexists with a tie at infinity.
+
+Cryogenics. One mole, 10 mJ, 0.400 K. Worst absolute endpoint errors in mK.
+                mode   series     site  baseline    exact  one_percent
+         fold median Greywall 0.701607  3.425321 0.139610     1.370449
+     fixed site only Greywall 0.703589  3.425321 0.126195     1.357035
+fixed curve and site Greywall 0.703589  1.069864 0.337686     1.553242
+         fold median   Wiebes 0.704081  3.217142 0.257673     1.470149
+     fixed site only   Wiebes 0.703589  3.217142 0.269661     1.482140
+fixed curve and site   Wiebes 0.703589  3.363952 0.598669     1.815517
+         fold median Phillips 0.702630  0.196341 0.203827     1.435379
+     fixed site only Phillips 0.703589  0.196341 0.184744     1.416298
+fixed curve and site Phillips 0.703589  1.350761 0.297947     1.514153
+                      baseline     exact  one_percent
+mode
+fixed curve and site  3.363952  0.598669     1.815517
+fixed site only       3.425321  0.269661     1.482140
+fold median           3.425321  0.257673     1.470149
+Greywall nominal ratio at fixed site 0.994024 observed lower bound on ratio slope (per K) 0.195611
+Wiebes nominal ratio at fixed site 1.032953 observed lower bound on ratio slope (per K) 0.315008
+Phillips nominal ratio at fixed site 1.013585 observed lower bound on ratio slope (per K) 1.116243
+
+JLTP. Chord model only, ignoring the finitely many vertex levels.
+Open band widths (K) by number of crossings: {2: 1.56170509, 4: 0.03829491}
+Percentages: {2: 97.60657, 4: 2.39343}
+Number of runs 11
+Worst ranges [(8.78926203, 8.79158293), (10.0228223, 10.03674772), (10.10869574, 10.10985619), (10.19572962, 10.20153188), (10.27928215, 10.29436803)]
+Open band widths (K) by number of crossings: {3: 1.56170509, 5: 0.03829491}
+Percentages: {3: 97.60657, 5: 2.39343}
+Number of runs 11
+Worst ranges [(8.78926203, 8.79158293), (10.0228223, 10.03674772), (10.10869574, 10.10985619), (10.19572962, 10.20153188), (10.27928215, 10.29436803)]
+Energy-integral check at 0.70 K, ppm (free, linear pins, quadratic pins) [3.07196604e+02 2.88163825e+00 3.87199197e-02]
+
+PRB. Fixed model, adopted widths, h rounded to 24 decimal places.
+largest correction ppm, failed triples, smallest abs gap 270.22615229730457 143 3.77081680937863e-05
+largest correction ppm, failed triples, smallest abs gap 264.6337082729679 143 3.772485081920962e-05
+triples in symmetric difference 0
+upper from old model on new data 1.37947825100937
+lower from old dual on new data 1.3784714652635972
+Recomputed fixed-input enclosure 1.37847146526388 1.37847146526399

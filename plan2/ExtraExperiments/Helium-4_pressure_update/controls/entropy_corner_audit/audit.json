@@ -1,0 +1,683 @@
+{
+  "summary": [
+    {
+      "method": "bspline",
+      "local_range_K": [
+        0.5,
+        0.9
+      ],
+      "relative_discrete_curvature": {
+        "learned": 0.396945967513923,
+        "fixed_peak_generator": 0.2134760208873959,
+        "Shannon": 0.1269818577554696
+      },
+      "blocks_touching_range": 18,
+      "optimizer_status_counts": {
+        "True": 15,
+        "False": 3
+      },
+      "block_details": [
+        {
+          "block": "pass2_block013",
+          "status": "finished",
+          "optimizer_success": true,
+          "message": "Optimization terminated successfully",
+          "seconds": 11.137842416
+        },
+        {
+          "block": "pass2_block014",
+          "status": "finished",
+          "optimizer_success": true,
+          "message": "Optimization terminated successfully",
+          "seconds": 10.414957790999999
+        },
+        {
+          "block": "pass2_block015",
+          "status": "finished",
+          "optimizer_success": true,
+          "message": "Optimization terminated successfully",
+          "seconds": 8.295926292
+        },
+        {
+          "block": "pass2_block012",
+          "status": "finished",
+          "optimizer_success": true,
+          "message": "Optimization terminated successfully",
+          "seconds": 11.471251292
+        },
+        {
+          "block": "pass1_block011",
+          "status": "finished",
+          "optimizer_success": true,
+          "message": "Optimization terminated successfully",
+          "seconds": 7.435395542
+        },
+        {
+          "block": "pass1_block016",
+          "status": "finished",
+          "optimizer_success": false,
+          "message": "Iteration limit reached",
+          "seconds": 37.417309790999994
+        },
+        {
+          "block": "pass1_block010",
+          "status": "finished",
+          "optimizer_success": true,
+          "message": "Optimization terminated successfully",
+          "seconds": 13.008508125
+        },
+        {
+          "block": "pass1_block009",
+          "status": "finished",
+          "optimizer_success": true,
+          "message": "Optimization terminated successfully",
+          "seconds": 6.503144042
+        },
+        {
+          "block": "pass1_block008",
+          "status": "finished",
+          "optimizer_success": false,
+          "message": "Iteration limit reached",
+          "seconds": 65.521177083
+        },
+        {
+          "block": "pass2_block017",
+          "status": "finished",
+          "optimizer_success": true,
+          "message": "Optimization terminated successfully",
+          "seconds": 10.412523167
+        },
+        {
+          "block": "pass2_block010",
+          "status": "finished",
+          "optimizer_success": false,
+          "message": "Iteration limit reached",
+          "seconds": 94.093458958
+        },
+        {
+          "block": "pass2_block011",
+          "status": "finished",
+          "optimizer_success": true,
+          "message": "Optimization terminated successfully",
+          "seconds": 7.950176249999999
+        },
+        {
+          "block": "pass2_block016",
+          "status": "finished",
+          "optimizer_success": true,
+          "message": "Optimization terminated successfully",
+          "seconds": 10.895699708
+        },
+        {
+          "block": "pass2_block018",
+          "status": "finished",
+          "optimizer_success": true,
+          "message": "Optimization terminated successfully",
+          "seconds": 12.281518042
+        },
+        {
+          "block": "pass1_block015",
+          "status": "finished",
+          "optimizer_success": true,
+          "message": "Optimization terminated successfully",
+          "seconds": 12.822471958
+        },
+        {
+          "block": "pass1_block012",
+          "status": "finished",
+          "optimizer_success": true,
+          "message": "Optimization terminated successfully",
+          "seconds": 11.349336458
+        },
+        {
+          "block": "pass1_block013",
+          "status": "finished",
+          "optimizer_success": true,
+          "message": "Optimization terminated successfully",
+          "seconds": 6.010138417
+        },
+        {
+          "block": "pass1_block014",
+          "status": "finished",
+          "optimizer_success": true,
+          "message": "Optimization terminated successfully",
+          "seconds": 16.727831792000003
+        }
+      ]
+    },
+    {
+      "method": "chebyshev",
+      "local_range_K": [
+        0.5,
+        0.9
+      ],
+      "relative_discrete_curvature": {
+        "learned": 0.9397902673097454,
+        "fixed_peak_generator": 0.15984773652798806,
+        "Shannon": 0.19111961228778054
+      },
+      "blocks_touching_range": 18,
+      "optimizer_status_counts": {
+        "True": 16,
+        "False": 2
+      },
+      "block_details": [
+        {
+          "block": "pass2_block009",
+          "status": "finished",
+          "optimizer_success": true,
+          "message": "Optimization terminated successfully",
+          "seconds": 36.201668958
+        },
+        {
+          "block": "pass2_block013",
+          "status": "finished",
+          "optimizer_success": true,
+          "message": "Optimization terminated successfully",
+          "seconds": 15.223192833
+        },
+        {
+          "block": "pass2_block014",
+          "status": "finished",
+          "optimizer_success": true,
+          "message": "Optimization terminated successfully",
+          "seconds": 61.36749375
+        },
+        {
+          "block": "pass2_block015",
+          "status": "finished",
+          "optimizer_success": true,
+          "message": "Optimization terminated successfully",
+          "seconds": 23.875447375
+        },
+        {
+          "block": "pass2_block012",
+          "status": "finished",
+          "optimizer_success": true,
+          "message": "Optimization terminated successfully",
+          "seconds": 30.038439083
+        },
+        {
+          "block": "pass1_block011",
+          "status": "finished",
+          "optimizer_success": true,
+          "message": "Optimization terminated successfully",
+          "seconds": 23.726237084
+        },
+        {
+          "block": "pass1_block016",
+          "status": "finished",
+          "optimizer_success": false,
+          "message": "Iteration limit reached",
+          "seconds": 108.62096870799999
+        },
+        {
+          "block": "pass1_block010",
+          "status": "finished",
+          "optimizer_success": true,
+          "message": "Optimization terminated successfully",
+          "seconds": 103.669653959
+        },
+        {
+          "block": "pass1_block009",
+          "status": "finished",
+          "optimizer_success": true,
+          "message": "Optimization terminated successfully",
+          "seconds": 63.590128666
+        },
+        {
+          "block": "pass1_block008",
+          "status": "finished",
+          "optimizer_success": true,
+          "message": "Optimization terminated successfully",
+          "seconds": 105.262103083
+        },
+        {
+          "block": "pass2_block017",
+          "status": "finished",
+          "optimizer_success": false,
+          "message": "Iteration limit reached",
+          "seconds": 67.92714879100001
+        },
+        {
+          "block": "pass2_block010",
+          "status": "finished",
+          "optimizer_success": true,
+          "message": "Optimization terminated successfully",
+          "seconds": 72.713245583
+        },
+        {
+          "block": "pass2_block011",
+          "status": "finished",
+          "optimizer_success": true,
+          "message": "Optimization terminated successfully",
+          "seconds": 49.194960125
+        },
+        {
+          "block": "pass2_block016",
+          "status": "finished",
+          "optimizer_success": true,
+          "message": "Optimization terminated successfully",
+          "seconds": 24.106429625
+        },
+        {
+          "block": "pass1_block015",
+          "status": "finished",
+          "optimizer_success": true,
+          "message": "Optimization terminated successfully",
+          "seconds": 44.008555584
+        },
+        {
+          "block": "pass1_block012",
+          "status": "finished",
+          "optimizer_success": true,
+          "message": "Optimization terminated successfully",
+          "seconds": 26.893784874999998
+        },
+        {
+          "block": "pass1_block013",
+          "status": "finished",
+          "optimizer_success": true,
+          "message": "Optimization terminated successfully",
+          "seconds": 30.516414958
+        },
+        {
+          "block": "pass1_block014",
+          "status": "finished",
+          "optimizer_success": true,
+          "message": "Optimization terminated successfully",
+          "seconds": 17.849858375
+        }
+      ]
+    },
+    {
+      "method": "rbf",
+      "local_range_K": [
+        0.5,
+        0.9
+      ],
+      "relative_discrete_curvature": {
+        "learned": 1.2229318835940153,
+        "fixed_peak_generator": 0.10046262397602967,
+        "Shannon": 0.14195605399101524
+      },
+      "blocks_touching_range": 18,
+      "optimizer_status_counts": {
+        "True": 11,
+        "False": 7
+      },
+      "block_details": [
+        {
+          "block": "pass2_block009",
+          "status": "finished",
+          "optimizer_success": true,
+          "message": "Optimization terminated successfully",
+          "seconds": 106.732249416
+        },
+        {
+          "block": "pass2_block013",
+          "status": "finished",
+          "optimizer_success": true,
+          "message": "Optimization terminated successfully",
+          "seconds": 13.159584833
+        },
+        {
+          "block": "pass2_block014",
+          "status": "finished",
+          "optimizer_success": true,
+          "message": "Optimization terminated successfully",
+          "seconds": 115.032147
+        },
+        {
+          "block": "pass2_block015",
+          "status": "finished",
+          "optimizer_success": false,
+          "message": "Iteration limit reached",
+          "seconds": 66.183624292
+        },
+        {
+          "block": "pass2_block012",
+          "status": "finished",
+          "optimizer_success": true,
+          "message": "Optimization terminated successfully",
+          "seconds": 25.191989291000002
+        },
+        {
+          "block": "pass1_block011",
+          "status": "finished",
+          "optimizer_success": true,
+          "message": "Optimization terminated successfully",
+          "seconds": 44.336910583
+        },
+        {
+          "block": "pass1_block016",
+          "status": "finished",
+          "optimizer_success": false,
+          "message": "Iteration limit reached",
+          "seconds": 179.3150565
+        },
+        {
+          "block": "pass1_block010",
+          "status": "finished",
+          "optimizer_success": true,
+          "message": "Optimization terminated successfully",
+          "seconds": 36.463848583
+        },
+        {
+          "block": "pass1_block009",
+          "status": "finished",
+          "optimizer_success": true,
+          "message": "Optimization terminated successfully",
+          "seconds": 72.864927709
+        },
+        {
+          "block": "pass1_block008",
+          "status": "finished",
+          "optimizer_success": true,
+          "message": "Optimization terminated successfully",
+          "seconds": 102.521126167
+        },
+        {
+          "block": "pass2_block017",
+          "status": "finished",
+          "optimizer_success": false,
+          "message": "Iteration limit reached",
+          "seconds": 86.048136
+        },
+        {
+          "block": "pass2_block010",
+          "status": "finished",
+          "optimizer_success": true,
+          "message": "Optimization terminated successfully",
+          "seconds": 55.973972124999996
+        },
+        {
+          "block": "pass2_block011",
+          "status": "finished",
+          "optimizer_success": true,
+          "message": "Optimization terminated successfully",
+          "seconds": 45.11659950000001
+        },
+        {
+          "block": "pass2_block016",
+          "status": "finished",
+          "optimizer_success": false,
+          "message": "Iteration limit reached",
+          "seconds": 49.377850917
+        },
+        {
+          "block": "pass1_block015",
+          "status": "finished",
+          "optimizer_success": false,
+          "message": "Iteration limit reached",
+          "seconds": 44.430201959
+        },
+        {
+          "block": "pass1_block012",
+          "status": "finished",
+          "optimizer_success": true,
+          "message": "Optimization terminated successfully",
+          "seconds": 63.449593042000004
+        },
+        {
+          "block": "pass1_block013",
+          "status": "finished",
+          "optimizer_success": false,
+          "message": "Iteration limit reached",
+          "seconds": 90.340746042
+        },
+        {
+          "block": "pass1_block014",
+          "status": "finished",
+          "optimizer_success": false,
+          "message": "Iteration limit reached",
+          "seconds": 85.0521375
+        }
+      ]
+    }
+  ],
+  "largest_corners": [
+    {
+      "method": "bspline",
+      "T_K": 0.7,
+      "normalized_slope_jump": -6.791618856787043,
+      "near_cap_metrics": [],
+      "touching_blocks": [
+        "pass2_block014",
+        "pass1_block012"
+      ]
+    },
+    {
+      "method": "bspline",
+      "T_K": 0.8,
+      "normalized_slope_jump": 5.377991207724382,
+      "near_cap_metrics": [],
+      "touching_blocks": [
+        "pass2_block016",
+        "pass1_block014"
+      ]
+    },
+    {
+      "method": "bspline",
+      "T_K": 0.55,
+      "normalized_slope_jump": -4.360455261466338,
+      "near_cap_metrics": [],
+      "touching_blocks": [
+        "pass1_block009",
+        "pass2_block011"
+      ]
+    },
+    {
+      "method": "bspline",
+      "T_K": 0.9,
+      "normalized_slope_jump": 3.6589181754848448,
+      "near_cap_metrics": [],
+      "touching_blocks": [
+        "pass1_block016",
+        "pass2_block018"
+      ]
+    },
+    {
+      "method": "bspline",
+      "T_K": 0.65,
+      "normalized_slope_jump": -1.4243707201638354,
+      "near_cap_metrics": [],
+      "touching_blocks": [
+        "pass2_block013",
+        "pass1_block011"
+      ]
+    },
+    {
+      "method": "bspline",
+      "T_K": 0.5,
+      "normalized_slope_jump": -1.2353248503387375,
+      "near_cap_metrics": [],
+      "touching_blocks": [
+        "pass1_block008",
+        "pass2_block010"
+      ]
+    },
+    {
+      "method": "bspline",
+      "T_K": 0.6,
+      "normalized_slope_jump": -1.1130814522093222,
+      "near_cap_metrics": [],
+      "touching_blocks": [
+        "pass2_block012",
+        "pass1_block010"
+      ]
+    },
+    {
+      "method": "bspline",
+      "T_K": 0.75,
+      "normalized_slope_jump": -0.9182676322311433,
+      "near_cap_metrics": [],
+      "touching_blocks": [
+        "pass2_block015",
+        "pass1_block013"
+      ]
+    },
+    {
+      "method": "chebyshev",
+      "T_K": 0.9,
+      "normalized_slope_jump": -7.765582385118862,
+      "near_cap_metrics": [],
+      "touching_blocks": [
+        "pass1_block016",
+        "pass2_block017"
+      ]
+    },
+    {
+      "method": "chebyshev",
+      "T_K": 0.81,
+      "normalized_slope_jump": 6.072569098303228,
+      "near_cap_metrics": [],
+      "touching_blocks": [
+        "pass2_block016",
+        "pass1_block014"
+      ]
+    },
+    {
+      "method": "chebyshev",
+      "T_K": 0.75,
+      "normalized_slope_jump": -3.391644898920902,
+      "near_cap_metrics": [],
+      "touching_blocks": [
+        "pass2_block014",
+        "pass1_block013"
+      ]
+    },
+    {
+      "method": "chebyshev",
+      "T_K": 0.82,
+      "normalized_slope_jump": -3.328760529371094,
+      "near_cap_metrics": [],
+      "touching_blocks": [
+        "pass2_block016",
+        "pass1_block014"
+      ]
+    },
+    {
+      "method": "chebyshev",
+      "T_K": 0.86,
+      "normalized_slope_jump": 2.774634360927857,
+      "near_cap_metrics": [],
+      "touching_blocks": [
+        "pass2_block017",
+        "pass1_block015"
+      ]
+    },
+    {
+      "method": "chebyshev",
+      "T_K": 0.78,
+      "normalized_slope_jump": -2.2225586952052723,
+      "near_cap_metrics": [],
+      "touching_blocks": [
+        "pass2_block015",
+        "pass1_block013"
+      ]
+    },
+    {
+      "method": "chebyshev",
+      "T_K": 0.83,
+      "normalized_slope_jump": 2.0275106843738513,
+      "near_cap_metrics": [],
+      "touching_blocks": [
+        "pass2_block016",
+        "pass1_block014"
+      ]
+    },
+    {
+      "method": "chebyshev",
+      "T_K": 0.7,
+      "normalized_slope_jump": -1.6017388989226153,
+      "near_cap_metrics": [],
+      "touching_blocks": [
+        "pass2_block013",
+        "pass1_block012"
+      ]
+    },
+    {
+      "method": "rbf",
+      "T_K": 0.84,
+      "normalized_slope_jump": 9.027972380183298,
+      "near_cap_metrics": [],
+      "touching_blocks": [
+        "pass2_block016",
+        "pass1_block014"
+      ]
+    },
+    {
+      "method": "rbf",
+      "T_K": 0.77,
+      "normalized_slope_jump": -7.165499796057953,
+      "near_cap_metrics": [],
+      "touching_blocks": [
+        "pass2_block015",
+        "pass1_block013"
+      ]
+    },
+    {
+      "method": "rbf",
+      "T_K": 0.8,
+      "normalized_slope_jump": -5.639806086446044,
+      "near_cap_metrics": [],
+      "touching_blocks": [
+        "pass2_block015",
+        "pass1_block014"
+      ]
+    },
+    {
+      "method": "rbf",
+      "T_K": 0.79,
+      "normalized_slope_jump": 5.267273871540555,
+      "near_cap_metrics": [],
+      "touching_blocks": [
+        "pass2_block015",
+        "pass1_block013"
+      ]
+    },
+    {
+      "method": "rbf",
+      "T_K": 0.85,
+      "normalized_slope_jump": -4.707658187964542,
+      "near_cap_metrics": [],
+      "touching_blocks": [
+        "pass2_block016",
+        "pass1_block015"
+      ]
+    },
+    {
+      "method": "rbf",
+      "T_K": 0.72,
+      "normalized_slope_jump": -4.10705622006225,
+      "near_cap_metrics": [],
+      "touching_blocks": [
+        "pass2_block014",
+        "pass1_block012"
+      ]
+    },
+    {
+      "method": "rbf",
+      "T_K": 0.76,
+      "normalized_slope_jump": 3.9111347277706874,
+      "near_cap_metrics": [],
+      "touching_blocks": [
+        "pass2_block014",
+        "pass1_block013"
+      ]
+    },
+    {
+      "method": "rbf",
+      "T_K": 0.71,
+      "normalized_slope_jump": -2.941001455881391,
+      "near_cap_metrics": [],
+      "touching_blocks": [
+        "pass2_block013",
+        "pass1_block012"
+      ]
+    }
+  ],
+  "near_cap_definition": "slack <= max(1e-6 percentage points,0.1% of cap), positive caps only; proximity is not proof of cause",
+  "roughness_definition": "sum absolute second differences / curve excursion over 0.5\u20130.9 K; only complete adjacent triples; diagnostic only, no smoothing or fitting"
+}

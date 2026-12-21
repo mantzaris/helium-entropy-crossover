@@ -1,0 +1,4 @@
+"figure","scientific_question","result","assumptions","main","appendix","archive_only","command_from_root"
+"MATH-P4-F01","What rankings hold for every reconstruction?","41 rises and 20 two-sided examples.","Common curvature, separate reported TV radii.","example","full","no","python studies/phase4_build.py mathematics"
+"MATH-P4-F02","Can a change of rule dominate the sample change?","Both orders agree on the total. All three normalized saved pairs force a fixed rise.","Original fine paths, two changes of normalization.","one result","full","no","python studies/phase4_build.py mathematics"
+"MATH-P4-F03","Does the 15 atm maximum persist?","A matched solver moves several peaks.","Exploratory substitute fits.","no","method summary","full traces","python studies/phase4_build.py mathematics"

@@ -1,0 +1,13 @@
+{
+  "caption": "New local solver experiments, with 12 training anchors, two 24-iteration passes per start and two block refinements. Each panel divides the fitted score by that path's maximum. Lines join consecutive samples only. Crosses mark missing states below zero. Changing the grid also changes the span of five-state blocks. These fits are separate from the supplied survey.",
+  "dpi": 310,
+  "files": {
+    "MATH-P4-F03.pdf": "5ba132fc60abdfd67a75def78b3319c84123e798b68f6d9b9354bda236400697",
+    "MATH-P4-F03.png": "9d4ac16609058a0e4fc746e21dc149cdef94c724b3403792f9b7f8114b81205c",
+    "points.csv": "11d64e98a9a132d8f36a97e41edcaab5b06b5dc48c50e2abbb97d4aa53e4f727"
+  },
+  "inputs": {
+    "dense_refit_states": "006996497d65c7e8ffb64bbc8f1ab374a2243ca3ade6188f6694f6789e04d0f5",
+    "refit_states": "36adbf18c2681631e1a7a4bd92421b0e95a77b1e290e38ac5c464175988df926"
+  }
+}

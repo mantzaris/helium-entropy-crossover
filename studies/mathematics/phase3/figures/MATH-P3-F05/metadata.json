@@ -1,0 +1,14 @@
+{
+  "caption": "A\u2013B replay 100 paths per count depth across three graphs. Recovery under the planted score differs from unique identification using noisy stationarity. C adds four-level energy-only equilibria, starting with a uniform control. Inner and outer widths nearly coincide. D counts jointly possible tops using targeted oracle responses.",
+  "dpi": 310,
+  "files": {
+    "MATH-P3-F05.pdf": "fe3871bcdfecacef303a617b79cf6ab4daf18f3f8e4681ee3e9ad187d645db7e",
+    "MATH-P3-F05.png": "61accddf237d6a5b5a1d5e97fb573d9c9dcbe9962902af76f5893a6a1b40cd49",
+    "points.csv": "cb5980d791fdbb9ff10b06fd8e455110fd0a44e13e595bff98380dbfdaf171f6"
+  },
+  "inputs": {
+    "additional_equilibria": "981d6aa6214a8692ac318f7287dc456e42fe82a84477f4ebcce377da80e3cc03",
+    "graph_probes": "009ca188d72c76c49756ccc1e02b83c5e78af201b0dd09dbff520841cf7b788d",
+    "sample": "a655c0bb1408889fbf8d67a2e4d3f29d71aa50638118925dd4af04b13853f4f1"
+  }
+}

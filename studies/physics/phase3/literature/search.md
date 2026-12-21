@@ -1,0 +1,19 @@
+# Evidence and experimental eligibility
+
+The [comparison](novelty.csv) gives the primary record and its role for each argument. The [data register](data_inventory.csv) carries the prior provenance forward and adds the present screening. Citation-only entries lack a local source file. The search closed on 19 December 2026. No raw spectra or events are redistributed here.
+
+## What the experiments establish
+
+The [Godfrin et al. paper](https://doi.org/10.1103/PhysRevB.103.104516) and [versioned ancillary record](https://arxiv.org/abs/2012.09067v1) supply distinct objects. The fine saturated-vapor-pressure curve is a composite representation. The pressure columns contain gaps, quoted errors and irregular support. Neither constitutes an independently observed temperature of the proposed optimized crossing. [Beauvois et al.](https://arxiv.org/abs/1802.08120) supply dynamic structure factor context, including the distinction between the one-excitation line and other weight. [Andersen et al.](https://doi.org/10.1103/PhysRevLett.77.4043) establish a local line-resolution scale. Instrument width at the roton alone cannot certify coverage of both bands.
+
+Screening combined helium-4 roton mass, linewidth, backscattering, low-temperature energy gain and detailed balance with searches for public resolution, event and calibration files. The [ILL graphite-film report](https://doi.ill.fr/10.5291/ILL-DATA.6-01-327/experimental-report) concerns adsorbed phases. [ILL 6-01-328](https://doi.ill.fr/10.5291/ILL-DATA.6-01-328) concerns helium-3. No examined record included matched gain spectra, acceptances, efficiency, background, line weights and calibration covariance over the two moving windows. This is a bound on the search. It does not establish that no qualifying instrument exists.
+
+## Independent bulk tests and thermodynamic inversion
+
+[Brooks and Donnelly](https://doi.org/10.1063/1.555549) computed thermodynamics from dispersion. [Donnelly and Barenghi](https://srd.nist.gov/jpcrdreprint/1.556028.pdf) compile multiple properties. A tabulation built from the same excitation branch cannot independently validate its recovery. Use [Greywall](https://doi.org/10.1103/PhysRevB.18.2127) with the [erratum](https://doi.org/10.1103/PhysRevB.21.1329). The comparison uses an earlier transcription. Corrected raw values with calibration covariance were unavailable. Volume and path conversion, temperature range and shared calibration must be resolved before treating such a series as a quantitative bound.
+
+Searches on inverse specific heat, Bose and phonon transforms, spectral regularization, partial recovery and finite-resolution spectroscopy led to [Ming et al.](https://doi.org/10.1209/epl/i2003-00288-6) and [Hague](https://arxiv.org/abs/cond-mat/0703812). Inversion and its instability have substantial precedent. The narrower question here is how two spectra satisfying the same stated observations can disagree on one optimized nonlinear observable, and which additional local probes shrink that disagreement. Exact open-interval data and a finite grid have different identification properties. No priority claim rests on an abstract.
+
+[Van Hove](https://doi.org/10.1103/PhysRev.89.1189) supplies the critical-point context. The shell geometry, occupation factor and two response scales are essential here. [Saumard and Wellner](https://arxiv.org/abs/1404.5886) support the ordering and convolution ingredients. The application to independent moving centers and its failure cases are proved in the appendix. The [motivating preprint](https://arxiv.org/abs/2604.24802v1) provides historical context. The physical observable does not need an inferred entropy.
+
+The search followed references and later related records where available. Unavailable full texts and missing raw data are treated as limits. An experimental crossing, a pressure prediction and priority for generic inversion theory remain outside the evidence.

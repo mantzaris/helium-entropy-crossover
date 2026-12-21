@@ -1,0 +1,370 @@
+panel,series,x,y,x_label,y_label
+A,Canonical,1.25,1.3862943611198906,Mean axial energy / D,Shannon entropy (nats)
+A,Canonical,1.2250052070315791,1.385981958749021,Mean axial energy / D,Shannon entropy (nats)
+A,Canonical,1.20004162504212,1.385045921885622,Mean axial energy / D,Shannon entropy (nats)
+A,Canonical,1.1751403093125008,1.383489751547915,Mean axial energy / D,Shannon entropy (nats)
+A,Canonical,1.150332005375044,1.3813192504790417,Mean axial energy / D,Shannon entropy (nats)
+A,Canonical,1.1256469982284036,1.3785424752173392,Mean axial energy / D,Shannon entropy (nats)
+A,Canonical,1.101114966376682,1.3751696699849747,Mean axial energy / D,Shannon entropy (nats)
+A,Canonical,1.07676484216534,1.3712131833576569,Mean axial energy / D,Shannon entropy (nats)
+A,Canonical,1.0526246797750958,1.366687368914917,Mean axial energy / D,Shannon entropy (nats)
+A,Canonical,1.028721532101556,1.3616084712802503,Mean axial energy / D,Shannon entropy (nats)
+A,Canonical,1.005081337596291,1.3559944991391246,Mean axial energy / D,Shannon entropy (nats)
+A,Canonical,0.9817288179783988,1.3498650869673423,Mean axial energy / D,Shannon entropy (nats)
+A,Canonical,0.958687387548409,1.3432413473103535,Mean axial energy / D,Shannon entropy (nats)
+A,Canonical,0.9359790746530026,1.3361457155248864,Mean axial energy / D,Shannon entropy (nats)
+A,Canonical,0.913624455663668,1.328601788927687,Mean axial energy / D,Shannon entropy (nats)
+A,Canonical,0.8916426016492142,1.3206341622933009,Mean axial energy / D,Shannon entropy (nats)
+A,Canonical,0.8700510377447752,1.3122682616056331,Mean axial energy / D,Shannon entropy (nats)
+A,Canonical,0.8488657150520541,1.303530177899264,Mean axial energy / D,Shannon entropy (nats)
+A,Canonical,0.828100994749992,1.2944465029295298,Mean axial energy / D,Shannon entropy (nats)
+A,Canonical,0.8077696439542741,1.2850441682891776,Mean axial energy / D,Shannon entropy (nats)
+A,Canonical,0.7878828427399903,1.2753502894481634,Mean axial energy / D,Shannon entropy (nats)
+A,Canonical,0.768450201635692,1.2653920160363268,Mean axial energy / D,Shannon entropy (nats)
+A,Canonical,0.7494797888097648,1.2551963895207467,Mean axial energy / D,Shannon entropy (nats)
+A,Canonical,0.7309781661017779,1.2447902092548662,Mean axial energy / D,Shannon entropy (nats)
+A,Canonical,0.7129504330019647,1.2341999076991554,Mean axial energy / D,Shannon entropy (nats)
+B,Reversal,0.0013129771858546,-3.2753155638751835e-05,Shannon contrast (nats),Inverse contrast
+B,Reversal,0.0028993196848414,-0.0015044613425557,Shannon contrast (nats),Inverse contrast
+B,Reversal,0.0010747312370344,-0.0002197518191993,Shannon contrast (nats),Inverse contrast
+B,Reversal,0.0002843762688855,-0.0021148464647333,Shannon contrast (nats),Inverse contrast
+B,Reversal,0.0004919974463932,-0.0012874714713157,Shannon contrast (nats),Inverse contrast
+B,Reversal,0.0059453660583961,-0.0007430772706449,Shannon contrast (nats),Inverse contrast
+B,Reversal,0.0008546945669427,-0.0003794805791639,Shannon contrast (nats),Inverse contrast
+B,Reversal,0.0021031146616083,-0.0080296873980185,Shannon contrast (nats),Inverse contrast
+B,Reversal,0.0004551235499963,-0.0056372754735802,Shannon contrast (nats),Inverse contrast
+B,Reversal,0.0042443512311465,-0.0010379595143071,Shannon contrast (nats),Inverse contrast
+B,Reversal,9.31766027969516e-05,-0.0002001173044181,Shannon contrast (nats),Inverse contrast
+B,Reversal,0.0004381740618384,-0.0022731895523088,Shannon contrast (nats),Inverse contrast
+B,Reversal,0.0007178850258755,-0.0001730212619845,Shannon contrast (nats),Inverse contrast
+B,Reversal,0.0025240143215803,-0.0010061416695768,Shannon contrast (nats),Inverse contrast
+B,Reversal,0.001811903959991,-0.0018474720307819,Shannon contrast (nats),Inverse contrast
+B,Reversal,0.0020126482996469,-0.0070377567426155,Shannon contrast (nats),Inverse contrast
+B,Reversal,0.0027395610456975,-0.002114417216097,Shannon contrast (nats),Inverse contrast
+B,Reversal,0.0008062006814555,-0.0135344958114507,Shannon contrast (nats),Inverse contrast
+B,Reversal,0.0006594726535402,-0.0004034817126729,Shannon contrast (nats),Inverse contrast
+B,Reversal,0.0019751626225321,-0.0011416495107167,Shannon contrast (nats),Inverse contrast
+B,Reversal,0.0032811289165208,-0.0017260289548683,Shannon contrast (nats),Inverse contrast
+B,Reversal,0.0038758242805485,-0.0102943247993274,Shannon contrast (nats),Inverse contrast
+B,Reversal,0.0006952048304746,-0.0030564479018725,Shannon contrast (nats),Inverse contrast
+B,Reversal,0.0008443889248097,-0.0014009293857824,Shannon contrast (nats),Inverse contrast
+B,Reversal,0.002473783879952,-0.0049610959753383,Shannon contrast (nats),Inverse contrast
+B,Reversal,0.0025205541946513,-0.0014296890688033,Shannon contrast (nats),Inverse contrast
+B,Reversal,0.0055065170675181,-0.0006634886296671,Shannon contrast (nats),Inverse contrast
+B,Reversal,0.0015718505426063,-8.377886302097848e-05,Shannon contrast (nats),Inverse contrast
+B,Reversal,0.0044160906839603,-0.0013223854094174,Shannon contrast (nats),Inverse contrast
+B,Reversal,0.0023642632988216,-0.0027596873416557,Shannon contrast (nats),Inverse contrast
+B,Reversal,0.0015040911586523,-0.0042343376275733,Shannon contrast (nats),Inverse contrast
+B,Reversal,0.0034249673904589,-0.0041257743326168,Shannon contrast (nats),Inverse contrast
+B,Reversal,0.0001276716851934,-0.0121241998049238,Shannon contrast (nats),Inverse contrast
+B,Reversal,0.0016770000272288,-0.0132937019697148,Shannon contrast (nats),Inverse contrast
+B,Reversal,0.0004931963040015,-0.0003752925232559,Shannon contrast (nats),Inverse contrast
+B,Reversal,0.0014780612653164,-0.0010549541435405,Shannon contrast (nats),Inverse contrast
+B,Reversal,0.0022509656437021,-0.024238476258377,Shannon contrast (nats),Inverse contrast
+B,Reversal,0.0002073877434038,-0.0132804117026748,Shannon contrast (nats),Inverse contrast
+B,Reversal,0.0034310576661875,-0.0023745257966207,Shannon contrast (nats),Inverse contrast
+B,Reversal,0.0010194537434495,-0.0012118953784044,Shannon contrast (nats),Inverse contrast
+B,Reversal,0.003373755300484,-0.0003521012780113,Shannon contrast (nats),Inverse contrast
+B,Reversal,0.0007663382793665,-0.0024984785048107,Shannon contrast (nats),Inverse contrast
+B,Reversal,0.0016101822690184,-0.0042502138144321,Shannon contrast (nats),Inverse contrast
+B,Reversal,0.0001678050025986,-0.0062823214043319,Shannon contrast (nats),Inverse contrast
+B,Reversal,0.0027975860588316,-0.003254194440508,Shannon contrast (nats),Inverse contrast
+B,Reversal,0.0036508333259064,-0.0003696594354269,Shannon contrast (nats),Inverse contrast
+B,Reversal,0.0026235237189453,-0.0028797913519805,Shannon contrast (nats),Inverse contrast
+B,Reversal,0.0025807132458051,-0.0015796938398908,Shannon contrast (nats),Inverse contrast
+B,Reversal,0.0017684923859582,-0.0039544781707428,Shannon contrast (nats),Inverse contrast
+B,Reversal,0.0007013018229347,-0.0028143430998956,Shannon contrast (nats),Inverse contrast
+B,Reversal,0.0021373346531226,-0.0041422484293359,Shannon contrast (nats),Inverse contrast
+B,Reversal,0.0064238551500173,-0.0022513302698724,Shannon contrast (nats),Inverse contrast
+B,Reversal,0.0016472909912703,-0.0083789295419122,Shannon contrast (nats),Inverse contrast
+B,Reversal,8.638840418129234e-06,-0.004565340677529,Shannon contrast (nats),Inverse contrast
+B,Reversal,0.0066957905455762,-0.0047642068291491,Shannon contrast (nats),Inverse contrast
+B,Reversal,0.0001020156330606,-0.0266340148093141,Shannon contrast (nats),Inverse contrast
+B,Reversal,0.0021499341366262,-0.0081497031387038,Shannon contrast (nats),Inverse contrast
+B,Reversal,0.0007024140544731,-0.0062053434894075,Shannon contrast (nats),Inverse contrast
+B,Reversal,0.0039909692685855,-0.0012184299764169,Shannon contrast (nats),Inverse contrast
+B,Reversal,0.0050960294914101,-0.0046752293491112,Shannon contrast (nats),Inverse contrast
+B,Reversal,0.003763950034894,-0.0052342866005937,Shannon contrast (nats),Inverse contrast
+B,Reversal,0.0011412564351871,-0.0138023692070902,Shannon contrast (nats),Inverse contrast
+B,Reversal,0.000300928730017,-0.0003236345223539,Shannon contrast (nats),Inverse contrast
+B,Reversal,0.0009026159326139,-0.0009032978820721,Shannon contrast (nats),Inverse contrast
+B,Reversal,0.0015037875423509,-0.0014738068738299,Shannon contrast (nats),Inverse contrast
+B,Reversal,0.0021040838771531,-0.0020317176050993,Shannon contrast (nats),Inverse contrast
+B,Reversal,0.002703121724799,-0.0025751334033851,Shannon contrast (nats),Inverse contrast
+B,Reversal,0.0014528974727412,-0.0018262208982795,Shannon contrast (nats),Inverse contrast
+B,Reversal,0.0018475882498487,-0.005238559836518,Shannon contrast (nats),Inverse contrast
+B,Reversal,0.0038957205090692,-0.0036120733657762,Shannon contrast (nats),Inverse contrast
+B,Reversal,0.0044883238405586,-0.0039782333735786,Shannon contrast (nats),Inverse contrast
+B,Reversal,0.0050777408449502,-0.0035921213828548,Shannon contrast (nats),Inverse contrast
+B,Protected,0.0014362996066521,6.715464284805971e-05,Shannon contrast (nats),Inverse contrast
+B,Protected,0.0022903717999285,0.0001096567834963,Shannon contrast (nats),Inverse contrast
+B,Protected,0.0006887154588166,3.392928918347923e-05,Shannon contrast (nats),Inverse contrast
+B,Protected,0.0032361133030323,0.0001669134421163,Shannon contrast (nats),Inverse contrast
+B,Protected,0.0038617079755991,0.0002060254812696,Shannon contrast (nats),Inverse contrast
+B,Protected,0.0026330479559801,0.0001040887981462,Shannon contrast (nats),Inverse contrast
+B,Protected,0.0032147561522584,0.0001282817153874,Shannon contrast (nats),Inverse contrast
+B,Protected,0.0018072625903733,6.072652305903762e-05,Shannon contrast (nats),Inverse contrast
+B,Protected,0.0035194206365816,0.0001976707554683,Shannon contrast (nats),Inverse contrast
+B,Protected,0.0071081112146402,0.0003887576756358,Shannon contrast (nats),Inverse contrast
+B,Protected,0.0053704116512183,9.185299140122434e-05,Shannon contrast (nats),Inverse contrast
+B,Protected,0.006801826044926,0.0004151031303121,Shannon contrast (nats),Inverse contrast
+B,Permutation,2.220446049250313e-16,-7.400808674409401e-13,Shannon contrast (nats),Inverse contrast
+B,Permutation,0.0,-9.95250954078552e-13,Shannon contrast (nats),Inverse contrast
+C,Upper,0.0,2.0684356049129002,Pair in physical rank order,Score bound × 10³
+C,Upper,1.0,3.4158459244395,Pair in physical rank order,Score bound × 10³
+C,Upper,2.0,1.8943218051739,Pair in physical rank order,Score bound × 10³
+C,Upper,3.0,0.9733923806951,Pair in physical rank order,Score bound × 10³
+C,Upper,4.0,4.527620039499,Pair in physical rank order,Score bound × 10³
+C,Upper,5.0,5.4328782896848,Pair in physical rank order,Score bound × 10³
+C,Upper,6.0,3.3681644050459,Pair in physical rank order,Score bound × 10³
+C,Upper,7.0,6.0317759127411,Pair in physical rank order,Score bound × 10³
+C,Upper,8.0,1.5736359573724,Pair in physical rank order,Score bound × 10³
+C,Upper,9.0,3.9600837668166005,Pair in physical rank order,Score bound × 10³
+C,Upper,10.0,7.400808674409401e-10,Pair in physical rank order,Score bound × 10³
+C,Upper,11.0,2.4948389739458,Pair in physical rank order,Score bound × 10³
+C,Upper,12.0,4.861930531970501,Pair in physical rank order,Score bound × 10³
+C,Upper,13.0,9.2142970866922,Pair in physical rank order,Score bound × 10³
+C,Upper,14.0,2.3597693023967,Pair in physical rank order,Score bound × 10³
+C,Upper,15.0,2.1642147361817,Pair in physical rank order,Score bound × 10³
+C,Upper,16.0,9.8832156414706,Pair in physical rank order,Score bound × 10³
+C,Upper,17.0,1.2914669992852,Pair in physical rank order,Score bound × 10³
+C,Upper,18.0,8.850562878685599,Pair in physical rank order,Score bound × 10³
+C,Upper,19.0,7.4382838146739,Pair in physical rank order,Score bound × 10³
+C,Upper,20.0,5.4538654748496,Pair in physical rank order,Score bound × 10³
+C,Upper,21.0,0.4415480892324,Pair in physical rank order,Score bound × 10³
+C,Upper,22.0,4.9975493189977005,Pair in physical rank order,Score bound × 10³
+C,Upper,23.0,5.283597441915401,Pair in physical rank order,Score bound × 10³
+C,Upper,24.0,1.1897302690796,Pair in physical rank order,Score bound × 10³
+C,Upper,25.0,7.2160528048256,Pair in physical rank order,Score bound × 10³
+C,Upper,26.0,4.7136619528726005,Pair in physical rank order,Score bound × 10³
+C,Upper,27.0,7.470508791261199,Pair in physical rank order,Score bound × 10³
+C,Upper,28.0,6.437535229233,Pair in physical rank order,Score bound × 10³
+C,Upper,29.0,6.1132900673398,Pair in physical rank order,Score bound × 10³
+C,Upper,30.0,19.7539648028709,Pair in physical rank order,Score bound × 10³
+C,Upper,31.0,1.048395688324,Pair in physical rank order,Score bound × 10³
+C,Upper,32.0,2.7826088191644,Pair in physical rank order,Score bound × 10³
+C,Upper,33.0,4.3139815696963,Pair in physical rank order,Score bound × 10³
+C,Upper,34.0,11.0704686170097,Pair in physical rank order,Score bound × 10³
+C,Upper,35.0,4.2477699254465,Pair in physical rank order,Score bound × 10³
+C,Upper,36.0,9.952509540785519e-10,Pair in physical rank order,Score bound × 10³
+C,Upper,37.0,2.5331138508857998,Pair in physical rank order,Score bound × 10³
+C,Upper,38.0,14.0024846317086,Pair in physical rank order,Score bound × 10³
+C,Upper,39.0,2.8051052205194997,Pair in physical rank order,Score bound × 10³
+C,Upper,40.0,5.3454329419162,Pair in physical rank order,Score bound × 10³
+C,Upper,41.0,1.443090575015,Pair in physical rank order,Score bound × 10³
+C,Upper,42.0,5.747243553372,Pair in physical rank order,Score bound × 10³
+C,Upper,43.0,11.1685395581776,Pair in physical rank order,Score bound × 10³
+C,Upper,44.0,5.3568931455966,Pair in physical rank order,Score bound × 10³
+C,Upper,45.0,9.7929438325145,Pair in physical rank order,Score bound × 10³
+C,Upper,46.0,6.9059686698199005,Pair in physical rank order,Score bound × 10³
+C,Upper,47.0,16.1398789760027,Pair in physical rank order,Score bound × 10³
+C,Upper,48.0,0.8430611347141,Pair in physical rank order,Score bound × 10³
+C,Upper,49.0,2.1912331901353004,Pair in physical rank order,Score bound × 10³
+C,Upper,50.0,16.8129738530538,Pair in physical rank order,Score bound × 10³
+C,Upper,51.0,22.7057122433066,Pair in physical rank order,Score bound × 10³
+C,Upper,52.0,4.411028214625301,Pair in physical rank order,Score bound × 10³
+C,Upper,53.0,3.298082046459,Pair in physical rank order,Score bound × 10³
+C,Upper,54.0,3.4291955160008003,Pair in physical rank order,Score bound × 10³
+C,Upper,55.0,2.7232313693572,Pair in physical rank order,Score bound × 10³
+C,Upper,56.0,11.0042175067902,Pair in physical rank order,Score bound × 10³
+C,Upper,57.0,5.4419286904062,Pair in physical rank order,Score bound × 10³
+C,Upper,58.0,10.6265802002046,Pair in physical rank order,Score bound × 10³
+C,Upper,59.0,5.7419877979089,Pair in physical rank order,Score bound × 10³
+C,Upper,60.0,3.7544038632599,Pair in physical rank order,Score bound × 10³
+C,Upper,61.0,2.6785146563663997,Pair in physical rank order,Score bound × 10³
+C,Upper,62.0,4.7977299103459,Pair in physical rank order,Score bound × 10³
+C,Upper,63.0,1.5217646937890001,Pair in physical rank order,Score bound × 10³
+C,Upper,64.0,8.0892073505582,Pair in physical rank order,Score bound × 10³
+C,Upper,65.0,8.544129329039698,Pair in physical rank order,Score bound × 10³
+C,Upper,66.0,4.9192359670226,Pair in physical rank order,Score bound × 10³
+C,Upper,67.0,2.5120422805183,Pair in physical rank order,Score bound × 10³
+C,Upper,68.0,14.4008518696015,Pair in physical rank order,Score bound × 10³
+C,Upper,69.0,10.857594041535801,Pair in physical rank order,Score bound × 10³
+C,Upper,70.0,10.2242071324097,Pair in physical rank order,Score bound × 10³
+C,Upper,71.0,7.9960488610259,Pair in physical rank order,Score bound × 10³
+C,Upper,72.0,3.3812130856370004,Pair in physical rank order,Score bound × 10³
+C,Upper,73.0,6.6015658211716,Pair in physical rank order,Score bound × 10³
+C,Upper,74.0,10.978427001428999,Pair in physical rank order,Score bound × 10³
+C,Upper,75.0,10.8295514367056,Pair in physical rank order,Score bound × 10³
+C,Upper,76.0,0.5990632778865,Pair in physical rank order,Score bound × 10³
+C,Upper,77.0,1.5095542756946998,Pair in physical rank order,Score bound × 10³
+C,Upper,78.0,2.3135760508188,Pair in physical rank order,Score bound × 10³
+C,Upper,79.0,3.0137077095208,Pair in physical rank order,Score bound × 10³
+C,Upper,80.0,3.6128817395865997,Pair in physical rank order,Score bound × 10³
+C,Upper,81.0,6.8222168419889,Pair in physical rank order,Score bound × 10³
+C,Upper,82.0,2.7697908464300998,Pair in physical rank order,Score bound × 10³
+C,Upper,83.0,4.4860449321415,Pair in physical rank order,Score bound × 10³
+C,Upper,84.0,4.2901406919844,Pair in physical rank order,Score bound × 10³
+C,Upper,85.0,3.9683291460242,Pair in physical rank order,Score bound × 10³
+C,Lower,0.0,0.0671546428480597,Pair in physical rank order,Score bound × 10³
+C,Lower,1.0,0.10965678349630001,Pair in physical rank order,Score bound × 10³
+C,Lower,2.0,-0.032753155638751835,Pair in physical rank order,Score bound × 10³
+C,Lower,3.0,0.03392928918347923,Pair in physical rank order,Score bound × 10³
+C,Lower,4.0,0.16691344211630002,Pair in physical rank order,Score bound × 10³
+C,Lower,5.0,0.2060254812696,Pair in physical rank order,Score bound × 10³
+C,Lower,6.0,0.10408879814619999,Pair in physical rank order,Score bound × 10³
+C,Lower,7.0,-1.5044613425557,Pair in physical rank order,Score bound × 10³
+C,Lower,8.0,-0.21975181919929998,Pair in physical rank order,Score bound × 10³
+C,Lower,9.0,0.12828171538740002,Pair in physical rank order,Score bound × 10³
+C,Lower,10.0,-7.400808674409401e-10,Pair in physical rank order,Score bound × 10³
+C,Lower,11.0,0.06072652305903762,Pair in physical rank order,Score bound × 10³
+C,Lower,12.0,0.1976707554683,Pair in physical rank order,Score bound × 10³
+C,Lower,13.0,0.3887576756358,Pair in physical rank order,Score bound × 10³
+C,Lower,14.0,-2.1148464647333003,Pair in physical rank order,Score bound × 10³
+C,Lower,15.0,-1.2874714713156998,Pair in physical rank order,Score bound × 10³
+C,Lower,16.0,-0.7430772706449,Pair in physical rank order,Score bound × 10³
+C,Lower,17.0,-0.37948057916390004,Pair in physical rank order,Score bound × 10³
+C,Lower,18.0,-8.0296873980185,Pair in physical rank order,Score bound × 10³
+C,Lower,19.0,-5.6372754735802,Pair in physical rank order,Score bound × 10³
+C,Lower,20.0,-1.0379595143070999,Pair in physical rank order,Score bound × 10³
+C,Lower,21.0,-0.2001173044181,Pair in physical rank order,Score bound × 10³
+C,Lower,22.0,-2.2731895523088,Pair in physical rank order,Score bound × 10³
+C,Lower,23.0,0.09185299140122434,Pair in physical rank order,Score bound × 10³
+C,Lower,24.0,-0.1730212619845,Pair in physical rank order,Score bound × 10³
+C,Lower,25.0,0.4151031303121,Pair in physical rank order,Score bound × 10³
+C,Lower,26.0,-1.0061416695768,Pair in physical rank order,Score bound × 10³
+C,Lower,27.0,-1.8474720307819,Pair in physical rank order,Score bound × 10³
+C,Lower,28.0,-7.0377567426155005,Pair in physical rank order,Score bound × 10³
+C,Lower,29.0,-2.114417216097,Pair in physical rank order,Score bound × 10³
+C,Lower,30.0,-13.5344958114507,Pair in physical rank order,Score bound × 10³
+C,Lower,31.0,-0.4034817126729,Pair in physical rank order,Score bound × 10³
+C,Lower,32.0,-1.1416495107167,Pair in physical rank order,Score bound × 10³
+C,Lower,33.0,-1.7260289548682999,Pair in physical rank order,Score bound × 10³
+C,Lower,34.0,-10.2943247993274,Pair in physical rank order,Score bound × 10³
+C,Lower,35.0,-3.0564479018725,Pair in physical rank order,Score bound × 10³
+C,Lower,36.0,-9.952509540785519e-10,Pair in physical rank order,Score bound × 10³
+C,Lower,37.0,-1.4009293857824,Pair in physical rank order,Score bound × 10³
+C,Lower,38.0,-4.9610959753383,Pair in physical rank order,Score bound × 10³
+C,Lower,39.0,-1.4296890688033,Pair in physical rank order,Score bound × 10³
+C,Lower,40.0,-0.6634886296671,Pair in physical rank order,Score bound × 10³
+C,Lower,41.0,-0.08377886302097848,Pair in physical rank order,Score bound × 10³
+C,Lower,42.0,-1.3223854094174001,Pair in physical rank order,Score bound × 10³
+C,Lower,43.0,-2.7596873416557,Pair in physical rank order,Score bound × 10³
+C,Lower,44.0,-4.2343376275733,Pair in physical rank order,Score bound × 10³
+C,Lower,45.0,-4.1257743326168,Pair in physical rank order,Score bound × 10³
+C,Lower,46.0,-12.1241998049238,Pair in physical rank order,Score bound × 10³
+C,Lower,47.0,-13.2937019697148,Pair in physical rank order,Score bound × 10³
+C,Lower,48.0,-0.37529252325589996,Pair in physical rank order,Score bound × 10³
+C,Lower,49.0,-1.0549541435405,Pair in physical rank order,Score bound × 10³
+C,Lower,50.0,-24.238476258377,Pair in physical rank order,Score bound × 10³
+C,Lower,51.0,-13.2804117026748,Pair in physical rank order,Score bound × 10³
+C,Lower,52.0,-2.3745257966207003,Pair in physical rank order,Score bound × 10³
+C,Lower,53.0,-1.2118953784044,Pair in physical rank order,Score bound × 10³
+C,Lower,54.0,-0.35210127801130003,Pair in physical rank order,Score bound × 10³
+C,Lower,55.0,-2.4984785048107,Pair in physical rank order,Score bound × 10³
+C,Lower,56.0,-4.2502138144321,Pair in physical rank order,Score bound × 10³
+C,Lower,57.0,-6.2823214043319,Pair in physical rank order,Score bound × 10³
+C,Lower,58.0,-3.254194440508,Pair in physical rank order,Score bound × 10³
+C,Lower,59.0,-0.3696594354269,Pair in physical rank order,Score bound × 10³
+C,Lower,60.0,-2.8797913519805,Pair in physical rank order,Score bound × 10³
+C,Lower,61.0,-1.5796938398908,Pair in physical rank order,Score bound × 10³
+C,Lower,62.0,-3.9544781707428003,Pair in physical rank order,Score bound × 10³
+C,Lower,63.0,-2.8143430998956,Pair in physical rank order,Score bound × 10³
+C,Lower,64.0,-4.1422484293359,Pair in physical rank order,Score bound × 10³
+C,Lower,65.0,-2.2513302698724003,Pair in physical rank order,Score bound × 10³
+C,Lower,66.0,-8.3789295419122,Pair in physical rank order,Score bound × 10³
+C,Lower,67.0,-4.565340677529,Pair in physical rank order,Score bound × 10³
+C,Lower,68.0,-4.7642068291491,Pair in physical rank order,Score bound × 10³
+C,Lower,69.0,-26.6340148093141,Pair in physical rank order,Score bound × 10³
+C,Lower,70.0,-8.1497031387038,Pair in physical rank order,Score bound × 10³
+C,Lower,71.0,-6.2053434894075,Pair in physical rank order,Score bound × 10³
+C,Lower,72.0,-1.2184299764169,Pair in physical rank order,Score bound × 10³
+C,Lower,73.0,-4.6752293491112,Pair in physical rank order,Score bound × 10³
+C,Lower,74.0,-5.2342866005937,Pair in physical rank order,Score bound × 10³
+C,Lower,75.0,-13.8023692070902,Pair in physical rank order,Score bound × 10³
+C,Lower,76.0,-0.3236345223539,Pair in physical rank order,Score bound × 10³
+C,Lower,77.0,-0.9032978820721,Pair in physical rank order,Score bound × 10³
+C,Lower,78.0,-1.4738068738299,Pair in physical rank order,Score bound × 10³
+C,Lower,79.0,-2.0317176050993,Pair in physical rank order,Score bound × 10³
+C,Lower,80.0,-2.5751334033851,Pair in physical rank order,Score bound × 10³
+C,Lower,81.0,-1.8262208982795,Pair in physical rank order,Score bound × 10³
+C,Lower,82.0,-5.238559836518,Pair in physical rank order,Score bound × 10³
+C,Lower,83.0,-3.6120733657762,Pair in physical rank order,Score bound × 10³
+C,Lower,84.0,-3.9782333735786,Pair in physical rank order,Score bound × 10³
+C,Lower,85.0,-3.5921213828548,Pair in physical rank order,Score bound × 10³
+D,"[0.5, 1.5]",0.0,0.0,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",1.0,0.0,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",2.0,0.0,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",3.0,0.0,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",4.0,0.0,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",5.0,0.0,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",6.0,0.0,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",7.0,0.0,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",8.0,0.0,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",9.0,0.0,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",10.0,0.0,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",11.0,0.0,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",12.0,0.0,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",13.0,0.0,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",14.0,0.0,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",15.0,0.0,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",16.0,0.0,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",17.0,0.0,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",18.0,0.0,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",19.0,0.0,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",20.0,0.0,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",21.0,0.0,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",22.0,0.0,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",23.0,0.0,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",24.0,0.0,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",25.0,0.0,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",26.0,0.0,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",27.0,0.0,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",28.0,0.0,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",29.0,0.0,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",30.0,0.0,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",31.0,0.0,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",32.0,0.0,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",33.0,0.0,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",34.0,0.0,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",35.0,0.0,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",36.0,0.0,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",37.0,0.0,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",38.0,0.0,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",39.0,0.0,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",40.0,0.0,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",41.0,0.0,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",42.0,0.0,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",43.0,0.0,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",44.0,0.0,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",45.0,0.0,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",46.0,0.0,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",47.0,0.0,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",48.0,0.0,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",49.0,0.0,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",50.0,0.0,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",51.0,0.0,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",52.0,0.0,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",53.0,0.0,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",54.0,0.0,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",55.0,0.0,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",56.0,0.0,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",57.0,0.0,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",58.0,0.0,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",59.0,0.0,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",60.0,0.0,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",61.0,0.0,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",62.0,0.0,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",63.0,0.0,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",64.0,0.0,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",65.0,0.0,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",66.0,0.0,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",67.0,0.0,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",68.0,0.0,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",69.0,0.0,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",70.0,0.0,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",71.0,0.0,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",72.0,0.0,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",73.0,0.0,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",74.0,0.0,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",75.0,0.0,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",76.0,0.6688980292614,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",77.0,1.3197862841497998,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",78.0,1.9348425717772,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",79.0,2.4966169356032997,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",80.0,2.9882105219145,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",81.0,2.9882105219145,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",82.0,3.3934459239792,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",83.0,3.6970264569346,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",84.0,3.8846820571791,Pair in physical rank order,Least residual × 10³
+D,"[0.5, 1.5]",85.0,3.9432997875102003,Pair in physical rank order,Least residual × 10³

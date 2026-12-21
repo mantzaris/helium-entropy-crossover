@@ -1,0 +1,106 @@
+panel,series,x,y,x_label,y_label
+A,width,0.0,3.90625,Probe design,Remaining width × 10³
+A,width,1.0,3.90625,Probe design,Remaining width × 10³
+A,width,2.0,3.41796875,Probe design,Remaining width × 10³
+A,width,3.0,3.49609375,Probe design,Remaining width × 10³
+A,width,4.0,1.953125,Probe design,Remaining width × 10³
+A,width,5.0,3.90625,Probe design,Remaining width × 10³
+B,count,0.0,2.0,Probe class,Possible strict winners
+B,count,1.0,2.0,Probe class,Possible strict winners
+B,count,2.0,2.0,Probe class,Possible strict winners
+B,count,3.0,1.0,Probe class,Possible strict winners
+C,middle,0.0,0.0,Path,Removed bound × 10⁴
+C,middle,1.0,0.0,Path,Removed bound × 10⁴
+C,middle,2.0,0.0,Path,Removed bound × 10⁴
+C,middle,3.0,0.0,Path,Removed bound × 10⁴
+C,middle,4.0,0.0,Path,Removed bound × 10⁴
+C,middle,5.0,0.0,Path,Removed bound × 10⁴
+C,middle,6.0,0.0,Path,Removed bound × 10⁴
+C,middle,7.0,0.0,Path,Removed bound × 10⁴
+C,middle,8.0,0.0,Path,Removed bound × 10⁴
+C,middle,9.0,0.0,Path,Removed bound × 10⁴
+C,middle,10.0,0.0,Path,Removed bound × 10⁴
+C,middle,11.0,0.0,Path,Removed bound × 10⁴
+C,middle,12.0,0.0,Path,Removed bound × 10⁴
+C,middle,13.0,0.0,Path,Removed bound × 10⁴
+C,middle,14.0,0.0,Path,Removed bound × 10⁴
+C,middle,15.0,0.0,Path,Removed bound × 10⁴
+C,middle,16.0,0.0,Path,Removed bound × 10⁴
+C,middle,17.0,0.0,Path,Removed bound × 10⁴
+C,middle,18.0,0.0,Path,Removed bound × 10⁴
+C,middle,19.0,0.0,Path,Removed bound × 10⁴
+C,middle,20.0,0.0,Path,Removed bound × 10⁴
+C,middle,21.0,0.0,Path,Removed bound × 10⁴
+C,middle,22.0,0.0,Path,Removed bound × 10⁴
+C,middle,23.0,0.0,Path,Removed bound × 10⁴
+C,middle,24.0,0.0,Path,Removed bound × 10⁴
+C,middle,25.0,0.0,Path,Removed bound × 10⁴
+C,middle,26.0,0.0,Path,Removed bound × 10⁴
+C,middle,27.0,0.0,Path,Removed bound × 10⁴
+C,middle,28.0,0.0,Path,Removed bound × 10⁴
+C,middle,29.0,0.0,Path,Removed bound × 10⁴
+C,minimax,0.0,0.5336676489329851,Path,Removed bound × 10⁴
+C,minimax,1.0,3.488600871777,Path,Removed bound × 10⁴
+C,minimax,2.0,0.3355539197270023,Path,Removed bound × 10⁴
+C,minimax,3.0,3.483110006649,Path,Removed bound × 10⁴
+C,minimax,4.0,0.010762860761165071,Path,Removed bound × 10⁴
+C,minimax,5.0,1.60405765635,Path,Removed bound × 10⁴
+C,minimax,6.0,0.019526330621807576,Path,Removed bound × 10⁴
+C,minimax,7.0,3.6120628064930003,Path,Removed bound × 10⁴
+C,minimax,8.0,0.0645464086216287,Path,Removed bound × 10⁴
+C,minimax,9.0,0.02750791740962444,Path,Removed bound × 10⁴
+C,minimax,10.0,0.13875470388727332,Path,Removed bound × 10⁴
+C,minimax,11.0,0.17805754949951386,Path,Removed bound × 10⁴
+C,minimax,12.0,2.084716632963,Path,Removed bound × 10⁴
+C,minimax,13.0,0.18568712604340692,Path,Removed bound × 10⁴
+C,minimax,14.0,0.03338353445425224,Path,Removed bound × 10⁴
+C,minimax,15.0,0.6015942617741663,Path,Removed bound × 10⁴
+C,minimax,16.0,0.06290802236248899,Path,Removed bound × 10⁴
+C,minimax,17.0,0.29603856175408355,Path,Removed bound × 10⁴
+C,minimax,18.0,0.12077380832464368,Path,Removed bound × 10⁴
+C,minimax,19.0,0.1814122082189665,Path,Removed bound × 10⁴
+C,minimax,20.0,2.4034587462770003,Path,Removed bound × 10⁴
+C,minimax,21.0,0.6741007796290234,Path,Removed bound × 10⁴
+C,minimax,22.0,0.0842376491088284,Path,Removed bound × 10⁴
+C,minimax,23.0,0.02473361749338397,Path,Removed bound × 10⁴
+C,minimax,24.0,1.528525436236,Path,Removed bound × 10⁴
+C,minimax,25.0,0.06025317113161697,Path,Removed bound × 10⁴
+C,minimax,26.0,0.44100076163169366,Path,Removed bound × 10⁴
+C,minimax,27.0,0.45311890042024333,Path,Removed bound × 10⁴
+C,minimax,28.0,1.348553375929,Path,Removed bound × 10⁴
+C,minimax,29.0,0.4781957199877493,Path,Removed bound × 10⁴
+C,widest,0.0,0.0,Path,Removed bound × 10⁴
+C,widest,1.0,0.0,Path,Removed bound × 10⁴
+C,widest,2.0,0.0,Path,Removed bound × 10⁴
+C,widest,3.0,0.0,Path,Removed bound × 10⁴
+C,widest,4.0,0.0,Path,Removed bound × 10⁴
+C,widest,5.0,0.0,Path,Removed bound × 10⁴
+C,widest,6.0,0.0,Path,Removed bound × 10⁴
+C,widest,7.0,0.0,Path,Removed bound × 10⁴
+C,widest,8.0,0.0,Path,Removed bound × 10⁴
+C,widest,9.0,0.0,Path,Removed bound × 10⁴
+C,widest,10.0,0.0,Path,Removed bound × 10⁴
+C,widest,11.0,0.0,Path,Removed bound × 10⁴
+C,widest,12.0,0.0,Path,Removed bound × 10⁴
+C,widest,13.0,0.0,Path,Removed bound × 10⁴
+C,widest,14.0,0.0,Path,Removed bound × 10⁴
+C,widest,15.0,0.0,Path,Removed bound × 10⁴
+C,widest,16.0,0.0,Path,Removed bound × 10⁴
+C,widest,17.0,0.0,Path,Removed bound × 10⁴
+C,widest,18.0,0.0,Path,Removed bound × 10⁴
+C,widest,19.0,0.0,Path,Removed bound × 10⁴
+C,widest,20.0,0.0,Path,Removed bound × 10⁴
+C,widest,21.0,0.0,Path,Removed bound × 10⁴
+C,widest,22.0,0.0,Path,Removed bound × 10⁴
+C,widest,23.0,0.0,Path,Removed bound × 10⁴
+C,widest,24.0,0.0,Path,Removed bound × 10⁴
+C,widest,25.0,0.0,Path,Removed bound × 10⁴
+C,widest,26.0,0.0,Path,Removed bound × 10⁴
+C,widest,27.0,0.0,Path,Removed bound × 10⁴
+C,widest,28.0,0.0,Path,Removed bound × 10⁴
+C,widest,29.0,0.0,Path,Removed bound × 10⁴
+D,reversals,1e-05,100.0,Maximum coordinate perturbation,Opposite signs (%)
+D,reversals,0.0001,100.0,Maximum coordinate perturbation,Opposite signs (%)
+D,reversals,0.001,100.0,Maximum coordinate perturbation,Opposite signs (%)
+D,reversals,0.003,98.0,Maximum coordinate perturbation,Opposite signs (%)
+D,reversals,0.01,42.0,Maximum coordinate perturbation,Opposite signs (%)

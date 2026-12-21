@@ -1,0 +1,84 @@
+{
+  "seed": 27019,
+  "meaning": "Seen rational examples, fresh synthetic predictions. Unknown scalar, shared KKT primary, fixed derivative oracle secondary.",
+  "curvature": [
+    [
+      1,
+      1
+    ],
+    [
+      0.9,
+      1.1
+    ],
+    [
+      0.5,
+      1.5
+    ],
+    [
+      0.1,
+      3
+    ],
+    [
+      0.01,
+      10
+    ]
+  ],
+  "primary": [
+    0.5,
+    1.5
+  ],
+  "delta": [
+    -0.45,
+    0,
+    0.45
+  ],
+  "levels": [
+    8,
+    32,
+    128
+  ],
+  "energy": [
+    "equal",
+    "irregular"
+  ],
+  "moments": [
+    1,
+    2
+  ],
+  "states": 9,
+  "pilot": 10,
+  "replicates": 30,
+  "small": 120,
+  "negative": 20,
+  "count_n": [
+    1000,
+    10000,
+    100000
+  ],
+  "count_repeats": 100,
+  "residual": [
+    0,
+    1e-8,
+    0.000001,
+    0.0001,
+    0.01
+  ],
+  "budget": [
+    0,
+    0.01,
+    0.05,
+    0.2
+  ],
+  "zero_cost_add": [
+    0,
+    0.00001,
+    0.0001,
+    0.001,
+    0.01
+  ],
+  "metric": "integrated squared difference of slopes, discrete trapezoid, one state step. Repeat after subtracting initial derivative on observed domain.",
+  "reserved": "piecewise curvature with off-grid switches and graph features, clipped faces. counts recompute moments.",
+  "solver": "Clarabel + independent residuals, HiGHS + greedy; primal and score 1e-8, duality 1e-7; repeat 1e-9 and 1e-11. Strict signs require constructive or bounded verification. Infeasible has no order. retain all attempts.",
+  "winners": "joint maximin; compare outer/inner if undecidable",
+  "primary_random": "one nine-state path per seed, energy, n and constraint count; rotate generator signs and trajectory designs. fixed-derivative contrast audit full grid, latent optimization on balanced subset."
+}

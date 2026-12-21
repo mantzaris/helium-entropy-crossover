@@ -1,0 +1,5 @@
+readings,sign,numerator,denominator,ratio
+False,-1,-1/512,499/16384,-32/499
+False,1,1/512,499/16384,32/499
+True,-1,-1/512,125/4096,-8/125
+True,1,1/512,125/4096,8/125

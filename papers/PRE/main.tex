@@ -1,0 +1,427 @@
+\documentclass[aps,pre,reprint,superscriptaddress,amsmath,amssymb,longbibliography]{revtex4-2}
+\usepackage{graphicx}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+\newcommand{\R}{\mathcal R}
+\newcommand{\dd}{\,\mathrm{d}}
+\hypersetup{pdfauthor={George-Rafael Domenikos, Alexander V. Mantzaris},pdftitle={Which entropy rankings are determined by observed equilibria?},pdfsubject={Author-review outline}}
+\newcounter{result}
+\newcommand{\result}[3]{\refstepcounter{result}\label{#2}\subsection*{#1 \theresult. #3}}
+\begin{document}
+\title{Which entropy rankings are determined by observed equilibria?}
+\author{George-Rafael Domenikos}
+% Prof. (Research Assistant Professor). ORCID https://orcid.org/0000-0002-1046-1068
+\email[Email: ]{georgios.rd@ntu.edu.sg}
+\affiliation{Early Mental Potential \& Wellbeing Research Centre, Nanyang Technological University, Clinical Sciences Building, 11 Mandalay Road, Singapore 308232}
+\author{Alexander V. Mantzaris}
+% Prof. (Associate Professor). ORCID https://orcid.org/0000-0002-0026-5725
+\email[Email: ]{Alexander.Mantzaris@ucf.edu}
+\affiliation{Dr. Yvette Kanouff School of Data, Mathematical, and Statistical Sciences, University of Central Florida, 4000 Central Florida Blvd., Orlando, FL 32816, USA}
+\begin{abstract}
+\textit{Author-review outline.}\quad
+\textbf{Question.} Which orders follow from a single trace entropy that explains several constrained equilibria?
+\quad\textbf{Method.} Joint normal conditions and attainable increments give sharp score intervals and a test for simultaneous rankings.
+\quad\textbf{Four states.} Exact optimality leaves ambiguity of radius $1/160$. Measuring every sampled slope still leaves $1/512$.
+\quad\textbf{Spin $3/2$.} Requiring all 87 equilibria protects 40 additional adjacent comparisons. A conditional test on helium distributions illustrates why individual peaks need not coexist.
+\end{abstract}
+\maketitle
+
+\section{Introduction and physical motivation}\label{sec:motivation}
+\begin{itemize}
+\item A specified maximum-entropy problem can have a unique equilibrium~\cite{jaynes}. Two equilibria on different constraint sets may still exchange rank when the entropy changes. Which signs survive every admissible choice?
+\item Inverse maximum entropy asks which objective explains given moments and a distribution~\cite{kesavan,zozor}. Distinguish identification of that function, identification of a score difference or its sign, and attainment of many comparisons at once.
+\item The construction of Domenikos, Chew and Leong~\cite{dcl} learns an entropy for a particular system. The archived helium computation~\cite{computation} and additional fitted paths supplied by George-Rafael Domenikos motivate a stronger question. Can one normalized generator explain all prescribed tables even when its constraints change?
+\item Combine inverse optimality~\cite{chan} with scalar interpolation~\cite{taylor}. Robust ordinal regression distinguishes necessary, possible and extreme ranks~\cite{corrente,extreme}. Here one curvature function and all equilibrium conditions restrict those ranks.
+\item Four cells give sharp witnesses. A spin ensemble tests which signs additional equilibria protect. The retrospective helium comparison uses separate uncertainty regions and drops the equilibrium requirement.
+\end{itemize}
+
+% Evidence MATH-P6-C01,C02,C15 | R2,7 | A01,A02,A14
+\section{Equilibria and a common generator}\label{sec:model}
+\subsection{Observations and normalization}
+\begin{itemize}
+\item For each observed probability table $p^a$, remove structurally forbidden cells. On its remaining support let $A_a=[\mathbf1,F_a]$ and allow $x\ge0$ with $A_a^\top x=A_a^\top p^a$. Features and moment values may vary with $a$.
+\item Fix the affine and scale freedom. Take $d=G'$ absolutely continuous, with one-sided endpoint values, and $\kappa=-G''$ almost everywhere. Use
+\end{itemize}
+\begin{align}
+ S_G(p)&=\sum_iG(p_i),\quad G(0)=G(1)=0,\nonumber\\
+ d(0)-d(1)&=1,\qquad 0<m\le\kappa\le L .\label{eq:class}
+\end{align}
+\begin{itemize}
+\item Use $[m,L]=[1/2,3/2]$ unless stated. The normalization requires $\int_0^1\kappa=1$ and $m\le1\le L$. Global Shannon curvature $1/u$ has infinite slope drop at zero and violates every finite upper bound. A cutoff permits agreement on the sampled cells.
+\end{itemize}
+\subsection{Normal conditions and a control}
+\begin{itemize}
+\item Fit a separate multiplier vector $\lambda_a$ to each table. Require one slope per distinct probability across all tables. With $z^a=A_a\lambda_a$, impose
+\end{itemize}
+\begin{equation}
+ d(p_i^a)=z_i^a\ (p_i^a>0),\qquad
+ d(0)\le z_i^a\ (p_i^a=0).\label{eq:normal}
+\end{equation}
+\begin{itemize}
+\item Include free zeros in Eq.~\eqref{eq:normal}. A structural zero imposes no such inequality. Strong concavity makes each compatible optimum unique. An empty feasible set licenses no ranking.
+\item For the energy-only control use the same coordinates and energy vector for both tables. The lower-mean state must be supported on cells allowed for the higher one. For $U_h>U_l$ and energy multiplier $\beta_h>0$ at $p_h$, the strong tangent bound gives
+\[
+ S_l-S_h\le\beta_h(U_l-U_h)-\tfrac m2\|p_l-p_h\|_2^2<0 .
+\]
+Additional moment terms can change this sign.
+\end{itemize}
+
+% Evidence MATH-P6-C01,C02,C07,C08 | R2,5 | A01--A05,A11
+\section{Finite characterization and simultaneous comparisons}\label{sec:finite}
+\result{Theorem}{thm:gaps}{Attainable increments}
+\begin{itemize}
+\item Sort all distinct observed and evaluation probabilities with 0 and 1. In each consecutive gap $(l,r)$ set $h=r-l$, $k=(d_l-d_r)/h$, $v=G(r)-G(l)$ and $R=L-m$.
+\item \textbf{Equivalence.} For $R>0$ a common explanation with the specified increments exists exactly when Eq.~\eqref{eq:normal}, the unit total drop, $\sum v=0$ and the following tests hold on every gap,
+\end{itemize}
+\begin{align}
+ m&\le k\le L,\nonumber\\
+ \left|v-h(d_l+d_r)/2\right|
+ &\le \frac{h^2(k-m)(L-k)}{2R}.\label{eq:gap}
+\end{align}
+\begin{itemize}
+\item For $L=m$ normalization forces $m=1$ and $G_0(u)=u(1-u)/2$. Check compatibility separately. The same rigidity holds if either bound equals 1.
+\item Taylor, Hendrickx and Glineur's interpolation theorem~\cite{taylor} applies to $-G$. In one dimension the block construction in Appendix~\ref{app:glue} makes adjacent tests sufficient. Intersect these constraints with every table's normal conditions before projecting onto increments.
+\end{itemize}
+
+\subsection{Contrasts and a common leader}\label{sec:joint}
+\begin{itemize}
+\item After eliminating multipliers the normal conditions are polyhedral. Normalization bounds the slopes and the right side of Eq.~\eqref{eq:gap} is concave in $k$. Projection gives a compact convex set $\R$ of increments. Assume $\R\ne\varnothing$.
+\item Count entries above the interior of gap $i$ in $p$ minus those in $q$, giving $b_i$. Then $S_G(p)-S_G(q)=b^\top v$. With $\sigma(b)=\max_{v\in\R}b^\top v$ the range is $[-\sigma(-b),\sigma(b)]$. Its width vanishes exactly when the value is fixed. Strict positivity requires and suffices that $\sigma(-b)<0$.
+\item Under uniform curvature slack unequal positive multisets permit variation. Zero padding is immaterial since $G(0)=0$. Equality up to permutation concerns the positive entries even across different ambient supports.
+\item After padding, $p\succ q$ means that each descending prefix of $p$ sums to at least its counterpart in $q$. Strict concavity gives $S_G(p)<S_G(q)$ for unequal sorted vectors~\cite{moa}. Stationarity can protect a sign even with crossing prefixes (Appendix~\ref{app:sharp}).
+\item For candidate $a$ use candidate-minus-rival counts $b_{aj}$. The payoff is continuous and bilinear on $\R$ times the compact rival simplex $\Delta$. Convexity of both sets permits the minimax exchange~\cite{sion},
+\end{itemize}
+\begin{align}
+ M_a&=\max_{v\in\R}\min_{j\ne a} b_{aj}^{\top}v\nonumber\\
+ &=\min_{\lambda\in\Delta}\sigma\left(\sum_{j\ne a}\lambda_j b_{aj}\right).
+ \label{eq:joint}
+\end{align}
+\begin{itemize}
+\item A weak leader is possible exactly when $M_a\ge0$, a strict one exactly when $M_a>0$. Separate maximizers can give incompatible instructions for the same gap.
+\end{itemize}
+
+% Evidence MATH-P6-C03--C06 | R3 | A04,A08--A10,A26
+\section{A sharp four-state reversal}\label{sec:four}
+\result{Proposition}{prop:pair}{Two exact information sets}
+\begin{equation}
+ p=(13,11,7,1)/32,\quad q=(15,9,5,3)/32 .
+ \label{eq:pair}
+\end{equation}
+\begin{itemize}
+\item Index $i=0,\ldots,3$ with columns $1,i,i^2$. Fix moments $(7/8,3/2)$ for $p$ and $(7/8,7/4)$ for $q$. Both maximize $G_0$ in their respective problems with score $171/512$.
+\item Set $N=S_G(p)-S_G(q)$. With exact optimality and hidden slopes the sharp range is $[-1/160,1/160]$. With $d(u)=1/2-u$ observed at all knots including endpoints it is $[-1/512,1/512]$. Intervening curvature controls the areas under the slope.
+\item Each active gap has length $1/16$, hence radius $h^2/8=1/2048$ in Eq.~\eqref{eq:gap}. The four deviations have signs $(-,+,+,-)$ at the positive endpoint. Their sum vanishes and their contrast is $4/2048=1/512$. The analytic reversals in Fig.~\ref{fig:sharp} lie strictly inside this range.
+\end{itemize}
+% MATH-P3-F01 | R3 | trim removes the historical running title only
+\begin{figure*}
+\centering
+\includegraphics[width=.91\textwidth,trim=0 0 0 18bp,clip]{figures/MATH-P3-F01.pdf}
+\caption{Four-state ambiguity. (A) Change in slope with zeros at the sampled probabilities. (B) Both analytic curvatures stay in the allowed band. (C) Sharp limits on $S_G(p)-S_G(q)$ versus uniform stationarity residual, with saturation at tolerance $1/64$ and plateau radius $1/128$. (D) Ranges with optimality alone and with measured slopes. Diamonds are two analytic witnesses. The ordinate factors multiply the scores.}\label{fig:sharp}
+\end{figure*}
+\subsection{What a tolerance changes}
+\begin{itemize}
+\item Allow sup-norm stationarity errors $\epsilon$ per table, with free multipliers. Put $b_*=(4-256\epsilon)_+/10$. Match the block witness and its upper price in Appendix~\ref{app:sharp} to obtain
+\end{itemize}
+\begin{equation}
+ \max |N|=(8-10b_*^2)/1024 .\label{eq:radius}
+\end{equation}
+\begin{itemize}
+\item The radius reaches $1/128$ at $\epsilon=1/64$. Separate this experiment from noisy derivative readings and finite-count perturbations (Appendix~\ref{app:design} and Supplemental Material~\cite{supplement}, synthetic controls).
+\end{itemize}
+
+\subsection{Separate victories and a common loss}
+\begin{itemize}
+\item With $p,q$ from Eq.~\eqref{eq:pair}, concatenate
+\begin{align*}
+ A&=(.4p,.4p,.10,.10),\quad B=(.4q,.4q,.10,.10),\\
+ S&=(.4p,.4q,.11,.09).
+\end{align*}
+Use columns $\mathbf1,A,S,B$, each table's own moments and quadratic slopes at the entire knot union including endpoints. Table~\ref{tab:joint} compares the two optimizations.
+\end{itemize}
+% MATH-P6-T-A6-1 | A05 p.6 | joint_example.csv
+\begin{table}
+\caption{Best ten-cell advantages in units of $10^{-4}$. Rival columns optimize separately. The last column uses Eq.~\eqref{eq:joint}.}\label{tab:joint}
+\begin{ruledtabular}
+\begin{tabular}{lrrrr}
+Candidate&vs $A$&vs $S$&vs $B$&Joint\\
+\hline
+$A$&---&4.375&6.250&4.375\\
+$S$&2.375&---&2.375&$-0.750$\\
+$B$&6.250&4.375&---&4.375
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+\begin{itemize}
+\item The focal table $S$ gains up to $19/80000$ on either rival. Against their equal mixture the first eight cells cancel and the last two give at most $-3/40000$. This joint bound is attained (Appendix~\ref{app:sharp}).
+\end{itemize}
+
+% Evidence MATH-P6-C15,C16 | R7 | A14,A23,A24 | spin_grid.csv
+\section{Spin-3/2 equilibrium experiment}\label{sec:spin}
+\subsection{Grid and compatible reference}
+\begin{itemize}
+\item Figure~\ref{fig:spin} compares the same neighbors under two sets of equilibrium constraints. For a spin with quadratic anisotropy and a longitudinal field use dimensionless coefficients $b,f$. In order $z=(-3,-1,1,3)/2$ let
+\end{itemize}
+\begin{equation}
+ p_z=Z^{-1}\exp(-bz^2+fz),\quad F=(z,z^2).
+ \label{eq:spin}
+\end{equation}
+\begin{itemize}
+\item Use $b\in\{.05,.10,.20,.30,.40,.50,.65\}$ and $f=0,.05,\ldots,.60$. Keep 87 of 91 settings with every cell at least $\delta=.05$. Match polarization and second moment at each setting.
+\item Use $[.2,6]$ for this test. The reference $\kappa(u)=[(1+\log(1/\delta))\max(u,\delta)]^{-1}$ integrates to one and spans about $[.2503,5.0053]$. It reproduces scaled Shannon entropy up to affine terms on retained cells. Ten adjacent pair problems are incompatible in the default band, which excludes this reference.
+\end{itemize}
+% MATH-P6-F01 | R7 | spin_intervals.csv
+\begin{figure*}
+\centering
+\includegraphics[width=.93\textwidth]{figures/MATH-P6-F01.pdf}
+\caption{Two scopes for 86 spin comparisons. (A) Sign counts. (B) Lower endpoints for the 84 nonpermutations. Triangles lose their reversal when all 87 tables must be equilibria. Circles retain it and squares were already protected. (C,D) Outer intervals in normalized units for zero-based cases 50 and 68. The largest gap to an attained endpoint is below $1.1\times10^{-9}$.}\label{fig:spin}
+\end{figure*}
+\subsection{Which reversals survive?}
+\begin{itemize}
+\item Sort by decreasing Shannon entropy in nats. For adjacent indices $i,i+1$ test $S_i-S_{i+1}$ in normalized trace units. Of 86 pairs, the counts (reversible, protected, tied) change from $(72,12,2)$ to $(32,52,2)$ in Fig.~\ref{fig:spin}. Table~\ref{tab:spin} follows the same pairs across the two tests.
+\end{itemize}
+
+% MATH-P6-T-A27-1 | A23 p.27
+\begin{table}
+\caption{Spin comparisons by initial and final classification. Each row starts with pair-only constraints. Columns impose all 87 equilibria. Protection means a strictly positive lower bound.}\label{tab:spin}
+\begin{ruledtabular}
+\begin{tabular}{lrrr}
+Pair result&Reversible&Protected&Tied\\\hline
+Reversible&32&40&0\\
+Protected&0&12&0\\
+Permutation&0&0&2
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+\begin{itemize}
+\item Forty reversals disappear. Case 50 remains reversible and case 68 becomes protected. Cases 10 and 36 are permutations. For 84 nonties, two signs and two scopes give 336 bounds (Appendix~\ref{app:cert}). The Supplemental Material~\cite{supplement} gives signed intervals, the solver retry and count controls.
+\item Each of the 32 may require a different generator satisfying all 87 equilibria. Reversal of all 32 by the same function remains untested.
+\end{itemize}
+
+% Evidence MATH-P6-C17--C22 | R8--10 | A16--A22,A27--A29
+\section{Conditional application to reconstructed helium distributions}\label{sec:helium}
+\subsection{Three direct comparisons at 2.50 atm}
+\begin{itemize}
+\item Distinguish the original computation~\cite{computation} from the additional fitted paths supplied by George-Rafael Domenikos. At each temperature a fit can change both distribution and rule~\cite{dcl}. A fixed score compares just the distributions.
+\item Normalize the saved vectors at the fitted peak and 10 mK later. Table~\ref{tab:direct} bounds later minus peak. All three signs survive $[.2,6]$. Only the Chebyshev peak majorizes its successor. The respective numbers of accepted temperatures are 198, 200 and 193 out of 201, distinct from the positive cell counts.
+\end{itemize}
+% Direct addition | fine_pairs.csv (centikelvin / 100) | union of positive supports from the two archived forward rows. n in CSV is accepted temperature count.
+\begin{table}
+\caption{Direct forward comparisons. Temperatures in K. Of 1,776 cells, $n_+$ are positive at the peak or next sample. Lower bounds on the rise, rounded down in units of $10^{-5}$. RBF denotes radial basis functions.}\label{tab:direct}
+\begin{ruledtabular}
+\begin{tabular}{lrrrr}
+Basis&Peak&Next&$n_+$&Bound\\\hline
+Spline&0.70&0.71&822&2.563\\
+Chebyshev&0.68&0.69&980&2.272\\
+Gaussian RBF&0.71&0.72&1075&1.957
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+
+\subsection{A different question on the coarse grid}
+\begin{itemize}
+\item The original coarse solver and forward arrays are unavailable. Figure~\ref{fig:paths} tests the reconstructed paths. Center independent regions on regenerated targets $p_v$, with reported errors $e_v$ as fractions,
+\end{itemize}
+\begin{equation}
+ \mathcal B_v=\{x_v\ge0:\ \mathbf1^\top x_v=1,\
+ \tfrac12\|x_v-p_v\|_1\le e_v\}.\label{eq:tv}
+\end{equation}
+\begin{itemize}
+\item Drop inverse optimality. Require one generator in the default band and one state per vertex, shared across all incident comparisons. The TV radius $e_v$ corresponds to full $\ell_1$ distance $2e_v$~\cite{hos}.
+\end{itemize}
+% MATH-P6-F02 | R9 | selection.csv, path_checks.csv, sensitivity.csv
+\begin{figure*}
+\centering
+\includegraphics[width=.90\textwidth]{figures/MATH-P6-F02.pdf}
+\caption{Peak locations under independent total-variation (TV) allowances. (A) One decision per path, including the two missing peaks. (B) Two additional exclusions by nonadjacent rivals. Positive rival-minus-peak lower bounds rule out a peak. (C) Counts remaining after the next sample, after all rivals, and attainable with one function. The pressure paths share inputs. The abscissa in C scales the reported radii.}\label{fig:paths}
+\end{figure*}
+\result{Theorem}{thm:graph}{Simultaneous comparisons}
+\begin{itemize}
+\item For independent regions \eqref{eq:tv}, $m<1<L$ and a finite nonempty edge set $\mathcal E$, put $s_v=S_G(x_v)$ and orient $v\to j$ as $s_v\ge s_j$. Then
+\begin{align}
+ \max_{G,(x_v)}\min_{v\to j}(s_v-s_j)
+  &=\min_{\lambda\in\Delta_{\mathcal E}}\max_{G,(x_v)}
+    \sum_v w_v s_v,\label{eq:graph}\\
+ w_v&=\sum_{j:v\to j}\lambda_{vj}-\sum_{j:j\to v}\lambda_{jv}.\nonumber
+\end{align}
+The optimum is nonnegative exactly for a common weak order and positive exactly for simultaneous strict comparisons. Net weights prevent a shared state from being chosen differently for each edge. Appendix~\ref{app:cert} evaluates the inner support.
+\end{itemize}
+\subsection{Peak against every accepted rival}
+\begin{itemize}
+\item Among 63 paths (21 pressures, three bases), 101 local maxima qualify. Select the highest on each eligible path. Two paths have none. Of the 61 selected peak targets, 45 majorize their successors. Independent error regions force 41 next-sample rises.
+\item Over 1,328 peak-to-rival edges, 43 peaks are excluded, leaving 18 individually attainable (Fig.~\ref{fig:paths}). The targets and fitted paths share inputs.
+\end{itemize}
+
+\subsection{Sharp simultaneous count}\label{sec:count}
+\begin{itemize}
+\item At nominal radii the common profile in Appendix~\ref{app:cert} realizes 17 peaks with every peak-minus-rival lead above $7.936\times10^{-5}$.
+\item A different profile realizes the 2 atm Chebyshev maximum. Its conflict with the 5 atm spline excludes an eighteenth common victory (Appendix~\ref{app:cert}).
+\item The same count of 17 holds for any coordinatewise scaling between 95 and 110 percent by nesting. At a uniform 90 percent it falls to 15. Correlated trajectories or extra inverse constraints may destroy attainments while preserving exclusions.
+\end{itemize}
+
+\section{Discussion and conclusions}\label{sec:discussion}
+\begin{itemize}
+\item \textbf{Residual freedom.} Even knowing all sampled slopes, including the endpoints, leaves the four-state interval $[-1/512,1/512]$. With exact optimality alone it expands to $[-1/160,1/160]$ (Fig.~\ref{fig:sharp}).
+\item \textbf{One rule.} Separate gains of $19/80000$ coexist with a best joint margin of $-3/40000$ (Table~\ref{tab:joint}). Under independent helium error regions, 18 individually possible peaks yield exactly 17 together. Fitted peaks alone establish neither shared optimality nor a physical transition.
+\item \textbf{More equilibria.} Joint stationarity protects 40 additional adjacent spin orders. The remaining 32 individual reversals need not share a generator (Table~\ref{tab:spin}).
+\item \textbf{Information to add.} Equilibria impose new normal conditions. Calibrated derivative probes divide the gaps carrying the contrast. Four active midpoints halve the fixed-slope diameter from $1/256$ to $1/512$ by Eq.~\eqref{eq:design}. Such readings require access to the model derivative.
+\end{itemize}
+
+\begin{acknowledgments}
+George-Rafael Domenikos supplied the additional pressure fits.\par
+% Confirm contribution statements, other acknowledgments, correspondence, funding, disclosures and applicable tool-use statements.
+\textit{Funding and disclosures await author confirmation.}
+\end{acknowledgments}
+\section*{Data availability}
+The original coarse forward arrays and solver are unavailable. Access terms for the supplied paths, derived tables and certificates await confirmation.
+% Authors to agree on code access and any deposit.
+
+\appendix
+% Evidence MATH-P6-C01,C02,C05,C06 | A01--A03,A08--A11
+\section{Normal conditions and interpolation}\label{app:glue}
+\subsection{Proof plan for Theorem~\ref{thm:gaps}}
+\begin{itemize}
+\item Take the polar of $A^\top v=0$ with $v_i\ge0$ at free zeros. Its generators give Eq.~\eqref{eq:normal}, including the sign of the one-sided constraint. Use the strong tangent inequality for sufficiency even with redundant features.
+\item In a gap fix $\int_l^r\kappa=hk$. Write the increment as
+\end{itemize}
+\begin{equation}
+ v=hd_l-\int_l^r(r-t)\kappa(t)\dd t.\label{eq:block}
+\end{equation}
+\begin{itemize}
+\item Above floor $m$ slide a block of height $R$ and length $h(k-m)/R$. The extreme placements in Eq.~\eqref{eq:block} give Eq.~\eqref{eq:gap}. Continuous translation fills the interval. Glue the derivatives, integrate from zero and use $\sum v=0$ at the other end.
+\item At fixed slopes optimize a box subject to this one balance equation. Fill available increments in descending contrast coefficient, splitting the marginal tie. When slopes vary, use the compact convex projection of the normal equations and the gap inequalities.
+\end{itemize}
+\subsection{Regularity and identification}
+\begin{itemize}
+\item Use $G(u)=\int_0^1[\min(u,t)-ut]\kappa(t)\dd t$. With uniform interior slack, offset changes on two gaps while preserving all knot slopes. A constant count difference then implies identical positive multisets by equal mass.
+\item To compare suprema, mix toward an interior feasible curvature. Approximate and repair the finite moment vector by polynomial corrections in its range, using relative interior or sufficient slack. Boundary saturation can force a jump. Equal closures need not imply smooth endpoint attainment.
+\item With analytic slack and a free interior value, Hermite interpolation can keep any finite prescribed positive-order jets and alter that value. Small changes split a tie, with no guarantee of overturning a strict gap.
+\end{itemize}
+
+% Evidence MATH-P6-C03--C08 | A04,A05,A08,A26
+\section{Sharp witnesses and simultaneous margins}\label{app:sharp}
+\subsection{Four cells}
+\begin{itemize}
+\item The null vector $n=(1,-3,3,-1)$ gives least uniform stationarity residual $|n^\top d(p)|/8$ and similarly for $q$. For fixed quadratic slopes the four active gaps start at $(1,5,9,13)/32$ with counts $(-1,1,1,-1)$. Each radius $1/2048$ is attainable with balance.
+\item For hidden slopes use Table~\ref{tab:block}. The two null products are $\pm(4-10b_*)/32$. Integrate the contrast kernel $K(t)=\sum_i[\min(p_i,t)-\min(q_i,t)]$ to obtain Eq.~\eqref{eq:radius}. Reflect $\kappa\mapsto2-\kappa$ for the other endpoint.
+\end{itemize}
+% MATH-P6-T-A5-1 | A04 p.5 | residual_curve.csv
+\begin{table}
+\caption{Constructing the positive endpoint in $y=32t$. Add one above $1/2$ on a block at the indicated end of each gap. The final right endpoint is 32.}\label{tab:block}
+\begin{ruledtabular}
+\begin{tabular}{rrl}
+Left knot&Block length&Position\\\hline
+0&$1/2$&Left\\
+1&$b_*$&Left\\
+3&0&Empty\\
+5&$3b_*$&Right\\
+7&1&Left\\
+9&$2-3b_*$&Right\\
+11&2&Full\\
+13&$2-b_*$&Left\\
+15&$17/2$&Left
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+\begin{itemize}
+\item For the upper price add $(b_*/32)\sum_i n_i(\mathbf1_{t\le p_i}-\mathbf1_{t\le q_i})$ to $K$. Bound the adjustment by $16b_*\epsilon/32$. Fill positive pieces and split the zero plateau. At $\epsilon=0$ recover $1/160$.
+\item For Fig.~\ref{fig:sharp} take $G_\pm=G_0\pm H$, $H(0)=0$,
+\end{itemize}
+\begin{equation}
+ H'(u)=\sin(2\pi u)\cos(16\pi u)/(36\pi).
+\end{equation}
+\begin{itemize}
+\item Check $H(1)=0$, all observed slope zeros and $|H''|<1/2$. Pair cosine terms after integration. The plus perturbation gives $N\simeq-0.0003794074$, the minus gives its opposite.
+\end{itemize}
+\subsection{Two counterexamples}
+\begin{itemize}
+\item Write $d_*=S_G(.4p)-S_G(.4q)$ for the block sums and $c=G(.11)+G(.09)-2G(.10)$. The two advantages are $c\pm d_*$. The rescaled four gaps allow $|d_*|\le .4^2/512=1/3200$. The two disjoint central gaps give $c\le-10^{-4}+2(.01)^2/8=-3/40000$. Both constructions balance independently. Setting $d_*=0$ attains the joint bound in Table~\ref{tab:joint}. Strict Jensen gives $c<0$ for every strictly concave rule.
+\item Set $p'=(1,2,3,10)/16$, $q'=(1,1,5,9)/16$. Their top-one and top-two sums cross. Without optimality the default box permits $+1/512$ for $S_G(p')-S_G(q')$.
+\item Give the first table its own vector $p'$ as feature and the second $q'$, with intercepts. Add steps at their entries to $K$ rebuilt for this pair, with respective heights $(2,3,-6,1)/432$ and $(12,12,-48,24)/432$. They annihilate the corresponding columns.
+\item Subtract $\mu=-1/216$ from that adjusted kernel to form $H_1$. Integrate the affine pieces. The upper bound $\mu+\int(H_1/2+(H_1)_+)=-83/13824$ uses the engineered moment constraints.
+\end{itemize}
+
+% Evidence MATH-P6-C09--C11,C14 | A06,A07,A07b,A10,A25,A25b,A26
+\section{Information from slope measurements}\label{app:design}
+\result{Proposition}{prop:design}{Centered minimax design}
+\begin{itemize}
+\item For worst-case recovery~\cite{ettehad} assume $G_0$ is compatible, $m+L=2$, $R>0$, quadratic readings at all initial knots including endpoints, no extra value restrictions, and $k$ exact slope probes. For integer $k_i\ge0$ the optimal worst-case diameter is
+\end{itemize}
+\begin{equation}
+ W_k=\frac R4\min_{t\in\{b_i\}}\min_{\sum k_i=k}
+ \sum_i\frac{|b_i-t|h_i^2}{1+k_i}.\label{eq:design}
+\end{equation}
+\begin{itemize}
+\item Answer every adaptive query quadratically. Balance introduces a weighted median $t$. Cauchy's inequality bounds squared sublengths. For each $t$ greedily allocate by decreasing marginal gain and split equally. Other answers cannot enlarge the subgap widths.
+\item Check Fig.~\ref{fig:design}. For $(.9,.1)$ versus $(.5,.5)$ a reading at $.3$ gives $.045$ instead of the uncentered $.060$. Check capacity after subdivision. With an initial $.05$ grid from $.10$ to $.90$, 64 probes give $1/504$ versus $1/500$ if restricted to active gaps.
+\end{itemize}
+% MATH-P6-F04 | R6
+\begin{figure*}
+\centering
+\includegraphics[width=.92\textwidth]{figures/MATH-P6-F04.pdf}
+\caption{Exact derivative design with the default curvature limits. (A) Four-cell diameter from Eq.~\eqref{eq:design}. (B) Two-cell example with the endpoint constraint. (C) Complementary measurements for a separate three-cell contrast. (D) Optimal allocation on the two-cell grid. Eight readings per outer gap restore balance even though those gaps have zero count difference.}\label{fig:design}
+\end{figure*}
+\subsection{What is measured?}
+\begin{itemize}
+\item With knot readings accurate to $\eta$ including endpoints and maximum gap $h$, bound slope differences by $2\eta$ plus a tent of slope magnitude $R$. Integration gives contrast diameter $\le4\eta+Rh/2$.
+\item Stationarity residual $\epsilon$ on $n_c$ cells instead bounds regret at unchanged moments by $\min(2\epsilon,n_c\epsilon^2/(2m))$. Optimize the strong tangent bound. Count errors can change the feasible moments themselves.
+\item For the four-state anchored contrast use $D=G(1/4)-G(1/2)/2\ge m/32$ and retain all original quadratic slopes. Table~\ref{tab:anchor} compares two experiments. To certify $\tau$, integrate by parts in $\pm N-\tau D$, center each primitive between measured slopes and match the upper areas by tents.
+\end{itemize}
+% MATH-P6-T-A31-1 | A26 p.31 | anchors.csv
+\begin{table}
+\caption{Sharp anchored endpoints. The denominator shown is evaluated at the attaining profile in each row.}\label{tab:anchor}
+\begin{ruledtabular}
+\begin{tabular}{lrrr}
+At $1/4,1/2$&$|N|$&$D$&$N/D$ extrema\\\hline
+Slopes supplied&$1/512$&$125/4096$&$\pm8/125$\\
+Evaluation only&$1/512$&$499/16384$&$\pm32/499$
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+
+% Evidence MATH-P6-C16,C19--C21 | A23,A24,A27--A29
+\section{Spin and joint feasibility certificates}\label{app:cert}
+Figure~\ref{fig:conflict} compares a feasible collection of peak orders with a two-edge obstruction. Both use the same curvature bounds as the four-state example. The spin test below uses the wider band.
+% MATH-P6-F03 | R10 | conflicts.csv, curvature.json
+\begin{figure*}
+\centering
+\includegraphics[width=.92\textwidth]{figures/MATH-P6-F03.pdf}
+\caption{Constructive and excluding evidence. (A) Low-probability portions of two admissible profiles. (B) Worst leads across the relevant paths under the two profiles. (C,D) Signed weighted hinge areas bound the common margins at nominal and 90 percent radii. The latter uses splines at 12 and 17 atm with weights 25 to 7. A negative bound excludes even a common tie.}\label{fig:conflict}
+\end{figure*}
+\subsection{Signed spin supports}
+\begin{itemize}
+\item In increasing spin order $(-3,-1,1,3)/2$, $n=(1,-3,3,-1)$ annihilates $\mathbf1,z,z^2$. Do not reorder cells by probability. For $C_x(t)=\sum_i(x_i-t)_+$ use $K=\pm(C_q-C_p)$. Stack the constant one and each step row $\sum_{p_i>t}n_i$ in $B(t)$. Enforce $\int B\kappa=(1,0,\ldots,0)^\top$.
+\item On a gap of length $h$ and mean curvature $r$, let $K_c$ denote the midpoint value. The optimal signed contribution follows by placing excess curvature at the favorable end,
+\begin{equation}
+ h K_c r+\frac{|K'| h^2}{2R}(r-m)(L-r).\label{eq:spinprice}
+\end{equation}
+\item Blend proposals by $10^{-7}$ toward an interior reference. Repair cumulative drops by rational elimination. Enclose Gibbs knots to $2\times10^{-28}$ and adjust block lengths for the true probabilities.
+\item With $W=K-\lambda^\top B$ price the dual by $\lambda_0+\int(mW+RW_+)$. Split at exact zeros. Subtract $10^{-19}$ from primal values and add $10^{-15}$ to dual bounds for input rounding. Check both signs for both scopes on all 84 nonties.
+\end{itemize}
+\subsection{Support for Theorem~\ref{thm:graph}}
+\begin{itemize}
+\item For independent balls \eqref{eq:tv} and $m<1<L$ require one state per vertex and one generator, without inverse optimality. At fixed curvature each score fills the interval between steep and flat extrema~\cite{hos}. Each endpoint depends linearly on $\kappa$ via the Green formula. Project the interval inequalities and the weak-star compact curvature set to obtain a compact convex score set. Bilinear minimax~\cite{sion} gives Eq.~\eqref{eq:graph}.
+\item Give desired edges $v\to j$ probability weights. Their outgoing minus incoming totals $w_v$ select flattest $r_v$ if positive and steepest if negative. Put $D_w=-\sum_v w_v C_{r_v}$, $\alpha=(1-m)/R$. The support is
+\end{itemize}
+\begin{equation}
+ m\int D_w+R\min_t\left\{\alpha t+\int(D_w-t)_+\right\}.
+ \label{eq:edge}
+\end{equation}
+\begin{itemize}
+\item Fill the top $\alpha$ length and split ties. Minimize Eq.~\eqref{eq:edge} over edge weights as in Eq.~\eqref{eq:joint}. A nonnegative minimum is equivalent to weak feasibility. A strictly positive minimum gives strict feasibility.
+\item For the nominal conflict take two edges. With $D_1=S(.55)-S(.70)$ for 2 atm Chebyshev and $D_2=S(1.10)-S(.55)$ for 5 atm spline (K), even $t=0$ gives
+\end{itemize}
+\begin{equation}
+ (4D_1+D_2)/5<-0.00011961 .
+\end{equation}
+\begin{itemize}
+\item To check the sign, set $H_i=C_{\rm rival}-C_{\rm peak}$ at the favorable TV extrema. Let $P$ and $N_-$ be the positive and absolute negative areas of $4H_1+H_2$. The upper bound at threshold zero is $(3P-N_-)/10$. For 90\% radii use the different spline pair in Fig.~\ref{fig:conflict}(D).
+\item For the common lower witness flatten each peak and steepen its rivals. Start $\kappa$ at $3/2$, switch to $1/2$ at $.00250$, back to $3/2$ at $.01400$ and to $1273/1500$ at $.25$. The extra separate witness starts at $1/2$, jumps to $3/2$ at $.00725$ and ends at $843/1000$ from $.25$. Both have unit integral. For jumps $\Delta_j$ at $a_j$ and starting value $k_0$, evaluate each score using
+\begin{align}
+ 2G(u)&=2d_0u-k_0u^2-\sum_j\Delta_j(u-a_j)_+^2,\nonumber\\
+ 2d_0&=k_0+\sum_j\Delta_j(1-a_j)^2.\label{eq:piece}
+\end{align}
+The tail change at $.25$ enters both sums. Compare every accepted rival.
+\end{itemize}
+
+\bibliography{references}
+\end{document}

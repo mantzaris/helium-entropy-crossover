@@ -1,0 +1,173 @@
+\documentclass[final,3p,times,nopreprintline]{elsarticle}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm,booktabs,microtype}
+\usepackage[hidelinks]{hyperref}
+\journal{Cryogenics}
+\newtheorem{theorem}{Theorem}
+\newtheorem{prop}{Proposition}
+\newcommand{\dd}{\,\mathrm{d}}
+\newcommand{\fig}[3]{\begin{figure}[tbp]\centering\includegraphics[width=\linewidth]{figures/#1.pdf}\caption{#2}\label{#3}\end{figure}}
+\setlength{\emergencystretch}{1.5em}
+\begin{document}
+\begin{frontmatter}
+\title{Thermometric sensitivity of heat-pulse predictions\\ for subkelvin liquid helium-4}
+% ORCID https://orcid.org/0000-0002-1046-1068
+\author[1]{George-Rafael Domenikos}\ead{georgios.rd@ntu.edu.sg}
+% ORCID https://orcid.org/0000-0002-0026-5725
+\author[2]{Alexander V. Mantzaris}\ead{Alexander.Mantzaris@ucf.edu}
+\address[1]{Early Mental Potential \& Wellbeing Research Centre, Nanyang Technological University, Clinical Sciences Building, 11 Mandalay Road, Singapore 308232}
+\address[2]{Dr. Yvette Kanouff School of Data, Mathematical, and Statistical Sciences, University of Central Florida, 4000 Central Florida Blvd., Orlando, FL 32816, USA}
+\begin{abstract}
+Where should a single heat-capacity reference be measured for a subkelvin helium stage? For fixed endpoints and a bounded rate of variation of the capacity ratio, the heat median minimizes worst-case integrated error. We test one operational choice using the recommended saturation curve of Donnelly and Barenghi. For 10 mJ delivered reversibly to one mole from 0.400 K the reference lies at 0.70359 K. Three related historical curves give a 4.43 mK spread in final temperature. A simulated exact reference reduces the largest absolute prediction error from 3.364 to 0.599 mK. A 1\% reading error raises it to 1.816 mK. The same site misses a 1 mK target at several smaller pulses, even with exact readings. A two-site design improves transfer in these calculations. We separate the conditional bound from historical performance and quantify the remaining heat allowance for a future experiment.
+\end{abstract}
+\begin{keyword}
+Helium-4 \sep cryogenic calorimetry \sep thermometry \sep heat pulses \sep calibration
+\end{keyword}
+\end{frontmatter}
+\thispagestyle{plain}
+
+\section{The endpoint as an engineering specification}
+Consider a thermal stage for which the liquid contribution to the heat budget must be known well enough to predict the final temperature to within 1 mK. Where should one measure the heat capacity if a trusted reference is available at only one temperature? A measurement halfway along the temperature interval is attractive because it limits the distance to either end. In subkelvin liquid helium the heat absorbed per kelvin rises so rapidly that the colder half can contribute very little to the final error.
+
+We consider one mole of liquid helium-4 initially at $a=0.400$ K, receiving $Q=10$ mJ reversibly along the saturated-liquid line. We seek the endpoint $b$ and use $\pm1$ mK as an illustrative tolerance. The amount of liquid, pulse and tolerance are specified independently of the choice of property curve. The calculation isolates the equilibrium heat of the liquid. It assumes external control of the pressure path and no net mass transfer. Applying a pulse in a sealed vessel or maintaining an evaporating bath requires a different balance.
+
+Available correlations synthesize measurements made with different instruments and temperature scales. Donnelly and Barenghi \cite{donnelly} give both an adopted database and recommended properties. Sun et al.~\cite{sun} review helium thermodynamic data and equation-of-state models. Independent information about excitations also constrains the heat capacity \cite{godfrin}. These sources address the properties of helium. Our question concerns the propagation of a choice among curves into a thermal decision, including the information gained from one additional reference reading.
+
+\section{Thermodynamic path and source data}
+% B01 B02
+Let $C_s=T\,dS_s/dT$ denote the molar heat capacity along saturation. For a simple compressible liquid the quantities relevant to a quasistatic process are
+\begin{align}
+ Q_s(a,b)&=\int_a^b C_s(T)\dd T, &
+ \Delta S_s&=\int_a^b C_s(T)\frac{\dd T}{T},\label{eq:heat}\\
+ \Delta H_s&=Q_s+\int_a^b V_m(T)p_s'(T)\dd T .\label{eq:enthalpy}
+\end{align}
+Here $V_m$ is the molar volume and $p_s$ the saturation pressure. Equation~\eqref{eq:enthalpy} follows from $dH=T\,dS+V_m\,dp$. Flow with specified inlet and outlet states may call for the enthalpy change. At fixed molar volume the relevant liquid term is $\Delta U=\int C_V(T,V_m)\dd T$, provided the path stays in a single phase.
+
+We extracted 66 entries between 0.35 and 0.85 K from Table 7.1 of Ref.~\cite{donnelly}. Keys 2, 3 and 4 give 28 entries attributed to Greywall \cite{greywall,corr}, 10 to Wiebes \cite{wiebes} and 28 to Phillips et al.~\cite{phillips}. We use the adopted saturation values in J mol$^{-1}$ K$^{-1}$. The source experiments and the processed table are different stages of the measurement history. In particular, a reported constant-volume result cannot simply be relabeled as a measurement on the saturation path.
+
+The compilation identifies the original 1962 helium-3 scale for the Greywall series and cites both the original work and the erratum. The latter describes a revision to thermomolecular corrections in vapor-pressure thermometry \cite{corr}. The adopted temperatures follow the compilation's convention, with thermodynamic values below the 0.65 K lower limit of the International Temperature Scale of 1990. A direct modern scale comparison in the overlap range \cite{pan} cannot reconstruct the calibration of an older experiment. We could not verify the numerical correction history of every adopted entry against the original deposit. We therefore apply no further historical correction. The scale variations below are sensitivity tests.
+
+For each series we form a shape-preserving piecewise cubic Hermite interpolant of $C_s/T^3$ and restore the factor $T^3$. The scaling removes the leading acoustic temperature dependence. We integrate piece by piece, using both polynomial primitives and split Gaussian quadrature. A bracketed solve of $Q_s(a,b)=Q$ gives the unique endpoint in the measured support. We reject extrapolation. The compilation's recommended curve is evaluated separately using its base-ten logarithmic spline and published knots.
+
+\fig{liquid}{Three adopted saturation series. (a) Relative difference between interpolated capacities and the Greywall representation. The DB spline is the recommendation of Donnelly and Barenghi. Markers distinguish curves at regular plotting intervals and do not locate raw observations. (b) Integrated liquid heat. Each group compares the same physical endpoints. The four intervals overlap.}{fig:liquid}
+
+\section{Sensitivity to calibration}
+% B03
+For a small capacity error $\delta C$, pulse error $\delta Q$ and initial-temperature error $\delta a$, differentiation gives
+\begin{equation}
+ C_s(b)\,\delta b=\delta Q+C_s(a)\,\delta a-\int_a^b\delta C(T)\dd T .
+ \label{eq:inverse}
+\end{equation}
+At fixed total heat a fractional error in liquid amount contributes the negative of that fraction times the molar pulse to the right-hand side. This separates three requirements that are often conflated in a temperature budget.
+
+A temperature calibration also changes the differential used to infer a capacity. If true temperature is $f(u)$ at reading $u$ and a measured heat increment was divided by $\dd u$, then
+\begin{equation}
+ C_{\rm true}(f(u))=\frac{C_{\rm read}(u)}{f'(u)},\qquad
+ Q_f(a,b)=\int_{f^{-1}(a)}^{f^{-1}(b)}C_{\rm read}(u)\dd u .
+ \label{eq:map}
+\end{equation}
+We require an increasing differentiable calibration with positive slope. For $f(u)=u+h(u)$ the first-order change of heat at fixed physical endpoints is $C_s(a)h(a)-C_s(b)h(b)$. Inverting at fixed physical start and prescribed heat yields
+\begin{equation}
+ \delta b=h(b)-\frac{C_s(a)}{C_s(b)}h(a).
+ \label{eq:offset}
+\end{equation}
+If instead a measured pulse and both recorded endpoints are transformed consistently, the heat integral is invariant. An independently specified capacity ordinate may require only an abscissa shift. These conventions differ for gain and curvature errors.
+
+\section{Predicting the endpoint}
+% B04 B05
+The 0.40--0.80 K heat differs by 3.5533\% of the Greywall value between the extreme curves (Fig.~\ref{fig:liquid}). The recommended spline gives 10.9399 mJ/mol. This comparison uses common source material, so agreement with the recommendation cannot count as an independent validation. Table~\ref{tab:windows} also presents shorter intervals. For the endpoint comparison within each row we apply the Greywall heat to all three curves. This convention gives a direct measure of the temperature consequence at each operating point.
+
+\begin{table}[tbp]\centering
+\caption{Saturation heat in mJ/mol and final-temperature range in mK for a common pulse equal to the first heat column. The last column is the positive temperature-axis offset in mK that alone raises the Greywall endpoint by 1 mK.}\label{tab:windows}
+\begin{tabular}{lrrrrr}\toprule
+Interval (K)& Greywall & Wiebes & Phillips & Range & Offset\\\midrule
+0.40--0.80 & 10.8472 & 11.2327 & 11.0650 & 4.30 & 1.06\\
+0.45--0.55 & 0.9919 & 1.0332 & 1.0094 & 3.00 & 2.12\\
+0.65--0.75 & 4.0134 & 4.1693 & 4.1030 & 2.59 & 1.81\\
+0.70--0.80 & 6.0511 & 6.2399 & 6.1875 & 2.09 & 1.77\\\bottomrule
+\end{tabular}\end{table}
+
+For the independently specified 10 mJ pulse, the predictions are 790.108, 785.674 and 787.688 mK, compared with 789.038 mK from the recommendation. The extra digits identify the numerical solutions. The spread of 4.434 mK exceeds the allowed width of a $\pm1$ mK interval. No single predicted value lies within that tolerance of all three endpoints.
+
+To allocate the entire tolerance to pulse energy alone, integrate each curve over the adjacent 1 mK on either side of its endpoint and take the smaller heat. We obtain 80.8--81.8 $\mu$J for one mole, about 0.81\% of the input. For a temperature-axis offset alone the allowable positive shift is 1.065--1.068 mK. Equation~\eqref{eq:offset} explains why this number changes substantially for shorter intervals (Fig.~\ref{fig:pulse}). The start and end capacities become comparable, and a common displacement partly cancels.
+
+\fig{pulse}{Calibration scenarios for the ideal liquid contribution. (a) An offset moves the entire capacity curve. G and W denote Greywall and Wiebes. Phillips stays fixed in the two opposed cases. (b) Positive offset giving exactly 1 mK of endpoint drift, with a separate nominal heat for each curve and interval. Horizontal displacements within each group distinguish sources. The dotted line marks a one-to-one response.}{fig:pulse}
+
+A shared translation of $\pm1$ mK changes the 4.434 mK span by less than 0.003 mK. Opposed shifts of $(-1,+1,0)$ mK in source order reduce it to 2.559 mK. Opposite signs increase it to 6.309 mK. Doubling those perturbations gives 0.684 and 8.183 mK. The apparent conflict can nearly disappear under an assumed differential calibration. These calculations cannot identify a relative offset. Fitting offsets to a single heat integral also fails to equalize other integrals, as quantified in the supplement.
+
+\section{Where a reference reading is most useful}
+% B06
+Let $C_0$ be a positive reference curve and $r=C_s/C_0$. Suppose $r$ is Lipschitz with constant $L$ in K$^{-1}$. A measurement at a site $z$ gives the ratio there. Extend that ratio across the interval. For several sites $X$, use the nearest measured ratio. This is one-dimensional weighted quantization with absolute distance loss \cite{graf}. The weight here follows from the heat budget.
+
+\begin{prop}\label{prop:median}
+Fix $a<b$, positive continuous $C_0$ and sites $X\subset[a,b]$. Over positive $L$-Lipschitz ratios with exact readings, nearest-site extension has worst absolute heat error
+\begin{equation}
+ L D_X(b),\qquad D_X(b)=\int_a^b C_0(t)\min_{z\in X}|t-z|\dd t .
+ \label{eq:dist}
+\end{equation}
+This is also the minimax error when the overall ratio level is unrestricted. For one site the unique minimizer satisfies $Q_0(a,z)=Q_0(a,b)/2$.
+\end{prop}
+\begin{proof}
+Pointwise ratio error is at most $L$ times the distance to the closest site. Integration gives Eq.~\eqref{eq:dist}. Take $A>L\max_t\operatorname{dist}(t,X)$. The two positive functions $A\pm L\operatorname{dist}(t,X)$ have identical readings and heats separated by $2LD_X(b)$. No estimator of heat from those readings can improve the worst-case bound. With one site the derivative of $D$ with respect to $z$ is $2Q_0(a,z)-Q_0(a,b)$. Strict positivity gives the unique minimum. This proof fixes the endpoints. It gives no minimax claim for the nonlinear error of a predicted endpoint.
+\end{proof}
+
+For two sites we choose a stationary partition. Each site bisects the heat in its cell and the boundary is halfway between sites. We make no claim that every such partition is globally optimal. At the recommended curve's 10 mJ endpoint, the single site is 0.70359 K. The two sites are 0.57998 and 0.74099 K. The heat-weighted distance in Fig.~\ref{fig:design}(a) shows the cost of placing the only site at the temperature midpoint.
+
+\subsection{From a heat bound to a tolerance}
+Suppose the measured ratios are unity with absolute errors bounded by $\eta$. Then the heat uncertainty at $v$ is at most $\eta Q_0(a,v)+LD_X(v)$. With nominal endpoint $b$ and $b_\pm=b\pm\tau$, a sufficient condition for an error at most $\tau$ is
+\begin{equation}
+ L\le\min_{v\in\{b_-,b_+\}}
+ \frac{|Q_0(a,v)-Q|-\eta Q_0(a,v)}{D_X(v)} .
+ \label{eq:tol}
+\end{equation}
+The condition evaluates heat on both sides of the allowed interval, avoiding linearization of the inverse. It assumes the ratio bound holds out to the hot limit. At $\eta=0.001$ and $\tau=1$ mK the limiting values of $L$ are 0.0945 and 0.1760 K$^{-1}$ for the one- and two-site designs. At $\eta=0.01$ even a constant unknown ratio can exhaust the tolerance. A separate shape measurement or model is needed to justify any numerical choice of $L$. Over the nominal interval extended by 1 mK, the maximum absolute slopes of the three interpolated capacity ratios are 0.196, 0.315 and 1.116 K$^{-1}$. Even the smallest exceeds the one-site limit. Using the observed nonunity ratios also fails the sufficient test (Supplement, Sec.~S6). This leaves room for cancellation in the actual heat integral.
+
+\fig{design}{Reference placement on the recommended curve and simulated performance. (a) Integrands of Eq.~\eqref{eq:dist}. (b) Worst absolute endpoint errors for 10 mJ from 0.400 K. Fold curves average the two other series. (c) Source ratios relative to the recommendation, with the fixed reference marked. (d) Maximum over the three starts, series and signs at 0.1\% reading error. Median and two-site locations are recalculated per pulse. Horizontal dotted lines mark 1 mK.}{fig:design}
+
+\subsection{A fixed reference and two comparison protocols}
+% B07
+For the primary design keep both the recommended curve and its $z=0.703589$ K site fixed. Simulate a reading by evaluating a historical curve at $z$ and multiplying by $1+e$. Scale the recommendation by the measured ratio and invert the heat integral. Across the three series the largest absolute error is 3.364 mK uncorrected, 0.599 mK at $e=0$, and 0.721, 1.209 and 1.816 mK for the worse sign of 0.1, 0.5 and 1\%, respectively. The recommendation shares source material with these series. This is a sensitivity calculation.
+
+Two comparisons use the mean of the other two series as nominal capacity. Recalculating the heat median for each fold gives errors of 3.425, 0.258 and 1.470 mK without a reading, with an exact reading and at 1\%. Keeping the site fixed gives 3.425, 0.270 and 1.482 mK. These comparisons change the nominal curve. Their smaller errors cannot be credited to placement alone.
+
+\subsection{Transfer between pulses}
+For starts of 0.40, 0.45 and 0.50 K and pulses of 1, 2, 5 and 10 mJ/mol we compare externally calibrated references. At 0.1\% relative error the fixed site passes the illustrative tolerance in only four of twelve settings, taking all three curves and both signs. It lies above all six nominal 1 and 2 mJ/mol endpoints. Recomputing the heat median per pulse gives a worst error of 0.759 mK. Two stationary sites per pulse reduce this to 0.381 mK. Even two sites fail in eight settings at 1\%.
+
+Choosing one site for all twelve pulses by minimizing a nominal endpoint bound gives 0.61769 K under a stipulated unity ratio with absolute uncertainty 0.001 and $L=0.1$ K$^{-1}$. The minimized bound is 1.357 mK. It rises to 2.157 mK if the site must lie inside every nominal pulse. These bounds cannot certify 1 mK throughout the range. The supplement gives the location constraints and the comparison with the historical curves.
+
+We expanded the comparison to 3,801 settings at 0.1\% reading error (Supplement, Sec.~S10). With four smooth interpolations of the same historical data, both moving designs meet the 1~mK target throughout the grid. Direct linear interpolation gives 138 misses even with two sites. A fixed 0.640~K site selected after inspecting these curves passes every setting under the primary interpolation, but 733 settings require external calibration. These correlated simulations test transfer between pulses and cannot validate a device.
+
+\section{A heat budget for a blinded test}
+The recommended 10 mJ curve absorbs 81.51 and 82.20 $\mu$J on the adjacent cold and hot millikelvin, respectively. Table~\ref{tab:budget} uses the smaller allowance. It is a common budget. For example, three uncorrected addenda of 70 $\mu$J/K each would together consume it over the nominal interval.
+
+\begin{table}[tbp]\centering
+\caption{One effect at a time for one mole from 0.400 K. Each row spends the same 1 mK allowance. Heat leaks and addenda refer to uncorrected contributions or residual errors.}\label{tab:budget}
+\begin{tabular}{ll}\toprule
+Source & Allowance or scale\\\midrule
+Net pulse energy & $81.51~\mu$J (0.815\%)\\
+Liquid amount & $0.99185$--$1.00822$ mol\\
+Vessel, heater and thermometer combined & mean $209.5~\mu$J/K\\
+Net parasitic power over 100 s & $0.815~\mu$W\\
+Unrelaxed heat in a single exponential & $0.815\%$ after $4.81$ time constants\\
+Vapor or flow enthalpy & $|\Delta n\,\Delta h|\le81.51~\mu$J\\\bottomrule
+\end{tabular}\end{table}
+
+A reference error already spends part of this budget. Integrating each historical curve between its true endpoint and the two limits about the corrected prediction leaves a worst symmetric allowance of 32.62 $\mu$J with an exact reading and 22.68 $\mu$J at 0.1\%. In the latter case common 1 mK thermometer displacements give a worst error of 0.755 mK, whereas opposed displacements give 2.627 mK. These scenarios share thermometer errors and must not be added as independent contributions.
+
+For a blinded test, independently calibrate the reference, pulse thermometer and electrical energy scale. Measure the amount and addenda, specify the saturation control, and check drift and equilibration with blank and delayed readings \cite{sensor}. Before seeing endpoints, lock the primary 10 mJ prediction and uncertainty budget from the fixed curve and one reference near 0.704 K. Withhold a second reference for a shape check. Record the signed endpoint error and heat residual for each repeat. Require every absolute error plus its independent measurement allowance to be at most 1 mK. Report failed path or equilibration checks separately. An open bath requires measured mass and enthalpy flows.
+
+\section{Conclusions}
+The heat median provides a placement rule for fixed intervals. The fixed-site calculation meets the primary tolerance for sufficiently accurate readings on three historical curves, yet loses accuracy when the pulse changes. Repositioning the site or adding a second calibration helps in this model. Neither the source spread nor a failed sufficient test diagnoses an instrument fault. A millikelvin claim for hardware requires an independent pulse test and a closed energy balance.
+
+\appendix
+\section{Pressure work and unit check}
+% B08
+Using $V_m=27.578\times10^{-6}$ m$^3$/mol as a constant in the small pressure term, we evaluate the low-temperature approximation of Ref.~\cite{donnelly}, Sec.~17, in pascals as
+\begin{equation}
+ \frac{p_s}{\mathrm{Pa}}=0.1\,t^{5/2}\exp[12.244-59.83/(8.314510\,t)],
+ \qquad t=T/(1\,\mathrm K).
+\end{equation}
+The numerical prefactor inside the exponential corresponds to pressure in dyn/cm$^2$. The factor 0.1 converts to Pa. At 0.80 K the result is 1.4751 Pa, consistent with Table 17.3 of that reference. Omitting the conversion gives 14.751 Pa. The pressure work from 0.40 to 0.80 K is 0.04068 mJ/mol. Its differential for constant nominal volume is $\Delta p_s\,\delta V_m+V_m(\delta p_b-\delta p_a)$. This term belongs to Eq.~\eqref{eq:enthalpy}. It is excluded from the reversible heat used to place the reference sites.
+\bibliographystyle{elsarticle-num}
+\bibliography{references}
+\end{document}

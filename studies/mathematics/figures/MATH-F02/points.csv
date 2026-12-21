@@ -1,0 +1,46 @@
+panel,series,x,y,x_label,y_label
+A,late excess,0.0,1.0,Probability,Curvature
+A,late excess,0.4,0.5,Probability,Curvature
+A,late excess,0.7,1.5,Probability,Curvature
+A,late excess,1.0,1.5,Probability,Curvature
+A,early excess,0.0,1.0,Probability,Curvature
+A,early excess,0.4,1.5,Probability,Curvature
+A,early excess,0.7,0.5,Probability,Curvature
+A,early excess,1.0,0.5,Probability,Curvature
+B,p,-1.0,0.305,State-specific tail position,Raw score
+B,p,0.0,0.35,State-specific tail position,Raw score
+B,p,1.0,0.395,State-specific tail position,Raw score
+B,q,-1.0,0.321,State-specific tail position,Raw score
+B,q,0.0,0.366,State-specific tail position,Raw score
+B,q,1.0,0.411,State-specific tail position,Raw score
+C,minimum,0.46875,-0.0729760547320409,Common cap,Anchored contrast
+C,minimum,0.5,-0.064,Common cap,Anchored contrast
+C,minimum,0.6,-0.0406679541065546,Common cap,Anchored contrast
+C,minimum,0.75,-0.030188679245283,Common cap,Anchored contrast
+C,minimum,1.0,-0.0158415841584158,Common cap,Anchored contrast
+C,maximum,0.46875,0.072976054732041,Common cap,Anchored contrast
+C,maximum,0.5,0.0640000000000001,Common cap,Anchored contrast
+C,maximum,0.6,0.0403926435744104,Common cap,Anchored contrast
+C,maximum,0.75,0.0297397769516728,Common cap,Anchored contrast
+C,maximum,1.0,0.0158415841584158,Common cap,Anchored contrast
+D,hole,1.0,0.00390625,Subdivisions,Contrast width
+D,hole,2.0,0.00244140625,Subdivisions,Contrast width
+D,hole,4.0,0.001708984375,Subdivisions,Contrast width
+D,hole,8.0,0.0013427734375,Subdivisions,Contrast width
+D,hole,16.0,0.00115966796875,Subdivisions,Contrast width
+D,hole,32.0,0.001068115234375,Subdivisions,Contrast width
+D,hole,64.0,0.0010223388671875,Subdivisions,Contrast width
+D,targeted,1.0,0.00390625,Subdivisions,Contrast width
+D,targeted,2.0,0.001953125,Subdivisions,Contrast width
+D,targeted,4.0,0.0009765625,Subdivisions,Contrast width
+D,targeted,8.0,0.00048828125,Subdivisions,Contrast width
+D,targeted,16.0,0.000244140625,Subdivisions,Contrast width
+D,targeted,32.0,0.0001220703125,Subdivisions,Contrast width
+D,targeted,64.0,6.103515625e-05,Subdivisions,Contrast width
+D,uniform,1.0,0.00390625,Subdivisions,Contrast width
+D,uniform,2.0,0.00390625,Subdivisions,Contrast width
+D,uniform,4.0,0.00390625,Subdivisions,Contrast width
+D,uniform,8.0,0.00390625,Subdivisions,Contrast width
+D,uniform,16.0,0.001953125,Subdivisions,Contrast width
+D,uniform,32.0,0.001953125,Subdivisions,Contrast width
+D,uniform,64.0,0.0009765625,Subdivisions,Contrast width

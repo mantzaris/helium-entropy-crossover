@@ -1,0 +1,203 @@
+\documentclass[aps,pre,reprint,onecolumn,superscriptaddress,amsmath,amssymb,longbibliography]{revtex4-2}
+\usepackage{graphicx}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+\renewcommand{\thesection}{S\arabic{section}}
+\renewcommand{\thefigure}{S\arabic{figure}}
+\renewcommand{\thetable}{S\arabic{table}}
+\renewcommand{\theequation}{S\arabic{equation}}
+\hypersetup{pdfauthor={George-Rafael Domenikos, Alexander V. Mantzaris},pdftitle={Supplemental Material for Which entropy rankings are determined by observed equilibria?},pdfsubject={Author-review outline}}
+\begin{document}
+\title{Supplemental Material for \emph{Which entropy rankings are determined by observed equilibria?}}
+\author{George-Rafael Domenikos}
+% Prof. (Research Assistant Professor). ORCID https://orcid.org/0000-0002-1046-1068
+\email[Email: ]{georgios.rd@ntu.edu.sg}
+\affiliation{Early Mental Potential \& Wellbeing Research Centre, Nanyang Technological University, Clinical Sciences Building, 11 Mandalay Road, Singapore 308232}
+\author{Alexander V. Mantzaris}
+% Prof. (Associate Professor). ORCID https://orcid.org/0000-0002-0026-5725
+\email[Email: ]{Alexander.Mantzaris@ucf.edu}
+\affiliation{Dr. Yvette Kanouff School of Data, Mathematical, and Statistical Sciences, University of Central Florida, 4000 Central Florida Blvd., Orlando, FL 32816, USA}
+\begin{abstract}
+\textit{Author-review outline.}\quad
+\textbf{Reading guide.} Compare six levels of information on the same synthetic systems, then check sensitivity to finite counts. Inspect the spin certificates and the effect of endpoint balance. For the helium comparison, distinguish direct forward states from the independent regions used to test selected maxima.
+\end{abstract}
+\maketitle
+
+% MATH-P6-C12--C14 | R4--5 | A12--A15 | prior_counts.csv
+\section{Synthetic and empirical controls}\label{sec:regimes}
+\subsection{What each experiment observes}
+\begin{itemize}
+\item Count a system once when precisely one candidate can lead against all rivals. Match the systems across columns of Table~\ref{tab:regimes}. Figure~\ref{fig:regimes} also tests pair signs. Separate wins cannot certify a common winner.
+\item Use majorization and the normalized concave hinge closure in A. In B impose $1/2\le-G''\le3/2$, zero endpoint values and unit slope drop. Add exact shared equilibrium conditions in C.
+\item D adds exact derivatives at every knot including endpoints. E instead adds readings within $10^{-4}$ to C. F omits derivatives and permits $10^{-4}$ stationarity residual on synthetic systems. Keep the count experiment's distinct $.003$ tolerance.
+\item Vary three to eight levels and two to six states in small systems. Cross 8, 32 and 128 levels with one or two energy moments and regular or irregular levels, 30 paths per cell. Use graph degree and distance at eight levels. The 390 paths and graphs give 384 unique leaders in C and 389 in D.
+\end{itemize}
+% MATH-P6-T-R4-1
+\begin{table}[htbp]
+\caption{Systems with a unique possible leader. Each column uses the row's full denominator. The count experiment is separate.}\label{tab:regimes}
+\begin{ruledtabular}
+\begin{tabular}{lrrrrrrr}
+Sampling unit&Systems&A&B&C&D&E&F\\\hline
+Small system&120&68&81&86&87&87&86\\
+Nine-state path&360&182&268&357&359&358&313\\
+Graph system&30&7&19&27&30&30&25
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+% MATH-P3-F02 | R4
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=.915\linewidth,trim=0 0 0 18bp,clip]{figures/MATH-P3-F02.pdf}
+\caption{Matched information regimes. (A) Unique-winner fractions. (B) Witnessed reversals and unresolved comparisons among 12,960 path pairs. (C) Feasible challenger advantages, with paths shown by suffix. Path 038 already has two possible leaders in D. (D) Numerical counts per 60 paths by dimension and moment order.}\label{fig:regimes}
+\end{figure}
+\subsection{Empirical tables and extra constraints}
+\begin{itemize}
+\item Figure~\ref{fig:counts} uses 100 multinomial replays per depth across three graphs. Recompute moments on empirical states and keep sampled zeros free. None of the 300 admits a joint exact fit in C, D or E. Sampling changes both the maximizing table and its feasible slice. A regret bound at fixed moments cannot account for that change.
+\item For $10^3,10^4,10^5$ draws per state, F admits 0, 58 and 100 systems. Of these, 0, 50 and 77 have a unique leader. The known planted rule recovers the intended winner 29, 67 and 89 times per 100. This measures a different event.
+\item Add $r_v=\mathbf1/4+v(3,1,-1,-3)/32$ in order $v=0,1,2,1.5,.5,2.5$. For levels $i=0,1,2,3$ each new table has its own prescribed mean $\sum_i i r_{v,i}=3/2-5v/16$. Only normalization and that mean constrain the new equilibrium. The original two tables retain both moments.
+\item These six extra observations constrain the same generator. The uniform table leaves the initial width $.012500$ unchanged. The final width is about $.002930$ and both signs survive.
+\end{itemize}
+% MATH-P3-F05 | physical A17, derivation A14b
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=.915\linewidth,trim=0 0 0 18bp,clip]{figures/MATH-P3-F05.pdf}
+\caption{Counts and new information. (A,B) Exact and relaxed stationarity, planted recovery and unique-winner counts. (C) Additional energy-only equilibria as constraints on the original pair. Inner and outer widths differ by less than $1.5\times10^{-10}$. (D) Targeted readings chosen with knowledge of the planted top two reduce 33 possible leaders to 30 across 30 graphs.}\label{fig:counts}
+\end{figure}
+
+% MATH-P6-C10,C11,C15,C16 | A23--A26
+\section{Spin and design checks}\label{sec:spin}
+\subsection{Reading signed intervals}
+\begin{itemize}
+\item Sort the 87 retained tables by decreasing Shannon entropy. Index from zero and compare earlier minus later under curvature $[.2,6]$. Table~\ref{tab:bounds} shows why a pair-only witness requires a separate all-table check.
+\item Case 50 compares $(b,f)=(.5,.1)$ with $(.4,.4)$, case 68 compares $(.5,.45)$ with $(.05,.55)$. Their Shannon gaps are $.002250966$ and $.006695791$ nats. The trace intervals use a different scale.
+\end{itemize}
+% New table | spin_intervals.csv cases 10,36,50,68
+\begin{table}[htbp]
+\caption{Outer endpoints rounded outward in $10^{-3}$ normalized score units. The zero rows are exact permutations. Inner witnesses certify the indicated signs.}\label{tab:bounds}
+\begin{ruledtabular}
+\begin{tabular}{lrrrr}
+&\multicolumn{2}{c}{Pair only}&\multicolumn{2}{c}{All 87}\\
+Case&Lower&Upper&Lower&Upper\\\hline
+10 and 36&0&0&0&0\\
+50&$-24.238477$&16.812974&$-0.424129$&2.228729\\
+68&$-4.764207$&14.400852&0.442442&3.492609
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+\begin{itemize}
+\item Check 316 internal knots and 80 independent nonzero stationarity rows. Preserve physical spin order in each third difference. Verify the order with rational exponential and logarithm enclosures.
+\item For 84 nonties, two signs and two scopes, check all 336 signed bounds. The largest primal-to-dual gaps are below $1.075\times10^{-9}$ for pairs and $1.895\times10^{-10}$ for all tables. Keep ten incompatible pair problems in the narrower default range separate.
+\item Retain 35 reduced-accuracy all-table quadratic proposals. The independent conic control for case 26, negative sign, missed feasibility at $5.80\times10^{-8}$. Orthogonal features reduced this to $1.07\times10^{-12}$, still with a reduced-accuracy exit. Rational repairs and upper prices decide the signs.
+\end{itemize}
+\subsection{Design checks}
+\begin{itemize}
+\item Repeat the centered calculation for $(.9,.1)$ versus $(.5,.5)$. For threshold $t$ and gap counts $b_i$ use the marginal reduction
+\end{itemize}
+\begin{equation}
+ \frac{(L-m)|b_i-t|h_i^2}{4(1+k_i)(2+k_i)} .
+ \label{eq:gain}
+\end{equation}
+\begin{itemize}
+\item Exhaust the count thresholds before selecting an allocation by Eq.~\eqref{eq:gain}. The midpoint at $.3$ leaves width $9/200$. For four cells, four active midpoints give width $1/512$.
+\item Adding quadratic slope readings at $1/4,1/2$ gives the anchored radius $8/125$. With the same original readings, evaluating the denominator there without measuring the extra slopes leaves $32/499$. These are calibrated model queries.
+\end{itemize}
+
+% MATH-P6-C17--C22 | A16--A22,A27--A29
+\section{Path selection and sensitivity}\label{sec:paths}
+\subsection{Selection and denominators}
+\begin{itemize}
+\item Separate the archived helium calculation~\cite{computation,dcl} from additional pressure fits supplied by George-Rafael Domenikos. Use 23 temperatures from .10 to 1.20 K in .05 K steps. Of 1,449 rows, 1,435 are accepted.
+\item Require a strict local maximum in .30--1.10 K with both immediate neighbors accepted. Select the highest with tie checks to $10^{-12}$. No qualifying peak occurs for 18 atm Chebyshev or 19 atm spline. Never bridge a missing observation.
+\item Compare Table~\ref{tab:selection} with Fig.~\ref{fig:tv}. For separate TV regions use the flattest peak and steepest successor~\cite{hos}. With default curvature the other 20 selected comparisons admit both signs. At $[.2,6]$ only 31 next rises are forced.
+\end{itemize}
+% MATH-P6-T-A19-1 + MATH-P6-T-A33-1
+\begin{table}[htbp]
+\caption{Next-sample comparisons. Dominance refers to the peak target majorizing the next target. A forced rise applies to all allowed reconstructions.}\label{tab:selection}
+\begin{ruledtabular}
+\begin{tabular}{lrrr}
+Unit&Count&Dominance&Forced rise\\\hline
+Selected spline&20&7&5\\
+Selected Chebyshev&20&20&18\\
+Selected Gaussian radial basis&21&18&18\\
+All selected&61&45&41\\
+All qualifying local maxima&101&53&43
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+% MATH-P4-F01 | A19 p.22
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=.915\linewidth,trim=0 0 0 18bp,clip]{figures/MATH-P4-F01.pdf}
+\caption{Next minus peak, allowing two independent reconstruction errors. (A,C) Lower bounds in normalized units at default curvature. (B) Increasing both TV radii for two curvature classes. (D) Opposite-sign examples for the 20 remaining pairs without moment optimality. A and D use symmetric logarithmic scales outside the central linear region.}\label{fig:tv}
+\end{figure}
+\subsection{Across all accepted rivals}
+\begin{itemize}
+\item Price the rival's lead over the selected peak. Table~\ref{tab:extra} isolates two exclusions missed by the next step. The full test examines 1,328 rivals per scale. A nonpositive lower bound alone leaves feasibility open.
+\end{itemize}
+% MATH-P6-T-A33-2 | path_checks.csv
+\begin{table}[htbp]
+\caption{Additional exclusions at nominal radii. Temperatures in K. Bounds on rival minus peak in $10^{-3}$ score units, rounded to nearest for display.}\label{tab:extra}
+\begin{ruledtabular}
+\begin{tabular}{lrrrr}
+Path&Peak&Decisive rival&Next bound&Best bound\\\hline
+6 atm Chebyshev&.35&.70&$-.49044$&.62368\\
+16 atm spline&1.05&.65&$-14.52553$&1.00926
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+\begin{itemize}
+\item Table~\ref{tab:radii} reports upper bounds for weighted peak-minus-rival leads. Mixture A uses weights $25:7$ on the 12 and 17 atm splines, comparing .50 against .60 K and .85 against .55 K. Mixture B uses $4:1$ on 2 atm Chebyshev (.55 against .70 K) and 5 atm spline (1.10 against .55 K). Normalize each pair of weights to sum to one.
+\item At 95\% the 2 atm Chebyshev peak already loses to .60 K by at least $5.24\times10^{-6}$. The negative B bound concerns a pair outside the 17 survivors. One profile realizes all 17. Its lower bound persists under any expansion. The upper count of 17 at 110\% persists under any contraction. This proves the same count for coordinatewise factors in $[.95,1.10]$. Uniform .90 instead gives 15.
+\item At nominal radii the worst lead among the 17 common successes is $7.9361763\times10^{-5}$ to the digits shown. The smallest certification margin across all decisions, $2.2083371\times10^{-6}$, belongs to the separate 2 atm witness.
+\end{itemize}
+% MATH-P6-T-A34-2 | sensitivity.csv, conflicts.csv
+\begin{table}[htbp]
+\caption{Sensitivity of 61 selected paths. Next and full count exclusions. Separate and common count attainable peaks. The last column is the upper bound for the specified mixture in $10^{-6}$ score units, rounded to nearest. A negative value at 95\% does not remove a survivor.}\label{tab:radii}
+\begin{ruledtabular}
+\begin{tabular}{rrrrrcr}
+Radius (\%)&Next&Full&Separate&Common&Mix&Upper\\\hline
+90&42&45&16&15&A&$-1.818$\\
+95&42&44&17&17&B&$-152.234$\\
+100&41&43&18&17&B&$-119.619$\\
+105&41&43&18&17&B&$-79.140$\\
+110&40&43&18&17&B&$-34.699$
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+
+\subsection{Saved forward states and changing gauges}
+\begin{itemize}
+\item Figure~\ref{fig:gauge} distinguishes the two orders of replacing state and generator. Average the signed terms. A ratio over 100 percent reflects opposing contributions. It has no causal interpretation.
+\item At 2.50 atm the three masks admit 198, 200 and 193 temperatures of 201. Normalize saved vectors for direct comparisons. The native half-$\ell_1$ discrepancies agree within $5\times10^{-14}$ as fractions across the 591 accepted rows.
+\item For support cap $c$, put $a=c+f(1-c)$. Subtract $uG(a)/a$ and divide by $G(a/2)-G(a)/2$. Compare $f=.1,.3$ on .45--1.05 K. A window endpoint need not be an interior maximum.
+\end{itemize}
+% MATH-P4-F02 | A21 p.24
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=.915\linewidth,trim=0 0 0 18bp,clip]{figures/MATH-P4-F02.pdf}
+\caption{Direct 2.50 atm controls. (A,B) Signed generator change relative to total change, starting at .50 K and ending at .90 K on consecutive accepted intervals. (C) Fixed-score bounds on the raw-peak and next saved vectors after normalization. (D) Different chord normalizations move the maximizing temperature in the restricted window.}\label{fig:gauge}
+\end{figure}
+
+% MATH-P6-C12,C13,C16--C23 | A12,A15,A20,A24,A28,A30
+\section{Computation and reproducibility}\label{sec:checks}
+\subsection{Optimization checks}
+\begin{itemize}
+\item Build the sorted knot union. In the synthetic controls refine inner chords and outer tangents on 2, 6, 16 and 32 subdivisions. Check witnesses above $10^{-9}$ with residual at most $10^{-8}$ and group repeats within $2\times10^{-13}$.
+\item Of 5,860 linear solves, 25 attempts failed. Winner classifications were resolved under the numerical criteria. Pair signs still open in A through F number 0, 1, 21, 44, 36 and 5. Displacement bounds can remain unequal.
+\item For spin independently integrate each repaired block and split the affine dual kernel at its zeros. Preserve the $10^{-19}$ primal and $10^{-15}$ dual corrections for true Gibbs inputs.
+\end{itemize}
+\subsection{What can be reproduced}
+\begin{itemize}
+\item Regenerate the coarse targets by chord integration of the occupied radial spectrum in 1,930 energy cells of width $1/64$ K. Compare normalized binary prefixes by integer cross multiplication. Distinguish native TV from errors in overlapping windows.
+\item Quantize on $10^{16}$ units by largest remainders. For full paths expand or shrink scaled radii by $10^{-8}$ and round outward or inward. Split affine hinge differences at exact zeros and use a strict $10^{-12}$ floor. This cushion assumes $10^{-10}$ integration error. It supplies no experimental coverage.
+\item Keep raw and $10^{-13}$-cut checks, the direct 1,776-cell fine calculation and substitute optimizations separate. Grids and iteration limits shift fitted maxima. Neither alternative fits nor regenerated targets recover the missing coarse forward arrays.
+\end{itemize}
+\subsection{Reconstructing the simultaneous count}\label{sec:reconstruction}
+\begin{itemize}
+\item For each scale form one comparison for every accepted rival on each eligible path. For the exclusion test enlarge the radii. Minimize rival minus peak over allowed states and curvatures. A single strictly positive lower bound rules out that peak.
+\item For attainment shrink the radii. Take the flattest candidate peak and the steepest rivals, then evaluate the same curvature profile at all vertices. If the worst peak-minus-rival score is positive, every comparison on that path holds. Count paths using one common profile separately from those requiring another.
+\item At 90\% the 12 atm spline can be added separately. A profile starting at $1/2$ and switching to $3/2$ at $.00705$ and to $12641/15000$ at $.25$ also works for this path. Mixture A in Table~\ref{tab:radii} prevents adding it jointly to the 15. Both the usual separate profile and this alternative succeed.
+\item The 95\% and 110\% endpoints constrain a whole box of radii by set inclusion. This step uses a fixed selection of rivals, independent balls and the same curvature class at every scale. Reselecting peaks or imposing a trajectory model changes the question.
+\end{itemize}
+\bibliography{references}
+\end{document}

@@ -1,0 +1,545 @@
+\documentclass[aps,prb,reprint,superscriptaddress,amsmath,amssymb,longbibliography]{revtex4-2}
+\usepackage{graphicx}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+\newcommand{\dd}{\,\mathrm{d}}
+\newcommand{\kb}{k_{\rm B}}
+\newcommand{\invA}{\text{\AA}^{-1}}
+\newcommand{\muev}{\mu\mathrm{eV}}
+\hypersetup{pdfauthor={George-Rafael Domenikos, Alexander V. Mantzaris, Emmanouil D. Rogdakis},pdftitle={Resolution-dependent ordering of phonon-roton crossovers in superfluid helium-4},pdfsubject={Author-review outline}}
+\newcounter{result}
+\newcommand{\result}[3]{\refstepcounter{result}\label{#2}\subsection*{#1 \theresult. #3}}
+\begin{document}
+\title{Resolution-dependent ordering of phonon-roton crossovers in superfluid helium-4}
+\author{George-Rafael Domenikos}
+% Prof. (Research Assistant Professor). ORCID https://orcid.org/0000-0002-1046-1068
+\email[Email: ]{georgios.rd@ntu.edu.sg}
+\affiliation{Early Mental Potential \& Wellbeing Research Centre, Nanyang Technological University, Clinical Sciences Building, 11 Mandalay Road, Singapore 308232}
+\author{Alexander V. Mantzaris}
+% Prof. (Associate Professor). ORCID https://orcid.org/0000-0002-0026-5725
+\email[Email: ]{Alexander.Mantzaris@ucf.edu}
+\affiliation{Dr. Yvette Kanouff School of Data, Mathematical, and Statistical Sciences, University of Central Florida, 4000 Central Florida Blvd., Orlando, FL 32816, USA}
+\author{Emmanouil D. Rogdakis}
+% Confirm institutional wording for this work before submission.
+\affiliation{National Technical University of Athens, Athens, Greece}
+\begin{abstract}
+\textit{Author-review outline.}\quad
+\textbf{Fixed pair.} The largest occupied masses in separate acoustic and roton windows coincide at a temperature $T_*$. For one selected pair of dispersions and 15.625 mK windows, Gaussian broadening from zero to 50 mK RMS raises both crossings but reverses their order, from $+0.225$ to $-0.086$ mK in signed difference.
+\quad\textbf{Finite data.} Under regularity and slack assumptions, exact samples leave a neighborhood of possible crossing vectors.
+\quad\textbf{Absolute test.} Even a relaxed positive heat measure needs 1.37847 times the pooled adopted widths at the printed temperatures. Relative temperature shifts can restore feasibility. No pair meeting the nominal data constraints has been established.
+\end{abstract}
+\maketitle
+
+% PHYS-P6-C01,C02,C14 | R1,3,16,17 | A02,A33,A45,A46
+\section{Introduction and central example}\label{sec:opening}
+\subsection{Which spectrum crosses first?}
+\begin{itemize}
+\item At low energies Bose occupation favors phonons. Near the roton minimum a large shell of modes occupies a narrow energy range~\cite{feynman,godfrin}. Slide a window of full width $w$ separately in each detected-energy band. Maximize its occupied mass after applying the energy response.
+\item The crossover is equality of these two maxima. It differs from equality of integrated populations or normal densities, from the lambda transition and from an intensity recorded by a neutron spectrometer.
+\item Hold both dispersions in Fig.~\ref{fig:opening}, their labels and $w=15.625$ mK fixed. Vary the root-mean-square (RMS) energy resolution $s$ and compare
+\end{itemize}
+\begin{equation}
+ \Delta T_*(s)=T_{*,+}(s)-T_{*,-}(s).\label{eq:order}
+\end{equation}
+% PHYS-P6-F01 | R1 | flanks.csv, heat_profile.csv, window_shifts.csv
+\begin{figure*}
+\centering
+\includegraphics[width=.93\textwidth]{figures/PHYS-P6-F01.pdf}
+\caption{Relative order for one selected pair of chord interpolants. (A) Nearly coincident flanks of a common roton minimum. (B) Each deviation from the refitted baseline in microkelvin. (C) Signed $10^6(C_+/C_--1)$ on 501 temperatures. The continuous two-direction bound is below .414 ppm on .35--.85 K, including numerical padding. (D) At $w=15.625$ mK, $\Delta T_*$ changes from $+.225158$ to $-.085814$ mK between sharp and 50 mK Gaussian RMS. Numerical spreads are smaller than the symbols. The diamond marks a bracketed zero.}\label{fig:opening}
+\end{figure*}
+\begin{itemize}
+\item From sharp to 50 mK Gaussian RMS, $T_{*,+}$ rises by 106.175 mK and $T_{*,-}$ by 106.486 mK. Thus the plus spectrum crosses later at first and earlier at the end. The sign changes between 19.9489 and 19.9589 mK RMS.
+\item The small mutual heat difference coexists with large absolute costs. With one reserved offset per observable the pair needs $L_E\simeq3.316$ and $L_C\simeq5.585$ residual widths (Sec.~\ref{sec:absolute}). Compensating spectral changes can cancel in a smooth heat integral while moving mass across a narrow window edge.
+\end{itemize}
+\subsection{Experimental and inverse context}
+\begin{itemize}
+\item Compare dispersion-based thermodynamics~\cite{brooks,godfrin} with neutron measurements of the excitation spectrum and its intensity~\cite{beauvois,andersen}. Published comparisons already show percent-scale differences near the temperatures of interest (Figs.~50--53 of Ref.~\onlinecite{godfrin}).
+\item A different question concerns all observations together. Can \emph{any} positive frozen heat measure satisfy the adopted boxes~\cite{donnelly}? Separate this test from inversion of a continuous heat curve and reconstruction from noisy samples~\cite{ming,hague}.
+\item The pressure control uses the adaptive construction of Domenikos, Chew and Leong~\cite{dcl} and the archived helium calculation of Domenikos~\cite{computation}. The occupied-window definition uses no fitted entropy maximum.
+\end{itemize}
+
+% PHYS-P6-C01,C03 | PHYS-P6-T-A2-1 | A01--A05,A07
+\section{Observable, physical assumptions and uniqueness}\label{sec:observable}
+\subsection{An occupied spectral window}
+\begin{itemize}
+\item Freeze one isotropic branch at fixed volume. Measured roton energies and inverse lifetimes have distinct temperature dependences~\cite{fak}. Neither enters as a varying parameter here. Measure wave number $q$ in inverse angstroms, $E=\epsilon/\kb$ and $T$ in K. For $p=\hbar10^{10}q$ and one polarization use the radial measure per cubic meter,
+\end{itemize}
+\begin{equation}
+ \dd\nu=\frac{10^{30}q^2\dd q}{2\pi^2},\qquad
+ n(E,T)=\frac{1}{e^{E/T}-1}.\label{eq:measure}
+\end{equation}
+\begin{itemize}
+\item Treat the acoustic endpoint by its integrable limit. For a detected energy $E+sZ$, with $Z$ standardized, let $K_{w,s}(x-E)$ be the probability of falling in $(x-w/2,x+w/2]$. At $s=0$ use the indicator with the same endpoints.
+\item Require the entire window to lie in $[0,5]$ or $[7,10]$ K. For $0<w\le3$ K the center sets are $X_L=[w/2,5-w/2]$ and $X_H=[7+w/2,10-w/2]$. They separate the acoustic maximum and the roton region on the reference spectrum. They exclude the intermediate region. The pressure control below uses aligned bins instead.
+\end{itemize}
+\begin{align}
+ A_i(T)&=\sup_{x\in X_i}\int n(E,T)K_{w,s}(x-E)\dd\nu,\nonumber\\
+ R(T)&=\log(A_H/A_L),\qquad R(T_*)=0 .\label{eq:root}
+\end{align}
+\begin{itemize}
+\item Optimize centers after applying the response. A common height normalization cancels. Integrating $n$ or $p^2n(1+n)/(3\kb T)$ over a momentum sector instead measures count or normal density.
+\item At a linear acoustic dispersion $E\simeq bq$, the optimized narrow-window scale is $wT^2/b^3$. For a smooth shell $E\simeq\Delta+a(q-q_r)^2$ the high scale is $2q_r^2n(\Delta,T)\sqrt{w/a}$ before the common prefactor. Finite blur rounds the edge. A polygonal minimum changes its exponent.
+\end{itemize}
+
+\result{Proposition}{prop:order}{At most one crossing}
+\begin{itemize}
+\item Fix the dispersion, radial measure and $w$. Assume no atom at zero, $\int_{E>0}(1+1/E)\dd\nu<\infty$ and positive optimized masses in both bands. Then $R$ is continuous and strictly increasing for sharp separated windows. The same holds for a common Gaussian response of fixed $s>0$ on support containing at least two occupied energies.
+\item For a sign change from negative to positive the root exists and is unique. Search here on .35--1.20 K. Appendix~\ref{app:order} compares a high winner at the lower temperature with a low winner at the higher one. Switching winners can spoil differentiability.
+\item Proposition~\ref{prop:order} does not compare spectra. Moving dispersions, changing relative weights and other response laws require separate tests.
+\end{itemize}
+
+% PHYS-P6-C02,C03 | A07 p.8, A33 p.34, A45 p.46
+\section{Information from finite observations}\label{sec:theorem}
+\subsection{Two kinds of thermal information}
+\begin{itemize}
+\item For a finite nonnegative energy measure of compact support, exact frozen heat on an open interval determines that measure by analytic continuation and even moments. It fixes the unweighted marker whenever defined, while leaving radial assignments potentially ambiguous.
+\item Replace the interval by finitely many exact positive-temperature measurements and finitely many fixed dispersion knots. Ask which vectors of crossings remain possible at a fixed $w$ and different Gaussian widths.
+\end{itemize}
+\result{Theorem}{thm:freedom}{Local freedom of relative order}
+\begin{itemize}
+\item Fix the compact radial domain, unweighted measure \eqref{eq:measure}, molar volume, bands and $w$. Take compact energy support, positive energies away from the acoustic origin and finite occupied integrals. Fix the dispersion at finitely many knots and landmarks and $C_V$ at finitely many positive temperatures. Use distinct positive Gaussian widths and at most one sharp channel.
+\item Only a regular monotone arm at $q,E>0$ need vary. Allow smooth density changes of compact support in a positive smooth part of that arm, free of pinned points, preserving radial mass and sampled heat. For a sharp channel choose the entire support strictly inside its winning high window, away from both edges.
+\item At each simple interior crossing require positive optimized values jointly $C^1$ in temperature and the small perturbations, stable active centers and valid envelope derivatives. Include the active side in a sharp contact. Require strict slack in other continuous inequality constraints.
+\item \textbf{Conclusion.} With the same sampled heat and fixed knots, attainable vectors $(T_*(s))_s$ contain a neighborhood of the base vector. Two nearby spectra can realize any prescribed signs of their pairwise differences across this finite list, by opposite displacements.
+\item Moment-preserving directions give full row rank for the crossing derivatives. Radial reconstruction and local inversion then give the neighborhood (Appendix~\ref{app:inverse}). Theorem~\ref{thm:freedom} supplies neither a scale nor a base satisfying experimental constraints. The selected pair has nonzero heat differences.
+\end{itemize}
+
+% PHYS-P6-C04--C10,C12,C19 | R7--12 | A23--A29,A40--A44
+\section{Absolute experimental consistency}\label{sec:absolute}
+\subsection{One reference, two uses of the neutron record}
+\begin{itemize}
+\item Use the saturated vapor pressure (SVP) ancillary tables of Godfrin and coauthors~\cite{godfrin}. The all-range reference has 1,727 usable knots over $0$--$3.6\,\invA$. Only the separate 1,010 measured entries and their listed marginal scales over $.150$--$2.206\,\invA$ enter the dispersion loss.
+\item Figure~\ref{fig:dispersion} shows 880 identical entries. At $2.112\,\invA$ the composite misses by $-7.8\,\muev$, or $-5.2$ printed widths. A smooth constrained refit reduces the maximum magnitude to 2.11 but worsens the heat maximum from 3.75 to 4.44 widths.
+\end{itemize}
+% PHYS-P5-F01 | R7
+\begin{figure*}
+\centering
+\includegraphics[width=.90\textwidth]{figures/PHYS-P5-F01.pdf}
+\caption{Dispersion checks at SVP. (A) Grouped energies in $.010\,\invA$ bins relative to $741.8\,\muev$, with mean marginal scales and no independence reduction. (B,C) Prediction minus measured energy in listed widths, on the full mask and near its outer mismatch. (D) Differences between members of earlier model pairs. The all-range composite shares data with the measured column.}\label{fig:dispersion}
+\end{figure*}
+\begin{itemize}
+\item For observable $X=E,C$ write $r_{i,\pm}$ for prediction minus measurement in $\muev$, or $C_{V,\pm}/Y_i-1+h_i$ for heat. With full scales $\sigma_i$ (heat fractions $u_i$), reserve $b_E=.5\,\muev$ and $b_C=.0025$ respectively. Both spectra share one offset $b$ per observable.
+\end{itemize}
+
+\begin{equation}
+ L_X=\min_{|b|\le b_X}\max_{i,\pm}
+ \frac{|r_{i,\pm}-b|}{\sigma_i-b_X}.
+ \label{eq:shared}
+\end{equation}
+\begin{itemize}
+\item Set both reserves to zero for nominal tests. The reserved convention is a sensitivity test with reduced residual widths. Joint covariance is unknown.
+\end{itemize}
+
+\subsection{A heat-only relaxation}\label{sec:heat}
+\begin{itemize}
+\item Use 66 SVP readings $Y_i$ in J/(mol K) on the printed $T_{90}$ scale, .35--.85 K. Numbers and adopted fractions $u_i$ come from Sec.~7 and Table~7.1 of Ref.~\onlinecite{donnelly}. Keys 2, 3 and 4 trace to Greywall (G)~\cite{greywall,corr}, Wiebes (W)~\cite{wiebes} and Phillips et al.\ (P)~\cite{phillips}. The split is 28/10/28 with $u_i=.01,.02,.01$.
+\item Write $C_s=T\dd S/\dd T$ along saturation and $C_V=T(\partial S/\partial T)_V$ at fixed volume. The estimated $h_i=(C_s-C_V)_i/Y_i$ lowers the target for $C_V$ to $Y_i(1-h_i)$. The adopted boxes specify a deterministic test with no confidence level.
+\item Absorb the molar factor $V\kb$ and the radial pushforward into a nonnegative measure $\mu$. Free support and total mass yield a generalized moment problem~\cite{lasserre}. The direct bound below uses the nonpolynomial kernel with $f(0)=1$,
+\end{itemize}
+\begin{align}
+ C_V(T)&=\int_{[0,\infty)} f(E/T)\dd\mu(E),\nonumber\\
+ f(x)&=[x/(2\sinh(x/2))]^2,\label{eq:heat}\\
+ L_{\min}&=\inf_{\mu\ge0}\max_i
+ \frac{|C_V(T_i)/Y_i-1+h_i|}{u_i}.\label{eq:loss}
+\end{align}
+\begin{itemize}
+\item At inverse temperature $\beta$, $C_V(1/\beta)/\beta^2$ is a positive Laplace mixture. For $T_i<T_j<T_k$, put $\lambda=T_i(T_k-T_j)/[T_j(T_k-T_i)]$ and $B_i^\pm=T_i^2Y_i(1-h_i\pm Lu_i)$. Log convexity requires
+\end{itemize}
+\begin{equation}
+ B_j^-\le (B_i^+)^\lambda(B_k^+)^{1-\lambda}.
+ \label{eq:triple}
+\end{equation}
+
+\subsection{Source split and sharp bound}\label{sec:pooled}
+\begin{itemize}
+\item Compare Fig.~\ref{fig:sources} with Table~\ref{tab:sources}. Each series alone admits a positive heat-only example. All 143 pooled violations mix sources. Exactly 83 involve G and W alone, three G and P alone and 57 all three. These overlapping tests are dependent.
+\end{itemize}
+% PHYS-P6-T-R10-1 | source_tests.csv, replay_upper.csv
+\begin{table}
+\caption{Full widths and estimated path. Last column gives sufficient multipliers from positive half-kelvin-grid examples, rounded upward.}\label{tab:sources}
+\begin{ruledtabular}
+\begin{tabular}{lrrrr}
+Series&Rows&Triples&Failed&Sufficient\\\hline
+G&28&3,276&0&.1063\\
+W&10&120&0&.0418\\
+P&28&3,276&0&.2932\\
+GW&38&8,436&83&1.3778\\
+GP&56&27,720&3&1.2823\\
+WP&38&8,436&0&.9025\\
+GWP&66&45,760&143&1.3786
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+% PHYS-P6-F02 | R10
+\begin{figure*}
+\centering
+\includegraphics[width=.97\textwidth]{figures/PHYS-P6-F02.pdf}
+\caption{Pooled and separate series at fixed printed temperatures. (A) Sample sizes, necessary three-point multipliers and positive heat-only witnesses. Shading ends at nominal widths. Rightmost counts are violated triples. (B) Incidence by reading, labeled with zero-based indices after sorting temperatures. Repeated participation cannot identify a faulty instrument.}\label{fig:sources}
+\end{figure*}
+
+\begin{itemize}
+\item The strongest triple gives a floor of about 1.351206. Even replacing the geometric mean with the larger arithmetic mean and allowing any $0\le h_i\le .001$ still requires more than 1.23605 widths. Uniform separation over energy and a four-atom example tighten Eq.~\eqref{eq:loss} to about 1.37847, an increase of 37.85\% in the adopted widths (Appendix~\ref{app:thermal}).
+\item One row appears in at most 36 failures. Any single deletion leaves at least 107. Exactly nine rows are needed to meet all failures (Appendix~\ref{app:cover}). This statement tests necessary inequalities only. The pool retains every reading.
+\item Table~\ref{tab:calibration} changes the test. Hypothetical model-temperature shifts $(-1,+1,0)$ mK for G, W and P with $h_i$ fixed restore heat-only feasibility. They diagnose no actual calibration error. A thermometer issue below .33 K discussed in Ref.~\onlinecite{godfrin} lies outside this sample.
+\end{itemize}
+% PHYS-P6-T-A44-1 merged with contact.json, source_tests.csv and replay_upper.csv
+\begin{table}
+\caption{Heat-only multiplier enclosures. Lower bounds rounded down and witnesses up. The first uses the refined dual. Uniform and reserved runs use the earlier separator. The offset floor is a triple test.}\label{tab:calibration}
+\begin{ruledtabular}
+\begin{tabular}{lrr}
+Convention&Lower&Upper\\\hline
+Adopted, fixed&1.37847146&1.37847147\\
+Uniform 2\%&1.0284115&1.0405184\\
+Reserve .0025 for gain&1.6511953&1.7304542\\
+Model offsets, full widths&.94775&.96805
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+
+% PHYS-P6-C11--C16 | R14--17 | A32,A34--A37,A46--A47
+\section{Fixed spectra at finite resolution}\label{sec:fixed}
+\subsection{A restricted family and two parents}
+\begin{itemize}
+\item Fit a smooth dispersion to the measured energies without heat or crossing targets. Join acoustic, maxon and roton models to a quintic spline, sample on the common knots and use linear chords. Keep the minimum at $1.918\,\invA$ and its energy fixed. Vary eleven normalized flank directions in a unit one-norm ball (Appendix~\ref{app:numeric}). An effective mass fitted over a broad range does not fix local curvature.
+\item For each pair impose the illustrative cuts $L_E\le3.5$, $L_C\le6$ in Eq.~\eqref{eq:shared}. Throughout .35--.85 K require $10^6[\max(C_+/C_-,C_-/C_+)-1]\le1$, for frozen constant-volume heats $C_\pm$.
+\item Let $D$ be the supremum of $|\Delta T_*(0)|$ for this curvature-limited chord family after cuts, with $w=15.625$ mK. Figure~\ref{fig:curvature} distinguishes an achieved sharp split from the uniform enclosure before cuts,
+\end{itemize}
+\begin{equation}
+ 0.499\ {\rm mK}\le D<0.960\ {\rm mK}.\label{eq:diameter}
+\end{equation}
+% PHYS-P5-F05 | R15 | shell_fit.csv, crossed.csv
+\begin{figure*}
+\centering
+\includegraphics[width=.90\textwidth]{figures/PHYS-P5-F05.pdf}
+\caption{Localized perturbations under a curvature cap. (A) Energy difference with and without momentum averaging. (B) Fixed mixture at varying Gaussian RMS. (C) Sharp and 50 mK results at three full widths, with means and ranges over three interpolations. (D) Outer width of the sharp enclosure, achieved separation and selected mixture. Only the specified chord family has the outer bound.}\label{fig:curvature}
+\end{figure*}
+\begin{itemize}
+\item Search separately for a large sharp shift and a large minimum of $\Delta T_*(0)$ and $-\Delta T_*(50\,{\rm mK})$ with Gaussian blur. The sharp parent loses reversal under logistic blur ($+0.022013$ mK). The reversal parent fails at double window width. After inspecting these tests, mix their corresponding coefficient vectors with weight .2871977911 on the sharp parent. Use the second parent contracted by 2\% about its midpoint and recompute each nonlinear root.
+\end{itemize}
+\subsection{Follow one selected pair}\label{sec:response}
+\begin{itemize}
+\item Hold this selected pair fixed in Fig.~\ref{fig:response} and Table~\ref{tab:roots}. The Gaussian sign bracket gives a secant estimate of 19.953902 mK RMS (Appendix~\ref{app:numeric}). It establishes no uniqueness in $s$.
+\end{itemize}
+% PHYS-P6-F04 | R16
+\begin{figure*}
+\centering
+\includegraphics[width=.97\textwidth]{figures/PHYS-P6-F04.pdf}
+\caption{Response and absolute fit. (A) Signed shifts for the selected mixture and available sharp-parent controls. Mirror reflects only the asymmetric response. (B) Required shared width multipliers for the two absolute tests and a separate continuous bound in pairwise ppm. Shading marks one unit on each row. The illustrative allowances are 3.5, 6 and 1 ppm, respectively.}\label{fig:response}
+\end{figure*}
+% PHYS-P6-T-R16-1 | window_shifts.csv mixture | estimated errors, cusp_check.csv
+\begin{table}
+\caption{Same mixture, $w=15.625$ mK. RMS $s$ and $\Delta T_*$ in mK, roots in K. Differences use the unrounded roots. Digits distinguish numerical results, without implying laboratory precision.}\label{tab:roots}
+\begin{ruledtabular}
+\begin{tabular}{lrrrr}
+Response&$s$&$T_{*,+}$&$T_{*,-}$&$\Delta T_*$\\\hline
+Sharp&0&.71643596&.71621080&$+.225158$\\
+Gaussian&50&.82261096&.82269678&$-.085814$\\
+Logistic&50&.81817178&.81825384&$-.082060$\\
+Skew&50&.82462347&.82471800&$-.094535$\\
+Reflected&50&.81877211&.81884764&$-.075533$\\
+Laplace&50&.80917197&.80919121&$-.019238$
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+\begin{itemize}
+\item The 18 combinations of three widths, three interpolations and two response laws share the selected pair. Their signs are sensitivity checks after selection. Skew, reflection and Laplace are separate numerical tests at one setting. Retain a .000020 mK cross-method allowance for Laplace.
+\item The .499049 mK lower witness for $D$ is the sharp parent, distinct from the reversing mixture in Fig.~\ref{fig:opening}. Only the chord calculation uses the continuous pairwise heat bound. The absolute costs exceed nominal widths.
+\item The older 31.457, 5.756 and 14.626 mK sharp examples lie outside this comparison. The first has a Gaussian zero near 28.166 mK RMS. Supplemental Material~\cite{supplement} compares their heat agreement, absolute residuals and adverse variants.
+\end{itemize}
+
+% PHYS-P6-C17--C19 | A13,A16--A22,A38,A39,A48
+\section{Measurement and interpretation}\label{sec:measurement}
+\subsection{From occupations to a measurement}
+\begin{itemize}
+\item Neutron scattering probes correlations~\cite{vanhove}. For positive neutron energy loss $\kb u=E_{\rm in}-E_{\rm out}$ in isotropic equilibrium, detailed balance gives $S(q,-u)=e^{-u/T}S(q,u)$~\cite{berk,godfrin}. A line with loss weight $Z(q)[1+n(u,T)]$ has neutron gain weight $Z(q)n(u,T)$. The line strength $Z(q)$ still depends on momentum.
+\item Fold the intensity, kinematics and efficiency through the measured momentum and energy response and include background~\cite{beauvois,andersen,godfrin}. Propagate fit covariance through the window optimization. Even fixed throughput can invalidate Theorem~\ref{thm:freedom} (Appendix~\ref{app:inverse}).
+\item Measure the minimum and both flanks on one calibration. At momentum RMS $.010\,\invA$ a hypothetical .2 mK contrast tolerance reduces the earlier catalogue spread from 15.689 to 4.757 mK. At 10 mK it does nothing. The selected mixture itself gives at most about .154 mK on this scan (Appendix~\ref{app:design}).
+\item Prioritize matched-density heat measurements with cross-calibrated thermometry. Resolve relative offsets, conversion to constant volume and shared systematic errors before assigning experimental widths.
+\end{itemize}
+\subsection{A negative pressure control}
+\begin{itemize}
+\item For temperature-dependent spectra the control compares aligned bins in $[0,7)$ and $[7,10)$ K. Only 5 of 61 selected score maxima fall in the exchange brackets. The median absolute discrepancy is 190.1 mK. Pressure deletion gives mixed predictive changes. This test uses different windows and moving spectra.
+\item The pressure fits extend the adaptive calculation~\cite{dcl,computation}. Selection variants and the separate fixed-spectrum pressure checks appear in Supplemental Material~\cite{supplement}.
+\end{itemize}
+\section{Conclusions}\label{sec:conclusions}
+\begin{itemize}
+\item \textbf{Which crosses first?} For the selected pair the minus spectrum crosses first with sharp windows, the plus spectrum at 50 mK Gaussian RMS. The signed split goes from $+.225158$ to $-.085814$ mK although both roots rise by about 106 mK (Table~\ref{tab:roots}).
+\item \textbf{Finite information.} A unique bracketed root on each spectrum can coexist with local freedom of the ordering at finitely many resolutions (Theorem~\ref{thm:freedom}). The .499 to .960 mK bounds in Eq.~\eqref{eq:diameter} concern one restricted family only.
+\item \textbf{Absolute consistency.} Less than .414 ppm mutual heat disagreement leaves sizeable absolute residuals. The pooled heat-only minimum is about 1.37847 nominal widths at printed temperatures. Relative thermometry matters (Table~\ref{tab:calibration}). No nominally compatible pair follows.
+\item \textbf{Discrimination.} Measure the minimum and both flanks on a common calibration alongside matched calorimetry. The selected contrast reaches about .154 mK on this scan (Table~\ref{tab:offsets}). Detectability remains open without line strengths, measured response, background and covariance.
+\end{itemize}
+\begin{acknowledgments}
+George-Rafael Domenikos supplied the additional pressure fits.\par
+% Confirm contribution statements, other acknowledgments, correspondence, funding, disclosures and applicable tool-use statements.
+\textit{Funding and disclosures await author confirmation.}
+\end{acknowledgments}
+\section*{Data availability}
+The published neutron tables and adopted calorimetry are identified above. Access terms for the pressure fits, derived results and code await confirmation.
+% Confirm reuse rights, any deposit, and missing calibration and covariance records.
+
+\appendix
+% PHYS-P6-C01 | A02,A05 pp.3,6
+\section{Order, existence and window optimization}\label{app:order}
+\subsection{Proof plan for sharp windows}
+\begin{itemize}
+\item Push the common fixed measure to energy. Require $\int(1+1/E)\dd\nu<\infty$ on $E>0$. Bound the change of each supremum on a compact positive temperature interval by $\int |n_2-n_1|\dd\nu$. This gives continuity even at a switch of centers.
+\item For $T_2>T_1$ show $g(E)=n(E,T_2)/n(E,T_1)$ increases strictly. The derivative in $E$ of
+\end{itemize}
+\begin{equation}
+ \partial_T\log n=\frac{E}{T^2(1-e^{-E/T})}
+ \label{eq:score}
+\end{equation}
+has the sign of $1-(1+E/T)e^{-E/T}>0$.
+\begin{itemize}
+\item Reuse the earlier high winner and later low winner at the other temperature. Take limits of approximate winners for one-sided suprema with atoms. Obtain
+\end{itemize}
+\begin{equation}
+ R(T_2)-R(T_1)\ \ge\ \log[g(7)/g(5)]>0.
+\end{equation}
+\begin{itemize}
+\item Combine continuity with the sign bracket. Strictly equal-sign endpoints exclude an interior root. Test endpoint equalities separately.
+\end{itemize}
+\subsection{Blur and limits of the argument}
+\begin{itemize}
+\item Integrate a Gaussian over the box. Marginalization preserves log concavity~\cite{saumard}. Analyticity and integrability exclude an affine segment of the logarithm. For $x_H>x_L$ the ratio $r(E)=K(x_H-E)/K(x_L-E)$ thus increases strictly.
+\item Normalize low weights at $T_1$ to a probability. The excess of the high growth factor over the low is $\operatorname{Cov}(r,g)/\mathbb E r>0$ by two independent draws on nontrivial support. Continuous Gaussian windows attain their maxima on the compact center sets. Reuse the two winners as above.
+\item For other responses this proof uses nonnegative ordered $2\times2$ minors, strictly positive on a set of positive product measure for each operative pair. Require attained maxima or a uniform margin at limiting pairs. Laplace tails need a separate check. A single energy gives constant $R$ under Gaussian blur.
+\item For equal response lobes at shifts $\pm7$ K and lines at 1 and 8 K, only the 1 K line feeds the high band and only the 8 K line feeds the low band. Their growth order reverses. Moving dispersions or temperature-dependent relative efficiency also evade the hypotheses.
+\end{itemize}
+
+% PHYS-P6-C02,C03 | A07,A33,A45 pp.8,34,46
+\section{Inverse problem}\label{app:inverse}
+\subsection{What an interval identifies}
+\begin{itemize}
+\item For compact support continue Eq.~\eqref{eq:heat} analytically in $\beta$ to a neighborhood of zero. Use
+\end{itemize}
+\begin{equation}
+ f(x)=1-\sum_{k\ge1}\frac{(2k-1)B_{2k}}{(2k)!}x^{2k}.
+\end{equation}
+\begin{itemize}
+\item Since all $B_{2k}$ here are nonzero, recover mass and even moments. Polynomials in $E^2$ are dense in continuous functions on a compact nonnegative interval. Identify the measure without a stability claim.
+\end{itemize}
+\subsection{Proof of Theorem~\ref{thm:freedom}}
+\begin{itemize}
+\item Choose an interval $I$ compactly inside the regular arm of Sec.~\ref{sec:theorem}. Drop the common radial prefactor throughout. Perturb the density of $q^2\dd q$ by $h\in C_c^\infty(I)$ annihilating $1$ and each distinct $f(\beta_j E)$.
+\item Check joint differentiability before taking a derivative. Use isolated nondegenerate interior winners or stable boundaries with valid envelope derivatives. Verify any active sharp side separately. A simple root at a center tie alone is insufficient.
+\item Write $T_s=T_*(s)$ and evaluate $K_i$ at the active center for band $i$ and $A_i$ at $T_s$. Derive
+\end{itemize}
+\begin{align}
+ W_s(E)&=n(E,T_s)(K_H/A_H-K_L/A_L),\nonumber\\
+ \delta T_s&=-\int_I W_s(E)h(E)\dd E\,/\,R_T(T_s).
+ \label{eq:variation}
+\end{align}
+\begin{itemize}
+\item A rank defect on the moment kernel would force a nonzero combination of the $W_s$ into the moment span on $I$, by factorization through the finite moment map and the fundamental lemma. Continue the functions analytically along $E>0$. For sharp response continue only the restriction $n(E,T_0)/A_H$. The branch itself need not be analytic.
+\item At infinity remove the constant. Eliminate exponential rates from slowest to fastest. A thermal term has a leading $E^2$ factor, so remove it before a sharp term of equal rate. For Gaussian terms the high edge dominates and $\log|W_s|=-E^2/(2s^2)+O(E+\log E)$. Remove largest $s$ first. This proves independence.
+\item Choose finitely many directions with nonsingular Jacobian. For small combinations $h$ preserve positivity and reconstruct the monotone arm by
+\end{itemize}
+\begin{equation}
+ \frac{q_h^3-q_0^3}{3}=\operatorname{sgn}(q'_0)\int_{\inf I}^{E}h(v)\dd v .
+\end{equation}
+\begin{itemize}
+\item Zero mass restores the joins. Keep exterior knots and strict slack. Linearity preserves the sampled heat exactly. Apply the inverse function theorem in these directions. No fixed perturbation dictionary is implied.
+\end{itemize}
+\subsection{Counterexample for arbitrary efficiency}
+\begin{itemize}
+\item Use only the two full 3 K windows $[0,3]$ and $[7,10]$ with common Gaussian blur. Write $\mathcal{D}(E)$ for high minus low acceptance. On compact positive support choose efficiency proportional to
+\end{itemize}
+\begin{equation}
+ \frac{f(5)-f(E)}{n(E,1)\mathcal{D}(E)} .
+\end{equation}
+\begin{itemize}
+\item Fill the removable zero at 5. Both numerator and $\mathcal{D}$ change sign there. Choose a distribution on both sides with mean $f(5)$ for the function $f$. Preserving mass and heat at 1 K locks equality there. Equation~\eqref{eq:score} and the single sign change give simplicity.
+\end{itemize}
+
+% PHYS-P6-C04--C10 | A26,A40--A44 pp.27,41--45
+\section{Thermal consistency and sharp bounds}\label{app:thermal}
+\subsection{Path conversion and necessary test}
+\begin{itemize}
+\item Use $\alpha_s=\dd\log V/\dd T$ along saturation and isothermal compressibility $\kappa_T$. From the entropy differential, with no latent heat, derive
+\end{itemize}
+\begin{equation}
+ C_s-C_V=TV\alpha_s(\alpha_s/\kappa_T+p'_s)=Yh.
+ \label{eq:path}
+\end{equation}
+\begin{itemize}
+\item Take $V=27.578\times10^{-6}$ m$^3$/mol, $\kappa_T^{-1}\simeq145.14(238.3)^2$ Pa and $p_s=0.1T^{5/2}\exp[12.244-59.83/(8.314510T)]$ Pa with numerical $T$ in K~\cite{donnelly}. Divide the tabulated expansion column of Table~1.2 by 1000 and interpolate linearly at .05 K spacing. The factor 0.1 converts dyn/cm$^2$ to Pa. At .800 K this gives 1.4751 Pa (Table~17.3). Use $p_s^\prime=p_s[5/(2T)+59.83/(8.314510T^2)]$ with no further conversion. The largest $h_i$ is 264.634 ppm.
+\item Expand the kernel for $E>0$ as $f(\beta E)/\beta^2=E^2\sum_{m\ge1}m e^{-m\beta E}$. At zero use the identity $\beta^{-2}=\int_0^\infty t e^{-\beta t}\dd t$. Apply H\"older to this positive Laplace mixture with $\beta_j=\lambda\beta_i+(1-\lambda)\beta_k$, then take the most favorable box sides in Eq.~\eqref{eq:triple}.
+\end{itemize}
+
+\subsection{A dual inequality for the entire energy axis}
+% PHYS-P6-T-A43-1 | certificate.json, contact.json
+\begin{itemize}
+\item Figure~\ref{fig:bounds} compares the resulting bounds. For Table~\ref{tab:dual} sort the 66 entries in Table~7.1 of Ref.~\onlinecite{donnelly} by increasing $T_{90}$, from column 2, data line 5 through column 3, line 23 on p.~1238. Read $Y_i$ including its printed exponent. Use zero-based indices, $d=60$, $\beta_i=1/T_i$, $c_i=a_iY_d/Y_i$ and unlisted $a_i=0$.
+\end{itemize}
+
+% PHYS-P6-F03 | R11
+\begin{figure*}
+\centering
+\includegraphics[width=.94\textwidth]{figures/PHYS-P6-F03.pdf}
+\caption{Calibration sensitivity and the heat-only test. (A) Bounds for different conventions, with a diamond for the refined fixed result. (B) Earlier signed functional, scaled by $10^3$, with candidate extrema. (C,D) Signed residuals in adopted widths for fixed and offset model temperatures on all 66 readings. The strip spans one width on either side. Offsets leave the nominal path conversion fixed.}\label{fig:bounds}
+\end{figure*}
+\begin{align}
+ H(E)&=\sum_i c_i\, f(\beta_iE)/f(\beta_d E)\le0,\nonumber\\
+ L_{\min}&\ge\frac{\sum_i a_i(1-h_i)}{\sum_i|a_i|u_i} .
+ \label{eq:dual}
+\end{align}
+\begin{itemize}
+\item Integrating $H\le0$ against $f(\beta_d E)\dd\mu/Y_d$ gives $\sum_i a_i C_V(T_i)/Y_i\le0$. Take lower box sides for $a_i>0$ and upper sides for $a_i<0$. For a common gain $|g|\le b$, replace $1-h_i$ by $1+g-h_i$. Minimize by subtracting $b|\sum_i a_i|$ from the numerator and using $u_i-b$ in the denominator.
+\item Figure~\ref{fig:bounds}(B) uses an earlier separator giving a floor of 1.3780663. The refined weights yield a ratio starting $1.378471465263888\ldots$. A search on discrete energies alone cannot certify the sign between nodes.
+\end{itemize}
+% P10-B1 / PHYS-P8-T1 | contact.json coeff, after the adjustment at index 60
+\begin{table*}
+\caption{Exact nonzero weights for the refined lower bound in Eq.~\eqref{eq:dual}. Keys 2 and 4 have $u_i=.01$, key 3 has $u_i=.02$. The final $a_i$ are used as printed, including their signs. The $h_i$ are dimensionless saturation corrections.}\label{tab:dual}
+\begin{ruledtabular}
+\begin{tabular}{rrrrl}
+Index $i$&Key&$T_i$ (K)&Signed $a_i$&$h_i$\\\hline
+10&4&0.403451755&$+0.102193083722045103651459901705$&0.000061807883281338299154\\
+21&2&0.478200000&$-4.67311578336098052877987668387$&0.000115749911380635958436\\
+25&3&0.501607656&$+30.3526067108978415230421504244$&0.000129360488549747315790\\
+26&2&0.507100000&$-24.9786345083266878001087117934$&0.000140474963194286554062\\
+47&3&0.651991318&$+2.64974557044738619377755293858$&0.000247238900271818226116\\
+49&2&0.681197115&$-2.78176774719587129231574914572$&0.000264633708272967925716\\
+56&4&0.750478191&$+1.083504030953945404074875456$&0.000242045228868893674977\\
+60&2&0.787875344&$-0.376080283750114437429920293291$&0.000224894517341171216591
+\end{tabular}
+\end{ruledtabular}
+\end{table*}
+\subsection{Closing the arithmetic gap}
+\begin{itemize}
+\item Solve $C_V(T_i)/Y_i=1-h_i-\operatorname{sgn}(a_i)Lu_i$ on the eight rows, with one atom at zero, three interior atoms and free total mass. Table~\ref{tab:atoms} gives the decimal inputs. Enclose both residual sides on all 66 readings. The largest inactive magnitude is below 1.360.
+\end{itemize}
+% PHYS-P6-T-A45-1 | contact.json atoms.atoms
+\begin{table*}
+\caption{Positive heat-only witness. The extra digits specify an arithmetic test. An atom at zero is allowed in this relaxation and does not describe an occupied acoustic mode.}\label{tab:atoms}
+\begin{ruledtabular}
+\begin{tabular}{rr}
+Energy (K)&Weight [J/(mol K)]\\\hline
+0.0&0.0016823258598367247150442780029\\
+2.5363563900304482556608650018&0.047085207182415580548882385491\\
+7.267770749166923006061108363&5.0852678844419913435500435456\\
+11.422779702835728086664298632&152.02998319930193767039943791
+\end{tabular}
+\end{ruledtabular}
+\end{table*}
+\begin{itemize}
+\item The initial linear system imposed vanishing $H$ at the four contacts, vanishing $H'$ at interior contacts and unit width normalization. Table~\ref{tab:dual} already includes rounding to 30 significant digits and the decrease of $10^{-13}$ at row 60. The final denominator in Eq.~\eqref{eq:dual} equals $1.00000000000000099999999999999946$.
+\item On unit complex disks use the squared hyperbolic sine ratio in Eq.~\eqref{eq:dual}, filling zero by continuity. Since $\beta_d\le\beta_i<\pi$, monotonicity of $\sinh^2(\beta_i\Re z/2)+\sin^2(\beta_i\Im z/2)$ in $\beta_i$ bounds $|H|$ by $\sum|c_i|(\beta_i/\beta_d)^2<1211$.
+\item Cauchy's estimate gives a degree-12 interpolation error at most $1211(1/32)^{13}<3.29\times10^{-17}$ on 1,600 panels of length $1/32$ K. Enclose exponentials by alternating sums after division by 512 and nine directed squarings. Transform 13 equally spaced node intervals per panel by the exact inverse Bernstein matrix, taking signed outward endpoints.
+\item Bisect ambiguous Bernstein hulls by averaging upward. The 1,626 leaves through depth ten give $H<-3.86\times10^{-14}$ including remainder. Beyond 50 K retain $c_d$ and only positive terms. Bound their ratios by $(\beta_i/\beta_d)^2e^{-50(\beta_i-\beta_d)}$. The tail is below $-.3087$.
+\item Use the 66 printed decimal temperatures and heats, the constants of Eq.~\eqref{eq:path} and linear expansion interpolation. Compute each $h_i$ in 50-digit decimal arithmetic and round to 24 places after the decimal point, nearest with ties to even. Digits below describe this numerical model only. For the heat-only relaxation with free mass and support, the two certificates give
+\end{itemize}
+\begin{equation}
+ 1.37847146526388\le L_{\min}\le1.37847146526399 .
+ \label{eq:tight}
+\end{equation}
+
+% Post-study independent check | case=fixed,path=1 | failed_triples.csv, source_crosswalk.csv
+\section{Robustness to individual readings}\label{app:cover}
+\begin{itemize}
+\item Enumerate all $\binom{66}{3}$ ordered-index triples at $L=1$. The identical 143 failures recur for zero, estimated and doubled path correction. The largest incidence is 36 at index 33, leaving 107 failures even there after one removal.
+\item View each failed triple as a set of readings. In Table~\ref{tab:cover}, the first seven sets are disjoint. The last three use other rows and have empty common intersection. At least $7+2$ readings are needed.
+\end{itemize}
+\begin{table}
+\caption{Certificate for the minimum number of readings intersecting every failed triple. Indices start at zero after sorting by temperature.}\label{tab:cover}
+\begin{ruledtabular}
+\begin{tabular}{ll}
+Role&Observation indices\\\hline
+Seven disjoint sets&$(0,8,9)$, $(1,25,26)$\\
+&$(12,17,19)$, $(28,33,35)$\\
+&$(36,40,41)$, $(43,47,48)$\\
+&$(49,52,54)$\\
+Separate cluster&$(55,56,58)$, $(55,56,60)$\\
+&$(58,59,60)$\\
+Cover of all 143&$9,17,25,33,40,47,52,55,58$
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+\begin{itemize}
+\item The last row intersects each of the 143 failed triples, proving equality. This counts readings needed to meet failed necessary tests. It identifies no faulty instrument and proves no feasibility after deletion. All observations remain in the pooled analysis.
+\end{itemize}
+
+% PHYS-P6-C11--C16 | A32--A37 pp.33--38, A46--A47 pp.47--48
+\section{Numerical control and curvature}\label{app:numeric}
+\subsection{A specified set of knots}
+\begin{itemize}
+\item Write $E=E^0+B\theta$ at the refitted knots with $\|\theta\|_1\le1$. Put $A=10^{20}\hbar^2/(2m_4\kb)$, $d=q-1.918$, $v=Ad^2/(.141\times.06)$. Taper $.06v^p e^{-v/a}$ to zero using the complement of the quintic smooth step on $.12<|d|<.19$.
+\item Use $a=.25,.5,1,2,5,12$ for $p=1$, $.25,.75,2,6$ for $p=2$ and 1 for $p=3$. Scale each column by its largest ratio to caps of .009 K amplitude, .70 fractional chord slope change on nonflat intervals and $.95C_*$ centered curvature at $.00002\,\invA$ spacing, with
+\end{itemize}
+\begin{equation}
+ C_*=2A(1/.141-1/.143).
+\end{equation}
+\begin{itemize}
+\item Check perturbation curvature again on the .002 grid. The mixture reaches .738 and .673 of $C_*$. These are shape controls on generated changes. Chord slopes can jump at knots. The finite catalogue in Fig.~\ref{fig:design} uses different restrictions.
+\end{itemize}
+% PHYS-P5-F06 | R18
+\begin{figure*}
+\centering
+\includegraphics[width=.94\textwidth]{figures/PHYS-P5-F06.pdf}
+\caption{Prospective energy measurements. (A,B) Best surviving sharp spread in a finite catalogue for point and bilateral measurements under a scalar tolerance. (C) Flank offsets optimized separately for four pairs. (D) Sensitivity to the chosen tolerance. The same scalar threshold need not cost the same exposure for the two designs.}\label{fig:design}
+\end{figure*}
+\subsection{Enclosing every sharp center}
+\begin{itemize}
+\item Treat stored binary64 inputs as fixed. Interpolate both envelopes $E_i^0\pm\max_j|B_{ij}|$. Subdivide chords until each envelope varies by at most $10^{-6}$ K. For a cell $[p,r]$ with energy bounds $[a,b]$ use $(r-p)r^2n(a,T)$ above and $(r-p)p^2n(b,T)$ below. At the origin use $E\ge q$ and upper integral $Tr^2$.
+\item Add upper weights to every dyadic bin of size $2^{-20}$ K intersecting the possible left edges $[a-w,b]$, endpoints included. Maximize integer prefix sums. For one admissible lower window per temperature count only cells entirely inside. See Table~\ref{tab:enclosure}.
+\end{itemize}
+% PHYS-P6-T-A36-1 | tube.csv finest
+\begin{table}
+\caption{Opposing sharp bounds in units of $2^{-60}$ after removing the common prefactor. Slack is lower divided by upper minus one, in ppm, rounded down.}\label{tab:enclosure}
+\begin{ruledtabular}
+\begin{tabular}{lrrr}
+$T$ (K)&Upper maximum&Lower witness&Slack\\\hline
+.71574&$H\le967109893342$&$L\ge967308878143$&205\\
+.71670&$L\le970087668932$&$H\ge970343022190$&263
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+\begin{itemize}
+\item For the two lower witnesses use left edges 1.0817955984 and 8.6082315416 K, respectively. Use nearest binary64 operations, $2\times10^{-12}$ absolute endpoint padding and $10^{-10}$ relative weight padding. For $x\le16$ expand $e^{x/32}-1$ to degree 18 then duplicate five times via $y(2+y)$. Round masses outward and check integer overflow.
+\item The opposing strict margins and uniform continuity in temperature put all roots strictly inside the bracket with common slack before cuts. The .499049 mK witness after cuts has estimated pair error .0000004 mK. Equation~\eqref{eq:diameter} rounds this value down.
+\end{itemize}
+
+\subsection{Heat bounds and numerical root checks}
+\begin{itemize}
+\item Enclose both heat ratios using positive Bernstein denominator controls on inverse-temperature panels. Repeat degree seven interpolation with degree nine on 160 Chebyshev-extrema panels. For $a=1/.85$, $\delta=a/2$ and $F=C_V/\beta^2$ bound $|F^{(10)}|/10!$ by $F(a-\delta)/\delta^{10}$ using positivity.
+\item Separate the quadrature estimate and analytic interpolation remainder from .0002 ppm empirical padding. That last allowance is based on observed differences. The other interpolants have sampled checks only.
+\item For sharp roots compare edge contacts and stationary points. For blurred roots refine candidate maxima on unbinned integrals, split at Laplace cusps and test both signs $2\times10^{-10}$ K from each root. For the chords add two allowances, each the larger of refinement change and $2\times10^{-7}$ mK, retaining the larger Laplace discrepancy.
+\item Gaussian RMS values 19.9489 and 19.9589 mK give shifts $+4.7821$ and $-4.7778$ in $10^{-5}$ mK. The sign bracket is resolved numerically. No global blur certificate follows from the search.
+\end{itemize}
+
+% PHYS-P6-C17 | A38 p.39, R18
+\section{Measurement design}\label{app:design}
+\subsection{Pair discrimination and residual spread}
+\begin{itemize}
+\item Let $\bar E$ denote energy averaged under a normalized Gaussian momentum aperture of RMS $\tau$ without intensity weighting. At $q_r=1.918\,\invA$ compare
+\end{itemize}
+\begin{equation}
+ Z(u)=\frac{\bar E(q_r-u)+\bar E(q_r+u)}{2}-\bar E(q_r).
+ \label{eq:flanks}
+\end{equation}
+\begin{itemize}
+\item Distinguish the largest signal for one pair (Table~\ref{tab:offsets}) from minimizing the largest remaining sharp separation (Fig.~\ref{fig:design}). Retain pairs with scalar difference at most $\eta$ among distinct original catalogue entries under $(8,5)$ and one sampled ppm.
+\end{itemize}
+% PHYS-P6-T-A39-1 | offset-specific maxima
+\begin{table}
+\caption{Best sampled offsets for named pairs at $\tau=.010\,\invA$. Last columns express the same absolute difference of contrasts.}\label{tab:offsets}
+\begin{ruledtabular}
+\begin{tabular}{lrrr}
+Pair&$u$ ($\invA$)&mK&$\muev$\\\hline
+Original&.066&20.272&1.7469\\
+Distance one&.066&2.910&.2507\\
+Earlier one ppm&.032&2.967&.2557\\
+Restricted mixture&.054&.154&.0133
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+
+\begin{itemize}
+\item Scan offsets .002--.120 and points .150--2.206 in $.002\,\invA$ steps. At $\tau=.010\,\invA$ and $\eta=.2$ mK the first tied best contrast uses $.012\,\invA$. The best point at $1.846\,\invA$ leaves 7.133 mK. At $\eta=1,10$ mK the contrast leaves 12.072 and 15.689 mK.
+\item Compute $\bar E(k)$ on each linear chord by integrating the Gaussian mass and first moment, then divide the total weighted sum by the accepted mass. The best discrimination offset can exceed the region sampled by the sharp high winner.
+\item A common offset cancels. For $v=(.5,-1,.5)$ propagate fitted energy covariance as $v^\top\Sigma v$. Check gain, momentum errors, acceptance, line strengths and asymmetric response. A .2 mK tolerance is about $.0172\,\muev$ and specifies no significance.
+\item Forward-fold both intensity models through the same measured two-dimensional response. Repeat center selection when propagating common calibration and background errors to the roots.
+\item Pair the flank scan with matched-density calorimetry near .50 and .75 K. The scan tests local shape. Heat measurements test absolute consistency and relative temperature scales.
+\end{itemize}
+\bibliography{references}
+\end{document}

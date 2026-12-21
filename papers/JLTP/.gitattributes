@@ -1,0 +1,4 @@
+# Preserve the original publisher files and line endings.
+sn-jnl.cls -text -diff
+sn-mathphys-num.bst -text -diff
+lppl.txt -text -diff

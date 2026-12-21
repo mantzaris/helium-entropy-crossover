@@ -1,0 +1,89 @@
+\def\doctitle{Helium spectra / Findings}
+\def\studytitle{Resolution and the phonon--roton crossover}
+\input{common.tex}
+\begin{document}
+\topic{01 / Research decision}{When does the roton peak overtake the phonons?}
+\lead{A smooth roton minimum concentrates many occupied states in a small energy range. Whether it produces the tallest peak depends on how finely energy is resolved. A peak exchange near 0.7 K is a model prediction for a specified observation, with no matching direct measurement identified.}
+
+\sub{The result in one calculation}
+At 2.50 atm we froze the processed dispersion at 0.35 K. We then varied the temperature in the Bose occupation factor. In each of two separated energy ranges we slid a window of the same width over all momenta. The two largest masses agree at \textbf{\nativeTemp~K} for a sharp $1/64$ K window. Keeping that width and adding Gaussian broadening of standard deviation 0.050 K raises the result to 0.791075 K. The underlying dispersion is unchanged.
+
+\take{The shell geometry explains why the roton peak can win with few excitations. The window and response function determine the numerical temperature. This operational crossover supplies no evidence of a new phase transition.}
+
+\sub{What survived testing}
+\ver{One crossing under stated conditions.}{For a fixed positive spectrum the optimized high-to-low ratio increases strictly with temperature, both for separated sharp windows and for a common Gaussian response on a nondegenerate spectrum. A bracket supplies existence. The proof allows the winning centers to jump.}
+\ver{A useful but fragile forecast.}{Using only local dispersion geometry, the median error fell from \rawScore\ to \mainScore~mK in the linear viewer calculation. Two smooth alternatives reversed the advantage. The 11 pressures were already known to the project.}
+\bad{Pressure transfer failed.}{Deleting data on seven masks produced small errors on one clean reference. Applying the smoothing used for the pressure columns raised the worst error to \smearScore~mK, beyond the 10 mK limit. We retain local gap fits and withhold pressure-specific experimental crossover estimates.}
+\ver{A stronger test of bulk inference.}{Two deformations of a separate saturated-vapor-pressure (SVP) spectrum differ by at most \pairDiff\ parts per million in heat capacity at 51 temperatures. Their native-window crossings differ by \pairShift~mK. These are constructed models.}
+
+\sub{Publication decision}
+Keep this study independent of the inverse-entropy results. The most promising physics argument combines resolution scaling, sensitivity to sampling and the bulk counterexample. Before submission, test a fully specified response on independent spectral evidence. The earlier adaptive-score prediction remains unsuccessful.
+\src{Primary evidence appears in PHYS-F03, F05 and F07. The technical appendix gives the proof, convergence checks, pressure rows, failed tests, measurement equation and source trail. All temperatures use kelvin.}
+
+\topic{02 / Physical interpretation}{A high peak can contain few excitations}
+\fig{PHYS-F01}{At 2.50 atm the same branch carries several kinds of weight. A is a smooth display fit only. B shows occupied fractions per kelvin in fixed bins. Symbols mark optimized window averages, which can exceed the fixed-bin heights. C and D use temperature-dependent model slices.}
+\sub{Why the curves separate}
+For wave number $q$, the radial state count grows as $q^2$. A low-temperature gas occupies only a small part of the high-energy shell around the roton minimum. But its nearly horizontal dispersion maps a large interval of $q$ into a narrow energy range. A local maximum can therefore be high even when the integrated fraction is small.
+
+The historical split is the maximum of the dispersion on $0.8$ to $1.5$ inverse angstroms. On the 0.70 K slice the high-$q$ fraction is 4.065\% of the count and 92.558\% of the normal-density response. The latter contains an extra momentum square and a Bose stimulation factor. A response equality near 0.539 K, a peak crossing near 0.697 K and count equality near 1.051 K answer different questions.
+
+\bad{A separate historical marker.}{The maximum centered slope of log normal density versus log temperature near 0.63--0.64 K uses a finite temperature step. Its proximity to another marker cannot identify a common mechanism.}
+\src{Inputs are the processed viewer and inherited reference integrals. Panels A and B use the frozen 0.35 K dispersion. The split can diagnose a maximum without defining its energy window. Appendix A01.}
+
+\topic{03 / Observation rule}{The bin origin explains part of the shift}
+\fig{PHYS-F02}{The frozen 2.50 atm calculation uses a native width of $1/64$ K in A--C. Color identifies Gaussian standard deviation in A and D. In B the paired sector and total curves nearly coincide. Pooling the largest masses over offsets converges to the moving-window result.}
+\sub{A reproducible definition}
+Write energies in kelvin. Slide a box of width $w$ completely inside $[0,5]$ K or $[7,10]$ K. At each center integrate Bose occupation over the full radial measure, with optional Gaussian error on recorded energy. Call the largest masses $L$ and $H$. The reported temperature is the first upward zero of $R=\log(H/L)$ on 0.35--1.20 K. For a flat segment, use the supremum including one-sided limiting positions.
+
+At fixed native width and zero blur, the fixed-bin total result ranged from \phaseMin\ to \phaseMax~K across 128 offsets. Its median was \phaseMedian~K. Taking the strongest center in each band across 512 offsets instead gave a result within 0.019 mK of the continuous value.
+\ver{Attribution.}{At the \nFrozen\ frozen crossings at least \highPct\% of the high maximum came from the high-momentum sector, to displayed precision. The strongest outside competitor reached \thirdPct\% of the common height.}
+\src{These are model sensitivities. The older 0.701781 K result also changes the temperature slice and selector. Its replication and the matched four-way comparison are in A06.}
+
+\topic{04 / Finite resolution}{Changing the width still moves the crossing}
+\fig{PHYS-F03}{A sharp window gives the largest coarse-minus-fine change. A--C use the frozen 2.50 atm model. D compares the viewer with a separately reconstructed SVP curve. The horizontal axis in D is the Gaussian standard deviation. Lines connect calculated settings.}
+At 2.50 atm the sharp results at $k=2,4,16$, with $w=k/256$ K, are \fineTemp, \nativeTemp\ and \coarseTemp~K. The \viewerShift~mK separation between the extreme widths survives removal of the histogram origin. With 50 mK blur it falls to about 3 mK. At native width, 5 and 20 mK blur give 0.710173 and 0.751616 K.
+
+\sub{Why an upward crossing is expected}
+As temperature increases, Bose occupation grows proportionally faster at higher energy. A high and a low sharp window inherit that order. One can compare the earlier high winner with the later low winner without differentiating an optimizer. Gaussian broadening leaks across the gap, but a common Gaussian-blurred box still orders the relative weights of higher energies. Each argument needs a fixed underlying spectrum.
+\bad{Failure modes.}{The separate phonon-only and roton-only controls produced no valid crossing. A double-lobed detector can reverse the order. With varying spectra, \nDiscrete\ temperature scans had one detected upcrossing each. The lattice cannot exclude additional off-grid events.}
+\src{PHYS-T01--T03. Full root brackets, centers and settings are retained in the numerical tables. No missing main-grid root was filled. Appendix A02--A06.}
+
+\topic{05 / Dispersion geometry}{A smooth well and a sampled well differ}
+\fig{PHYS-F04}{A reports the amplitude and maximizing displacement of an ideal edge. B and C use synthetic piecewise linear samples of a quadratic minimum. The mesh curves in C coincide after rescaling. D is the separate, earlier fixed-bin test.}
+\sub{Two physical scales and a numerical one}
+Let $E\simeq bq$ near the origin and $E\simeq\Delta+a(q-q_r)^2$ at the roton minimum. At small width the acoustic peak grows proportionally to $w$. Both sides of the roton well contribute a mass proportional to $\sqrt{w}\,\mathcal A(\sigma/w)$. The proportionality also contains the shell area and the small Bose factor at the gap.
+
+The sharp edge gives $\mathcal A(0)=2$. When $w\ll\sigma\ll T$, $\mathcal A(\sigma/w)$ approaches $1.02114\sqrt{w/\sigma}$. The mass then grows linearly with width on both sides of the comparison. This explains the loss of width sensitivity.
+
+\bad{A competing explanation.}{Linear interpolation at spacing $h_q$ produces a cusp or a flat cell at the minimum. Below the scale $a h_q^2$ the apparent power can be one or even zero. The earlier sampled correction helps on linear segments and hurts on smooth interpolation. The discrepancy is large enough to change the interpretation of a good model fit.}
+\src{The graph uses dimensionless amplitude and ratios. The offset is a fraction of a momentum step. Appendix A03--A04 gives the constants, finite-width corrections, degeneracies and an independent analytic geometry.}
+
+\topic{06 / Pressure forecast}{A strong result within the linear model}
+\fig{PHYS-F05}{Eleven previously seen viewer pressures carry equal weight. Widths are $2,4,16$ in units of $1/256$ K. C compares shifts directly. D keeps the forecast fixed while changing the interpolant used for integration. The dotted line in B marks the aggregate 10 mK target.}
+\sub{A forecast made before the integration}
+The locked model fits a sound slope and a local quadratic well. It uses the sampled chords of that well, Bose variation across the edge and a regular acoustic contribution. No switching temperature was fitted. Take the median absolute error over three sharp widths at each pressure and then the median over pressures. This gives \mainScore~mK, a \fracScore\% reduction from the sharp dilute approximation. Eight pressures improve. The worst pressure median is \maxScore~mK at 1.25 atm.
+
+The median absolute error of the coarse-minus-fine shift is \shiftScore~mK, compared with \noShift~mK for zero shift. All eleven integrated shifts are positive in the model. Unknown physical uncertainties leave all eleven experimental signs unresolved.
+\bad{What breaks.}{For shape-preserving cubic interpolation, error rises to 9.765 mK against 4.194 mK for the simpler formula. On a joined smooth well it is 4.656 against 0.593 mK. At 20 atm, raising the high band's lower edge to 7.5 K excludes the minimum and moves the sharp result by 51.46 mK.}
+\src{The forecast receipt precedes the full comparison. Pressure labels share a processed grid. See A07 for signed errors, control models, adverse cases and the original failed prediction.}
+
+\topic{07 / External evidence}{The pressure columns support a narrower claim}
+\fig{PHYS-F06}{A shows missing energy entries. B and C apply each pattern of missing momenta to the same SVP reference. The extra smoothing in C breaks the 10 mK recovery limit. D fits measured roton energies. The flanking curves are correlated-error scenarios.}
+\sub{What the data actually measure}
+Godfrin and colleagues reported neutron-based excitation energies. The extended SVP dispersion combines measurement, interpolation and low-momentum information. Its nominal sharp native crossing is \anchorTemp~K. That number comes from a new integral over the published spectrum. There is no direct observation of the proposed peak equality.
+
+The seven pressure columns begin near $0.15$ inverse angstroms. The acoustic peak can lie below that cutoff. Two slope-constrained completions recover the clean reference under the primary masks with a worst error of \maskScore~mK including slope variation. A deliberate missing interval around the well increases the error to \holeScore~mK.
+\bad{Transfer withheld.}{Smoothing the retained data as for the noisy pressure columns fails even on a masked clean reference. An ensemble of plausible joins cannot supply a calibrated prediction interval. The local fitted gap decreases from 8.607 to 7.267 K across the columns. The 24.08 bar result stands alone beyond the viewer range.}
+\src{Source and construction details are in A08. The companion calculated thermodynamics reuse the dispersion. A pressure label in bar has not been substituted for a viewer coordinate in atmospheres.}
+
+\topic{08 / Discriminating evidence}{Bulk agreement leaves the peak poorly resolved}
+\fig{PHYS-F07}{A compares the SVP integral with a provisional empirical fit at fixed molar volume. B and C compare constructed dispersions at that volume. D shows idealized count simulations by Gaussian standard deviation and nominal event scale per temperature.}
+\sub{A test across an entire temperature grid}
+Change the shape only near the roton minimum. Compensate within that neighborhood to match heat capacity at 0.85 K. Across 51 temperatures from 0.35 to 0.85 K, the resulting curves differ by at most \pairDiff~ppm. Their crossings differ by \pairFine, \pairShift\ and \pairCoarse~mK at the three sharp widths. Each heat capacity lies within a pointwise envelope from shifting the empirical temperature by $\pm3$ mK. This illustration supplies neither a joint calibration fit nor a measured uncertainty band.
+
+\sub{Which evidence would change the decision?}
+A measurement must specify momentum acceptance, energy response, line weights and background. Near 0.70 K an ideal roton line gives only about five energy-gain events per million energy-loss events. A detector measuring energy loss alone does not directly count occupied modes. Even ideal event selection can bias the inferred temperature.
+
+\ver{Recommendation.}{Retain F03, F05 and F07 as the core sequence. F01 explains the physical distinction, F02 and F04 diagnose conventions, and F06 bounds external claims. Seek a new calibrated test before considering a helium-specific submission.}
+\src{A09--A12 give the construction, observation design, negative controls, references and replication instructions. The inverse-entropy study contributes no input to this calculation.}
+\end{document}

@@ -1,0 +1,21 @@
+{
+  "absolute_node_delta_K": 0.0,
+  "archive_members": 114,
+  "archive_sha256": "ae15c66c8547e3b7156611d40ea9362189793ed2f9dcf3b86075d0790668d4d8",
+  "flat_segments": 0,
+  "identifiability": "03759ae08ae69fd35f37ec40f63c575e325671b4ef507b7f9928e164bf807990",
+  "inputs_sha256": "d8a0e546089eb9b337b729e49a70dedf2940bb35a03436e0cd6f6091cf5aa6f9",
+  "matching_nodes": 535062,
+  "matching_states": 4422,
+  "max_energy_K": 30.140940100909,
+  "phase3_manifest": "d7b5fd948d65a1e1724110dbf1bb7c4dbbf3fb5cca96831a6aed8995017adffe",
+  "pressure_baseline": "e2f08f13ba882742a3bf853c19f61d4a3fb721dd10f6d0d04bedfe9783a3119e",
+  "release_files": 2302,
+  "source_config_sha256": "208132b747e0f4986809f8eab5753a794939f0398e6d4c3e09508d9dd7c8267c",
+  "subset_payload_sha256": "eb2c63323807d596ae9930305319d73faf534c942b5b8eea2db7aa4ba67e9b55",
+  "upstream_manifest_sha256": "fdc9f9a1915aeb3cb43418c7ba6c78911a19480bd39dabf43c91058b67fa2c09",
+  "upstream_revision": "601f6a6472ff1352e9b9ebb0dae6ba6842c641d9",
+  "verified_member_checksums": 113,
+  "viewer_payload_sha256": "ddd6c4c1e5bd302e85383b0916cc05555954924ebbade3f06575559f9f6b2600",
+  "viewer_sha256": "f52409d29366f9e25dc5d28cc62874d3b4e38f04b3fe0a17da1666f12c3f5f1a"
+}

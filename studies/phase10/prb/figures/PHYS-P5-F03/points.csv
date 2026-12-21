@@ -1,0 +1,106 @@
+panel,series,x,y,x_label,y_label,value_mK,n_unique,n_pairs
+A,Sharp range,1,1,Dispersion allowance,Calorimetry allowance,,0,0
+A,Sharp range,1,4,Dispersion allowance,Calorimetry allowance,,0,0
+A,Sharp range,1,4.5,Dispersion allowance,Calorimetry allowance,,0,0
+A,Sharp range,1,5,Dispersion allowance,Calorimetry allowance,,0,0
+A,Sharp range,1,5.5,Dispersion allowance,Calorimetry allowance,,0,0
+A,Sharp range,5,1,Dispersion allowance,Calorimetry allowance,,0,0
+A,Sharp range,5,4,Dispersion allowance,Calorimetry allowance,,0,0
+A,Sharp range,5,4.5,Dispersion allowance,Calorimetry allowance,,0,0
+A,Sharp range,5,5,Dispersion allowance,Calorimetry allowance,,0,0
+A,Sharp range,5,5.5,Dispersion allowance,Calorimetry allowance,,0,0
+A,Sharp range,6,1,Dispersion allowance,Calorimetry allowance,,0,0
+A,Sharp range,6,4,Dispersion allowance,Calorimetry allowance,,0,0
+A,Sharp range,6,4.5,Dispersion allowance,Calorimetry allowance,,0,0
+A,Sharp range,6,5,Dispersion allowance,Calorimetry allowance,,0,0
+A,Sharp range,6,5.5,Dispersion allowance,Calorimetry allowance,,0,0
+A,Sharp range,7,1,Dispersion allowance,Calorimetry allowance,,0,0
+A,Sharp range,7,4,Dispersion allowance,Calorimetry allowance,,0,0
+A,Sharp range,7,4.5,Dispersion allowance,Calorimetry allowance,,0,0
+A,Sharp range,7,5,Dispersion allowance,Calorimetry allowance,,2,0
+A,Sharp range,7,5.5,Dispersion allowance,Calorimetry allowance,,2,0
+A,Sharp range,8,1,Dispersion allowance,Calorimetry allowance,,0,0
+A,Sharp range,8,4,Dispersion allowance,Calorimetry allowance,,0,0
+A,Sharp range,8,4.5,Dispersion allowance,Calorimetry allowance,11.7208712138069,7,1
+A,Sharp range,8,5,Dispersion allowance,Calorimetry allowance,22.2511636288874,141,4437
+A,Sharp range,8,5.5,Dispersion allowance,Calorimetry allowance,22.2511636288874,141,4437
+A,Sharp range,9,1,Dispersion allowance,Calorimetry allowance,,0,0
+A,Sharp range,9,4,Dispersion allowance,Calorimetry allowance,,0,0
+A,Sharp range,9,4.5,Dispersion allowance,Calorimetry allowance,11.7208712138069,7,1
+A,Sharp range,9,5,Dispersion allowance,Calorimetry allowance,22.2511636288874,141,4437
+A,Sharp range,9,5.5,Dispersion allowance,Calorimetry allowance,22.2511636288874,141,4437
+B,Sharp range,1,1,Dispersion allowance,Calorimetry allowance,,0,0
+B,Sharp range,1,5,Dispersion allowance,Calorimetry allowance,,0,0
+B,Sharp range,1,5.5,Dispersion allowance,Calorimetry allowance,,0,0
+B,Sharp range,1,6,Dispersion allowance,Calorimetry allowance,,0,0
+B,Sharp range,1,7,Dispersion allowance,Calorimetry allowance,,0,0
+B,Sharp range,2.5,1,Dispersion allowance,Calorimetry allowance,,0,0
+B,Sharp range,2.5,5,Dispersion allowance,Calorimetry allowance,,0,0
+B,Sharp range,2.5,5.5,Dispersion allowance,Calorimetry allowance,,0,0
+B,Sharp range,2.5,6,Dispersion allowance,Calorimetry allowance,,0,0
+B,Sharp range,2.5,7,Dispersion allowance,Calorimetry allowance,,0,0
+B,Sharp range,3,1,Dispersion allowance,Calorimetry allowance,,0,0
+B,Sharp range,3,5,Dispersion allowance,Calorimetry allowance,,0,0
+B,Sharp range,3,5.5,Dispersion allowance,Calorimetry allowance,,0,0
+B,Sharp range,3,6,Dispersion allowance,Calorimetry allowance,,0,0
+B,Sharp range,3,7,Dispersion allowance,Calorimetry allowance,,0,0
+B,Sharp range,3.5,1,Dispersion allowance,Calorimetry allowance,,0,0
+B,Sharp range,3.5,5,Dispersion allowance,Calorimetry allowance,,0,0
+B,Sharp range,3.5,5.5,Dispersion allowance,Calorimetry allowance,6.36894211152406,6,1
+B,Sharp range,3.5,6,Dispersion allowance,Calorimetry allowance,14.1760801414535,135,2189
+B,Sharp range,3.5,7,Dispersion allowance,Calorimetry allowance,14.1760801414535,135,2189
+B,Sharp range,4,1,Dispersion allowance,Calorimetry allowance,,0,0
+B,Sharp range,4,5,Dispersion allowance,Calorimetry allowance,,0,0
+B,Sharp range,4,5.5,Dispersion allowance,Calorimetry allowance,8.28858649716224,10,2
+B,Sharp range,4,6,Dispersion allowance,Calorimetry allowance,14.1760801414535,141,2191
+B,Sharp range,4,7,Dispersion allowance,Calorimetry allowance,14.1760801414535,141,2191
+B,Sharp range,4.5,1,Dispersion allowance,Calorimetry allowance,,0,0
+B,Sharp range,4.5,5,Dispersion allowance,Calorimetry allowance,,0,0
+B,Sharp range,4.5,5.5,Dispersion allowance,Calorimetry allowance,8.28858649716224,10,2
+B,Sharp range,4.5,6,Dispersion allowance,Calorimetry allowance,14.1760801414535,141,2191
+B,Sharp range,4.5,7,Dispersion allowance,Calorimetry allowance,14.1760801414535,141,2191
+C,≥5 mK,3.31574285247334,5.59081381659097,Dispersion allowance,Calorimetry allowance,,,
+C,≥5 mK,3.31574293333672,5.58785521756056,Dispersion allowance,Calorimetry allowance,,,
+C,≥5 mK,3.31583213134901,5.58558989788622,Dispersion allowance,Calorimetry allowance,,,
+C,≥5 mK,3.31583220557344,5.58412754827019,Dispersion allowance,Calorimetry allowance,,,
+C,≥5 mK,3.31583220562558,5.58027607431187,Dispersion allowance,Calorimetry allowance,,,
+C,≥5 mK,3.31583222800784,5.57787687672456,Dispersion allowance,Calorimetry allowance,,,
+C,≥5 mK,3.31584212116829,5.5422169006295,Dispersion allowance,Calorimetry allowance,,,
+C,≥5 mK,3.31584217195058,5.49999899988876,Dispersion allowance,Calorimetry allowance,,,
+C,≥5 mK,3.31605941172102,5.49999899741451,Dispersion allowance,Calorimetry allowance,,,
+C,≥5 mK,3.33875718495187,5.4421683145525,Dispersion allowance,Calorimetry allowance,,,
+C,≥5 mK,3.33875987937408,5.4421660347057,Dispersion allowance,Calorimetry allowance,,,
+C,≥5 mK,3.69248450859743,5.38326963698431,Dispersion allowance,Calorimetry allowance,,,
+C,≥5 mK,6.99954971469958,4.83239346990655,Dispersion allowance,Calorimetry allowance,,,
+C,≥5 mK,6.99999990000003,4.74455756065434,Dispersion allowance,Calorimetry allowance,,,
+C,≥5 mK,7.15091861929636,4.60159827992202,Dispersion allowance,Calorimetry allowance,,,
+C,≥5 mK,7.2999966833595,4.54886587208547,Dispersion allowance,Calorimetry allowance,,,
+C,≥5 mK,7.30002445131276,4.46427625264384,Dispersion allowance,Calorimetry allowance,,,
+C,≥20 mK,3.47348400318161,5.58386592453673,Dispersion allowance,Calorimetry allowance,,,
+C,≥20 mK,7.3000000028801,4.66608210351336,Dispersion allowance,Calorimetry allowance,,,
+C,≥20 mK,7.30038584927945,4.66026107090978,Dispersion allowance,Calorimetry allowance,,,
+C,≥20 mK,7.4714903808939,4.55757047003299,Dispersion allowance,Calorimetry allowance,,,
+C,Reversal,3.31531673894014,5.5978400612691,Dispersion allowance,Calorimetry allowance,,,
+C,Reversal,3.31563178392364,5.5951572112088,Dispersion allowance,Calorimetry allowance,,,
+C,Reversal,3.31574287542533,5.59081381659097,Dispersion allowance,Calorimetry allowance,,,
+C,Reversal,3.31574293327736,5.5764594328871,Dispersion allowance,Calorimetry allowance,,,
+C,Reversal,3.31584212116829,5.53586579640057,Dispersion allowance,Calorimetry allowance,,,
+C,Reversal,3.3611703681148,5.49999928916952,Dispersion allowance,Calorimetry allowance,,,
+C,Reversal,3.36293004406802,5.49999900000001,Dispersion allowance,Calorimetry allowance,,,
+C,Reversal,3.36387258896755,5.49999899999999,Dispersion allowance,Calorimetry allowance,,,
+C,Reversal,3.41740678900158,5.49997785428916,Dispersion allowance,Calorimetry allowance,,,
+C,Reversal,6.99954971469958,4.83239346990655,Dispersion allowance,Calorimetry allowance,,,
+C,Reversal,6.99999990000003,4.77424065755188,Dispersion allowance,Calorimetry allowance,,,
+C,Reversal,7.15091861929636,4.60159827992202,Dispersion allowance,Calorimetry allowance,,,
+D,Original,0,17.0220002023241,Gaussian RMS width (mK),Separation (mK),,,
+D,Original,5,13.8412421623284,Gaussian RMS width (mK),Separation (mK),,,
+D,Original,20,5.85378583224594,Gaussian RMS width (mK),Separation (mK),,,
+D,Original,50,2.85979412087489,Gaussian RMS width (mK),Separation (mK),,,
+D,Smooth refit,0,14.1649246576786,Gaussian RMS width (mK),Separation (mK),,,
+D,Smooth refit,5,14.1205191356726,Gaussian RMS width (mK),Separation (mK),,,
+D,Smooth refit,20,7.7784979164246,Gaussian RMS width (mK),Separation (mK),,,
+D,Smooth refit,50,3.25652932917053,Gaussian RMS width (mK),Separation (mK),,,
+D,Curvature cap,0,0.499049017461006,Gaussian RMS width (mK),Separation (mK),,,
+D,Curvature cap,5,0.514590405435777,Gaussian RMS width (mK),Separation (mK),,,
+D,Curvature cap,20,0.293110930123408,Gaussian RMS width (mK),Separation (mK),,,
+D,Curvature cap,50,0.12258498714246,Gaussian RMS width (mK),Separation (mK),,,

@@ -1,0 +1,24 @@
+# Phase 6 verification design · 19 December 2026 UTC
+
+## Intake
+
+Started at 22:00:52 UTC, epoch 1797717652.822854, monotonic 80219.168629473 s. Stop by 05:00:52 UTC. Protect at least the last 45 minutes for final integration and export. PRB first, PRE second. No new searches for favorable model families or calibration fits. This is a disclosed follow-up to known outcomes. The author's reviews are exploratory. No holdout or blind replication is claimed.
+
+Local main was 1702d4c9e02ecfd97ad92b86c683edd19e72f751, 37 ahead and zero behind local origin/main eab06fcd86d5c619d7d125c557e3922c35ea8660. The only untracked entry was the existing planning directory. Private ancestor 996d963 is still present. No push, outside communication or changes to earlier research. No applicable AGENTS file found. Start from an empty Phase 6 tree.
+
+Linux x86-64, Git 2.43.0, project Python 3.12.3, NumPy 2.2.3, SciPy 1.15.2, pandas 2.2.3, mpmath 1.3.0, Clarabel 0.11.1 from the dedicated project path, pytest 9.2.0, Matplotlib 3.11.2, TeX Live 2023 (pdfTeX 1.40.25), Poppler 24.02.0. CPU, one BLAS thread per worker, at most three heavy workers, deterministic algorithms. Seed 62026 for any generated controls. The GPU management tool could not open a driver. No driver work.
+
+Initial checks passed the Phase 3, 4 and 5 receipts, 14 source digests and 516 exact ordering checks. One combined pytest process gave 76 passes and three failures because both older studies imported a different module as independent. Running the documented earlier suite and then Phase 5 in a separate process passed 66 and 13 tests. Preserve the collision and the prior HiGHS option warning. No historical code changes.
+
+## PRB
+
+* Before opening the verified audit ZIP, freeze independent calculations against its known review note. Its digest is 2c0672c201589439aca3ff34d7e9e377e26ad546eae3b28940d7a8d3570a221d. Retain the 66 source rows, all printed digits and the exact Phase 5 path fractions, independently checking the physical conversion to 10⁻¹⁵ fraction. Scan source combinations, counts 0/0/0/83/3/0/143 to challenge, zero, estimated and stress path terms, the stated series offsets and the earlier rational and log chords. Check overlap and driving rows. Keep the fixed reported T90 grid distinct from the hypothetical shifts.
+* Use an independent continuous dual proof, checking the eight signed entries and the 1.3780663–1.3785889 bracket. Use rigorous bounded arithmetic on printed inputs, a complex-disk derivative bound and global tail control, with numerical extremum searches as falsification only. Verify nonnegative rounded atomic witnesses on every row. Cross-check the illustrative uniform 2% and reserved 0.25 percentage point conventions, and source-only and offset fits. Do not require a mode count in the theorem. A valid certificate requires positive slack after rounding. A failed grid search is inconclusive.
+* Use the same stored labels of the restricted mixture and sharp parent. Width 1/64 K, 0 and 50 mK RMS, Gaussian, logistic, centered asymmetric normal mixture and Laplace. Check orientation, joint support, mass, mean and variance, sharp edges and one-sided limits. Propagate both root errors, require signs to survive them, target below .0001 mK per primary shift and use a wider interval if necessary. Check the Gaussian zero near 19.954 mK. Keep the parent failures, full-interval heat, shared 3.5/6 tests and .499 to .960 mK class bound separate. Repeat the enclosure and the decisive continuous checks. No new optimizer.
+* Audit A33 independently including any differentiability gap, knot-free perturbations and detector counterexamples. Use an isolated read-only model reviewer in addition to the writer. This is not human peer review. Keep the 5/61 outcome and internal prediction control visible.
+
+## PRE and closeout
+
+After PRB, read the full PRE material, document the exact conventions and freeze the independent results before inspecting the mathematics archive. Audit digest 105fc2120ab8f24cd4a072600b9a15f2c921f2d31c82ca35f89067ab3997311b. Challenge both sharp intervals, the 72/12/2 versus 32/52/2 spin counts, 45/41/43/18/17 path counts, both additional competitors, 4-to-1 conflict, independent ball radius factors .90 through 1.10 and omitted states. Preserve all solver limitations. Use exact or outward bounds for the decisive claims, with independent recomputation, conic or linear checks where applicable. No claim that a ranking function rationalizes all observed states unless every optimality constraint is verified.
+
+Run clean replays, compare numerical results and every new render, visually inspect all pages, test the portable package without restricted inputs, and commit only reviewed paths. Negative outcomes remain in the evidence. Stop with two author decisions and one index before writing a manuscript.

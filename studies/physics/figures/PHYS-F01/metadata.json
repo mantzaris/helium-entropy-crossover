@@ -1,0 +1,14 @@
+{
+  "caption": "At 2.50 atm the high-q response overtakes its complement before the peak heights agree. The high-q count catches up later. Panel A uses a degree-18 visual fit to the frozen viewer. B uses fixed 1/64 K bins with exact moving-window maxima as symbols. C and D use the varying viewer and interpolated equalities. These are distinct model observables, with no experimental error bars.",
+  "dpi": 310,
+  "files": {
+    "PHYS-F01.pdf": "92ee7ddbe9c9edaa4848046d176ad73827db2da08f3da90d10e69008f679c602",
+    "PHYS-F01.png": "d8c26e858ae49cb7cd5cd0524c38aa31c55c643e8543d74e344d512043567fe7",
+    "points.csv": "bb7a225d2a48e294b57d88aac5741ceed9172d3b59264182189790973a249094"
+  },
+  "inputs": {
+    "audit": "0f36e2573e87398e329be7475546638242c199833d36d4f17a40a898a240371d",
+    "profiles": "1188a6a2407ea9f49fe105c2eee92a2a600880e706fa2e2e0daf7579a5b9177f",
+    "roots": "b331d51e5935ff8d35b49cf21e6626cb100acc2f7f1f88e2d105b51d8f713b93"
+  }
+}

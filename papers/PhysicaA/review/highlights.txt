@@ -1,0 +1,4 @@
+- All 323 switches on the temperature grids go to a colder maximizer.
+- Two bands explain the trend. Pressure interpolation predicts more accurately.
+- A tied largest mass can hide a strict loss at finite order.
+- A three-group Bose spectrum reverses the direction of motion.

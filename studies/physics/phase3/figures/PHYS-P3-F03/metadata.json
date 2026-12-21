@@ -1,0 +1,14 @@
+{
+  "caption": "A\u2013B score the earlier geometry and simple formulas at the same response, taking median error across three widths and then eleven seen pressures. C tests held viewer energies without fitting crossing outcomes. D uses the seven pressure masks on one SVP reference. The 10 mK line is the earlier transfer threshold.",
+  "dpi": 310,
+  "files": {
+    "PHYS-P3-F03.pdf": "c16ad39cdfbbdd9563b212a4a35641590d1d597d987d9dcd09981484637c0fef",
+    "PHYS-P3-F03.png": "a36665925f652eb7e7bfb7fc4530f1de8144e424884d6e7ce485427dcacf8e34",
+    "points.csv": "1c9693e093c1b94be84b511df2011b12ca023d3f1f0ac932262e6d72324e862e"
+  },
+  "inputs": {
+    "mask_validation": "79b82b0101b3a1d48cc7ac0744c8566c3160e065d8f86dbb9a6ac5bccda3d379",
+    "reconstruction": "e70c5bd27cb60ab4c29e8b3bfa21611334921a3dbb1e7832df61471aeaa6818a",
+    "representation": "0efc51dd25828d3ef799e919e4df98aeb81115e174c2ffdf9c888eb039130cac"
+  }
+}

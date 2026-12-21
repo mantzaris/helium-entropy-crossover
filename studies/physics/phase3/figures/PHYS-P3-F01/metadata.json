@@ -1,0 +1,15 @@
+{
+  "caption": "Static SVP model, paired edge perturbations with heat capacity matched at 0.85 K. A common response is applied to both optimized bands. Positive minus negative amplitude gives the plotted shift. C and F use width 15.625 mK. E displays sampled cells with refined zero locations. F varies one assumption at a time. No detector or crossing was measured.",
+  "dpi": 310,
+  "files": {
+    "PHYS-P3-F01.pdf": "03b6cedcd27fbd8270839d1eb4b60a3a2817ed6f72627e5321518196d2e32938",
+    "PHYS-P3-F01.png": "59b0c1f60cffac9a572320d0b32303c5fb5dfa96f7441d13ed251eae3d9de753",
+    "points.csv": "2821a7384b133732cb1733e5bb6d870d431514b9b525b877f39b347d8afb097f"
+  },
+  "inputs": {
+    "bulk_pairs": "0859aea8564b6b8df64dc97654466847627f88659fe10acbedf3ff2c2cd94a48",
+    "crossings": "b4e119132ed0123b15ab708ab2c1cfa340ba97da14fc4ad0a4f19ecc9df08217",
+    "profiles": "b4704c88560879f1aa06ad02afa5eed0bfba2b07ba02802d73cd3e67f54b1bf3",
+    "reversal": "37da2db71290ff8a52230c93266d86be872a59713f71c5ceab381555ba04f160"
+  }
+}

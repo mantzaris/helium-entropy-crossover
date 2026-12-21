@@ -1,0 +1,208 @@
+\def\doctitle{Helium spectra / Research report}
+\def\studytitle{Physical Review B research assessment}
+\input{common.tex}
+\begin{document}
+\topic{01 / Research decision}{How much can two helium spectra disagree?}
+\lead{The original 31.457 mK difference is reproducible. Its experimental interpretation fails at the reference spectrum. A much smaller reversal survives eighteen changes of how the spectrum is observed, within a specified deformation family.}
+\sub{Two independent questions}
+First ask whether both spectra can describe the measured dispersion and heat capacity with the same calibration. Then ask how much their occupied spectral peaks can move relative to each other. Agreement of the two computed heat capacities to parts per million addresses only the second question.
+\tab{\begin{tabularx}{\linewidth}{@{}Lrrrrr@{}}\toprule
+Pair on its stated baseline&Pair ppm&Sharp&50 mK&Energy&Heat\\\midrule
+Original compensated&64.156&$+31.457$&$-4.069$&7.300&4.666\\
+Smaller, distance one&9.209&$+5.756$&$-.580$&7.300&4.663\\
+Earlier one ppm&$\le .923$&$+14.626$&$+.786$&7.313&4.663\\
+New, original baseline&$\le .981$&$+16.634$&$+.823$&7.330&4.541\\
+New, smooth baseline&$\le .982$&$+13.890$&$-.157$&3.316&5.627\\
+Curvature restricted&$\le 1$&$+.499$&$-.012$&3.316&5.578\\
+Restricted mixture&$\le .414$&$+.225$&$-.086$&3.316&5.583\\\bottomrule\end{tabularx}}
+\src{Signed shifts in mK at fixed 15.625 mK width. First two ppm entries use 51 temperatures and the signed ratio in magnitude. Inequalities bound the larger ratio over .35--.85 K with numerical allowances. The last two columns give required multiples of residual widths after shared calibration. One unit in each column is the nominal stress test. Values are rounded.}
+\sub{What the data decide}
+At published temperatures the adopted heat-capacity intervals alone conflict with a necessary convexity law for any frozen positive spectrum in the stated conversion model. Relative thermometer shifts of order a millikelvin can remove that particular obstruction. The published information does not fix the calibration and model errors well enough to draw a joint confidence region.
+\take{Proceed as a conditional theory paper. Finite exact observations can leave even the ordering across several resolutions undetermined. For a specific curvature-restricted class the sharp diameter is below .960 mK. There is no corresponding experimental bound on liquid helium.}
+\rowref{Reading guide}{Sections 2--5 recover the question. Sections 6--14 test the data, construct alternatives and design a measurement. Sections 15--18 retain the pressure and instrument limitations and the publication decision.}
+\topic{02 / From the earlier studies}{The crossover is a comparison of occupied masses}
+\sub{Definition and physical scale}
+For a fixed isotropic branch $E(q)$ in kelvin and wave number $q$ in inverse angstroms, use the radial mode measure $\dd\mu=10^{30}q^2\dd q/(2\pi^2)$ per cubic meter. With $n=(e^{E/T}-1)^{-1}$ define
+\[
+ A_i=\sup_{x\in X_i}\int n(E,T)K_{w,\sigma}(x-E)\dd\mu,\qquad
+ R=\log(A_H/A_L).
+\]
+A window of full width $w$ must lie inside $[0,5]$ K or $[7,10]$ K. Blur the window by a Gaussian of standard deviation $\sigma$ or integrate the sharp interval open at the left and closed at the right. $T_*$ is a bracketed zero of $R$ in .35--1.20 K. This location is independent of a histogram origin.
+\sub{Three earlier markers at 2.50 atm}
+In the original temperature-dependent calculation, high momentum contributed 4.065\% of counts but 92.558\% of normal density at .70 K. Equal populations occurred near 1.05079 K, equal normal-density contributions near .53885 K and fixed-bin sector exchange near .70178 K. These markers answer different physical questions. The earlier adaptive entropy tracking error exceeded the .020 K criterion even in the favorable treatment of the censored pressure. Section 17 revisits this proposed marker on an expanded grid.
+For the static .35 K viewer slice, the sharp sliding-window roots are .690326, .696850 and .745004 K at widths 7.8125, 15.625 and 62.5 mK. A 54.678 mK displacement survives optimizing the centers. At the middle width, 50 mK RMS Gaussian blur moves the root to .791075 K. These figures describe a processed reference spectrum.
+\sub{Why there is a crossing and why resolution matters}
+The derivative $\partial_T\log n=E/[T^2(1-e^{-E/T})]$ increases with energy. Compare the earlier high winner with the later low winner to preserve the strict growth order through center changes. A common log-concave kernel preserves likelihood-ratio order. Strictness for Gaussian blur follows on nontrivial support. The 290 frozen and 245 varying runs were bracketed. The latter do not inherit this proof.
+For $E\simeq bq$ the low mass scales as $wT^2/b^3$. At a smooth shell $E\simeq\Delta+a(q-q_r)^2$ the sharp high mass scales as $2q_r^2 n(\Delta,T)\sqrt{w/a}$. A finite response rounds this square-root enhancement. Linear chords at a sampled minimum change the local exponent again.
+\rowref{Scope}{This is a spectral marker. Its shift with resolution is inconsistent with calling it an intrinsic phase boundary.}
+
+\topic{03 / Earlier compensated construction}{The order reverses as the response broadens}
+\fig{PHYS-P3-F01}{Two constructed saturated-vapor-pressure spectra. The critical blur moves when width, representation or response changes. Colors in E encode signed displacement in mK. Points locate the refined zeros.}
+The acoustic side and sampled gap stay fixed. A compensated perturbation steepens or flattens the edge while shifting nearby flanks in the opposite direction. Heat capacities match the reference at .85 K. The maximum signed-ratio discrepancy in magnitude on 51 temperatures is 64.156 ppm. At 15.625 mK width the signed differences are $+31.457,+26.980,+4.451,-4.069$ mK at Gaussian standard deviations of 0, 5, 20 and 50 mK.
+\ver{Mechanism.}{The steeper edge loses occupied mass at fine resolution. Broader acceptance gives more weight to displaced flanks. Each root stays unique in temperature while the two roots trade places as a function of blur.}
+
+\topic{04 / Inverse limits}{How much information does calorimetry lose?}
+\fig{PHYS-P3-F02}{Largest pair differences in a finite catalogue at width 15.625 mK. A is heat capacity, B adds normal density, C sound, D four flank energies, E the gap and F all constraints. The vertical line indicates the sampled roton minimum.}
+Use an independent eleven-direction family spanning acoustic slope, gap and localized shell deformations. Limit node shifts to 9 mK, preserve the branch directions and fix the momentum measure. Compute 145 candidates and compare every pair. For each observable use the maximum larger-to-smaller ratio minus one at 51 temperatures. All tolerances below are sensitivity scenarios.
+\tab{\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}\toprule
+Heat capacity alone&1 ppm&10 ppm&100 ppm&1,000 ppm&10,000 ppm\\\midrule
+Sharp, mK&15.689&16.784&22.251&28.970&36.706\\
+5 mK RMS&13.699&14.702&19.689&25.007&32.741\\
+20 mK RMS&5.679&6.039&7.484&9.347&11.836\\
+50 mK RMS&2.830&2.840&2.939&3.868&6.239\\\bottomrule\end{tabular*}}
+\bad{Which maximum?}{These are maxima in the catalogue and constructive lower bounds for the full family. The original 31.457 mK pair belongs to a different construction. It need not lie in this restricted coefficient ball.}
+
+\topic{05 / Evidence and measurement design}{A finite grid and an interval are different experiments}
+\sub{Exact information}
+For a fixed compactly supported density of modes, heat capacity known exactly on an open temperature interval determines all even energy moments. These determine the energy measure and the occupied-window crossing. Momentum assignments are another matter. No exact continuum nonuniqueness is claimed.
+With finitely many exact temperatures there is a different result. On a smooth monotone arm, preserve the total density of states and each thermal integral while changing density in a direction detected by the optimized bands. The construction is exact when the crossing derivative lies outside the finite observation span and the envelope is regular. Appendix A07 gives the sufficient condition, its Gaussian verification and how to realize the perturbed dispersion.
+\sub{A failure and a strengthened check}
+At 501 temperatures several candidates just exceeded their original tolerances. The selected sharp one-ppm pair reached 1.00214 ppm. At 92 percent amplitude the sharp separation remained 14.626 mK. Bounding the second derivative of the log heat-capacity ratio on 62,538 intervals gives a uniform estimate below .973 ppm including a quadrature remainder. The independent root difference agrees within $0.000001$ mK. The calculation uses floating point. A sharp pair is a lower bound even when its heat-capacity discrepancy is bounded from above.
+\sub{What additional observation helps?}
+\tab{\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}\toprule
+One ppm, mK&A&B&C&D&E&F\\\midrule
+Sharp&15.689&14.605&15.689&9.582&13.058&1.912\\
+5 mK RMS&13.699&12.728&13.699&7.196&11.718&2.014\\
+20 mK RMS&5.679&4.785&5.679&2.064&4.725&.687\\
+50 mK RMS&2.830&1.802&2.830&.634&2.830&.431\\\bottomrule\end{tabular*}}
+At a hypothetical .2 mK pair tolerance the best single sharp probe on the tested momentum grid is tied at 1.85 and 1.88 inverse angstroms. It leaves 7.625 mK. The 50 mK response instead favors 1.93. The flank can matter more than the gap because the peak integrates phase volume on both sides of the minimum. The unchanged C value here reflects the choice of perturbations.
+\bad{Precision matters.}{The single-probe optimum is conditional on the candidate list and exceptionally accurate energies. Marginal errors on the measured central pressure points are roughly 15--16 mK. These calculations do not demonstrate that such discrimination is currently available.}
+
+
+\topic{06 / Dispersion evidence}{The reference and the measured column diverge}
+\fig{PHYS-P5-F01}{A shows grouped energies above the calibrated gap with typical listed errors. B and C show predictions minus measurements divided by the printed marginal errors. D shows differences between candidate spectra, a distinct comparison.}
+\sub{The largest residual is at a common knot}
+The Godfrin et al.\ all-range curve supplies integration support. The separate SVP column supplies 1,010 measured energies with error scales. They share 880 identical entries. At $q=2.112$ \AA$^{-1}$ the reference sits $7.8$ $\mu$eV below the entry, or $5.2$ listed errors. Neither interpolation nor a pressure conversion is involved. The discrepancy starts where the exact overlap ends. A common offset cannot undo the structured difference on both sides of the overlap.
+\bad{An improved baseline has a cost.}{A constrained smooth refit reduces the largest marginal discrepancy from 5.20 to 2.11. At the same time the worst thermal discrepancy grows from 3.75 to 4.44. Counting the composite as another measurement would reward copying the reference.}
+\rowref{Trace}{A23--A24 describe provenance, masking, decimal ties and the alternative fit.}
+
+\topic{07 / Calorimetric evidence}{The absolute error dwarfs the pair difference}
+\fig{PHYS-P5-F02}{A uses all 66 adopted calorimetric entries in Donnelly and Barenghi, Table 7.1, with an estimated saturation correction. B compares the original model to the corrected Greywall fit and the shared-source calculation. C follows the imposed anchor. D tests the worst log-convexity violation as thermometer allowances grow.}
+At .70 K the frozen model gives .038458 and the corrected fit .039036 J/(mol K). The $-1.482\%$ gap is about 14,823 ppm. Even the largest compensated pair differs internally by only 64 ppm. Against the compiled observations all 66 original residuals have the same negative sign. The largest scaled one is $-3.747$ near .75048 K in the Phillips series.
+\sub{The limitation is physical as well as statistical}
+The adopted saturated-pressure table combines different thermometer histories. The conversion to the fixed-volume idealization is approximate. An interacting liquid need not have a temperature-independent single branch to ppm accuracy. A smooth fit to a series cannot supply independent observations at every evaluation temperature.
+\rowref{Trace}{A25--A28 give the sources, state correction, necessary inequality and calibration stress tests.}
+
+\topic{08 / A data constraint}{Three heat capacities can exclude every frozen branch}
+\lead{The thermal test admits an analytic failure criterion. It applies before choosing a dispersion basis or optimizing a crossover.}
+\sub{A positive mixture has a convex logarithm}
+Set $\beta=1/T$ and $F(\beta)=C_V(1/\beta)/\beta^2$. Expanding the Bose heat kernel writes $F$ as a positive mixture of decaying exponentials. By H\"older's inequality the middle value cannot exceed the weighted geometric mean at two surrounding inverse temperatures. Compare the lowest allowed middle value to the two highest allowed neighbors.
+\tab{\begin{tabularx}{\linewidth}{@{}Lrrr@{}}\toprule
+Three entries in Table 7.1&$T$ (K)&Adopted scale&Role\\\midrule
+Greywall&.492800000&1\%&Upper\\
+Wiebes&.501607656&2\%&Lower\\
+Greywall&.507100000&1\%&Upper\\\bottomrule\end{tabularx}}
+Of 45,760 triples, 143 violate the inequality at nominal fixed widths with the stated conversion. The strongest requires at least 1.351 times all widths. Even an arithmetic chord and a deliberately generous, adversarial path correction up to .1\% require over 1.236 times the widths. The proof uses no Gaussian statistics.
+\sub{Why this is not a rejection of helium data}
+A common thermometer shift up to 3 mK barely changes the obstruction. Opposite shifts of about .870 mK per side can erase this triple's violation. For separate series offsets on a half-mK grid within $\pm3$ mK, 287 of 2,197 assignments pass all triple tests. Passing a necessary inequality supplies no spectrum. These are sensitivity calculations without a calibration posterior.
+\take{The adopted percentage scales cannot all be treated as simultaneous hard error bars at the printed temperatures under this model. An empty test set has no measured diameter. Reporting zero ambiguity would invert the meaning of the failure.}
+\rowref{Extension}{A26--A27 give the algebra and an exactly rational check. With a fixed energy measure, an entire exact temperature interval still determines the occupied comparison.}
+
+\topic{09 / Fitting without a crossover target}{The best fit depends on which residual is penalized}
+\sub{Two allowances, one calibration for each instrument}
+In the primary sensitivity calculation reserve .5 $\mu$eV and .25 percentage point respectively from the printed energy and thermal widths. Fit one bounded shift per modality to both spectra. Divide each remaining absolute residual by its remaining width. Denote the maxima by $L_E,L_C$. The shifts spend part of the existing allowance. They cannot be claimed again as independent noise. Also retain fixed calibration with full widths, locked shifts after reservation and separate fits.
+\tab{\begin{tabularx}{\linewidth}{@{}Lrrrr@{}}\toprule
+Single spectrum, no crossing objective&\multicolumn{2}{c}{Fixed, full widths}&\multicolumn{2}{c}{Shared rule}\\
+&$L_E$&$L_C$&$L_E$&$L_C$\\\midrule
+Original composite&5.200&3.747&7.300&4.663\\
+Original family, joint fit&4.756&3.966&6.635&4.954\\
+Smooth interpolation&2.115&4.436&3.316&5.581\\
+Smooth family, joint fit&2.241&4.206&3.535&5.275\\\bottomrule\end{tabularx}}
+\src{Each joint fit minimizes the larger loss within its own family and calibration rule. The table reports achieved values. Only the native energy obstruction establishes the joint optimum here.}
+\sub{A lower bound on the required relaxation}
+The original eleven-direction family can change the outlying energy only by the largest basis value there. Even giving the shift its full favorable range leaves $L_E\ge6.6345$. A computed trial attains this value and its thermal loss is lower. The archived compensation direction has almost no leverage at this momentum. Reducing its amplitude leaves this obstacle intact.
+On the refitted family the thermal data dominate. A pointwise envelope on all possible heat capacities forces $L_C\gtrsim5.07$, versus 5.275 achieved. No-root fitting improves one modality at the expense of the other. The gaps to an acceptable fit cannot be explained by rounding a ppm tolerance.
+\bad{Calibration dependence.}{The allocations are scenarios. The energy error table includes substantial systematics and supplies no full covariance. No count of nominal error widths here is a significance level.}
+\rowref{Trace}{A28--A30 give the exact shift profile, dependence diagnostics, obstructions and counts.}
+
+\topic{10 / Enumerated and continuous alternatives}{A spread requires room in both error budgets}
+\fig{PHYS-P5-F03}{A--B give sharp diameters in mK at 100 pairwise ppm. A cross means no eligible spectrum. A dash means no distinct pair. Axes show selected scenarios. C traces sufficient combinations found by search. D uses independent optimizers at each response and one ppm on 51 temperatures.}
+The 145 labels describe 141 distinct spectra. The original catalogue at allowances $(8,5)$ admits 453 distinct pairs at one sampled ppm. Their largest separations are 15.689, 13.699, 5.679 and 2.830 mK. Tighten energy to 7 and the only absolute pair misses even 100 ppm. Relaxation in calorimetry alone cannot cure this.
+\sub{How much room buys 20 mK?}
+With at most 100 sampled ppm one smooth-family example reaches 20.221 mK at $(3.474,5.583)$ rounded up. A different example reaches 18.788 at $(3.339,5.441)$. The empty lower left in C is unachieved. Only the analytic obstructions and completed finite counts establish exclusions.
+\rowref{Trace}{A29--A31 distinguish exact catalogue maxima, feasible examples and one-sided bounds.}
+
+\topic{11 / Fixed alternatives}{The sign change survives a smaller deformation}
+\fig{PHYS-P5-F04}{A--B follow the independently recovered compensated pairs. C follows both sharp one-ppm pairs to 100 mK. D reapplies the original amplitude around a refit. Every curve keeps the same two labels as the resolution changes.}
+\tab{\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}\toprule
+Pair distance $D$&Signed ppm&Sharp&20 mK&50 mK&Contact\\\midrule
+1&$-9.209$&5.756&.662&$-.580$&28.478\\
+2&$-18.417$&10.698&1.321&$-1.161$&28.458\\
+4&$-36.834$&19.827&2.619&$-2.325$&28.380\\
+6.967&$-64.156$&31.457&4.451&$-4.069$&28.166\\\bottomrule\end{tabular*}}
+\src{Largest signed-ratio deviation by magnitude on 51 nodes. Shifts and Gaussian RMS contacts in mK. $D$ compares two predictions in marginal energy units. It cannot establish their fit.}
+The earlier 14.626 mK example stays positive at 50 mK and turns only near 72.930 mK. On the refit its thermal discrepancy reaches 243 ppm. The original compensated example still turns on the refit, now near 39.675 mK. The sign pattern transfers better than its location.
+\rowref{Credit}{The supplied author audit proposed the smaller-distance challenge. Phase 5 recomputed the benchmarks before opening the verification code.}
+
+\topic{12 / Stronger physical restrictions}{A small, stable reversal within a curvature limit}
+\fig{PHYS-P5-F05}{A shows the energy difference before and after momentum averaging. B tracks the optimized mixture with numerical allowances. C crosses three widths, two equal-RMS kernels and three interpolations. D separates a global bound on the specified chord family from attained examples.}
+The original pair can pass a broad mass fit while its central quadratic estimates range from .118 to .178 helium masses. To stress this freedom, start with the smooth refit, fix the minimum and bound the change of curvature throughout a localized shell. A sharp difference of .499 mK survives one continuous ppm at $(3.5,6)$. Its 50 mK sign depends on the kernel.
+\ver{A different fixed pair.}{A mixture of the sharp and reversal solutions gives $+.22516$ and $-.08581$ mK with a $19.954\pm.005$ mK numerical contact bracket. The smallest margin across 18 tests exceeds .0818 mK. The original chord calculation stays below .414 ppm over the thermal interval.}
+\bad{Scope.}{The restriction is stronger than a measured scalar effective mass. The mixture still needs allowances $(3.316,5.584)$. A stable numerical sign neither establishes joint compatibility nor resolves it in the laboratory.}
+
+\topic{13 / What is identified}{Exact finite observations leave a local freedom}
+\lead{Even fixing every measured dispersion knot and finitely many exact heat capacities need not determine the direction in which the crossing moves under blur. This is a local statement with explicit assumptions.}
+\sub{What can change without changing any observed point?}
+Choose a short interval on a strictly monotone flank inside the high winning window, between observed momenta. Work in energy coordinates. Redistribute the radial phase volume there while preserving its integral and every measured thermal integral. Inverting the new cumulative volume produces a monotone dispersion with both endpoints unchanged.
+At a regular interior spectrum, the linearized crossing responses for any finite list of distinct positive Gaussian widths and optionally the sharp channel are independent modulo the observed thermal kernels. The response tails separate by their Gaussian decay rates. The sharp response has exponential decay under analytic continuation. Each thermal kernel has an additional quadratic factor. These differences prohibit an exact cancellation.
+\ver{Consequence.}{The crossing vector has a neighborhood of attainable values with identical finite observations. Two nearby spectra can therefore have opposite order at two chosen resolutions and even prescribed alternating signs on a finite grid. A33 gives the construction and hypotheses.}
+\sub{What cannot be inferred}
+There is no promised radius in mK. A strictly feasible regular spectrum is an assumption, and the nominal compiled temperatures fail the thermal test before the construction begins. Restricting the dispersion to a finite basis or pinning it on every point of an interval may eliminate the freedom. Exact heat capacity on an open temperature interval fixes the energy measure under the earlier hypotheses.
+\sub{A quantitative result in a much smaller class}
+For the eleven localized curvature directions the entire set of sharp roots lies between .71574 and .71670 K. This bound encloses the whole coefficient ball, even before applying the residual tests. The .499 mK example gives a lower bound at specified relaxed allowances. The two results locate the class diameter to within a factor of two. They place no universal ceiling on the actual liquid.
+\rowref{Trace}{A33--A35 separate the smooth local theorem from the finite-basis numerical enclosure.}
+
+\topic{14 / Experimental choice}{Measure the two flanks against the minimum}
+\fig{PHYS-P5-F06}{A--B minimize the remaining sharp spread in the original catalogue at $(8,5)$ and one sampled ppm. C optimizes the flank offset for each example. D varies the discrimination threshold on the final contrast. Momentum widths are RMS.}
+Measure the mean energy at $q_r\pm u$ relative to the central energy on the same calibrated scan. This cancels a common energy origin. With .010 \AA$^{-1}$ momentum RMS and a hypothetical .2 mK threshold on that contrast, $u=.012$ \AA$^{-1}$ is among the best tested settings. The remaining spread drops from 15.689 to 4.757 mK. The best single energy leaves 7.133 mK. Three measurements require a different error budget from one.
+\bad{Precision is decisive.}{At 1 mK contrast tolerance the remaining spread is 12.072 mK. At 10 mK there is no reduction. The restricted mixture gives only about .013 $\mu$eV even at its preferred offset. Resolution, precision of the fitted energy and the calculated root error are different quantities.}
+\rowref{Separate need}{A matched-density heat-capacity series with traceable thermometry near .50 and .75 K would test the absolute thermal discrepancy. The flank scan targets the residual shape ambiguity.}
+\topic{15 / Predictive limits}{The sharp geometry advantage depends on interpolation}
+\fig{PHYS-P3-F03}{Pressure comparison against the numerical reference under each representation. A--B use the same energy response for both predictors. C scores withheld energies. D masks the complete SVP reference using incomplete pressure grids.}
+The earlier sharp median errors were 1.001 against 3.957 mK for chords, 9.765 against 4.194 for PCHIP and 4.656 against .593 for the local join. A chordal forecast partly predicts the geometry of its own numerical representation. A cubic spline recovered withheld center blocks to .373 mK median energy RMSE, yet the sharp forecast lost to the simple formula by 4.148 against .488 mK. The ordering changes again at 20 mK blur. No single forecast won across representations.
+\sub{The clean test passed}
+Original mask-only recovery including slope variation reached 2.765 mK against a 10 mK gate. Added smoothing reached 38.312 mK. Removing the minimum region reached 92.531 mK. Keep these as three separate experiments.
+The new local quartic improved median measured holdout energy error to 13.95 mK but gave a worst clean-mask root error of 29.26 mK. It recovered a known quartic bowl almost exactly. The assumed bowl fails to reproduce the tabulated fine structure. Physical plausibility alone does not decide which reference is correct.
+
+\topic{16 / Feasibility}{What would a neutron measurement require?}
+\fig{PHYS-P3-F04}{A common midpoint temperature for each pair yields the log double ratio. Required counts assume equal independent net windows, equal-time blank subtraction and a three-standard-error comparison. The high count near the reversal is a loss of contrast.}
+Neutron energy loss carries a line factor $Z(q)(1+n)$ while gain carries $Z(q)n$. Detailed balance predicts a gain-to-loss ratio $e^{-E/T}$. The radial occupied density also contains the momentum-space measure. Recovering it requires coverage, line strength, kinematic and efficiency corrections and a joint resolution model. Background and multiphonon scattering cannot be absorbed into an arbitrary common normalization.
+At 5 mK RMS blur the ideal comparison requires approximately 283 net gain events per window and a roton loss-equivalent scale near 33 million. At 20 mK these rise to 12,828 and 842 million. Near 28 mK contrast almost disappears. These are counting estimates before response uncertainty, selection and extrapolation.
+\sub{What the literature supports}
+Sub-microelectronvolt roton backscattering has been reported down to .8 K. The finest cited broad-coverage elastic FWHM of .07 meV corresponds to about 345 mK RMS. Neither record supplies a matched two-band calibrated gain distribution. The needed energy scale near the 28.166 mK sign reversal is about 5.72 microelectronvolts FWHM.
+
+\topic{17 / Pressure survey}{A score maximum does not locate peak exchange}
+\lead{Only 5 of 61 selected score maxima lie in the temperature bracket where the target peaks exchange height. Even the same target spectra give different pressure trends when the allowed window centers change.}
+\sub{Which equality is being tested?}
+George-Rafael Domenikos supplied the extra pressure fits and a fine-grid repeat. His framework with Chew and Leong motivated the original question. We regenerated the occupations and compared four observables. The first three use temperature-dependent dispersion. The fourth keeps the 0.35 K slice fixed.
+\tab{\begin{tabularx}{\linewidth}{@{}M{1.68in}Lr@{}}\toprule
+2.50 atm object&Definition&Temperature (K)\\\midrule
+Learned score&Highest eligible maximum, by fit&.70, .68, .71\\
+Aligned target&High and low native-bin heights equal&.701594\\
+Aligned reconstruction&Same ratio from the saved forward arrays&.750453, .750049, .737667\\
+Sliding window&Sharp, 15.625 mK, optimized centers&.696850\\\bottomrule\end{tabularx}}
+\src{Order is cubic spline, Chebyshev and Gaussian RBF. The high region is 7 to 10 K. Aligned bins use all energies below 7 K for the low peak. Sliding windows use 0 to 5 K. Digits document interpolation only.}
+\sub{From one pressure to the full survey}
+Across 21 other pressures the median absolute difference from the moving target is 190.1 mK. Fifty selected maxima come early. Only eight paths hit the bracket even if any qualifying maximum is allowed. At 14, 15 and 20 atm every supplied method selects .40 K while the target passes through equality between .55 and .60 K. The two paths without a peak remain missing. Refining only the target shifts its crossing at most 6.1 mK. In separate 10 mK fits with our solver at 15 atm, the maxima move to .56, .47 and .47 K. None reaches the .59--.60 K bracket.
+
+At the frozen native width the optimized root decreases at all 21 adjacent steps across 22 pressures. Four fixed origins each give five upward steps. A narrower sliding window gives six. Smooth interpolation also breaks the native-width ordering. The proof of uniqueness in temperature cannot order different pressures.
+\take{The broad pressure decline and the local reversals describe the processed spectra under specific observation rules. Alignment at one pressure supplies no transferable calibration. The prior failed forecast stays failed.}
+\rowref{Diagnostics}{A16--A22 separate missing solutions, local height errors, fixed statistics, alignment, population controls and the evidence needed for a physical test.}
+
+
+\topic{18 / Publication readiness}{Lead with what the measurements can identify}
+\lead{Proceed as a conditional theory paper. The numerical experiments have converged enough to support that scope. A claim of two experimentally compatible helium spectra would require new information.}
+\sub{Principal contribution}
+A well-defined peak comparison can have a unique crossing in temperature while the ordering of two spectra reverses with resolution. Finite exact spectral samples and thermal moments can leave the signs at several resolutions locally free. In a deliberately curvature-restricted example the sharp spread is between .499 and .960 mK under relaxed constraints. This scale is far below the original compensated separation.
+\sub{What the independent checks changed}
+\ver{Strengthened.}{The smaller compensated displacements and sign changes reproduce independently. The earlier sharp one-ppm separation extends to a larger interval-checked example on its original baseline. The new restricted mixture passes a stronger response and shape stress test.}
+\bad{Weakened.}{None of these results establishes simultaneous experimental compatibility. The native reference fails at a measured knot. The adopted calorimetry fails a necessary inequality at nominal widths. A smooth refit moves the contact and destroys the old one-ppm match. A pressure-based marker also fails the transfer test.}
+\sub{Recommended evidence sequence}
+\begin{enumerate}
+\item Lead with the dispersion residuals and the calorimeter comparison (F01--F02). Give the three-temperature test alongside the scale of possible thermometer shifts.
+\item Show the separate allowances and the fixed-pair curves (F03--F04). Present the response-order theorem and the finite-observation construction together.
+\item Close with the curvature restriction, mixture and bound (F05). Give one flank-contrast estimate. Retain the full design scan (F06), alternative kernels, calibration, solver evidence, pressure controls and count rates in the appendix.
+\end{enumerate}
+\take{The most informative shape measurement is a common-calibration scan across both roton flanks and the minimum, with a reported momentum--energy response and covariance. At current error scales the calculations show a sensitivity, without demonstrating detection.}
+\rowref{Research record}{The appendix and evidence tables preserve the earlier failures, all nominal tests, refined examples and computational limits. The research assessment ends before manuscript preparation.}
+\end{document}

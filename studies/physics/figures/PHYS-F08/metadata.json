@@ -1,0 +1,15 @@
+{
+  "caption": "A compares a two-line detector with a double-lobed kernel and an additive background. B compares local forecasts and direct integration after isolated model perturbations. C uses a normalized spin-chain boundary under uniform momentum measure. D gives ideal detailed balance before efficiency and background corrections. Neither C nor D is a measured helium crossing.",
+  "dpi": 310,
+  "files": {
+    "PHYS-F08.pdf": "9e8023ec1e90626f0883b8ee025cf6a6df3fafc8b7d239ae91c2284859cded88",
+    "PHYS-F08.png": "e0a24bdaa7f9d11b31a13a563df4a872de8c60c89876c194b95282a76c14c400",
+    "points.csv": "20e8c23f3e3fdb6e0b8f92fcbc56739f4eb00b0b585a6db008651eeac3f07a69"
+  },
+  "inputs": {
+    "counter": "9a778cc18124ecad8245dd71ee743c16044dc65c1c8c9e18181364d20dc4323e",
+    "gain": "979419fcb6bf327fa4a3eac2a32b55b2d6336eb19e791c24c47d222048d7de9b",
+    "interventions": "26292becbce5e906c09353056c69f287e41e00faf0687ec07fa838ab317a45eb",
+    "sine": "2de25e6a92b0efae41bca3fb080d16179b791a771059c2c7c2ecd4ad1b89fdf0"
+  }
+}

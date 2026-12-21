@@ -1,0 +1,91 @@
+\def\doctitle{Inverse entropy / Findings}
+\def\studytitle{Inference from constrained maximizers}
+\input{common.tex}
+\begin{document}
+\topic{01 / Research decision}{Which entropy rankings survive an inverse fit?}
+\lead{Even when two constrained distributions uniquely maximize the same entropy and all its sampled derivatives are known, the sign of their score difference can remain unknown. There is a sharp way to measure that uncertainty.}
+\sub{The result worth developing}
+For a scalar trace entropy $S_G(p)=\sum_i G(p_i)$ we bound curvature, fix its integral and set both endpoint values to zero. With the derivative fixed at every observed probability, the unknown increments of $G$ fill a box cut by one equation. Counting how many coordinates exceed each knot gives the exact ranking problem. A single contrast needs a sort. A simultaneous winner needs one joint optimization.
+\take{In a four-outcome example the full range is $[-1/512,1/512]$ with known slopes. With only the maximizing tables and their moments, it is $[-1/160,1/160]$. We give generators attaining both ends and a closed formula for inexact stationarity.}
+\sub{What this changes}
+\ver{An inverse fit supplies restrictions.}{For a second pair, imposing optimality forces a strict comparison even though neither table majorizes the other. At the opposite extreme, a candidate can defeat every rival separately and still lose every joint contest.}
+\ver{Extra data must be chosen for the question.}{In the example, observing a derivative in the widest gap buys nothing. A midpoint in one relevant gap reduces worst-case width by one eighth. An exactly calibrated contrast settles the sign directly.}
+\bad{Scope.}{These examples describe normalized, bounded-curvature trace generators. Neither Shannon's singular endpoint nor nonseparable entropy functionals are covered. Simulations with latent derivatives and simulations with supplied derivatives answer different questions.}
+\sub{Publication decision}
+Develop a methods paper for \textit{Physical Review E}. Lead with the sharp ranking and observation-design results. The finite interpolation inequalities and the distinction between pairwise and simultaneous possibility have precedents. Their application alone would be a weak novelty claim. Ask for an independent proof and priority check before submission. Helium is a stress test and can be removed without breaking the argument.
+\src{Investigator findings, 19 December 2026. Companion technical appendix A01--A11. All numerical claims are model calculations. No manuscript or external submission was prepared.}
+
+\topic{02 / Identification}{What information does a maximizer contain?}
+Suppose each observed table $p_s$ is feasible under unit mass and its own linear moments $F_s^\top p_s$. We ask whether it uniquely maximizes a common trace entropy. Its supporting gradient must equal a linear combination of the constraints on positive cells. At a genuine zero the one-sided derivative may be smaller. Structural zeros are removed before the question is posed.
+\[
+G(0)=G(1)=0,\qquad m\le -G''\le L,\quad \int_0^1-G''=1,\quad 0<m\le1\le L.
+\]
+Bounds hold almost everywhere. These assumptions fix a scale on which uncertainty can be compared. An arbitrary additive constant per cell does not cancel between tables of unequal lengths. A common linear term contributes the same amount to every probability vector.
+\sub{Four possible outcomes of the analysis}
+\tab{\begin{tabularx}{\linewidth}{@{}M{1.27in}LL@{}}\toprule
+Status&Required evidence&Interpretation\\\midrule
+Incompatible&Contradictory gradient requirements or an exact alternative&No ranking follows in this class.\\
+Forced order&A positive lower bound against each rival&Every explanation agrees.\\
+Ambiguous&Two admissible witnesses with opposite signs&Different explanations disagree.\\
+Unresolved&Bounds or computation leave a sign open&Improve the certificate before claiming exclusion.\\\bottomrule\end{tabularx}}
+\sub{What was already known}
+Zozor and Bercher describe order and equality conditions for inverse entropy. Taylor, Hendrickx and Glineur give smooth strongly convex interpolation. In preference learning, extreme ranking analysis already separates necessary and possible comparisons. We use all three ideas and make the endpoint coupling, trace counts and cost of missing derivative information explicit.
+\sub{A relevant qualification}
+A proposed general existence argument in the motivating preprint chooses an arbitrary vector in the feature span. A strictly decreasing derivative cannot interpolate arbitrary values. For the mean feature alone, a distribution with an interior hump is a counterexample. A separate uniqueness claim needs more than richness of the union of feature spaces. Appendix A01 checks the exact hypotheses and distinguishes these points from the numerical implementation.
+\take{Our main question starts after compatibility has been checked. What range of scores is attainable by one and the same admissible function?}
+
+\topic{03 / Exact witness}{Opposite rankings at fixed observed derivatives}
+\fig{MATH-F01}{A and B specify the two tables and the signed perturbation. C shows why derivative observations miss it. D separates the small witness from the sharp fixed-derivative endpoints.}
+Both problems use features $i,i^2$ on $i=0,1,2,3$. Each retains a one-dimensional feasible line. The tables $(13,11,7,1)/32$ and $(15,9,5,3)/32$ have the same mean and different second moments. The quadratic generator gives each score $171/512$.
+\sub{What the reversal proves}
+In each construction a single generator explains both tables. The curvature moves within probability gaps, leaving all observed gradients and the normalization unchanged. Strong concavity proves global uniqueness in both forward problems. Integrating with rational arithmetic gives the score difference exactly. The smaller witness moves two pairs of curvature cells. The extremizer uses every gap that contributes to the contrast.
+\ver{Stability.}{For paired coordinate perturbations bounded by $0.001$, all 100 sampled moment changes retained opposite signs after forward reoptimization. At $0.010$, only 42 did. The perturbed maximizing tables need no longer coincide across generators. Appendix A04 gives a smaller analytic neighborhood.}
+
+\topic{04 / What is observable}{A tail change and an interior change differ}
+\fig{MATH-F02}{The common tail translates both raw scores in the mean-only example. The anchored diagnostic eliminates that freedom. It still gives positive and negative contrasts for the four-outcome example.}
+\sub{Three estimands}
+One shared generator cancels the same unobserved upper extension in every comparison. Independent generators can choose their own offsets. Coupled generators sit between these cases only when the chosen penalty truly controls those offsets.
+At cap $0.4$, with observed curvature one and bounds $[0.5,1.5]$, the two initial scores $0.350$ and $0.366$ each have independent freedom of $\pm0.045$. Shared strict concavity protects the more even table by majorization.
+\sub{A positive identification result}
+For fixed slopes the remaining unknowns are increments across gaps. A contrast is constant if its coefficient is constant on all exchangeable gaps. For an explanation with uniformly interior curvature, this forces the same positive probabilities up to permutation. Exact equality of levels is demanding. Certifying their order requires only one side of the interval to stay away from zero.
+\rowref{Proof map}{A02, A03 and A06. Width and winner identity are different endpoints.}
+
+\topic{05 / Simultaneous inference}{A different witness for each rival is insufficient}
+\fig{MATH-F03}{S has positive pairwise margins but a negative joint margin. Panel D shows a separate positive result. Moment constraints protect a ranking that curvature and majorization alone leave open.}
+\sub{The common-witness test}
+Write $C_s$ for the cumulative count row and $v$ for the admissible gap increments. A candidate $j$ wins strictly precisely when the best value of $\min_{k\ne j}(C_j-C_k)v$ is positive. A mixture of rival constraints gives a checkable upper bound. On the three-table example the joint margin for S is $-0.000075$. Four of six strict orders are possible. A direct concavity inequality also excludes S without a numerical solver.
+\sub{A comparison protected by the observed moments}
+For $(1,2,3,10)/16$ versus $(1,1,5,9)/16$, partial sums cross. Without stationarity a positive contrast of $1/512$ is possible. Once each table must be optimal with its prescribed feature, the upper bound is $-83/13824$. The features in this example were constructed for the proof. No claim of a typical physical feature set follows.
+\rowref{Evidence}{Rational support certificate, all six permutations and mixture weights in A05.}
+
+\topic{06 / Tests}{How much do the modeling assumptions matter?}
+\fig{MATH-F04}{The widths in A use the full shared class. B restricts the path to mixtures of two explicit tails. C supplies the true derivatives. D holds the generating rule fixed and re-estimates the top from counts.}
+\sub{The effect of relaxing compatibility}
+For the benchmark the half-width with absolute gradient residual $\eps$ is
+\[
+\frac{8-10b^2}{1024},\qquad b=\max\{0,(4-256\eps)/10\}.
+\]
+It starts at $1/160$ and saturates at $1/128$. In this case a precise stationarity test still leaves substantial score uncertainty. In a separate coupled-tail experiment a squared derivative budget of $0.00059733$ is just sufficient for a tie. Centering derivatives on the observed domain makes this particular path invisible.
+\sub{The finite tests}
+Across 120 small systems the greedy and LP calculations agreed on \nPair{} contrasts. In the larger experiment \nUnique{} of 360 paths had a single numerical winner when the derivatives were supplied. The result concerns the deliberately generated paths. Smooth, nearly uniform paths with a clear optimum are favorable for identification. The count experiment uses a different, previously unused family.
+\rowref{Failures retained}{A08--A09 give the initial solver failures, new conditioning, rank bounds and noise assumptions.}
+
+\topic{07 / Experimental design}{Where should the next observation be made?}
+\fig{MATH-F05}{The derivative probes split gaps rather than directly observing score. The graph comparison measures removable capacity. Perturbations redraw moments and solve both forward problems.}
+\sub{A minimax choice for a stated oracle}
+If the curvature interval is symmetric about one, the original slopes are quadratic, and unused slack can absorb the endpoint equation, a single slope query should bisect a gap maximizing $|C_{si}-C_{ti}|h_i^2$. Its worst response is consistent with the original quadratic slope. Four such queries halve the benchmark width. Probing the longest gap leaves it intact.
+\sub{An additional optimizer may carry no useful information}
+A uniform four-cell optimizer at the central mean is shared by all strictly concave trace entropies. Observing it costs an experiment but excludes no member of the model. A direct score contrast would be decisive only with a trustworthy common calibration. Treating it as free would assume the very information at issue.
+\ver{Practical implication.}{Before collecting new tables, evaluate which probability gaps a proposed constraint can actually interrogate. A derivative is a mathematical oracle here. A physical measurement would require its own forward calibration.}
+\ver{What resolution buys.}{If every knot derivative including the endpoints is measured within $\eps$ and the largest gap is $h$, the width of any shared score difference is at most $4\eps+(L-m)h/2$. Each coefficient is sharp separately as dimension grows.}
+\rowref{Proof and limitations}{A06, A07b and A09. The graph criterion ranks a relaxed capacity. F07 in the appendix illustrates the two error terms.}
+
+\topic{08 / Application and decision}{What the helium archive can support}
+\fig{MATH-F06}{These are stored RBF solutions and continuations. The residual study uses a new curvature scale. It does not recalibrate a thermodynamic entropy.}
+\sub{A deliberately difficult application}
+The earlier 516 exact alternatives concern specific represented targets and features. In the seven-pair case the elementary TV floor is \minTv\%, well below an achieved error around 1.421\%. The obstruction alone cannot explain that gap. Replacing the targets by unit copies of the stored maximizers still leaves positive estimated stationarity errors in the new class.
+A continuation moving the peak to 0.90 K lowers the trajectory cost by \rawLoss\% relative to the archived path. It costs $8.723\times10^{-6}$ more than the enlarged-family minimum. The broader class and the old finite library give different answers.
+\sub{Selection for a possible submission}
+Lead with F01, F03 and F05. The strongest potential contribution is the combination of a sharp inverse contrast, explicit joint exclusion and a probe whose value can be computed exactly. Keep helium and noise as limitations. The strongest objection is that the ingredients are known interpolation and preference theory. A specialist comparison of the resulting theorems should precede drafting.
+\src{Proofs, claim register, numerical checks and literature are in the accompanying technical appendix and the mathematics study directory.}
+\end{document}

@@ -1,0 +1,8 @@
+{
+  "caption": "A shows the low-probability segment of the normalized witnesses. B uses all accepted competitors, inward TV radii and peak minus rival. C and D show the average weighted hinge at outward radii on a plotting grid of 0.00025 in probability. Labels use the rational area calculation at every knot. A negative bound excludes tied peaks. The 90% comparison uses two different splines.",
+  "figure": "MATH-P6-F03",
+  "inputs": "results/{conflict_curves,conflicts,path_checks}.csv and curvature.json",
+  "points": 497,
+  "script": "src/figures6.py",
+  "title": "An exclusion for a shared rule"
+}

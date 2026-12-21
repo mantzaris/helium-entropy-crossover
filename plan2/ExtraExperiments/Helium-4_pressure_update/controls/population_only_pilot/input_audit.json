@@ -1,0 +1,30 @@
+{
+  "formula": "p_test(E,T) = w(T) p_ph(E,T_ref) + (1-w(T)) p_rm(E,T_ref)",
+  "scope": "Synthetic weight-only control. Conditional shapes, full DOS, and bookkeeping total count frozen at reference T. Only actual population weights vary. Not an equilibrium population prediction.",
+  "training": "Fresh shared RBF library for each case on 21 temperatures; fixed within that case thereafter.",
+  "anchors": [
+    {
+      "case": "fixed_060",
+      "reference_T_K": 0.6,
+      "phonon_fraction": 0.9921253874640841,
+      "roton_maxon_fraction": 0.007874612535915926
+    },
+    {
+      "case": "fixed_070",
+      "reference_T_K": 0.7,
+      "phonon_fraction": 0.9593472501160778,
+      "roton_maxon_fraction": 0.0406527498839222
+    },
+    {
+      "case": "fixed_080",
+      "reference_T_K": 0.8,
+      "phonon_fraction": 0.8744178334799939,
+      "roton_maxon_fraction": 0.1255821665200061
+    }
+  ],
+  "source_sha256": {
+    "all.npz": "451fc6a0be2348675fe4fefd3ef23426db0ef0094f6bd8d48b4d26f51d8a8adf",
+    "phonon.npz": "bbacf2e78494b5e1e4a7ee1afb57c2a02c9a65d35c0a7134dbcf42d06d861454",
+    "roton_maxon.npz": "6ed8465fe442ac012c9893e57874ac454fa4e11156c52534b591016c7539c32a"
+  }
+}

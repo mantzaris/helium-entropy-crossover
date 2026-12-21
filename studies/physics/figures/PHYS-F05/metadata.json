@@ -1,0 +1,14 @@
+{
+  "caption": "Predictions use local geometry alone. Widths are 2, 4 and 16 in units of 1/256 K. The 10 mK criterion applies to the median across pressures. D evaluates one forecast against alternative native-window roots. All eleven pressures were previously seen. The external reconstruction is analyzed separately in F06.",
+  "dpi": 310,
+  "files": {
+    "PHYS-F05.pdf": "ce443745b72aa23148995efcebcb084bbedacb5c6528561739578d4639664b90",
+    "PHYS-F05.png": "f7bb3a1f5d3defd4973300901946cc1929ca8a08c11dc245ff1b1d1005ca6ce3",
+    "points.csv": "f1b448bf13146e4180f49d489943a5275d8b077a1a43d6928b10c4268cb38130"
+  },
+  "inputs": {
+    "interpolants": "c6eb23b6d22c23bc44df045595cf45fc2380fcf0150177c9485a306a5c59f323",
+    "pressure": "e2f08f13ba882742a3bf853c19f61d4a3fb721dd10f6d0d04bedfe9783a3119e",
+    "roots": "b331d51e5935ff8d35b49cf21e6626cb100acc2f7f1f88e2d105b51d8f713b93"
+  }
+}

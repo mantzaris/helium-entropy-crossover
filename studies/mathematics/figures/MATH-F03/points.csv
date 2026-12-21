@@ -1,0 +1,18 @@
+panel,series,x,y,x_label,y_label
+A,A,0.945,4.375,Rival,Maximum advantage × 10⁴
+A,A,1.945,6.25,Rival,Maximum advantage × 10⁴
+A,S,0.0,2.374999999999,Rival,Maximum advantage × 10⁴
+A,S,2.0,2.374999999999,Rival,Maximum advantage × 10⁴
+A,B,0.055,6.249999999999001,Rival,Maximum advantage × 10⁴
+A,B,1.055,4.375,Rival,Maximum advantage × 10⁴
+B,margin,0.0,4.375,Candidate,Joint margin × 10⁴
+B,margin,1.0,-0.7500000000000648,Candidate,Joint margin × 10⁴
+B,margin,2.0,4.375,Candidate,Joint margin × 10⁴
+C,permutations,0.0,2.374999999999,Best to worst,Order margin × 10⁴
+C,permutations,1.0,0.8333333333333717,Best to worst,Order margin × 10⁴
+C,permutations,2.0,-0.5000000000000491,Best to worst,Order margin × 10⁴
+C,permutations,3.0,-0.5000000000000491,Best to worst,Order margin × 10⁴
+C,permutations,4.0,0.8333333333333803,Best to worst,Order margin × 10⁴
+C,permutations,5.0,2.374999999999,Best to worst,Order margin × 10⁴
+D,bounds,0.0,1.953125,Additional information,Upper contrast × 10³
+D,bounds,1.0,-6.0040509259259,Additional information,Upper contrast × 10³

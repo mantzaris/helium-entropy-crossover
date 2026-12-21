@@ -1,0 +1,32 @@
+panel,series,x,y,x_label,y_label
+A,Exact KKT,1000,0.0,Draws per state,Accepted out of 100
+A,Exact KKT,10000,0.0,Draws per state,Accepted out of 100
+A,Exact KKT,100000,0.0,Draws per state,Accepted out of 100
+A,Residual ≤ 0.003,1000,0.0,Draws per state,Accepted out of 100
+A,Residual ≤ 0.003,10000,58.0,Draws per state,Accepted out of 100
+A,Residual ≤ 0.003,100000,100.0,Draws per state,Accepted out of 100
+B,Planted score hits,1000,29.0,Draws per state,Systems out of 100
+B,Planted score hits,10000,67.0,Draws per state,Systems out of 100
+B,Planted score hits,100000,89.0,Draws per state,Systems out of 100
+B,F unique top,1000,0.0,Draws per state,Systems out of 100
+B,F unique top,10000,50.0,Draws per state,Systems out of 100
+B,F unique top,100000,77.0,Draws per state,Systems out of 100
+C,Attained,0,12.4999999543615,Additional states,Score width × 10³
+C,Attained,1,12.499999974407201,Additional states,Score width × 10³
+C,Attained,2,11.7187499906949,Additional states,Score width × 10³
+C,Attained,3,3.9062498907862,Additional states,Score width × 10³
+C,Attained,4,3.0517578054337,Additional states,Score width × 10³
+C,Attained,5,3.0517578100398,Additional states,Score width × 10³
+C,Attained,6,2.9296874876936,Additional states,Score width × 10³
+C,Outer bound,0,12.500000011998099,Additional states,Score width × 10³
+C,Outer bound,1,12.500000010267499,Additional states,Score width × 10³
+C,Outer bound,2,11.7187500052113,Additional states,Score width × 10³
+C,Outer bound,3,3.9062500296449003,Additional states,Score width × 10³
+C,Outer bound,4,3.0517578146247,Additional states,Score width × 10³
+C,Outer bound,5,3.0517578132818,Additional states,Score width × 10³
+C,Outer bound,6,2.9296875041287,Additional states,Score width × 10³
+D,Targeted,0,33.0,Slope observations,Possible leaders across 30 graphs
+D,Targeted,1,33.0,Slope observations,Possible leaders across 30 graphs
+D,Targeted,2,30.0,Slope observations,Possible leaders across 30 graphs
+D,Targeted,3,30.0,Slope observations,Possible leaders across 30 graphs
+D,Targeted,4,30.0,Slope observations,Possible leaders across 30 graphs

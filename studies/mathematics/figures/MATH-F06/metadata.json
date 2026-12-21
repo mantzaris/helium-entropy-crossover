@@ -1,0 +1,14 @@
+{
+  "caption": "The penalty below the cap is part of the original cost. A different continuation family gives the lower baseline. Panel D uses self moments and unit-normalized copies of the stored solutions. Solver estimates do not imply compatibility with the archived generator family.",
+  "dpi": 310,
+  "files": {
+    "MATH-F06.pdf": "c6d2888d3236bf43f45b016383289b3ae707e5979625abc0336b74629f5b4944",
+    "MATH-F06.png": "067bdc9051ef511eed4f356b4eaf708346aabbed7a1bacbaf008f9a2c7d7d12d",
+    "points.csv": "416e6d9ebb493cc5b3946e8617857b4085c1c37bb462eb49bd10a004f4ce9e3e"
+  },
+  "inputs": {
+    "archived": "264db36ba8a5894da4deb3f4e8dbbdf2af376adbf6eee69d9d3f55f775927bdb",
+    "audit": "0b825639230bc064345b290d7553cb254f8b360cef1283cbdae7278e5eb0cb72",
+    "helium": "08b2d81fc66cf953d86901dcadeaebacc10f95b081533b5e88a031b1c2e1c629"
+  }
+}

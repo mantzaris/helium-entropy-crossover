@@ -1,0 +1,277 @@
+panel,series,x,y,x_label,y_label
+A,Optimal,0.0,3.90625,Number of added probes,Score width × 10³
+A,Optimal,1.0,3.41796875,Number of added probes,Score width × 10³
+A,Optimal,2.0,2.9296875,Number of added probes,Score width × 10³
+A,Optimal,3.0,2.44140625,Number of added probes,Score width × 10³
+A,Optimal,4.0,1.953125,Number of added probes,Score width × 10³
+A,Optimal,5.0,1.7903645833333002,Number of added probes,Score width × 10³
+A,Optimal,6.0,1.6276041666666,Number of added probes,Score width × 10³
+A,Optimal,7.0,1.4648437499999,Number of added probes,Score width × 10³
+A,Optimal,8.0,1.3020833333333002,Number of added probes,Score width × 10³
+A,Optimal,9.0,1.2207031249999,Number of added probes,Score width × 10³
+A,Optimal,10.0,1.1393229166666,Number of added probes,Score width × 10³
+A,Optimal,11.0,1.0579427083333002,Number of added probes,Score width × 10³
+A,Optimal,12.0,0.9765625,Number of added probes,Score width × 10³
+A,Optimal,13.0,0.9277343749999,Number of added probes,Score width × 10³
+A,Optimal,14.0,0.8789062499999,Number of added probes,Score width × 10³
+A,Optimal,15.0,0.8300781249999,Number of added probes,Score width × 10³
+A,Optimal,16.0,0.7812499999999,Number of added probes,Score width × 10³
+A,Greedy,0.0,3.90625,Number of added probes,Score width × 10³
+A,Greedy,1.0,3.41796875,Number of added probes,Score width × 10³
+A,Greedy,2.0,2.9296875,Number of added probes,Score width × 10³
+A,Greedy,3.0,2.44140625,Number of added probes,Score width × 10³
+A,Greedy,4.0,1.953125,Number of added probes,Score width × 10³
+A,Greedy,5.0,1.8310546875,Number of added probes,Score width × 10³
+A,Greedy,6.0,1.708984375,Number of added probes,Score width × 10³
+A,Greedy,7.0,1.5869140625,Number of added probes,Score width × 10³
+A,Greedy,8.0,1.46484375,Number of added probes,Score width × 10³
+A,Greedy,9.0,1.3427734375,Number of added probes,Score width × 10³
+A,Greedy,10.0,1.220703125,Number of added probes,Score width × 10³
+A,Greedy,11.0,1.0986328125,Number of added probes,Score width × 10³
+A,Greedy,12.0,0.9765625,Number of added probes,Score width × 10³
+A,Greedy,13.0,0.946044921875,Number of added probes,Score width × 10³
+A,Greedy,14.0,0.91552734375,Number of added probes,Score width × 10³
+A,Greedy,15.0,0.885009765625,Number of added probes,Score width × 10³
+A,Greedy,16.0,0.8544921875,Number of added probes,Score width × 10³
+A,Uniform,0.0,3.90625,Number of added probes,Score width × 10³
+A,Uniform,1.0,3.90625,Number of added probes,Score width × 10³
+A,Uniform,2.0,3.6349826388888,Number of added probes,Score width × 10³
+A,Uniform,3.0,3.90625,Number of added probes,Score width × 10³
+A,Uniform,4.0,3.49609375,Number of added probes,Score width × 10³
+A,Uniform,5.0,3.3637152777777,Number of added probes,Score width × 10³
+A,Uniform,6.0,3.3282844387755,Number of added probes,Score width × 10³
+A,Uniform,7.0,3.90625,Number of added probes,Score width × 10³
+A,Uniform,8.0,3.1708140432098,Number of added probes,Score width × 10³
+A,Uniform,9.0,3.0859375,Number of added probes,Score width × 10³
+A,Uniform,10.0,3.0063597623966,Number of added probes,Score width × 10³
+A,Uniform,11.0,2.8211805555555,Number of added probes,Score width × 10³
+A,Uniform,12.0,2.8458995931952,Number of added probes,Score width × 10³
+A,Uniform,13.0,2.750318877551,Number of added probes,Score width × 10³
+A,Uniform,14.0,2.6822916666666,Number of added probes,Score width × 10³
+A,Uniform,15.0,1.953125,Number of added probes,Score width × 10³
+A,Uniform,16.0,2.5208153114186,Number of added probes,Score width × 10³
+A,Widest,0.0,3.90625,Number of added probes,Score width × 10³
+A,Widest,1.0,3.90625,Number of added probes,Score width × 10³
+A,Widest,2.0,3.90625,Number of added probes,Score width × 10³
+A,Widest,3.0,3.90625,Number of added probes,Score width × 10³
+A,Widest,4.0,3.90625,Number of added probes,Score width × 10³
+A,Widest,5.0,3.90625,Number of added probes,Score width × 10³
+A,Widest,6.0,3.90625,Number of added probes,Score width × 10³
+A,Widest,7.0,3.90625,Number of added probes,Score width × 10³
+A,Widest,8.0,3.90625,Number of added probes,Score width × 10³
+A,Widest,9.0,3.90625,Number of added probes,Score width × 10³
+A,Widest,10.0,3.90625,Number of added probes,Score width × 10³
+A,Widest,11.0,3.90625,Number of added probes,Score width × 10³
+A,Widest,12.0,3.90625,Number of added probes,Score width × 10³
+A,Widest,13.0,3.90625,Number of added probes,Score width × 10³
+A,Widest,14.0,3.90625,Number of added probes,Score width × 10³
+A,Widest,15.0,3.90625,Number of added probes,Score width × 10³
+A,Widest,16.0,3.41796875,Number of added probes,Score width × 10³
+B,±0.0,0.0,0.0,Fraction of gap traversed,Width removed × 10⁴
+B,±0.0,0.05,0.9277343749999888,Fraction of gap traversed,Width removed × 10⁴
+B,±0.0,0.1,1.7578124999990001,Fraction of gap traversed,Width removed × 10⁴
+B,±0.0,0.15,2.490234375,Fraction of gap traversed,Width removed × 10⁴
+B,±0.0,0.2,3.125,Fraction of gap traversed,Width removed × 10⁴
+B,±0.0,0.25,3.662109375,Fraction of gap traversed,Width removed × 10⁴
+B,±0.0,0.3,4.101562499999,Fraction of gap traversed,Width removed × 10⁴
+B,±0.0,0.35,4.443359374999,Fraction of gap traversed,Width removed × 10⁴
+B,±0.0,0.4,4.6875,Fraction of gap traversed,Width removed × 10⁴
+B,±0.0,0.45,4.833984375,Fraction of gap traversed,Width removed × 10⁴
+B,±0.0,0.5,4.8828125,Fraction of gap traversed,Width removed × 10⁴
+B,±0.0,0.55,4.833984375,Fraction of gap traversed,Width removed × 10⁴
+B,±0.0,0.6000000000000001,4.6875,Fraction of gap traversed,Width removed × 10⁴
+B,±0.0,0.65,4.443359374999,Fraction of gap traversed,Width removed × 10⁴
+B,±0.0,0.7000000000000001,4.101562499999,Fraction of gap traversed,Width removed × 10⁴
+B,±0.0,0.75,3.662109375,Fraction of gap traversed,Width removed × 10⁴
+B,±0.0,0.8,3.125,Fraction of gap traversed,Width removed × 10⁴
+B,±0.0,0.8500000000000001,2.490234374999,Fraction of gap traversed,Width removed × 10⁴
+B,±0.0,0.9,1.7578124999990001,Fraction of gap traversed,Width removed × 10⁴
+B,±0.0,0.95,0.9277343749999543,Fraction of gap traversed,Width removed × 10⁴
+B,±0.0,1.0,0.0,Fraction of gap traversed,Width removed × 10⁴
+B,_outer0.0,0.0,0.0,Fraction of gap traversed,Width removed × 10⁴
+B,_outer0.0,0.05,0.9277343750000019,Fraction of gap traversed,Width removed × 10⁴
+B,_outer0.0,0.1,1.7578125000000016,Fraction of gap traversed,Width removed × 10⁴
+B,_outer0.0,0.15,2.490234375001001,Fraction of gap traversed,Width removed × 10⁴
+B,_outer0.0,0.2,3.125000000001,Fraction of gap traversed,Width removed × 10⁴
+B,_outer0.0,0.25,3.662109375,Fraction of gap traversed,Width removed × 10⁴
+B,_outer0.0,0.3,4.101562499999999,Fraction of gap traversed,Width removed × 10⁴
+B,_outer0.0,0.35,4.443359375000001,Fraction of gap traversed,Width removed × 10⁴
+B,_outer0.0,0.4,4.687500000001002,Fraction of gap traversed,Width removed × 10⁴
+B,_outer0.0,0.45,4.833984375000998,Fraction of gap traversed,Width removed × 10⁴
+B,_outer0.0,0.5,4.8828125,Fraction of gap traversed,Width removed × 10⁴
+B,_outer0.0,0.55,4.833984375000998,Fraction of gap traversed,Width removed × 10⁴
+B,_outer0.0,0.6000000000000001,4.687500000001002,Fraction of gap traversed,Width removed × 10⁴
+B,_outer0.0,0.65,4.443359375000001,Fraction of gap traversed,Width removed × 10⁴
+B,_outer0.0,0.7000000000000001,4.101562499999999,Fraction of gap traversed,Width removed × 10⁴
+B,_outer0.0,0.75,3.662109375,Fraction of gap traversed,Width removed × 10⁴
+B,_outer0.0,0.8,3.125000000001,Fraction of gap traversed,Width removed × 10⁴
+B,_outer0.0,0.8500000000000001,2.490234374999999,Fraction of gap traversed,Width removed × 10⁴
+B,_outer0.0,0.9,1.7578125000000016,Fraction of gap traversed,Width removed × 10⁴
+B,_outer0.0,0.95,0.9277343750000019,Fraction of gap traversed,Width removed × 10⁴
+B,_outer0.0,1.0,0.0,Fraction of gap traversed,Width removed × 10⁴
+B,±0.002,0.0,0.0,Fraction of gap traversed,Width removed × 10⁴
+B,±0.002,0.05,0.01424153645845916,Fraction of gap traversed,Width removed × 10⁴
+B,±0.002,0.1,0.5948350694440219,Fraction of gap traversed,Width removed × 10⁴
+B,±0.002,0.15,1.3246663411450001,Fraction of gap traversed,Width removed × 10⁴
+B,±0.002,0.2,1.9570312499990001,Fraction of gap traversed,Width removed × 10⁴
+B,±0.002,0.25,2.493286132811,Fraction of gap traversed,Width removed × 10⁴
+B,±0.002,0.3,2.9359809027769996,Fraction of gap traversed,Width removed × 10⁴
+B,±0.002,0.35,3.278917100694,Fraction of gap traversed,Width removed × 10⁴
+B,±0.002,0.4,3.5232204861109997,Fraction of gap traversed,Width removed × 10⁴
+B,±0.002,0.45,3.671739366319,Fraction of gap traversed,Width removed × 10⁴
+B,±0.002,0.5,3.721245659722,Fraction of gap traversed,Width removed × 10⁴
+B,±0.002,0.55,3.671739366319,Fraction of gap traversed,Width removed × 10⁴
+B,±0.002,0.6000000000000001,3.5232204861109997,Fraction of gap traversed,Width removed × 10⁴
+B,±0.002,0.65,3.278917100694,Fraction of gap traversed,Width removed × 10⁴
+B,±0.002,0.7000000000000001,2.9359809027769996,Fraction of gap traversed,Width removed × 10⁴
+B,±0.002,0.75,2.493286132811,Fraction of gap traversed,Width removed × 10⁴
+B,±0.002,0.8,1.9570312499990001,Fraction of gap traversed,Width removed × 10⁴
+B,±0.002,0.8500000000000001,1.3246663411450001,Fraction of gap traversed,Width removed × 10⁴
+B,±0.002,0.9,0.5948350694440219,Fraction of gap traversed,Width removed × 10⁴
+B,±0.002,0.95,0.01424153645845916,Fraction of gap traversed,Width removed × 10⁴
+B,±0.002,1.0,0.0,Fraction of gap traversed,Width removed × 10⁴
+B,_outer0.002,0.0,0.0,Fraction of gap traversed,Width removed × 10⁴
+B,_outer0.002,0.05,-0.0519646538619991,Fraction of gap traversed,Width removed × 10⁴
+B,_outer0.002,0.1,0.5300699869800014,Fraction of gap traversed,Width removed × 10⁴
+B,_outer0.002,0.15,1.261172824436,Fraction of gap traversed,Width removed × 10⁴
+B,_outer0.002,0.2,1.8946397569449998,Fraction of gap traversed,Width removed × 10⁴
+B,_outer0.002,0.25,2.4318271213109997,Fraction of gap traversed,Width removed × 10⁴
+B,_outer0.002,0.3,2.87528483073,Fraction of gap traversed,Width removed × 10⁴
+B,_outer0.002,0.35,3.218814425998999,Fraction of gap traversed,Width removed × 10⁴
+B,_outer0.002,0.4,3.463541666667001,Fraction of gap traversed,Width removed × 10⁴
+B,_outer0.002,0.45,3.612314860026002,Fraction of gap traversed,Width removed × 10⁴
+B,_outer0.002,0.5,3.6619059244800014,Fraction of gap traversed,Width removed × 10⁴
+B,_outer0.002,0.55,3.612314860026002,Fraction of gap traversed,Width removed × 10⁴
+B,_outer0.002,0.6000000000000001,3.463541666667001,Fraction of gap traversed,Width removed × 10⁴
+B,_outer0.002,0.65,3.218814425998999,Fraction of gap traversed,Width removed × 10⁴
+B,_outer0.002,0.7000000000000001,2.87528483073,Fraction of gap traversed,Width removed × 10⁴
+B,_outer0.002,0.75,2.4318271213109997,Fraction of gap traversed,Width removed × 10⁴
+B,_outer0.002,0.8,1.8946397569449998,Fraction of gap traversed,Width removed × 10⁴
+B,_outer0.002,0.8500000000000001,1.261172824436,Fraction of gap traversed,Width removed × 10⁴
+B,_outer0.002,0.9,0.5300699869800014,Fraction of gap traversed,Width removed × 10⁴
+B,_outer0.002,0.95,-0.0519646538619991,Fraction of gap traversed,Width removed × 10⁴
+B,_outer0.002,1.0,0.0,Fraction of gap traversed,Width removed × 10⁴
+B,±0.02,0.0,0.0,Fraction of gap traversed,Width removed × 10⁴
+B,±0.02,0.05,0.01424153645845916,Fraction of gap traversed,Width removed × 10⁴
+B,±0.02,0.1,0.012207031250266454,Fraction of gap traversed,Width removed × 10⁴
+B,±0.02,0.15,0.0050862630207593185,Fraction of gap traversed,Width removed × 10⁴
+B,±0.02,0.2,0.0,Fraction of gap traversed,Width removed × 10⁴
+B,±0.02,0.25,0.0,Fraction of gap traversed,Width removed × 10⁴
+B,±0.02,0.3,0.00406901041638541,Fraction of gap traversed,Width removed × 10⁴
+B,±0.02,0.35,0.007120768229507135,Fraction of gap traversed,Width removed × 10⁴
+B,±0.02,0.4,0.0,Fraction of gap traversed,Width removed × 10⁴
+B,±0.02,0.45,0.0030517578125666134,Fraction of gap traversed,Width removed × 10⁴
+B,±0.02,0.5,0.0,Fraction of gap traversed,Width removed × 10⁴
+B,±0.02,0.55,0.0030517578125666134,Fraction of gap traversed,Width removed × 10⁴
+B,±0.02,0.6000000000000001,0.0,Fraction of gap traversed,Width removed × 10⁴
+B,±0.02,0.65,0.007120768229507135,Fraction of gap traversed,Width removed × 10⁴
+B,±0.02,0.7000000000000001,0.00406901041638541,Fraction of gap traversed,Width removed × 10⁴
+B,±0.02,0.75,0.0,Fraction of gap traversed,Width removed × 10⁴
+B,±0.02,0.8,0.0,Fraction of gap traversed,Width removed × 10⁴
+B,±0.02,0.8500000000000001,0.0050862630207593185,Fraction of gap traversed,Width removed × 10⁴
+B,±0.02,0.9,0.012207031250266454,Fraction of gap traversed,Width removed × 10⁴
+B,±0.02,0.95,0.01424153645845916,Fraction of gap traversed,Width removed × 10⁴
+B,±0.02,1.0,0.0,Fraction of gap traversed,Width removed × 10⁴
+B,_outer0.02,0.0,0.0,Fraction of gap traversed,Width removed × 10⁴
+B,_outer0.02,0.05,-0.0519646538619991,Fraction of gap traversed,Width removed × 10⁴
+B,_outer0.02,0.1,-0.05255805121499868,Fraction of gap traversed,Width removed × 10⁴
+B,_outer0.02,0.15,-0.058407253689003735,Fraction of gap traversed,Width removed × 10⁴
+B,_outer0.02,0.2,-0.06239149305500152,Fraction of gap traversed,Width removed × 10⁴
+B,_outer0.02,0.25,-0.06145901150099789,Fraction of gap traversed,Width removed × 10⁴
+B,_outer0.02,0.3,-0.05662706163100245,Fraction of gap traversed,Width removed × 10⁴
+B,_outer0.02,0.35,-0.052981906466997505,Fraction of gap traversed,Width removed × 10⁴
+B,_outer0.02,0.4,-0.059678819444002745,Fraction of gap traversed,Width removed × 10⁴
+B,_outer0.02,0.45,-0.05637274847999571,Fraction of gap traversed,Width removed × 10⁴
+B,_outer0.02,0.5,-0.059339735242998695,Fraction of gap traversed,Width removed × 10⁴
+B,_outer0.02,0.55,-0.05637274847999571,Fraction of gap traversed,Width removed × 10⁴
+B,_outer0.02,0.6000000000000001,-0.059678819444002745,Fraction of gap traversed,Width removed × 10⁴
+B,_outer0.02,0.65,-0.052981906466997505,Fraction of gap traversed,Width removed × 10⁴
+B,_outer0.02,0.7000000000000001,-0.05662706163199992,Fraction of gap traversed,Width removed × 10⁴
+B,_outer0.02,0.75,-0.06145901150099789,Fraction of gap traversed,Width removed × 10⁴
+B,_outer0.02,0.8,-0.06239149305500152,Fraction of gap traversed,Width removed × 10⁴
+B,_outer0.02,0.8500000000000001,-0.058407253689003735,Fraction of gap traversed,Width removed × 10⁴
+B,_outer0.02,0.9,-0.05255805121499868,Fraction of gap traversed,Width removed × 10⁴
+B,_outer0.02,0.95,-0.0519646538619991,Fraction of gap traversed,Width removed × 10⁴
+B,_outer0.02,1.0,0.0,Fraction of gap traversed,Width removed × 10⁴
+C,4ε/h = 0,5.0,0.9375,Refinement exponent j,Diameter / upper bound
+C,4ε/h = 0,6.0,0.96875,Refinement exponent j,Diameter / upper bound
+C,4ε/h = 0,7.0,0.984375,Refinement exponent j,Diameter / upper bound
+C,4ε/h = 0,8.0,0.9921875,Refinement exponent j,Diameter / upper bound
+C,4ε/h = 0,9.0,0.99609375,Refinement exponent j,Diameter / upper bound
+C,4ε/h = 0,10.0,0.998046875,Refinement exponent j,Diameter / upper bound
+C,4ε/h = 0,11.0,0.9990234375,Refinement exponent j,Diameter / upper bound
+C,4ε/h = 0,12.0,0.99951171875,Refinement exponent j,Diameter / upper bound
+C,4ε/h = 0,13.0,0.999755859375,Refinement exponent j,Diameter / upper bound
+C,4ε/h = 0,14.0,0.9998779296875,Refinement exponent j,Diameter / upper bound
+C,4ε/h = 0,15.0,0.99993896484375,Refinement exponent j,Diameter / upper bound
+C,4ε/h = 0,16.0,0.999969482421875,Refinement exponent j,Diameter / upper bound
+C,4ε/h = 0,17.0,0.9999847412109376,Refinement exponent j,Diameter / upper bound
+C,4ε/h = 0,18.0,0.9999923706054688,Refinement exponent j,Diameter / upper bound
+C,4ε/h = 0,19.0,0.9999961853027344,Refinement exponent j,Diameter / upper bound
+C,4ε/h = 0,20.0,0.9999980926513672,Refinement exponent j,Diameter / upper bound
+C,4ε/h = 0,21.0,0.9999990463256836,Refinement exponent j,Diameter / upper bound
+C,4ε/h = 0,22.0,0.9999995231628418,Refinement exponent j,Diameter / upper bound
+C,4ε/h = 0,23.0,0.9999997615814208,Refinement exponent j,Diameter / upper bound
+C,4ε/h = 0,24.0,0.9999998807907104,Refinement exponent j,Diameter / upper bound
+C,4ε/h = 0,25.0,0.9999999403953552,Refinement exponent j,Diameter / upper bound
+C,4ε/h = 0,26.0,0.9999999701976776,Refinement exponent j,Diameter / upper bound
+C,4ε/h = 0,27.0,0.9999999850988388,Refinement exponent j,Diameter / upper bound
+C,4ε/h = 0,28.0,0.9999999925494194,Refinement exponent j,Diameter / upper bound
+C,4ε/h = 0,29.0,0.9999999962747096,Refinement exponent j,Diameter / upper bound
+C,4ε/h = 2,5.0,0.875,Refinement exponent j,Diameter / upper bound
+C,4ε/h = 2,6.0,0.9375,Refinement exponent j,Diameter / upper bound
+C,4ε/h = 2,7.0,0.96875,Refinement exponent j,Diameter / upper bound
+C,4ε/h = 2,8.0,0.984375,Refinement exponent j,Diameter / upper bound
+C,4ε/h = 2,9.0,0.9921875,Refinement exponent j,Diameter / upper bound
+C,4ε/h = 2,10.0,0.99609375,Refinement exponent j,Diameter / upper bound
+C,4ε/h = 2,11.0,0.998046875,Refinement exponent j,Diameter / upper bound
+C,4ε/h = 2,12.0,0.9990234375,Refinement exponent j,Diameter / upper bound
+C,4ε/h = 2,13.0,0.99951171875,Refinement exponent j,Diameter / upper bound
+C,4ε/h = 2,14.0,0.999755859375,Refinement exponent j,Diameter / upper bound
+C,4ε/h = 2,15.0,0.9998779296875,Refinement exponent j,Diameter / upper bound
+C,4ε/h = 2,16.0,0.99993896484375,Refinement exponent j,Diameter / upper bound
+C,4ε/h = 2,17.0,0.999969482421875,Refinement exponent j,Diameter / upper bound
+C,4ε/h = 2,18.0,0.9999847412109376,Refinement exponent j,Diameter / upper bound
+C,4ε/h = 2,19.0,0.9999923706054688,Refinement exponent j,Diameter / upper bound
+C,4ε/h = 2,20.0,0.9999961853027344,Refinement exponent j,Diameter / upper bound
+C,4ε/h = 2,21.0,0.9999980926513672,Refinement exponent j,Diameter / upper bound
+C,4ε/h = 2,22.0,0.9999990463256836,Refinement exponent j,Diameter / upper bound
+C,4ε/h = 2,23.0,0.9999995231628418,Refinement exponent j,Diameter / upper bound
+C,4ε/h = 2,24.0,0.9999997615814208,Refinement exponent j,Diameter / upper bound
+C,4ε/h = 2,25.0,0.9999998807907104,Refinement exponent j,Diameter / upper bound
+C,4ε/h = 2,26.0,0.9999999403953552,Refinement exponent j,Diameter / upper bound
+C,4ε/h = 2,27.0,0.9999999701976776,Refinement exponent j,Diameter / upper bound
+C,4ε/h = 2,28.0,0.9999999850988388,Refinement exponent j,Diameter / upper bound
+C,4ε/h = 2,29.0,0.9999999925494194,Refinement exponent j,Diameter / upper bound
+C,4ε/h = 9,5.0,0.65625,Refinement exponent j,Diameter / upper bound
+C,4ε/h = 9,6.0,0.828125,Refinement exponent j,Diameter / upper bound
+C,4ε/h = 9,7.0,0.9140625,Refinement exponent j,Diameter / upper bound
+C,4ε/h = 9,8.0,0.95703125,Refinement exponent j,Diameter / upper bound
+C,4ε/h = 9,9.0,0.978515625,Refinement exponent j,Diameter / upper bound
+C,4ε/h = 9,10.0,0.9892578125,Refinement exponent j,Diameter / upper bound
+C,4ε/h = 9,11.0,0.99462890625,Refinement exponent j,Diameter / upper bound
+C,4ε/h = 9,12.0,0.997314453125,Refinement exponent j,Diameter / upper bound
+C,4ε/h = 9,13.0,0.9986572265625,Refinement exponent j,Diameter / upper bound
+C,4ε/h = 9,14.0,0.99932861328125,Refinement exponent j,Diameter / upper bound
+C,4ε/h = 9,15.0,0.999664306640625,Refinement exponent j,Diameter / upper bound
+C,4ε/h = 9,16.0,0.9998321533203124,Refinement exponent j,Diameter / upper bound
+C,4ε/h = 9,17.0,0.9999160766601562,Refinement exponent j,Diameter / upper bound
+C,4ε/h = 9,18.0,0.999958038330078,Refinement exponent j,Diameter / upper bound
+C,4ε/h = 9,19.0,0.9999790191650392,Refinement exponent j,Diameter / upper bound
+C,4ε/h = 9,20.0,0.9999895095825196,Refinement exponent j,Diameter / upper bound
+C,4ε/h = 9,21.0,0.9999947547912598,Refinement exponent j,Diameter / upper bound
+C,4ε/h = 9,22.0,0.99999737739563,Refinement exponent j,Diameter / upper bound
+C,4ε/h = 9,23.0,0.9999986886978148,Refinement exponent j,Diameter / upper bound
+C,4ε/h = 9,24.0,0.9999993443489076,Refinement exponent j,Diameter / upper bound
+C,4ε/h = 9,25.0,0.9999996721744536,Refinement exponent j,Diameter / upper bound
+C,4ε/h = 9,26.0,0.9999998360872268,Refinement exponent j,Diameter / upper bound
+C,4ε/h = 9,27.0,0.9999999180436134,Refinement exponent j,Diameter / upper bound
+C,4ε/h = 9,28.0,0.9999999590218068,Refinement exponent j,Diameter / upper bound
+C,4ε/h = 9,29.0,0.9999999795109034,Refinement exponent j,Diameter / upper bound
+D,Exact responses,0.0,53.4625274922762,Number of slope observations,Median width × 10⁶
+D,Exact responses,1.0,53.46252749210967,Number of slope observations,Median width × 10⁶
+D,Exact responses,2.0,4.790185655384471,Number of slope observations,Median width × 10⁶
+D,Exact responses,3.0,3.1631314729718696,Number of slope observations,Median width × 10⁶
+D,Exact responses,4.0,2.336580447348524,Number of slope observations,Median width × 10⁶
+D,±0.0001,3.0,5.4909092029875595,Number of slope observations,Median width × 10⁶
+D,±0.0001,4.0,4.288819640790864,Number of slope observations,Median width × 10⁶

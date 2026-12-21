@@ -1,0 +1,2068 @@
+panel,series,x,y,x_label,y_label
+A,Analytic perturbation,0.0,0.0,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.0009765625,0.054187781513124256,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.001953125,0.1079817434917,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.0029296875,0.1609896887746,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.00390625,0.2128226592222,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.0048828125,0.26309654093690005,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.005859375,0.3114336523849,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.0068359375,0.3574643098107,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.0078125,0.40082836440749997,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.0087890625,0.4411767057991,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.009765625,0.47817272650450005,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.0107421875,0.5114937421789,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.01171875,0.5408323625767999,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.0126953125,0.5658978083427,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.013671875,0.5864171689132001,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.0146484375,0.6021365970124,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.015625,0.6128224354289,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.0166015625,0.6182622719877999,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.017578125,0.6182659188717,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.0185546875,0.6126663126897,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.01953125,0.6013203319625,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.0205078125,0.584109528961,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.021484375,0.5609407731236,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.0224609375,0.5317468035677001,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.0234375,0.4964866885181,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.0244140625,0.4551461897805,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.025390625,0.4077380307071,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.0263671875,0.35430206642400003,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.02734375,0.29490535541490004,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.0283203125,0.229642131887,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.029296875,0.1586336786773,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.0302734375,0.08202810079132938,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.03125,1.0562438862227855e-16,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.0322265625,-0.08724994874539325,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.033203125,-0.17949551798969998,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.0341796875,-0.27648554412259996,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.03515625,-0.3779446376549,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.0361328125,-0.4835739853605,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.037109375,-0.5930522419066,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.0380859375,-0.7060365082897,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.0390625,-0.8221633940972,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.0400390625,-0.9410501603238001,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.041015625,-1.0622959391958,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.0419921875,-1.1854830271844,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.04296875,-1.3101782471376,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.0439453125,-1.435934375212,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.044921875,-1.56229162806,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.0458984375,-1.6887792055086999,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.046875,-1.8149168837679999,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.0478515625,-1.9402166540189,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.048828125,-2.0641844010653,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.0498046875,-2.1863216165782,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.05078125,-2.3061271413281,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.0517578125,-2.4230989306839,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.052734375,-2.5367358375575,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.0537109375,-2.6465394068918,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.0546875,-2.7520156757304997,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.0556640625,-2.8526769728635,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.056640625,-2.9480437120208,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.0576171875,-3.0376461725805,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.05859375,-3.1210262617765996,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.0595703125,-3.1977392524229997,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.060546875,-3.2673554902284,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.0615234375,-3.3294620648468,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.0625,-3.3836644389042,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.0634765625,-3.4295880293512,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.064453125,-3.4668797356223,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.0654296875,-3.4952094092314,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.06640625,-3.5142712595967,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.0673828125,-3.5237851910729,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.068359375,-3.5234980663682,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.0693359375,-3.5131848917384,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.0703125,-3.4926499195826004,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.0712890625,-3.4617276643091,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.072265625,-3.4202838276029,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.0732421875,-3.3682161294973,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.07421875,-3.305455041937,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.0751953125,-3.2319644218199,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.076171875,-3.1477420408095997,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.0771484375,-3.0528200095305,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.078125,-2.9472650940808998,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.0791015625,-2.8311789231358,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.080078125,-2.7046980842499,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.0810546875,-2.5679941083185,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.08203125,-2.4212733415037997,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.0830078125,-2.2647767042883,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.083984375,-2.0987793376757997,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.0849609375,-1.9235901369129,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.0859375,-1.7395511734697,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.0869140625,-1.5470370063671999,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.087890625,-1.3464538843002,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.0888671875,-1.1382388403518,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.08984375,-0.9228586814466,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.0908203125,-0.7008088750279999,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.091796875,-0.4726123357836,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.0927734375,-0.2388181155691,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.09375,-9.02378430559683e-16,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.0947265625,0.24324498450829998,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.095703125,0.49029814917379994,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.0966796875,0.7405208023873,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.09765625,0.9932559857185,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.0986328125,1.2478302814831,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.099609375,1.5035556867220998,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.1005859375,1.7597315482098002,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.1015625,2.0156465528910004,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.1025390625,2.2705807679471,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.103515625,2.5238077245093997,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.1044921875,2.7745965388716,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.10546875,3.0222140649065,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.1064453125,3.2659270712654,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.107421875,3.5050044368286,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.1083984375,3.7387193577883,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.109375,3.9663515596737,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.1103515625,4.1871895075837,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.111328125,4.4005326078599,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.1123046875,4.60569339443,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.11328125,4.8019996930604005,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.1142578125,4.9887967567966,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.115234375,5.165449365919099,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.1162109375,5.331343885822999,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.1171875,5.4858902763227,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.1181640625,5.6285240460005,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.119140625,5.7587081453542,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.1201171875,5.8759347926538,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.12109375,5.9797272265935,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.1220703125,6.0696413800178,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.123046875,6.1452674692126,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.1240234375,6.2062314934827,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.125,6.2521966399799,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.1259765625,6.2828645890134,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.126953125,6.297976715347399,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.1279296875,6.297315181285001,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.12890625,6.280703917646,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.1298828125,6.2480094890602995,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.130859375,6.1991418403364005,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.1318359375,6.1340549209993,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.1328125,6.052747185451699,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.1337890625,5.9552619665673,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.134765625,5.8416877208988,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.1357421875,5.7121581440549996,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.13671875,5.566852155186901,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.1376953125,5.4059937499054005,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.138671875,5.229851721345399,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.1396484375,5.0387392494798995,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.140625,4.833013359183799,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.1416015625,4.613074247937201,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.142578125,4.3793644844502,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.1435546875,4.1323680798804,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.14453125,3.8726094336986,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.1455078125,3.6006521566397,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.146484375,3.3170977735489,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.1474609375,3.0225843093011,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.1484375,2.7177847613311004,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.1494140625,2.4034054626599,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.150390625,2.0801843396434,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.1513671875,1.7488890689968,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.15234375,1.4103151389628,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.1533203125,1.0652838197942,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.154296875,0.7146400490084,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.1552734375,0.3592502371431,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.15625,2.2508412654677695e-15,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.1572265625,-0.3622081764012,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.158203125,-0.7264573317099,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.1591796875,-1.0918184813263,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.16015625,-1.4573531138444,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.1611328125,-1.8221157288594998,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.162109375,-2.1851564080003,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.1630859375,-2.5455234119212,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.1640625,-2.9022657958886997,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.1650390625,-3.2544360365163,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.166015625,-3.6010926621404,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.1669921875,-3.9413028792957,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.16796875,-4.2741451877320005,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.1689453125,-4.5987119764212,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.169921875,-4.9141120930344,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.1708984375,-5.21947337942,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.171875,-5.5139451656856,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.1728515625,-5.7967007155862,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.173828125,-6.066939616035301,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.1748046875,-6.3238901036943,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.17578125,-6.5668113217599,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.1767578125,-6.794995500242299,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.177734375,-7.0077700532347,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.1787109375,-7.2044995868904,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.1796875,-7.384587812064099,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.1806640625,-7.547479355831499,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.181640625,-7.6926614663768,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.1826171875,-7.8196656060271,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.18359375,-7.9280689275239,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.1845703125,-8.017495628940901,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.185546875,-8.0876181829975,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.1865234375,-8.1381584368643,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.1875,-8.1688885789222,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.1884765625,-8.1796319693077,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.189453125,-8.1702638314619,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.1904296875,-8.1407118022922,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.19140625,-8.0909563389564,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.1923828125,-8.0210309806854,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.193359375,-7.931022464474099,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.1943359375,-7.8210706938843,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.1953125,-7.6913685606256,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.1962890625,-7.5421616189999,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.197265625,-7.373747613719,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.1982421875,-7.1864758620227995,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.19921875,-6.98074649145,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.2001953125,-6.7570095350232,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.201171875,-6.5157638860303,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.2021484375,-6.257556114981,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.203125,-5.9829791517260995,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.2041015625,-5.692670836112301,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.205078125,-5.3873123409308,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.2060546875,-5.0676264712904,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.20703125,-4.7343758449047,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.2080078125,-4.3883609581357,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.208984375,-4.0304181429653,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.2099609375,-3.6614174203932,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.2109375,-3.2822602560601,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.2119140625,-2.8938772241874,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.212890625,-2.4972255861939,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.2138671875,-2.0932867906059,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.21484375,-1.6830639011105,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.2158203125,-1.2675789598187002,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.216796875,-0.8478702929998,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.2177734375,-0.4249897667236,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.21875,-3.717067621767005e-15,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.2197265625,0.4260284568623,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.220703125,0.8520199708453,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.2216796875,1.2768966938425999,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.22265625,1.6995814413264,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.2236328125,2.1190005740373,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.224609375,2.5340868746527003,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.2255859375,2.9437824113946998,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.2265625,3.3470413805672,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.2275390625,3.742832920062,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.228515625,4.1301438859468,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.2294921875,4.5079815843467,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.23046875,4.875376450948,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.2314453125,5.2313846705947,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.232421875,5.5750907296126995,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.2333984375,5.905609893678999,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.234375,6.222090604259201,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.2353515625,6.5237167868637,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.236328125,6.8097100646138,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.2373046875,7.0793318708777,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.23828125,7.331885455014301,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.2392578125,7.5667177755636,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.240234375,7.783221275538899,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.2412109375,7.980835534804999,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.2421875,8.1590487948738,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.2431640625,8.3173993518079,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.244140625,8.4554768132933,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.2451171875,8.572923216328,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.24609375,8.669434002362499,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.2470703125,8.7447588471367,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.248046875,8.798702342862502,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.2490234375,8.831124530823299,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.25,8.841941282883,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.2509765625,8.831124530823299,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.251953125,8.798702342862502,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.2529296875,8.7447588471367,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.25390625,8.669434002362499,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.2548828125,8.572923216328,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.255859375,8.4554768132933,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.2568359375,8.3173993518079,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.2578125,8.1590487948738,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.2587890625,7.980835534804999,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.259765625,7.783221275538899,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.2607421875,7.5667177755636,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.26171875,7.331885455014301,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.2626953125,7.0793318708777,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.263671875,6.8097100646138,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.2646484375,6.5237167868637,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.265625,6.222090604259201,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.2666015625,5.905609893678999,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.267578125,5.5750907296126995,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.2685546875,5.2313846705947,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.26953125,4.875376450948,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.2705078125,4.5079815843467,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.271484375,4.1301438859468,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.2724609375,3.742832920062,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.2734375,3.3470413805672,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.2744140625,2.9437824113946998,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.275390625,2.5340868746527003,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.2763671875,2.1190005740373,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.27734375,1.6995814413264,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.2783203125,1.2768966938425999,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.279296875,0.8520199708453,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.2802734375,0.4260284568623,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.28125,4.779086942271864e-15,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.2822265625,-0.4249897667236,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.283203125,-0.8478702929998,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.2841796875,-1.2675789598187002,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.28515625,-1.6830639011105,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.2861328125,-2.0932867906059,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.287109375,-2.4972255861939,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.2880859375,-2.8938772241874,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.2890625,-3.2822602560601,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.2900390625,-3.6614174203932,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.291015625,-4.0304181429653,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.2919921875,-4.3883609581357,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.29296875,-4.7343758449047,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.2939453125,-5.0676264712903,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.294921875,-5.3873123409308,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.2958984375,-5.692670836112301,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.296875,-5.9829791517260995,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.2978515625,-6.257556114981,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.298828125,-6.5157638860303,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.2998046875,-6.7570095350232,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.30078125,-6.9807464914499,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.3017578125,-7.1864758620227995,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.302734375,-7.3737476137189,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.3037109375,-7.5421616189999,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.3046875,-7.6913685606256,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.3056640625,-7.8210706938843,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.306640625,-7.931022464474099,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.3076171875,-8.0210309806854,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.30859375,-8.0909563389564,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.3095703125,-8.1407118022922,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.310546875,-8.1702638314619,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.3115234375,-8.1796319693077,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.3125,-8.1688885789222,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.3134765625,-8.1381584368643,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.314453125,-8.0876181829975,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.3154296875,-8.017495628940901,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.31640625,-7.9280689275239,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.3173828125,-7.8196656060271,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.318359375,-7.6926614663768,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.3193359375,-7.547479355831499,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.3203125,-7.384587812064099,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.3212890625,-7.2044995868904,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.322265625,-7.0077700532347,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.3232421875,-6.794995500242299,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.32421875,-6.5668113217599,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.3251953125,-6.3238901036943,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.326171875,-6.066939616035199,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.3271484375,-5.796700715586301,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.328125,-5.5139451656856,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.3291015625,-5.21947337942,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.330078125,-4.9141120930344,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.3310546875,-4.5987119764212,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.33203125,-4.2741451877320005,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.3330078125,-3.9413028792958,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.333984375,-3.6010926621404,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.3349609375,-3.2544360365163,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.3359375,-2.9022657958886997,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.3369140625,-2.5455234119212,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.337890625,-2.1851564080003,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.3388671875,-1.8221157288594998,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.33984375,-1.4573531138444,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.3408203125,-1.0918184813263,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.341796875,-0.7264573317099,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.3427734375,-0.3622081764012,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.34375,-1.8011280748984728e-14,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.3447265625,0.3592502371431,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.345703125,0.7146400490084,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.3466796875,1.0652838197942,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.34765625,1.4103151389628,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.3486328125,1.7488890689968,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.349609375,2.0801843396434,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.3505859375,2.4034054626599,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.3515625,2.7177847613311004,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.3525390625,3.0225843093011,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.353515625,3.3170977735487996,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.3544921875,3.6006521566397,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.35546875,3.8726094336986,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.3564453125,4.1323680798804,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.357421875,4.3793644844502,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.3583984375,4.613074247937201,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.359375,4.833013359183799,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.3603515625,5.0387392494798995,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.361328125,5.229851721345399,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.3623046875,5.4059937499054005,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.36328125,5.5668521551868,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.3642578125,5.7121581440549996,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.365234375,5.8416877208988,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.3662109375,5.9552619665673,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.3671875,6.052747185451699,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.3681640625,6.1340549209993,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.369140625,6.1991418403364005,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.3701171875,6.2480094890602995,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.37109375,6.280703917646,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.3720703125,6.297315181285001,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.373046875,6.297976715347399,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.3740234375,6.2828645890134,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.375,6.2521966399799,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.3759765625,6.2062314934827,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.376953125,6.1452674692126,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.3779296875,6.0696413800178,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.37890625,5.9797272265935,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.3798828125,5.8759347926538,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.380859375,5.7587081453542,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.3818359375,5.6285240460005,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.3828125,5.4858902763227,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.3837890625,5.331343885822999,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.384765625,5.165449365919099,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.3857421875,4.9887967567966,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.38671875,4.8019996930604005,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.3876953125,4.60569339443,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.388671875,4.4005326078599,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.3896484375,4.1871895075837,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.390625,3.9663515596737,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.3916015625,3.7387193577883,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.392578125,3.5050044368286,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.3935546875,3.2659270712654,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.39453125,3.0222140649065,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.3955078125,2.7745965388716,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.396484375,2.5238077245093997,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.3974609375,2.2705807679471,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.3984375,2.0156465528910004,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.3994140625,1.7597315482098002,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.400390625,1.5035556867220998,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.4013671875,1.2478302814831,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.40234375,0.9932559857185,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.4033203125,0.7405208023873,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.404296875,0.49029814917379994,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.4052734375,0.24324498450829998,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.40625,-4.81572559356124e-15,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.4072265625,-0.2388181155691,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.408203125,-0.4726123357836,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.4091796875,-0.7008088750279999,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.41015625,-0.9228586814466,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.4111328125,-1.1382388403518,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.412109375,-1.3464538843002,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.4130859375,-1.5470370063671999,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.4140625,-1.7395511734697,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.4150390625,-1.9235901369129,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.416015625,-2.0987793376757002,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.4169921875,-2.2647767042883,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.41796875,-2.4212733415037997,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.4189453125,-2.5679941083185,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.419921875,-2.7046980842499,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.4208984375,-2.8311789231358,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.421875,-2.9472650940808998,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.4228515625,-3.0528200095305,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.423828125,-3.1477420408095997,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.4248046875,-3.2319644218199,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.42578125,-3.305455041937,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.4267578125,-3.3682161294973,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.427734375,-3.4202838276029,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.4287109375,-3.4617276643091,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.4296875,-3.4926499195826004,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.4306640625,-3.5131848917384,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.431640625,-3.5234980663682,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.4326171875,-3.5237851910729,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.43359375,-3.5142712595967,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.4345703125,-3.4952094092314,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.435546875,-3.4668797356223,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.4365234375,-3.4295880293512,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.4375,-3.3836644389042,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.4384765625,-3.3294620648468,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.439453125,-3.2673554902284,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.4404296875,-3.1977392524229997,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.44140625,-3.1210262617765996,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.4423828125,-3.0376461725805,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.443359375,-2.9480437120208,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.4443359375,-2.8526769728635,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.4453125,-2.7520156757304997,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.4462890625,-2.6465394068918,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.447265625,-2.5367358375575,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.4482421875,-2.4230989306839,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.44921875,-2.306127141328,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.4501953125,-2.1863216165782,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.451171875,-2.0641844010653,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.4521484375,-1.9402166540189,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.453125,-1.8149168837679999,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.4541015625,-1.6887792055086999,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.455078125,-1.56229162806,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.4560546875,-1.435934375212,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.45703125,-1.3101782471376,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.4580078125,-1.1854830271844,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.458984375,-1.0622959391958,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.4599609375,-0.9410501603238001,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.4609375,-0.8221633940972,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.4619140625,-0.7060365082897,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.462890625,-0.5930522419066,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.4638671875,-0.4835739853605,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.46484375,-0.3779446376549,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.4658203125,-0.27648554412259996,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.466796875,-0.17949551798969998,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.4677734375,-0.08724994874539466,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.46875,-4.648540826848369e-15,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.4697265625,0.08202810079132744,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.470703125,0.1586336786773,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.4716796875,0.229642131887,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.47265625,0.29490535541490004,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.4736328125,0.35430206642400003,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.474609375,0.4077380307071,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.4755859375,0.4551461897805,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.4765625,0.4964866885181,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.4775390625,0.5317468035677001,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.478515625,0.5609407731236,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.4794921875,0.584109528961,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.48046875,0.6013203319625,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.4814453125,0.6126663126897,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.482421875,0.6182659188717,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.4833984375,0.6182622719877999,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.484375,0.6128224354289,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.4853515625,0.6021365970124,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.486328125,0.5864171689132001,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.4873046875,0.5658978083427,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.48828125,0.5408323625767999,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.4892578125,0.5114937421789,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.490234375,0.47817272650450005,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.4912109375,0.4411767057991,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.4921875,0.40082836440749997,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.4931640625,0.3574643098107,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.494140625,0.3114336523849,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.4951171875,0.26309654093690005,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.49609375,0.2128226592222,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.4970703125,0.1609896887746,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.498046875,0.1079817434917,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.4990234375,0.0541877815131271,Probability u,Derivative change × 10³
+A,Analytic perturbation,0.5,1.08282550903316e-15,Probability u,Derivative change × 10³
+A,Observed knots,0.03125,0.0,Probability u,Derivative change × 10³
+A,Observed knots,0.09375,0.0,Probability u,Derivative change × 10³
+A,Observed knots,0.15625,0.0,Probability u,Derivative change × 10³
+A,Observed knots,0.21875,0.0,Probability u,Derivative change × 10³
+A,Observed knots,0.28125,0.0,Probability u,Derivative change × 10³
+A,Observed knots,0.34375,0.0,Probability u,Derivative change × 10³
+A,Observed knots,0.40625,0.0,Probability u,Derivative change × 10³
+A,Observed knots,0.46875,0.0,Probability u,Derivative change × 10³
+B,Plus,0.0,0.9444444444444444,Probability u,Negative second derivative
+B,Plus,0.0009765625,0.9446462185863572,Probability u,Negative second derivative
+B,Plus,0.001953125,0.9452507098682844,Probability u,Negative second derivative
+B,Plus,0.0029296875,0.9462554277911752,Probability u,Negative second derivative
+B,Plus,0.00390625,0.9476562312882176,Probability u,Negative second derivative
+B,Plus,0.0048828125,0.949447343338414,Probability u,Negative second derivative
+B,Plus,0.005859375,0.9516213713580354,Probability u,Negative second derivative
+B,Plus,0.0068359375,0.9541693333026554,Probability u,Negative second derivative
+B,Plus,0.0078125,0.9570806893936156,Probability u,Negative second derivative
+B,Plus,0.0087890625,0.96034337936418,Probability u,Negative second derivative
+B,Plus,0.009765625,0.9639438651023964,Probability u,Negative second derivative
+B,Plus,0.0107421875,0.9678671785498156,Probability u,Negative second derivative
+B,Plus,0.01171875,0.97209697469782,Probability u,Negative second derivative
+B,Plus,0.0126953125,0.9766155895064048,Probability u,Negative second derivative
+B,Plus,0.013671875,0.9814041025539112,Probability u,Negative second derivative
+B,Plus,0.0146484375,0.986442404210486,Probability u,Negative second derivative
+B,Plus,0.015625,0.9917092671129542,Probability u,Negative second derivative
+B,Plus,0.0166015625,0.9971824217044554,Probability u,Negative second derivative
+B,Plus,0.017578125,1.0028386355885643,Probability u,Negative second derivative
+B,Plus,0.0185546875,1.0086537964348297,Probability u,Negative second derivative
+B,Plus,0.01953125,1.014602998160694,Probability u,Negative second derivative
+B,Plus,0.0205078125,1.0206606301036725,Probability u,Negative second derivative
+B,Plus,0.021484375,1.0268004688875043,Probability u,Negative second derivative
+B,Plus,0.0224609375,1.0329957726767671,Probability u,Negative second derivative
+B,Plus,0.0234375,1.0392193775061993,Probability u,Negative second derivative
+B,Plus,0.0244140625,1.04544379536375,Probability u,Negative second derivative
+B,Plus,0.025390625,1.0516413137001543,Probability u,Negative second derivative
+B,Plus,0.0263671875,1.057784096032685,Probability u,Negative second derivative
+B,Plus,0.02734375,1.0638442833066306,Probability u,Negative second derivative
+B,Plus,0.0283203125,1.0697940956750511,Probability u,Negative second derivative
+B,Plus,0.029296875,1.0756059343554258,Probability u,Negative second derivative
+B,Plus,0.0302734375,1.081252483221006,Probability u,Negative second derivative
+B,Plus,0.03125,1.086706809784946,Probability u,Negative second derivative
+B,Plus,0.0322265625,1.091942465236683,Probability u,Negative second derivative
+B,Plus,0.033203125,1.0969335831925064,Probability u,Negative second derivative
+B,Plus,0.0341796875,1.101654976825835,Probability u,Negative second derivative
+B,Plus,0.03515625,1.1060822340473693,Probability u,Negative second derivative
+B,Plus,0.0361328125,1.110191810411013,Probability u,Negative second derivative
+B,Plus,0.037109375,1.1139611194282222,Probability u,Negative second derivative
+B,Plus,0.0380859375,1.1173686199812516,Probability u,Negative second derivative
+B,Plus,0.0390625,1.1203939005345658,Probability u,Negative second derivative
+B,Plus,0.0400390625,1.1230177598534816,Probability u,Negative second derivative
+B,Plus,0.041015625,1.1252222839498438,Probability u,Negative second derivative
+B,Plus,0.0419921875,1.1269909189861886,Probability u,Negative second derivative
+B,Plus,0.04296875,1.1283085398823922,Probability u,Negative second derivative
+B,Plus,0.0439453125,1.12916151438218,Probability u,Negative second derivative
+B,Plus,0.044921875,1.1295377623510523,Probability u,Negative second derivative
+B,Plus,0.0458984375,1.129426810092126,Probability u,Negative second derivative
+B,Plus,0.046875,1.1288198394820337,Probability u,Negative second derivative
+B,Plus,0.0478515625,1.1277097317453468,Probability u,Negative second derivative
+B,Plus,0.048828125,1.126091105702906,Probability u,Negative second derivative
+B,Plus,0.0498046875,1.1239603503469255,Probability u,Negative second derivative
+B,Plus,0.05078125,1.121315651613738,Probability u,Negative second derivative
+B,Plus,0.0517578125,1.1181570132434724,Probability u,Negative second derivative
+B,Plus,0.052734375,1.1144862716347932,Probability u,Negative second derivative
+B,Plus,0.0537109375,1.110307104621994,Probability u,Negative second derivative
+B,Plus,0.0546875,1.1056250341211622,Probability u,Negative second derivative
+B,Plus,0.0556640625,1.1004474226117875,Probability u,Negative second derivative
+B,Plus,0.056640625,1.094783463439977,Probability u,Negative second derivative
+B,Plus,0.0576171875,1.0886441649493173,Probability u,Negative second derivative
+B,Plus,0.05859375,1.082042328465348,Probability u,Negative second derivative
+B,Plus,0.0595703125,1.0749925201794537,Probability u,Negative second derivative
+B,Plus,0.060546875,1.067511036997781,Probability u,Negative second derivative
+B,Plus,0.0615234375,1.0596158664403676,Probability u,Negative second derivative
+B,Plus,0.0625,1.0513266406950714,Probability u,Negative second derivative
+B,Plus,0.0634765625,1.0426645849499687,Probability u,Negative second derivative
+B,Plus,0.064453125,1.0336524601466472,Probability u,Negative second derivative
+B,Plus,0.0654296875,1.0243145003151626,Probability u,Negative second derivative
+B,Plus,0.06640625,1.0146763446692932,Probability u,Negative second derivative
+B,Plus,0.0673828125,1.004764964658102,Probability u,Negative second derivative
+B,Plus,0.068359375,0.9946085861865744,Probability u,Negative second derivative
+B,Plus,0.0693359375,0.9842366072342592,Probability u,Negative second derivative
+B,Plus,0.0703125,0.9736795111163044,Probability u,Negative second derivative
+B,Plus,0.0712890625,0.9629687756460038,Probability u,Negative second derivative
+B,Plus,0.072265625,0.9521367784719308,Probability u,Negative second derivative
+B,Plus,0.0732421875,0.9412166988758576,Probability u,Negative second derivative
+B,Plus,0.07421875,0.9302424163299192,Probability u,Negative second derivative
+B,Plus,0.0751953125,0.9192484061228242,Probability u,Negative second derivative
+B,Plus,0.076171875,0.9082696323753344,Probability u,Negative second derivative
+B,Plus,0.0771484375,0.8973414387746397,Probability u,Negative second derivative
+B,Plus,0.078125,0.8864994373656861,Probability u,Negative second derivative
+B,Plus,0.0791015625,0.8757793957448774,Probability u,Negative second derivative
+B,Plus,0.080078125,0.8652171230078823,Probability u,Negative second derivative
+B,Plus,0.0810546875,0.8548483548085035,Probability u,Negative second derivative
+B,Plus,0.08203125,0.8447086378896778,Probability u,Negative second derivative
+B,Plus,0.0830078125,0.8348332144506726,Probability u,Negative second derivative
+B,Plus,0.083984375,0.8252569067164143,Probability u,Negative second derivative
+B,Plus,0.0849609375,0.8160140020755977,Probability u,Negative second derivative
+B,Plus,0.0859375,0.807138139153812,Probability u,Negative second derivative
+B,Plus,0.0869140625,0.7986621951863484,Probability u,Negative second derivative
+B,Plus,0.087890625,0.7906181750526431,Probability u,Negative second derivative
+B,Plus,0.0888671875,0.7830371023304588,Probability u,Negative second derivative
+B,Plus,0.08984375,0.7759489127229344,Probability u,Negative second derivative
+B,Plus,0.0908203125,0.7693823502055366,Probability u,Negative second derivative
+B,Plus,0.091796875,0.7633648662327537,Probability u,Negative second derivative
+B,Plus,0.0927734375,0.7579225223361088,Probability u,Negative second derivative
+B,Plus,0.09375,0.7530798964357324,Probability u,Negative second derivative
+B,Plus,0.0947265625,0.7488599931773903,Probability u,Negative second derivative
+B,Plus,0.095703125,0.7452841585955006,Probability u,Negative second derivative
+B,Plus,0.0966796875,0.7423719993903526,Probability u,Negative second derivative
+B,Plus,0.09765625,0.7401413070944963,Probability u,Negative second derivative
+B,Plus,0.0986328125,0.7386079873891174,Probability u,Negative second derivative
+B,Plus,0.099609375,0.737785994816228,Probability u,Negative second derivative
+B,Plus,0.1005859375,0.7376872731167026,Probability u,Negative second derivative
+B,Plus,0.1015625,0.7383217014076306,Probability u,Negative second derivative
+B,Plus,0.1025390625,0.7396970463951921,Probability u,Negative second derivative
+B,Plus,0.103515625,0.7418189208013408,Probability u,Negative second derivative
+B,Plus,0.1044921875,0.7446907481640503,Probability u,Negative second derivative
+B,Plus,0.10546875,0.7483137341518055,Probability u,Negative second derivative
+B,Plus,0.1064453125,0.7526868445134538,Probability u,Negative second derivative
+B,Plus,0.107421875,0.7578067897645386,Probability u,Negative second derivative
+B,Plus,0.1083984375,0.7636680166908635,Probability u,Negative second derivative
+B,Plus,0.109375,0.7702627067293653,Probability u,Negative second derivative
+B,Plus,0.1103515625,0.7775807812654482,Probability u,Negative second derivative
+B,Plus,0.111328125,0.7856099138648245,Probability u,Negative second derivative
+B,Plus,0.1123046875,0.7943355494366896,Probability u,Negative second derivative
+B,Plus,0.11328125,0.803740930303775,Probability u,Negative second derivative
+B,Plus,0.1142578125,0.8138071291335661,Probability u,Negative second derivative
+B,Plus,0.115234375,0.8245130886637777,Probability u,Negative second derivative
+B,Plus,0.1162109375,0.8358356681341371,Probability u,Negative second derivative
+B,Plus,0.1171875,0.8477496963156884,Probability u,Negative second derivative
+B,Plus,0.1181640625,0.8602280310082607,Probability u,Negative second derivative
+B,Plus,0.119140625,0.8732416248565121,Probability u,Negative second derivative
+B,Plus,0.1201171875,0.8867595973151288,Probability u,Negative second derivative
+B,Plus,0.12109375,0.9007493125743764,Probability u,Negative second derivative
+B,Plus,0.1220703125,0.9151764632383508,Probability u,Negative second derivative
+B,Plus,0.123046875,0.9300051595299914,Probability u,Negative second derivative
+B,Plus,0.1240234375,0.9451980237792784,Probability u,Negative second derivative
+B,Plus,0.125,0.9607162899340806,Probability u,Negative second derivative
+B,Plus,0.1259765625,0.9765199078169124,Probability u,Negative second derivative
+B,Plus,0.126953125,0.9925676518354368,Probability u,Negative second derivative
+B,Plus,0.1279296875,1.008817233839989,Probability u,Negative second derivative
+B,Plus,0.12890625,1.0252254198077002,Probability u,Negative second derivative
+B,Plus,0.1298828125,1.0417481500200656,Probability u,Negative second derivative
+B,Plus,0.130859375,1.05834066238901,Probability u,Negative second derivative
+B,Plus,0.1318359375,1.0749576185757534,Probability u,Negative second derivative
+B,Plus,0.1328125,1.091553232537059,Probability u,Negative second derivative
+B,Plus,0.1337890625,1.1080814011248012,Probability u,Negative second derivative
+B,Plus,0.134765625,1.1244958363572772,Probability u,Negative second derivative
+B,Plus,0.1357421875,1.14075019897427,Probability u,Negative second derivative
+B,Plus,0.13671875,1.1567982328826425,Probability u,Negative second derivative
+B,Plus,0.1376953125,1.172593900095168,Probability u,Negative second derivative
+B,Plus,0.138671875,1.1880915157624177,Probability u,Negative second derivative
+B,Plus,0.1396484375,1.2032458828958486,Probability u,Negative second derivative
+B,Plus,0.140625,1.2180124263797618,Probability u,Negative second derivative
+B,Plus,0.1416015625,1.232347325870529,Probability u,Negative second derivative
+B,Plus,0.142578125,1.2462076471834436,Probability u,Negative second derivative
+B,Plus,0.1435546875,1.2595514717706982,Probability u,Negative second derivative
+B,Plus,0.14453125,1.272338023898357,Probability u,Negative second derivative
+B,Plus,0.1455078125,1.2845277951357368,Probability u,Negative second derivative
+B,Plus,0.146484375,1.296082665777326,Probability u,Negative second derivative
+B,Plus,0.1474609375,1.3069660228252715,Probability u,Negative second derivative
+B,Plus,0.1484375,1.3171428741694666,Probability u,Negative second derivative
+B,Plus,0.1494140625,1.32657995861242,Probability u,Negative second derivative
+B,Plus,0.150390625,1.3352458513972938,Probability u,Negative second derivative
+B,Plus,0.1513671875,1.3431110649097748,Probability u,Negative second derivative
+B,Plus,0.15234375,1.350148144237731,Probability u,Negative second derivative
+B,Plus,0.1533203125,1.35633175728687,Probability u,Negative second derivative
+B,Plus,0.154296875,1.3616387791658326,Probability u,Negative second derivative
+B,Plus,0.1552734375,1.3660483705702486,Probability u,Negative second derivative
+B,Plus,0.15625,1.3695420499122424,Probability u,Negative second derivative
+B,Plus,0.1572265625,1.372103758959625,Probability u,Negative second derivative
+B,Plus,0.158203125,1.3737199217675096,Probability u,Negative second derivative
+B,Plus,0.1591796875,1.3743794967042822,Probability u,Negative second derivative
+B,Plus,0.16015625,1.3740740213936922,Probability u,Negative second derivative
+B,Plus,0.1611328125,1.3727976504152404,Probability u,Negative second derivative
+B,Plus,0.162109375,1.3705471856259686,Probability u,Negative second derivative
+B,Plus,0.1630859375,1.3673220989881514,Probability u,Negative second derivative
+B,Plus,0.1640625,1.3631245478091685,Probability u,Negative second derivative
+B,Plus,0.1650390625,1.3579593823219525,Probability u,Negative second derivative
+B,Plus,0.166015625,1.3518341455567895,Probability u,Negative second derivative
+B,Plus,0.1669921875,1.3447590654778183,Probability u,Negative second derivative
+B,Plus,0.16796875,1.3367470393802905,Probability u,Negative second derivative
+B,Plus,0.1689453125,1.327813610567423,Probability u,Negative second derivative
+B,Plus,0.169921875,1.3179769373484391,Probability u,Negative second derivative
+B,Plus,0.1708984375,1.307257754422095,Probability u,Negative second derivative
+B,Plus,0.171875,1.2956793267325313,Probability u,Negative second derivative
+B,Plus,0.1728515625,1.2832673959066596,Probability u,Negative second derivative
+B,Plus,0.173828125,1.2700501194043348,Probability u,Negative second derivative
+B,Plus,0.1748046875,1.2560580025343182,Probability u,Negative second derivative
+B,Plus,0.17578125,1.2413238235103587,Probability u,Negative second derivative
+B,Plus,0.1767578125,1.2258825517425582,Probability u,Negative second derivative
+B,Plus,0.177734375,1.2097712595795242,Probability u,Negative second derivative
+B,Plus,0.1787109375,1.1930290277365283,Probability u,Negative second derivative
+B,Plus,0.1796875,1.1756968446639644,Probability u,Negative second derivative
+B,Plus,0.1806640625,1.1578175001287532,Probability u,Negative second derivative
+B,Plus,0.181640625,1.1394354732989354,Probability u,Negative second derivative
+B,Plus,0.1826171875,1.1205968156384598,Probability u,Negative second derivative
+B,Plus,0.18359375,1.1013490289350698,Probability u,Negative second derivative
+B,Plus,0.1845703125,1.081740938799159,Probability u,Negative second derivative
+B,Plus,0.185546875,1.0618225639854864,Probability u,Negative second derivative
+B,Plus,0.1865234375,1.0416449819026226,Probability u,Negative second derivative
+B,Plus,0.1875,1.0212601906869496,Probability u,Negative second derivative
+B,Plus,0.1884765625,1.0007209682288971,Probability u,Negative second derivative
+B,Plus,0.189453125,0.980080728548828,Probability u,Negative second derivative
+B,Plus,0.1904296875,0.9593933759285744,Probability u,Negative second derivative
+B,Plus,0.19140625,0.9387131572120292,Probability u,Negative second derivative
+B,Plus,0.1923828125,0.9180945126943998,Probability u,Negative second derivative
+B,Plus,0.193359375,0.8975919260247109,Probability u,Negative second derivative
+B,Plus,0.1943359375,0.8772597735498877,Probability u,Negative second derivative
+B,Plus,0.1953125,0.8571521735312252,Probability u,Negative second derivative
+B,Plus,0.1962890625,0.8373228356653037,Probability u,Negative second derivative
+B,Plus,0.197265625,0.8178249113413434,Probability u,Negative second derivative
+B,Plus,0.1982421875,0.7987108450657042,Probability u,Negative second derivative
+B,Plus,0.19921875,0.7800322274816578,Probability u,Negative second derivative
+B,Plus,0.2001953125,0.7618396504087287,Probability u,Negative second derivative
+B,Plus,0.201171875,0.7441825643208224,Probability u,Negative second derivative
+B,Plus,0.2021484375,0.7271091386760402,Probability u,Negative second derivative
+B,Plus,0.203125,0.7106661255035425,Probability u,Negative second derivative
+B,Plus,0.2041015625,0.6948987266440982,Probability u,Negative second derivative
+B,Plus,0.205078125,0.6798504650310299,Probability u,Negative second derivative
+B,Plus,0.2060546875,0.6655630603872384,Probability u,Negative second derivative
+B,Plus,0.20703125,0.6520763097017988,Probability u,Negative second derivative
+B,Plus,0.2080078125,0.6394279728363841,Probability u,Negative second derivative
+B,Plus,0.208984375,0.6276536635974825,Probability u,Negative second derivative
+B,Plus,0.2099609375,0.6167867465950806,Probability u,Negative second derivative
+B,Plus,0.2109375,0.6068582401922427,Probability u,Negative second derivative
+B,Plus,0.2119140625,0.5978967258328554,Probability u,Negative second derivative
+B,Plus,0.212890625,0.5899282640167967,Probability u,Negative second derivative
+B,Plus,0.2138671875,0.582976317172956,Probability u,Negative second derivative
+B,Plus,0.21484375,0.5770616796609664,Probability u,Negative second derivative
+B,Plus,0.2158203125,0.5722024151122258,Probability u,Negative second derivative
+B,Plus,0.216796875,0.5684138012998823,Probability u,Negative second derivative
+B,Plus,0.2177734375,0.5657082827059722,Probability u,Negative second derivative
+B,Plus,0.21875,0.5640954309318975,Probability u,Negative second derivative
+B,Plus,0.2197265625,0.5635819130759878,Probability u,Negative second derivative
+B,Plus,0.220703125,0.5641714681790566,Probability u,Negative second derivative
+B,Plus,0.2216796875,0.5658648918157214,Probability u,Negative second derivative
+B,Plus,0.22265625,0.5686600288858608,Probability u,Negative second derivative
+B,Plus,0.2236328125,0.5725517746370057,Probability u,Negative second derivative
+B,Plus,0.224609375,0.5775320839247862,Probability u,Negative second derivative
+B,Plus,0.2255859375,0.5835899886948215,Probability u,Negative second derivative
+B,Plus,0.2265625,0.5907116236457555,Probability u,Negative second derivative
+B,Plus,0.2275390625,0.5988802600095389,Probability u,Negative second derivative
+B,Plus,0.228515625,0.6080763473616295,Probability u,Negative second derivative
+B,Plus,0.2294921875,0.6182775633505996,Probability u,Negative second derivative
+B,Plus,0.23046875,0.629458871213749,Probability u,Negative second derivative
+B,Plus,0.2314453125,0.6415925849228106,Probability u,Negative second derivative
+B,Plus,0.232421875,0.6546484417817677,Probability u,Negative second derivative
+B,Plus,0.2333984375,0.6685936822772314,Probability u,Negative second derivative
+B,Plus,0.234375,0.6833931369608288,Probability u,Negative second derivative
+B,Plus,0.2353515625,0.699009320122683,Probability u,Negative second derivative
+B,Plus,0.236328125,0.7154025299953877,Probability u,Negative second derivative
+B,Plus,0.2373046875,0.7325309552089508,Probability u,Negative second derivative
+B,Plus,0.23828125,0.7503507871990518,Probability u,Negative second derivative
+B,Plus,0.2392578125,0.7688163382536911,Probability u,Negative second derivative
+B,Plus,0.240234375,0.7878801648669531,Probability u,Negative second derivative
+B,Plus,0.2412109375,0.8074931960531989,Probability u,Negative second derivative
+B,Plus,0.2421875,0.8276048662606086,Probability u,Negative second derivative
+B,Plus,0.2431640625,0.8481632525096348,Probability u,Negative second derivative
+B,Plus,0.244140625,0.869115215369667,Probability u,Negative second derivative
+B,Plus,0.2451171875,0.8904065433760506,Probability u,Negative second derivative
+B,Plus,0.24609375,0.9119821004796128,Probability u,Negative second derivative
+B,Plus,0.2470703125,0.9337859761120476,Probability u,Negative second derivative
+B,Plus,0.248046875,0.955761637442888,Probability u,Negative second derivative
+B,Plus,0.2490234375,0.97785208339745,Probability u,Negative second derivative
+B,Plus,0.25,0.9999999999999998,Probability u,Negative second derivative
+B,Plus,0.2509765625,1.0221479166025496,Probability u,Negative second derivative
+B,Plus,0.251953125,1.0442383625571114,Probability u,Negative second derivative
+B,Plus,0.2529296875,1.0662140238879518,Probability u,Negative second derivative
+B,Plus,0.25390625,1.0880178995203866,Probability u,Negative second derivative
+B,Plus,0.2548828125,1.109593456623949,Probability u,Negative second derivative
+B,Plus,0.255859375,1.1308847846303327,Probability u,Negative second derivative
+B,Plus,0.2568359375,1.1518367474903648,Probability u,Negative second derivative
+B,Plus,0.2578125,1.172395133739391,Probability u,Negative second derivative
+B,Plus,0.2587890625,1.1925068039468003,Probability u,Negative second derivative
+B,Plus,0.259765625,1.2121198351330464,Probability u,Negative second derivative
+B,Plus,0.2607421875,1.2311836617463086,Probability u,Negative second derivative
+B,Plus,0.26171875,1.2496492128009478,Probability u,Negative second derivative
+B,Plus,0.2626953125,1.2674690447910488,Probability u,Negative second derivative
+B,Plus,0.263671875,1.284597470004612,Probability u,Negative second derivative
+B,Plus,0.2646484375,1.3009906798773163,Probability u,Negative second derivative
+B,Plus,0.265625,1.316606863039171,Probability u,Negative second derivative
+B,Plus,0.2666015625,1.3314063177227682,Probability u,Negative second derivative
+B,Plus,0.267578125,1.345351558218232,Probability u,Negative second derivative
+B,Plus,0.2685546875,1.3584074150771892,Probability u,Negative second derivative
+B,Plus,0.26953125,1.3705411287862508,Probability u,Negative second derivative
+B,Plus,0.2705078125,1.3817224366494,Probability u,Negative second derivative
+B,Plus,0.271484375,1.3919236526383705,Probability u,Negative second derivative
+B,Plus,0.2724609375,1.401119739990461,Probability u,Negative second derivative
+B,Plus,0.2734375,1.4092883763542443,Probability u,Negative second derivative
+B,Plus,0.2744140625,1.4164100113051783,Probability u,Negative second derivative
+B,Plus,0.275390625,1.4224679160752136,Probability u,Negative second derivative
+B,Plus,0.2763671875,1.4274482253629943,Probability u,Negative second derivative
+B,Plus,0.27734375,1.4313399711141392,Probability u,Negative second derivative
+B,Plus,0.2783203125,1.4341351081842786,Probability u,Negative second derivative
+B,Plus,0.279296875,1.4358285318209434,Probability u,Negative second derivative
+B,Plus,0.2802734375,1.4364180869240122,Probability u,Negative second derivative
+B,Plus,0.28125,1.4359045690681025,Probability u,Negative second derivative
+B,Plus,0.2822265625,1.4342917172940275,Probability u,Negative second derivative
+B,Plus,0.283203125,1.4315861987001175,Probability u,Negative second derivative
+B,Plus,0.2841796875,1.4277975848877742,Probability u,Negative second derivative
+B,Plus,0.28515625,1.4229383203390336,Probability u,Negative second derivative
+B,Plus,0.2861328125,1.4170236828270442,Probability u,Negative second derivative
+B,Plus,0.287109375,1.4100717359832036,Probability u,Negative second derivative
+B,Plus,0.2880859375,1.4021032741671446,Probability u,Negative second derivative
+B,Plus,0.2890625,1.3931417598077576,Probability u,Negative second derivative
+B,Plus,0.2900390625,1.3832132534049195,Probability u,Negative second derivative
+B,Plus,0.291015625,1.3723463364025177,Probability u,Negative second derivative
+B,Plus,0.2919921875,1.360572027163616,Probability u,Negative second derivative
+B,Plus,0.29296875,1.3479236902982017,Probability u,Negative second derivative
+B,Plus,0.2939453125,1.334436939612762,Probability u,Negative second derivative
+B,Plus,0.294921875,1.3201495349689705,Probability u,Negative second derivative
+B,Plus,0.2958984375,1.305101273355902,Probability u,Negative second derivative
+B,Plus,0.296875,1.2893338744964578,Probability u,Negative second derivative
+B,Plus,0.2978515625,1.2728908613239602,Probability u,Negative second derivative
+B,Plus,0.298828125,1.2558174356791778,Probability u,Negative second derivative
+B,Plus,0.2998046875,1.2381603495912716,Probability u,Negative second derivative
+B,Plus,0.30078125,1.2199677725183429,Probability u,Negative second derivative
+B,Plus,0.3017578125,1.201289154934296,Probability u,Negative second derivative
+B,Plus,0.302734375,1.182175088658657,Probability u,Negative second derivative
+B,Plus,0.3037109375,1.1626771643346967,Probability u,Negative second derivative
+B,Plus,0.3046875,1.1428478264687751,Probability u,Negative second derivative
+B,Plus,0.3056640625,1.1227402264501127,Probability u,Negative second derivative
+B,Plus,0.306640625,1.1024080739752895,Probability u,Negative second derivative
+B,Plus,0.3076171875,1.0819054873056009,Probability u,Negative second derivative
+B,Plus,0.30859375,1.0612868427879714,Probability u,Negative second derivative
+B,Plus,0.3095703125,1.040606624071426,Probability u,Negative second derivative
+B,Plus,0.310546875,1.0199192714511724,Probability u,Negative second derivative
+B,Plus,0.3115234375,0.9992790317711032,Probability u,Negative second derivative
+B,Plus,0.3125,0.9787398093130508,Probability u,Negative second derivative
+B,Plus,0.3134765625,0.958355018097378,Probability u,Negative second derivative
+B,Plus,0.314453125,0.938177436014514,Probability u,Negative second derivative
+B,Plus,0.3154296875,0.9182590612008414,Probability u,Negative second derivative
+B,Plus,0.31640625,0.8986509710649305,Probability u,Negative second derivative
+B,Plus,0.3173828125,0.8794031843615405,Probability u,Negative second derivative
+B,Plus,0.318359375,0.8605645267010655,Probability u,Negative second derivative
+B,Plus,0.3193359375,0.8421824998712473,Probability u,Negative second derivative
+B,Plus,0.3203125,0.8243031553360367,Probability u,Negative second derivative
+B,Plus,0.3212890625,0.806970972263472,Probability u,Negative second derivative
+B,Plus,0.322265625,0.7902287404204767,Probability u,Negative second derivative
+B,Plus,0.3232421875,0.774117448257442,Probability u,Negative second derivative
+B,Plus,0.32421875,0.758676176489641,Probability u,Negative second derivative
+B,Plus,0.3251953125,0.7439419974656821,Probability u,Negative second derivative
+B,Plus,0.326171875,0.7299498805956651,Probability u,Negative second derivative
+B,Plus,0.3271484375,0.7167326040933406,Probability u,Negative second derivative
+B,Plus,0.328125,0.7043206732674689,Probability u,Negative second derivative
+B,Plus,0.3291015625,0.692742245577906,Probability u,Negative second derivative
+B,Plus,0.330078125,0.6820230626515609,Probability u,Negative second derivative
+B,Plus,0.3310546875,0.6721863894325775,Probability u,Negative second derivative
+B,Plus,0.33203125,0.6632529606197095,Probability u,Negative second derivative
+B,Plus,0.3330078125,0.6552409345221819,Probability u,Negative second derivative
+B,Plus,0.333984375,0.6481658544432104,Probability u,Negative second derivative
+B,Plus,0.3349609375,0.6420406176780474,Probability u,Negative second derivative
+B,Plus,0.3359375,0.6368754521908317,Probability u,Negative second derivative
+B,Plus,0.3369140625,0.6326779010118484,Probability u,Negative second derivative
+B,Plus,0.337890625,0.6294528143740314,Probability u,Negative second derivative
+B,Plus,0.3388671875,0.6272023495847596,Probability u,Negative second derivative
+B,Plus,0.33984375,0.6259259786063078,Probability u,Negative second derivative
+B,Plus,0.3408203125,0.6256205032957178,Probability u,Negative second derivative
+B,Plus,0.341796875,0.6262800782324903,Probability u,Negative second derivative
+B,Plus,0.3427734375,0.6278962410403749,Probability u,Negative second derivative
+B,Plus,0.34375,0.6304579500877574,Probability u,Negative second derivative
+B,Plus,0.3447265625,0.6339516294297514,Probability u,Negative second derivative
+B,Plus,0.345703125,0.6383612208341674,Probability u,Negative second derivative
+B,Plus,0.3466796875,0.6436682427131297,Probability u,Negative second derivative
+B,Plus,0.34765625,0.649851855762269,Probability u,Negative second derivative
+B,Plus,0.3486328125,0.6568889350902248,Probability u,Negative second derivative
+B,Plus,0.349609375,0.6647541486027062,Probability u,Negative second derivative
+B,Plus,0.3505859375,0.6734200413875795,Probability u,Negative second derivative
+B,Plus,0.3515625,0.6828571258305332,Probability u,Negative second derivative
+B,Plus,0.3525390625,0.6930339771747278,Probability u,Negative second derivative
+B,Plus,0.353515625,0.7039173342226737,Probability u,Negative second derivative
+B,Plus,0.3544921875,0.7154722048642634,Probability u,Negative second derivative
+B,Plus,0.35546875,0.7276619761016427,Probability u,Negative second derivative
+B,Plus,0.3564453125,0.7404485282293021,Probability u,Negative second derivative
+B,Plus,0.357421875,0.7537923528165558,Probability u,Negative second derivative
+B,Plus,0.3583984375,0.7676526741294708,Probability u,Negative second derivative
+B,Plus,0.359375,0.7819875736202377,Probability u,Negative second derivative
+B,Plus,0.3603515625,0.7967541171041514,Probability u,Negative second derivative
+B,Plus,0.361328125,0.8119084842375818,Probability u,Negative second derivative
+B,Plus,0.3623046875,0.8274060999048317,Probability u,Negative second derivative
+B,Plus,0.36328125,0.8432017671173567,Probability u,Negative second derivative
+B,Plus,0.3642578125,0.8592498010257298,Probability u,Negative second derivative
+B,Plus,0.365234375,0.875504163642723,Probability u,Negative second derivative
+B,Plus,0.3662109375,0.8919185988751983,Probability u,Negative second derivative
+B,Plus,0.3671875,0.9084467674629412,Probability u,Negative second derivative
+B,Plus,0.3681640625,0.925042381424246,Probability u,Negative second derivative
+B,Plus,0.369140625,0.94165933761099,Probability u,Negative second derivative
+B,Plus,0.3701171875,0.9582518499799336,Probability u,Negative second derivative
+B,Plus,0.37109375,0.9747745801922996,Probability u,Negative second derivative
+B,Plus,0.3720703125,0.9911827661600104,Probability u,Negative second derivative
+B,Plus,0.373046875,1.0074323481645628,Probability u,Negative second derivative
+B,Plus,0.3740234375,1.0234800921830869,Probability u,Negative second derivative
+B,Plus,0.375,1.0392837100659191,Probability u,Negative second derivative
+B,Plus,0.3759765625,1.054801976220722,Probability u,Negative second derivative
+B,Plus,0.376953125,1.0699948404700084,Probability u,Negative second derivative
+B,Plus,0.3779296875,1.0848235367616492,Probability u,Negative second derivative
+B,Plus,0.37890625,1.0992506874256232,Probability u,Negative second derivative
+B,Plus,0.3798828125,1.1132404026848712,Probability u,Negative second derivative
+B,Plus,0.380859375,1.126758375143487,Probability u,Negative second derivative
+B,Plus,0.3818359375,1.1397719689917394,Probability u,Negative second derivative
+B,Plus,0.3828125,1.152250303684311,Probability u,Negative second derivative
+B,Plus,0.3837890625,1.1641643318658628,Probability u,Negative second derivative
+B,Plus,0.384765625,1.1754869113362216,Probability u,Negative second derivative
+B,Plus,0.3857421875,1.1861928708664338,Probability u,Negative second derivative
+B,Plus,0.38671875,1.1962590696962252,Probability u,Negative second derivative
+B,Plus,0.3876953125,1.2056644505633105,Probability u,Negative second derivative
+B,Plus,0.388671875,1.2143900861351755,Probability u,Negative second derivative
+B,Plus,0.3896484375,1.2224192187345515,Probability u,Negative second derivative
+B,Plus,0.390625,1.2297372932706347,Probability u,Negative second derivative
+B,Plus,0.3916015625,1.2363319833091364,Probability u,Negative second derivative
+B,Plus,0.392578125,1.2421932102354614,Probability u,Negative second derivative
+B,Plus,0.3935546875,1.247313155486546,Probability u,Negative second derivative
+B,Plus,0.39453125,1.2516862658481944,Probability u,Negative second derivative
+B,Plus,0.3955078125,1.2553092518359494,Probability u,Negative second derivative
+B,Plus,0.396484375,1.2581810791986592,Probability u,Negative second derivative
+B,Plus,0.3974609375,1.2603029536048078,Probability u,Negative second derivative
+B,Plus,0.3984375,1.2616782985923694,Probability u,Negative second derivative
+B,Plus,0.3994140625,1.2623127268832974,Probability u,Negative second derivative
+B,Plus,0.400390625,1.262214005183772,Probability u,Negative second derivative
+B,Plus,0.4013671875,1.2613920126108826,Probability u,Negative second derivative
+B,Plus,0.40234375,1.2598586929055038,Probability u,Negative second derivative
+B,Plus,0.4033203125,1.2576280006096474,Probability u,Negative second derivative
+B,Plus,0.404296875,1.2547158414044997,Probability u,Negative second derivative
+B,Plus,0.4052734375,1.2511400068226095,Probability u,Negative second derivative
+B,Plus,0.40625,1.2469201035642676,Probability u,Negative second derivative
+B,Plus,0.4072265625,1.2420774776638912,Probability u,Negative second derivative
+B,Plus,0.408203125,1.236635133767246,Probability u,Negative second derivative
+B,Plus,0.4091796875,1.2306176497944636,Probability u,Negative second derivative
+B,Plus,0.41015625,1.2240510872770656,Probability u,Negative second derivative
+B,Plus,0.4111328125,1.2169628976695417,Probability u,Negative second derivative
+B,Plus,0.412109375,1.209381824947357,Probability u,Negative second derivative
+B,Plus,0.4130859375,1.2013378048136518,Probability u,Negative second derivative
+B,Plus,0.4140625,1.192861860846188,Probability u,Negative second derivative
+B,Plus,0.4150390625,1.1839859979244027,Probability u,Negative second derivative
+B,Plus,0.416015625,1.1747430932835858,Probability u,Negative second derivative
+B,Plus,0.4169921875,1.1651667855493273,Probability u,Negative second derivative
+B,Plus,0.41796875,1.1552913621103225,Probability u,Negative second derivative
+B,Plus,0.4189453125,1.1451516451914965,Probability u,Negative second derivative
+B,Plus,0.419921875,1.134782876992118,Probability u,Negative second derivative
+B,Plus,0.4208984375,1.1242206042551226,Probability u,Negative second derivative
+B,Plus,0.421875,1.1135005626343142,Probability u,Negative second derivative
+B,Plus,0.4228515625,1.1026585612253603,Probability u,Negative second derivative
+B,Plus,0.423828125,1.091730367624666,Probability u,Negative second derivative
+B,Plus,0.4248046875,1.080751593877176,Probability u,Negative second derivative
+B,Plus,0.42578125,1.0697575836700814,Probability u,Negative second derivative
+B,Plus,0.4267578125,1.0587833011241423,Probability u,Negative second derivative
+B,Plus,0.427734375,1.0478632215280692,Probability u,Negative second derivative
+B,Plus,0.4287109375,1.0370312243539963,Probability u,Negative second derivative
+B,Plus,0.4296875,1.0263204888836954,Probability u,Negative second derivative
+B,Plus,0.4306640625,1.0157633927657412,Probability u,Negative second derivative
+B,Plus,0.431640625,1.0053914138134257,Probability u,Negative second derivative
+B,Plus,0.4326171875,0.9952350353418984,Probability u,Negative second derivative
+B,Plus,0.43359375,0.9853236553307068,Probability u,Negative second derivative
+B,Plus,0.4345703125,0.975685499684838,Probability u,Negative second derivative
+B,Plus,0.435546875,0.9663475398533528,Probability u,Negative second derivative
+B,Plus,0.4365234375,0.9573354150500318,Probability u,Negative second derivative
+B,Plus,0.4375,0.9486733593049288,Probability u,Negative second derivative
+B,Plus,0.4384765625,0.9403841335596322,Probability u,Negative second derivative
+B,Plus,0.439453125,0.9324889630022192,Probability u,Negative second derivative
+B,Plus,0.4404296875,0.9250074798205462,Probability u,Negative second derivative
+B,Plus,0.44140625,0.9179576715346524,Probability u,Negative second derivative
+B,Plus,0.4423828125,0.9113558350506828,Probability u,Negative second derivative
+B,Plus,0.443359375,0.9052165365600237,Probability u,Negative second derivative
+B,Plus,0.4443359375,0.8995525773882125,Probability u,Negative second derivative
+B,Plus,0.4453125,0.894374965878838,Probability u,Negative second derivative
+B,Plus,0.4462890625,0.8896928953780061,Probability u,Negative second derivative
+B,Plus,0.447265625,0.885513728365207,Probability u,Negative second derivative
+B,Plus,0.4482421875,0.8818429867565278,Probability u,Negative second derivative
+B,Plus,0.44921875,0.8786843483862619,Probability u,Negative second derivative
+B,Plus,0.4501953125,0.8760396496530746,Probability u,Negative second derivative
+B,Plus,0.451171875,0.8739088942970941,Probability u,Negative second derivative
+B,Plus,0.4521484375,0.8722902682546532,Probability u,Negative second derivative
+B,Plus,0.453125,0.8711801605179663,Probability u,Negative second derivative
+B,Plus,0.4541015625,0.8705731899078739,Probability u,Negative second derivative
+B,Plus,0.455078125,0.8704622376489475,Probability u,Negative second derivative
+B,Plus,0.4560546875,0.8708384856178201,Probability u,Negative second derivative
+B,Plus,0.45703125,0.8716914601176078,Probability u,Negative second derivative
+B,Plus,0.4580078125,0.8730090810138113,Probability u,Negative second derivative
+B,Plus,0.458984375,0.8747777160501561,Probability u,Negative second derivative
+B,Plus,0.4599609375,0.8769822401465184,Probability u,Negative second derivative
+B,Plus,0.4609375,0.8796060994654341,Probability u,Negative second derivative
+B,Plus,0.4619140625,0.8826313800187483,Probability u,Negative second derivative
+B,Plus,0.462890625,0.8860388805717777,Probability u,Negative second derivative
+B,Plus,0.4638671875,0.8898081895889872,Probability u,Negative second derivative
+B,Plus,0.46484375,0.8939177659526305,Probability u,Negative second derivative
+B,Plus,0.4658203125,0.898345023174165,Probability u,Negative second derivative
+B,Plus,0.466796875,0.9030664168074932,Probability u,Negative second derivative
+B,Plus,0.4677734375,0.908057534763317,Probability u,Negative second derivative
+B,Plus,0.46875,0.9132931902150538,Probability u,Negative second derivative
+B,Plus,0.4697265625,0.918747516778994,Probability u,Negative second derivative
+B,Plus,0.470703125,0.9243940656445742,Probability u,Negative second derivative
+B,Plus,0.4716796875,0.9302059043249488,Probability u,Negative second derivative
+B,Plus,0.47265625,0.9361557166933692,Probability u,Negative second derivative
+B,Plus,0.4736328125,0.9422159039673148,Probability u,Negative second derivative
+B,Plus,0.474609375,0.9483586862998457,Probability u,Negative second derivative
+B,Plus,0.4755859375,0.9545562046362498,Probability u,Negative second derivative
+B,Plus,0.4765625,0.9607806224938006,Probability u,Negative second derivative
+B,Plus,0.4775390625,0.9670042273232324,Probability u,Negative second derivative
+B,Plus,0.478515625,0.9731995311124956,Probability u,Negative second derivative
+B,Plus,0.4794921875,0.9793393698963276,Probability u,Negative second derivative
+B,Plus,0.48046875,0.985397001839306,Probability u,Negative second derivative
+B,Plus,0.4814453125,0.9913462035651704,Probability u,Negative second derivative
+B,Plus,0.482421875,0.9971613644114355,Probability u,Negative second derivative
+B,Plus,0.4833984375,1.0028175782955446,Probability u,Negative second derivative
+B,Plus,0.484375,1.0082907328870456,Probability u,Negative second derivative
+B,Plus,0.4853515625,1.0135575957895142,Probability u,Negative second derivative
+B,Plus,0.486328125,1.0185958974460885,Probability u,Negative second derivative
+B,Plus,0.4873046875,1.0233844104935952,Probability u,Negative second derivative
+B,Plus,0.48828125,1.0279030253021797,Probability u,Negative second derivative
+B,Plus,0.4892578125,1.0321328214501844,Probability u,Negative second derivative
+B,Plus,0.490234375,1.0360561348976036,Probability u,Negative second derivative
+B,Plus,0.4912109375,1.03965662063582,Probability u,Negative second derivative
+B,Plus,0.4921875,1.0429193106063843,Probability u,Negative second derivative
+B,Plus,0.4931640625,1.0458306666973445,Probability u,Negative second derivative
+B,Plus,0.494140625,1.0483786286419647,Probability u,Negative second derivative
+B,Plus,0.4951171875,1.050552656661586,Probability u,Negative second derivative
+B,Plus,0.49609375,1.0523437687117825,Probability u,Negative second derivative
+B,Plus,0.4970703125,1.0537445722088248,Probability u,Negative second derivative
+B,Plus,0.498046875,1.0547492901317157,Probability u,Negative second derivative
+B,Plus,0.4990234375,1.0553537814136429,Probability u,Negative second derivative
+B,Plus,0.5,1.0555555555555556,Probability u,Negative second derivative
+B,Minus,0.0,1.0555555555555556,Probability u,Negative second derivative
+B,Minus,0.0009765625,1.0553537814136429,Probability u,Negative second derivative
+B,Minus,0.001953125,1.0547492901317157,Probability u,Negative second derivative
+B,Minus,0.0029296875,1.0537445722088248,Probability u,Negative second derivative
+B,Minus,0.00390625,1.0523437687117823,Probability u,Negative second derivative
+B,Minus,0.0048828125,1.0505526566615861,Probability u,Negative second derivative
+B,Minus,0.005859375,1.0483786286419647,Probability u,Negative second derivative
+B,Minus,0.0068359375,1.0458306666973445,Probability u,Negative second derivative
+B,Minus,0.0078125,1.0429193106063845,Probability u,Negative second derivative
+B,Minus,0.0087890625,1.03965662063582,Probability u,Negative second derivative
+B,Minus,0.009765625,1.0360561348976036,Probability u,Negative second derivative
+B,Minus,0.0107421875,1.0321328214501844,Probability u,Negative second derivative
+B,Minus,0.01171875,1.0279030253021801,Probability u,Negative second derivative
+B,Minus,0.0126953125,1.0233844104935952,Probability u,Negative second derivative
+B,Minus,0.013671875,1.018595897446089,Probability u,Negative second derivative
+B,Minus,0.0146484375,1.013557595789514,Probability u,Negative second derivative
+B,Minus,0.015625,1.0082907328870458,Probability u,Negative second derivative
+B,Minus,0.0166015625,1.0028175782955446,Probability u,Negative second derivative
+B,Minus,0.017578125,0.9971613644114357,Probability u,Negative second derivative
+B,Minus,0.0185546875,0.9913462035651703,Probability u,Negative second derivative
+B,Minus,0.01953125,0.9853970018393059,Probability u,Negative second derivative
+B,Minus,0.0205078125,0.9793393698963275,Probability u,Negative second derivative
+B,Minus,0.021484375,0.9731995311124957,Probability u,Negative second derivative
+B,Minus,0.0224609375,0.9670042273232329,Probability u,Negative second derivative
+B,Minus,0.0234375,0.9607806224938007,Probability u,Negative second derivative
+B,Minus,0.0244140625,0.9545562046362499,Probability u,Negative second derivative
+B,Minus,0.025390625,0.9483586862998457,Probability u,Negative second derivative
+B,Minus,0.0263671875,0.942215903967315,Probability u,Negative second derivative
+B,Minus,0.02734375,0.9361557166933694,Probability u,Negative second derivative
+B,Minus,0.0283203125,0.9302059043249489,Probability u,Negative second derivative
+B,Minus,0.029296875,0.9243940656445742,Probability u,Negative second derivative
+B,Minus,0.0302734375,0.918747516778994,Probability u,Negative second derivative
+B,Minus,0.03125,0.9132931902150541,Probability u,Negative second derivative
+B,Minus,0.0322265625,0.9080575347633171,Probability u,Negative second derivative
+B,Minus,0.033203125,0.9030664168074936,Probability u,Negative second derivative
+B,Minus,0.0341796875,0.898345023174165,Probability u,Negative second derivative
+B,Minus,0.03515625,0.8939177659526307,Probability u,Negative second derivative
+B,Minus,0.0361328125,0.8898081895889871,Probability u,Negative second derivative
+B,Minus,0.037109375,0.8860388805717778,Probability u,Negative second derivative
+B,Minus,0.0380859375,0.8826313800187484,Probability u,Negative second derivative
+B,Minus,0.0390625,0.8796060994654342,Probability u,Negative second derivative
+B,Minus,0.0400390625,0.8769822401465184,Probability u,Negative second derivative
+B,Minus,0.041015625,0.8747777160501562,Probability u,Negative second derivative
+B,Minus,0.0419921875,0.8730090810138114,Probability u,Negative second derivative
+B,Minus,0.04296875,0.8716914601176078,Probability u,Negative second derivative
+B,Minus,0.0439453125,0.87083848561782,Probability u,Negative second derivative
+B,Minus,0.044921875,0.8704622376489477,Probability u,Negative second derivative
+B,Minus,0.0458984375,0.8705731899078739,Probability u,Negative second derivative
+B,Minus,0.046875,0.8711801605179663,Probability u,Negative second derivative
+B,Minus,0.0478515625,0.8722902682546532,Probability u,Negative second derivative
+B,Minus,0.048828125,0.8739088942970941,Probability u,Negative second derivative
+B,Minus,0.0498046875,0.8760396496530745,Probability u,Negative second derivative
+B,Minus,0.05078125,0.8786843483862621,Probability u,Negative second derivative
+B,Minus,0.0517578125,0.8818429867565276,Probability u,Negative second derivative
+B,Minus,0.052734375,0.8855137283652068,Probability u,Negative second derivative
+B,Minus,0.0537109375,0.8896928953780061,Probability u,Negative second derivative
+B,Minus,0.0546875,0.8943749658788378,Probability u,Negative second derivative
+B,Minus,0.0556640625,0.8995525773882125,Probability u,Negative second derivative
+B,Minus,0.056640625,0.9052165365600231,Probability u,Negative second derivative
+B,Minus,0.0576171875,0.9113558350506827,Probability u,Negative second derivative
+B,Minus,0.05859375,0.917957671534652,Probability u,Negative second derivative
+B,Minus,0.0595703125,0.9250074798205463,Probability u,Negative second derivative
+B,Minus,0.060546875,0.9324889630022191,Probability u,Negative second derivative
+B,Minus,0.0615234375,0.9403841335596324,Probability u,Negative second derivative
+B,Minus,0.0625,0.9486733593049286,Probability u,Negative second derivative
+B,Minus,0.0634765625,0.9573354150500313,Probability u,Negative second derivative
+B,Minus,0.064453125,0.9663475398533528,Probability u,Negative second derivative
+B,Minus,0.0654296875,0.9756854996848374,Probability u,Negative second derivative
+B,Minus,0.06640625,0.9853236553307068,Probability u,Negative second derivative
+B,Minus,0.0673828125,0.995235035341898,Probability u,Negative second derivative
+B,Minus,0.068359375,1.0053914138134257,Probability u,Negative second derivative
+B,Minus,0.0693359375,1.0157633927657408,Probability u,Negative second derivative
+B,Minus,0.0703125,1.0263204888836956,Probability u,Negative second derivative
+B,Minus,0.0712890625,1.037031224353996,Probability u,Negative second derivative
+B,Minus,0.072265625,1.0478632215280692,Probability u,Negative second derivative
+B,Minus,0.0732421875,1.0587833011241425,Probability u,Negative second derivative
+B,Minus,0.07421875,1.0697575836700808,Probability u,Negative second derivative
+B,Minus,0.0751953125,1.0807515938771757,Probability u,Negative second derivative
+B,Minus,0.076171875,1.0917303676246655,Probability u,Negative second derivative
+B,Minus,0.0771484375,1.1026585612253603,Probability u,Negative second derivative
+B,Minus,0.078125,1.113500562634314,Probability u,Negative second derivative
+B,Minus,0.0791015625,1.1242206042551226,Probability u,Negative second derivative
+B,Minus,0.080078125,1.1347828769921176,Probability u,Negative second derivative
+B,Minus,0.0810546875,1.1451516451914965,Probability u,Negative second derivative
+B,Minus,0.08203125,1.1552913621103222,Probability u,Negative second derivative
+B,Minus,0.0830078125,1.1651667855493275,Probability u,Negative second derivative
+B,Minus,0.083984375,1.1747430932835856,Probability u,Negative second derivative
+B,Minus,0.0849609375,1.1839859979244023,Probability u,Negative second derivative
+B,Minus,0.0859375,1.1928618608461878,Probability u,Negative second derivative
+B,Minus,0.0869140625,1.2013378048136516,Probability u,Negative second derivative
+B,Minus,0.087890625,1.209381824947357,Probability u,Negative second derivative
+B,Minus,0.0888671875,1.2169628976695412,Probability u,Negative second derivative
+B,Minus,0.08984375,1.2240510872770656,Probability u,Negative second derivative
+B,Minus,0.0908203125,1.2306176497944634,Probability u,Negative second derivative
+B,Minus,0.091796875,1.2366351337672463,Probability u,Negative second derivative
+B,Minus,0.0927734375,1.2420774776638912,Probability u,Negative second derivative
+B,Minus,0.09375,1.2469201035642676,Probability u,Negative second derivative
+B,Minus,0.0947265625,1.2511400068226097,Probability u,Negative second derivative
+B,Minus,0.095703125,1.2547158414044994,Probability u,Negative second derivative
+B,Minus,0.0966796875,1.2576280006096474,Probability u,Negative second derivative
+B,Minus,0.09765625,1.2598586929055036,Probability u,Negative second derivative
+B,Minus,0.0986328125,1.2613920126108826,Probability u,Negative second derivative
+B,Minus,0.099609375,1.262214005183772,Probability u,Negative second derivative
+B,Minus,0.1005859375,1.2623127268832974,Probability u,Negative second derivative
+B,Minus,0.1015625,1.2616782985923694,Probability u,Negative second derivative
+B,Minus,0.1025390625,1.2603029536048078,Probability u,Negative second derivative
+B,Minus,0.103515625,1.2581810791986592,Probability u,Negative second derivative
+B,Minus,0.1044921875,1.2553092518359497,Probability u,Negative second derivative
+B,Minus,0.10546875,1.2516862658481944,Probability u,Negative second derivative
+B,Minus,0.1064453125,1.2473131554865462,Probability u,Negative second derivative
+B,Minus,0.107421875,1.2421932102354614,Probability u,Negative second derivative
+B,Minus,0.1083984375,1.2363319833091366,Probability u,Negative second derivative
+B,Minus,0.109375,1.2297372932706347,Probability u,Negative second derivative
+B,Minus,0.1103515625,1.2224192187345517,Probability u,Negative second derivative
+B,Minus,0.111328125,1.2143900861351755,Probability u,Negative second derivative
+B,Minus,0.1123046875,1.2056644505633103,Probability u,Negative second derivative
+B,Minus,0.11328125,1.196259069696225,Probability u,Negative second derivative
+B,Minus,0.1142578125,1.1861928708664338,Probability u,Negative second derivative
+B,Minus,0.115234375,1.1754869113362223,Probability u,Negative second derivative
+B,Minus,0.1162109375,1.1641643318658628,Probability u,Negative second derivative
+B,Minus,0.1171875,1.1522503036843115,Probability u,Negative second derivative
+B,Minus,0.1181640625,1.1397719689917394,Probability u,Negative second derivative
+B,Minus,0.119140625,1.126758375143488,Probability u,Negative second derivative
+B,Minus,0.1201171875,1.1132404026848712,Probability u,Negative second derivative
+B,Minus,0.12109375,1.0992506874256236,Probability u,Negative second derivative
+B,Minus,0.1220703125,1.0848235367616492,Probability u,Negative second derivative
+B,Minus,0.123046875,1.0699948404700086,Probability u,Negative second derivative
+B,Minus,0.1240234375,1.0548019762207215,Probability u,Negative second derivative
+B,Minus,0.125,1.0392837100659194,Probability u,Negative second derivative
+B,Minus,0.1259765625,1.0234800921830876,Probability u,Negative second derivative
+B,Minus,0.126953125,1.007432348164563,Probability u,Negative second derivative
+B,Minus,0.1279296875,0.991182766160011,Probability u,Negative second derivative
+B,Minus,0.12890625,0.9747745801922998,Probability u,Negative second derivative
+B,Minus,0.1298828125,0.9582518499799344,Probability u,Negative second derivative
+B,Minus,0.130859375,0.9416593376109901,Probability u,Negative second derivative
+B,Minus,0.1318359375,0.9250423814242466,Probability u,Negative second derivative
+B,Minus,0.1328125,0.9084467674629411,Probability u,Negative second derivative
+B,Minus,0.1337890625,0.8919185988751988,Probability u,Negative second derivative
+B,Minus,0.134765625,0.8755041636427228,Probability u,Negative second derivative
+B,Minus,0.1357421875,0.8592498010257299,Probability u,Negative second derivative
+B,Minus,0.13671875,0.8432017671173575,Probability u,Negative second derivative
+B,Minus,0.1376953125,0.827406099904832,Probability u,Negative second derivative
+B,Minus,0.138671875,0.8119084842375823,Probability u,Negative second derivative
+B,Minus,0.1396484375,0.7967541171041514,Probability u,Negative second derivative
+B,Minus,0.140625,0.7819875736202382,Probability u,Negative second derivative
+B,Minus,0.1416015625,0.7676526741294709,Probability u,Negative second derivative
+B,Minus,0.142578125,0.7537923528165564,Probability u,Negative second derivative
+B,Minus,0.1435546875,0.7404485282293018,Probability u,Negative second derivative
+B,Minus,0.14453125,0.727661976101643,Probability u,Negative second derivative
+B,Minus,0.1455078125,0.7154722048642632,Probability u,Negative second derivative
+B,Minus,0.146484375,0.7039173342226741,Probability u,Negative second derivative
+B,Minus,0.1474609375,0.6930339771747285,Probability u,Negative second derivative
+B,Minus,0.1484375,0.6828571258305334,Probability u,Negative second derivative
+B,Minus,0.1494140625,0.6734200413875799,Probability u,Negative second derivative
+B,Minus,0.150390625,0.6647541486027062,Probability u,Negative second derivative
+B,Minus,0.1513671875,0.6568889350902252,Probability u,Negative second derivative
+B,Minus,0.15234375,0.649851855762269,Probability u,Negative second derivative
+B,Minus,0.1533203125,0.64366824271313,Probability u,Negative second derivative
+B,Minus,0.154296875,0.6383612208341674,Probability u,Negative second derivative
+B,Minus,0.1552734375,0.6339516294297514,Probability u,Negative second derivative
+B,Minus,0.15625,0.6304579500877576,Probability u,Negative second derivative
+B,Minus,0.1572265625,0.627896241040375,Probability u,Negative second derivative
+B,Minus,0.158203125,0.6262800782324904,Probability u,Negative second derivative
+B,Minus,0.1591796875,0.6256205032957178,Probability u,Negative second derivative
+B,Minus,0.16015625,0.6259259786063078,Probability u,Negative second derivative
+B,Minus,0.1611328125,0.6272023495847596,Probability u,Negative second derivative
+B,Minus,0.162109375,0.6294528143740314,Probability u,Negative second derivative
+B,Minus,0.1630859375,0.6326779010118486,Probability u,Negative second derivative
+B,Minus,0.1640625,0.6368754521908315,Probability u,Negative second derivative
+B,Minus,0.1650390625,0.6420406176780475,Probability u,Negative second derivative
+B,Minus,0.166015625,0.6481658544432105,Probability u,Negative second derivative
+B,Minus,0.1669921875,0.6552409345221817,Probability u,Negative second derivative
+B,Minus,0.16796875,0.6632529606197095,Probability u,Negative second derivative
+B,Minus,0.1689453125,0.672186389432577,Probability u,Negative second derivative
+B,Minus,0.169921875,0.6820230626515609,Probability u,Negative second derivative
+B,Minus,0.1708984375,0.6927422455779051,Probability u,Negative second derivative
+B,Minus,0.171875,0.7043206732674687,Probability u,Negative second derivative
+B,Minus,0.1728515625,0.7167326040933404,Probability u,Negative second derivative
+B,Minus,0.173828125,0.7299498805956652,Probability u,Negative second derivative
+B,Minus,0.1748046875,0.7439419974656818,Probability u,Negative second derivative
+B,Minus,0.17578125,0.7586761764896413,Probability u,Negative second derivative
+B,Minus,0.1767578125,0.7741174482574418,Probability u,Negative second derivative
+B,Minus,0.177734375,0.7902287404204758,Probability u,Negative second derivative
+B,Minus,0.1787109375,0.8069709722634717,Probability u,Negative second derivative
+B,Minus,0.1796875,0.8243031553360356,Probability u,Negative second derivative
+B,Minus,0.1806640625,0.8421824998712468,Probability u,Negative second derivative
+B,Minus,0.181640625,0.8605645267010646,Probability u,Negative second derivative
+B,Minus,0.1826171875,0.8794031843615402,Probability u,Negative second derivative
+B,Minus,0.18359375,0.8986509710649302,Probability u,Negative second derivative
+B,Minus,0.1845703125,0.918259061200841,Probability u,Negative second derivative
+B,Minus,0.185546875,0.9381774360145136,Probability u,Negative second derivative
+B,Minus,0.1865234375,0.9583550180973774,Probability u,Negative second derivative
+B,Minus,0.1875,0.9787398093130504,Probability u,Negative second derivative
+B,Minus,0.1884765625,0.9992790317711029,Probability u,Negative second derivative
+B,Minus,0.189453125,1.019919271451172,Probability u,Negative second derivative
+B,Minus,0.1904296875,1.0406066240714256,Probability u,Negative second derivative
+B,Minus,0.19140625,1.061286842787971,Probability u,Negative second derivative
+B,Minus,0.1923828125,1.0819054873056002,Probability u,Negative second derivative
+B,Minus,0.193359375,1.102408073975289,Probability u,Negative second derivative
+B,Minus,0.1943359375,1.1227402264501123,Probability u,Negative second derivative
+B,Minus,0.1953125,1.142847826468775,Probability u,Negative second derivative
+B,Minus,0.1962890625,1.1626771643346963,Probability u,Negative second derivative
+B,Minus,0.197265625,1.1821750886586566,Probability u,Negative second derivative
+B,Minus,0.1982421875,1.2012891549342957,Probability u,Negative second derivative
+B,Minus,0.19921875,1.2199677725183422,Probability u,Negative second derivative
+B,Minus,0.2001953125,1.2381603495912712,Probability u,Negative second derivative
+B,Minus,0.201171875,1.2558174356791776,Probability u,Negative second derivative
+B,Minus,0.2021484375,1.2728908613239598,Probability u,Negative second derivative
+B,Minus,0.203125,1.2893338744964575,Probability u,Negative second derivative
+B,Minus,0.2041015625,1.3051012733559018,Probability u,Negative second derivative
+B,Minus,0.205078125,1.3201495349689703,Probability u,Negative second derivative
+B,Minus,0.2060546875,1.3344369396127616,Probability u,Negative second derivative
+B,Minus,0.20703125,1.3479236902982012,Probability u,Negative second derivative
+B,Minus,0.2080078125,1.360572027163616,Probability u,Negative second derivative
+B,Minus,0.208984375,1.3723463364025175,Probability u,Negative second derivative
+B,Minus,0.2099609375,1.3832132534049193,Probability u,Negative second derivative
+B,Minus,0.2109375,1.3931417598077573,Probability u,Negative second derivative
+B,Minus,0.2119140625,1.4021032741671446,Probability u,Negative second derivative
+B,Minus,0.212890625,1.4100717359832033,Probability u,Negative second derivative
+B,Minus,0.2138671875,1.4170236828270442,Probability u,Negative second derivative
+B,Minus,0.21484375,1.4229383203390336,Probability u,Negative second derivative
+B,Minus,0.2158203125,1.4277975848877742,Probability u,Negative second derivative
+B,Minus,0.216796875,1.4315861987001177,Probability u,Negative second derivative
+B,Minus,0.2177734375,1.4342917172940277,Probability u,Negative second derivative
+B,Minus,0.21875,1.4359045690681025,Probability u,Negative second derivative
+B,Minus,0.2197265625,1.4364180869240122,Probability u,Negative second derivative
+B,Minus,0.220703125,1.4358285318209434,Probability u,Negative second derivative
+B,Minus,0.2216796875,1.4341351081842786,Probability u,Negative second derivative
+B,Minus,0.22265625,1.4313399711141392,Probability u,Negative second derivative
+B,Minus,0.2236328125,1.4274482253629943,Probability u,Negative second derivative
+B,Minus,0.224609375,1.4224679160752138,Probability u,Negative second derivative
+B,Minus,0.2255859375,1.4164100113051785,Probability u,Negative second derivative
+B,Minus,0.2265625,1.4092883763542445,Probability u,Negative second derivative
+B,Minus,0.2275390625,1.4011197399904611,Probability u,Negative second derivative
+B,Minus,0.228515625,1.3919236526383705,Probability u,Negative second derivative
+B,Minus,0.2294921875,1.3817224366494005,Probability u,Negative second derivative
+B,Minus,0.23046875,1.370541128786251,Probability u,Negative second derivative
+B,Minus,0.2314453125,1.3584074150771894,Probability u,Negative second derivative
+B,Minus,0.232421875,1.3453515582182323,Probability u,Negative second derivative
+B,Minus,0.2333984375,1.3314063177227686,Probability u,Negative second derivative
+B,Minus,0.234375,1.3166068630391712,Probability u,Negative second derivative
+B,Minus,0.2353515625,1.300990679877317,Probability u,Negative second derivative
+B,Minus,0.236328125,1.2845974700046123,Probability u,Negative second derivative
+B,Minus,0.2373046875,1.2674690447910493,Probability u,Negative second derivative
+B,Minus,0.23828125,1.2496492128009482,Probability u,Negative second derivative
+B,Minus,0.2392578125,1.231183661746309,Probability u,Negative second derivative
+B,Minus,0.240234375,1.2121198351330469,Probability u,Negative second derivative
+B,Minus,0.2412109375,1.192506803946801,Probability u,Negative second derivative
+B,Minus,0.2421875,1.1723951337393914,Probability u,Negative second derivative
+B,Minus,0.2431640625,1.1518367474903652,Probability u,Negative second derivative
+B,Minus,0.244140625,1.1308847846303332,Probability u,Negative second derivative
+B,Minus,0.2451171875,1.1095934566239494,Probability u,Negative second derivative
+B,Minus,0.24609375,1.0880178995203873,Probability u,Negative second derivative
+B,Minus,0.2470703125,1.0662140238879525,Probability u,Negative second derivative
+B,Minus,0.248046875,1.0442383625571119,Probability u,Negative second derivative
+B,Minus,0.2490234375,1.02214791660255,Probability u,Negative second derivative
+B,Minus,0.25,1.0000000000000002,Probability u,Negative second derivative
+B,Minus,0.2509765625,0.9778520833974504,Probability u,Negative second derivative
+B,Minus,0.251953125,0.9557616374428886,Probability u,Negative second derivative
+B,Minus,0.2529296875,0.9337859761120482,Probability u,Negative second derivative
+B,Minus,0.25390625,0.9119821004796134,Probability u,Negative second derivative
+B,Minus,0.2548828125,0.8904065433760511,Probability u,Negative second derivative
+B,Minus,0.255859375,0.8691152153696673,Probability u,Negative second derivative
+B,Minus,0.2568359375,0.8481632525096352,Probability u,Negative second derivative
+B,Minus,0.2578125,0.827604866260609,Probability u,Negative second derivative
+B,Minus,0.2587890625,0.8074931960531997,Probability u,Negative second derivative
+B,Minus,0.259765625,0.7878801648669536,Probability u,Negative second derivative
+B,Minus,0.2607421875,0.7688163382536914,Probability u,Negative second derivative
+B,Minus,0.26171875,0.7503507871990522,Probability u,Negative second derivative
+B,Minus,0.2626953125,0.7325309552089512,Probability u,Negative second derivative
+B,Minus,0.263671875,0.7154025299953879,Probability u,Negative second derivative
+B,Minus,0.2646484375,0.6990093201226837,Probability u,Negative second derivative
+B,Minus,0.265625,0.683393136960829,Probability u,Negative second derivative
+B,Minus,0.2666015625,0.6685936822772318,Probability u,Negative second derivative
+B,Minus,0.267578125,0.654648441781768,Probability u,Negative second derivative
+B,Minus,0.2685546875,0.6415925849228108,Probability u,Negative second derivative
+B,Minus,0.26953125,0.6294588712137492,Probability u,Negative second derivative
+B,Minus,0.2705078125,0.6182775633505999,Probability u,Negative second derivative
+B,Minus,0.271484375,0.6080763473616295,Probability u,Negative second derivative
+B,Minus,0.2724609375,0.5988802600095391,Probability u,Negative second derivative
+B,Minus,0.2734375,0.5907116236457557,Probability u,Negative second derivative
+B,Minus,0.2744140625,0.5835899886948217,Probability u,Negative second derivative
+B,Minus,0.275390625,0.5775320839247864,Probability u,Negative second derivative
+B,Minus,0.2763671875,0.5725517746370057,Probability u,Negative second derivative
+B,Minus,0.27734375,0.5686600288858608,Probability u,Negative second derivative
+B,Minus,0.2783203125,0.5658648918157214,Probability u,Negative second derivative
+B,Minus,0.279296875,0.5641714681790566,Probability u,Negative second derivative
+B,Minus,0.2802734375,0.5635819130759878,Probability u,Negative second derivative
+B,Minus,0.28125,0.5640954309318975,Probability u,Negative second derivative
+B,Minus,0.2822265625,0.5657082827059725,Probability u,Negative second derivative
+B,Minus,0.283203125,0.5684138012998825,Probability u,Negative second derivative
+B,Minus,0.2841796875,0.5722024151122258,Probability u,Negative second derivative
+B,Minus,0.28515625,0.5770616796609664,Probability u,Negative second derivative
+B,Minus,0.2861328125,0.5829763171729558,Probability u,Negative second derivative
+B,Minus,0.287109375,0.5899282640167964,Probability u,Negative second derivative
+B,Minus,0.2880859375,0.5978967258328554,Probability u,Negative second derivative
+B,Minus,0.2890625,0.6068582401922424,Probability u,Negative second derivative
+B,Minus,0.2900390625,0.6167867465950805,Probability u,Negative second derivative
+B,Minus,0.291015625,0.6276536635974823,Probability u,Negative second derivative
+B,Minus,0.2919921875,0.6394279728363841,Probability u,Negative second derivative
+B,Minus,0.29296875,0.6520763097017983,Probability u,Negative second derivative
+B,Minus,0.2939453125,0.665563060387238,Probability u,Negative second derivative
+B,Minus,0.294921875,0.6798504650310295,Probability u,Negative second derivative
+B,Minus,0.2958984375,0.694898726644098,Probability u,Negative second derivative
+B,Minus,0.296875,0.7106661255035422,Probability u,Negative second derivative
+B,Minus,0.2978515625,0.7271091386760398,Probability u,Negative second derivative
+B,Minus,0.298828125,0.7441825643208222,Probability u,Negative second derivative
+B,Minus,0.2998046875,0.7618396504087284,Probability u,Negative second derivative
+B,Minus,0.30078125,0.7800322274816571,Probability u,Negative second derivative
+B,Minus,0.3017578125,0.7987108450657039,Probability u,Negative second derivative
+B,Minus,0.302734375,0.8178249113413429,Probability u,Negative second derivative
+B,Minus,0.3037109375,0.8373228356653033,Probability u,Negative second derivative
+B,Minus,0.3046875,0.8571521735312249,Probability u,Negative second derivative
+B,Minus,0.3056640625,0.8772597735498873,Probability u,Negative second derivative
+B,Minus,0.306640625,0.8975919260247105,Probability u,Negative second derivative
+B,Minus,0.3076171875,0.9180945126943991,Probability u,Negative second derivative
+B,Minus,0.30859375,0.9387131572120286,Probability u,Negative second derivative
+B,Minus,0.3095703125,0.959393375928574,Probability u,Negative second derivative
+B,Minus,0.310546875,0.9800807285488276,Probability u,Negative second derivative
+B,Minus,0.3115234375,1.000720968228897,Probability u,Negative second derivative
+B,Minus,0.3125,1.0212601906869492,Probability u,Negative second derivative
+B,Minus,0.3134765625,1.0416449819026221,Probability u,Negative second derivative
+B,Minus,0.314453125,1.0618225639854861,Probability u,Negative second derivative
+B,Minus,0.3154296875,1.0817409387991586,Probability u,Negative second derivative
+B,Minus,0.31640625,1.1013490289350694,Probability u,Negative second derivative
+B,Minus,0.3173828125,1.1205968156384594,Probability u,Negative second derivative
+B,Minus,0.318359375,1.1394354732989345,Probability u,Negative second derivative
+B,Minus,0.3193359375,1.1578175001287527,Probability u,Negative second derivative
+B,Minus,0.3203125,1.1756968446639633,Probability u,Negative second derivative
+B,Minus,0.3212890625,1.1930290277365279,Probability u,Negative second derivative
+B,Minus,0.322265625,1.2097712595795231,Probability u,Negative second derivative
+B,Minus,0.3232421875,1.225882551742558,Probability u,Negative second derivative
+B,Minus,0.32421875,1.241323823510359,Probability u,Negative second derivative
+B,Minus,0.3251953125,1.256058002534318,Probability u,Negative second derivative
+B,Minus,0.326171875,1.2700501194043348,Probability u,Negative second derivative
+B,Minus,0.3271484375,1.2832673959066594,Probability u,Negative second derivative
+B,Minus,0.328125,1.295679326732531,Probability u,Negative second derivative
+B,Minus,0.3291015625,1.307257754422094,Probability u,Negative second derivative
+B,Minus,0.330078125,1.3179769373484391,Probability u,Negative second derivative
+B,Minus,0.3310546875,1.3278136105674225,Probability u,Negative second derivative
+B,Minus,0.33203125,1.3367470393802905,Probability u,Negative second derivative
+B,Minus,0.3330078125,1.344759065477818,Probability u,Negative second derivative
+B,Minus,0.333984375,1.3518341455567895,Probability u,Negative second derivative
+B,Minus,0.3349609375,1.3579593823219525,Probability u,Negative second derivative
+B,Minus,0.3359375,1.3631245478091683,Probability u,Negative second derivative
+B,Minus,0.3369140625,1.3673220989881516,Probability u,Negative second derivative
+B,Minus,0.337890625,1.3705471856259686,Probability u,Negative second derivative
+B,Minus,0.3388671875,1.3727976504152404,Probability u,Negative second derivative
+B,Minus,0.33984375,1.3740740213936922,Probability u,Negative second derivative
+B,Minus,0.3408203125,1.3743794967042822,Probability u,Negative second derivative
+B,Minus,0.341796875,1.3737199217675098,Probability u,Negative second derivative
+B,Minus,0.3427734375,1.372103758959625,Probability u,Negative second derivative
+B,Minus,0.34375,1.3695420499122426,Probability u,Negative second derivative
+B,Minus,0.3447265625,1.3660483705702486,Probability u,Negative second derivative
+B,Minus,0.345703125,1.3616387791658326,Probability u,Negative second derivative
+B,Minus,0.3466796875,1.3563317572868703,Probability u,Negative second derivative
+B,Minus,0.34765625,1.350148144237731,Probability u,Negative second derivative
+B,Minus,0.3486328125,1.3431110649097753,Probability u,Negative second derivative
+B,Minus,0.349609375,1.3352458513972938,Probability u,Negative second derivative
+B,Minus,0.3505859375,1.3265799586124205,Probability u,Negative second derivative
+B,Minus,0.3515625,1.3171428741694668,Probability u,Negative second derivative
+B,Minus,0.3525390625,1.3069660228252722,Probability u,Negative second derivative
+B,Minus,0.353515625,1.2960826657773263,Probability u,Negative second derivative
+B,Minus,0.3544921875,1.2845277951357366,Probability u,Negative second derivative
+B,Minus,0.35546875,1.2723380238983573,Probability u,Negative second derivative
+B,Minus,0.3564453125,1.259551471770698,Probability u,Negative second derivative
+B,Minus,0.357421875,1.2462076471834442,Probability u,Negative second derivative
+B,Minus,0.3583984375,1.232347325870529,Probability u,Negative second derivative
+B,Minus,0.359375,1.2180124263797623,Probability u,Negative second derivative
+B,Minus,0.3603515625,1.2032458828958486,Probability u,Negative second derivative
+B,Minus,0.361328125,1.1880915157624181,Probability u,Negative second derivative
+B,Minus,0.3623046875,1.1725939000951682,Probability u,Negative second derivative
+B,Minus,0.36328125,1.1567982328826432,Probability u,Negative second derivative
+B,Minus,0.3642578125,1.14075019897427,Probability u,Negative second derivative
+B,Minus,0.365234375,1.124495836357277,Probability u,Negative second derivative
+B,Minus,0.3662109375,1.1080814011248017,Probability u,Negative second derivative
+B,Minus,0.3671875,1.0915532325370587,Probability u,Negative second derivative
+B,Minus,0.3681640625,1.0749576185757541,Probability u,Negative second derivative
+B,Minus,0.369140625,1.0583406623890101,Probability u,Negative second derivative
+B,Minus,0.3701171875,1.0417481500200663,Probability u,Negative second derivative
+B,Minus,0.37109375,1.0252254198077004,Probability u,Negative second derivative
+B,Minus,0.3720703125,1.0088172338399897,Probability u,Negative second derivative
+B,Minus,0.373046875,0.9925676518354372,Probability u,Negative second derivative
+B,Minus,0.3740234375,0.9765199078169131,Probability u,Negative second derivative
+B,Minus,0.375,0.9607162899340809,Probability u,Negative second derivative
+B,Minus,0.3759765625,0.9451980237792781,Probability u,Negative second derivative
+B,Minus,0.376953125,0.9300051595299916,Probability u,Negative second derivative
+B,Minus,0.3779296875,0.9151764632383508,Probability u,Negative second derivative
+B,Minus,0.37890625,0.9007493125743768,Probability u,Negative second derivative
+B,Minus,0.3798828125,0.8867595973151288,Probability u,Negative second derivative
+B,Minus,0.380859375,0.8732416248565129,Probability u,Negative second derivative
+B,Minus,0.3818359375,0.8602280310082606,Probability u,Negative second derivative
+B,Minus,0.3828125,0.847749696315689,Probability u,Negative second derivative
+B,Minus,0.3837890625,0.8358356681341372,Probability u,Negative second derivative
+B,Minus,0.384765625,0.8245130886637784,Probability u,Negative second derivative
+B,Minus,0.3857421875,0.8138071291335662,Probability u,Negative second derivative
+B,Minus,0.38671875,0.8037409303037748,Probability u,Negative second derivative
+B,Minus,0.3876953125,0.7943355494366895,Probability u,Negative second derivative
+B,Minus,0.388671875,0.7856099138648245,Probability u,Negative second derivative
+B,Minus,0.3896484375,0.7775807812654485,Probability u,Negative second derivative
+B,Minus,0.390625,0.7702627067293653,Probability u,Negative second derivative
+B,Minus,0.3916015625,0.7636680166908636,Probability u,Negative second derivative
+B,Minus,0.392578125,0.7578067897645386,Probability u,Negative second derivative
+B,Minus,0.3935546875,0.752686844513454,Probability u,Negative second derivative
+B,Minus,0.39453125,0.7483137341518056,Probability u,Negative second derivative
+B,Minus,0.3955078125,0.7446907481640506,Probability u,Negative second derivative
+B,Minus,0.396484375,0.7418189208013408,Probability u,Negative second derivative
+B,Minus,0.3974609375,0.7396970463951922,Probability u,Negative second derivative
+B,Minus,0.3984375,0.7383217014076306,Probability u,Negative second derivative
+B,Minus,0.3994140625,0.7376872731167026,Probability u,Negative second derivative
+B,Minus,0.400390625,0.737785994816228,Probability u,Negative second derivative
+B,Minus,0.4013671875,0.7386079873891174,Probability u,Negative second derivative
+B,Minus,0.40234375,0.7401413070944962,Probability u,Negative second derivative
+B,Minus,0.4033203125,0.7423719993903526,Probability u,Negative second derivative
+B,Minus,0.404296875,0.7452841585955003,Probability u,Negative second derivative
+B,Minus,0.4052734375,0.7488599931773905,Probability u,Negative second derivative
+B,Minus,0.40625,0.7530798964357324,Probability u,Negative second derivative
+B,Minus,0.4072265625,0.7579225223361088,Probability u,Negative second derivative
+B,Minus,0.408203125,0.7633648662327539,Probability u,Negative second derivative
+B,Minus,0.4091796875,0.7693823502055364,Probability u,Negative second derivative
+B,Minus,0.41015625,0.7759489127229344,Probability u,Negative second derivative
+B,Minus,0.4111328125,0.7830371023304583,Probability u,Negative second derivative
+B,Minus,0.412109375,0.7906181750526431,Probability u,Negative second derivative
+B,Minus,0.4130859375,0.7986621951863482,Probability u,Negative second derivative
+B,Minus,0.4140625,0.8071381391538119,Probability u,Negative second derivative
+B,Minus,0.4150390625,0.8160140020755973,Probability u,Negative second derivative
+B,Minus,0.416015625,0.8252569067164142,Probability u,Negative second derivative
+B,Minus,0.4169921875,0.8348332144506727,Probability u,Negative second derivative
+B,Minus,0.41796875,0.8447086378896775,Probability u,Negative second derivative
+B,Minus,0.4189453125,0.8548483548085035,Probability u,Negative second derivative
+B,Minus,0.419921875,0.865217123007882,Probability u,Negative second derivative
+B,Minus,0.4208984375,0.8757793957448774,Probability u,Negative second derivative
+B,Minus,0.421875,0.8864994373656858,Probability u,Negative second derivative
+B,Minus,0.4228515625,0.8973414387746397,Probability u,Negative second derivative
+B,Minus,0.423828125,0.9082696323753341,Probability u,Negative second derivative
+B,Minus,0.4248046875,0.9192484061228241,Probability u,Negative second derivative
+B,Minus,0.42578125,0.9302424163299186,Probability u,Negative second derivative
+B,Minus,0.4267578125,0.9412166988758577,Probability u,Negative second derivative
+B,Minus,0.427734375,0.9521367784719308,Probability u,Negative second derivative
+B,Minus,0.4287109375,0.9629687756460037,Probability u,Negative second derivative
+B,Minus,0.4296875,0.9736795111163046,Probability u,Negative second derivative
+B,Minus,0.4306640625,0.9842366072342588,Probability u,Negative second derivative
+B,Minus,0.431640625,0.9946085861865743,Probability u,Negative second derivative
+B,Minus,0.4326171875,1.0047649646581016,Probability u,Negative second derivative
+B,Minus,0.43359375,1.0146763446692932,Probability u,Negative second derivative
+B,Minus,0.4345703125,1.0243145003151621,Probability u,Negative second derivative
+B,Minus,0.435546875,1.0336524601466472,Probability u,Negative second derivative
+B,Minus,0.4365234375,1.0426645849499683,Probability u,Negative second derivative
+B,Minus,0.4375,1.0513266406950712,Probability u,Negative second derivative
+B,Minus,0.4384765625,1.0596158664403679,Probability u,Negative second derivative
+B,Minus,0.439453125,1.067511036997781,Probability u,Negative second derivative
+B,Minus,0.4404296875,1.0749925201794537,Probability u,Negative second derivative
+B,Minus,0.44140625,1.0820423284653478,Probability u,Negative second derivative
+B,Minus,0.4423828125,1.0886441649493173,Probability u,Negative second derivative
+B,Minus,0.443359375,1.0947834634399762,Probability u,Negative second derivative
+B,Minus,0.4443359375,1.1004474226117875,Probability u,Negative second derivative
+B,Minus,0.4453125,1.105625034121162,Probability u,Negative second derivative
+B,Minus,0.4462890625,1.110307104621994,Probability u,Negative second derivative
+B,Minus,0.447265625,1.114486271634793,Probability u,Negative second derivative
+B,Minus,0.4482421875,1.1181570132434722,Probability u,Negative second derivative
+B,Minus,0.44921875,1.1213156516137381,Probability u,Negative second derivative
+B,Minus,0.4501953125,1.1239603503469255,Probability u,Negative second derivative
+B,Minus,0.451171875,1.126091105702906,Probability u,Negative second derivative
+B,Minus,0.4521484375,1.1277097317453468,Probability u,Negative second derivative
+B,Minus,0.453125,1.1288198394820337,Probability u,Negative second derivative
+B,Minus,0.4541015625,1.129426810092126,Probability u,Negative second derivative
+B,Minus,0.455078125,1.1295377623510525,Probability u,Negative second derivative
+B,Minus,0.4560546875,1.1291615143821798,Probability u,Negative second derivative
+B,Minus,0.45703125,1.1283085398823922,Probability u,Negative second derivative
+B,Minus,0.4580078125,1.1269909189861886,Probability u,Negative second derivative
+B,Minus,0.458984375,1.125222283949844,Probability u,Negative second derivative
+B,Minus,0.4599609375,1.1230177598534816,Probability u,Negative second derivative
+B,Minus,0.4609375,1.120393900534566,Probability u,Negative second derivative
+B,Minus,0.4619140625,1.1173686199812516,Probability u,Negative second derivative
+B,Minus,0.462890625,1.1139611194282222,Probability u,Negative second derivative
+B,Minus,0.4638671875,1.110191810411013,Probability u,Negative second derivative
+B,Minus,0.46484375,1.1060822340473695,Probability u,Negative second derivative
+B,Minus,0.4658203125,1.101654976825835,Probability u,Negative second derivative
+B,Minus,0.466796875,1.0969335831925067,Probability u,Negative second derivative
+B,Minus,0.4677734375,1.091942465236683,Probability u,Negative second derivative
+B,Minus,0.46875,1.0867068097849462,Probability u,Negative second derivative
+B,Minus,0.4697265625,1.081252483221006,Probability u,Negative second derivative
+B,Minus,0.470703125,1.0756059343554258,Probability u,Negative second derivative
+B,Minus,0.4716796875,1.0697940956750513,Probability u,Negative second derivative
+B,Minus,0.47265625,1.0638442833066308,Probability u,Negative second derivative
+B,Minus,0.4736328125,1.0577840960326852,Probability u,Negative second derivative
+B,Minus,0.474609375,1.0516413137001543,Probability u,Negative second derivative
+B,Minus,0.4755859375,1.04544379536375,Probability u,Negative second derivative
+B,Minus,0.4765625,1.0392193775061993,Probability u,Negative second derivative
+B,Minus,0.4775390625,1.0329957726767676,Probability u,Negative second derivative
+B,Minus,0.478515625,1.0268004688875045,Probability u,Negative second derivative
+B,Minus,0.4794921875,1.0206606301036723,Probability u,Negative second derivative
+B,Minus,0.48046875,1.014602998160694,Probability u,Negative second derivative
+B,Minus,0.4814453125,1.0086537964348294,Probability u,Negative second derivative
+B,Minus,0.482421875,1.0028386355885646,Probability u,Negative second derivative
+B,Minus,0.4833984375,0.9971824217044554,Probability u,Negative second derivative
+B,Minus,0.484375,0.9917092671129544,Probability u,Negative second derivative
+B,Minus,0.4853515625,0.9864424042104858,Probability u,Negative second derivative
+B,Minus,0.486328125,0.9814041025539115,Probability u,Negative second derivative
+B,Minus,0.4873046875,0.9766155895064048,Probability u,Negative second derivative
+B,Minus,0.48828125,0.9720969746978203,Probability u,Negative second derivative
+B,Minus,0.4892578125,0.9678671785498156,Probability u,Negative second derivative
+B,Minus,0.490234375,0.9639438651023964,Probability u,Negative second derivative
+B,Minus,0.4912109375,0.96034337936418,Probability u,Negative second derivative
+B,Minus,0.4921875,0.9570806893936157,Probability u,Negative second derivative
+B,Minus,0.4931640625,0.9541693333026555,Probability u,Negative second derivative
+B,Minus,0.494140625,0.9516213713580353,Probability u,Negative second derivative
+B,Minus,0.4951171875,0.9494473433384141,Probability u,Negative second derivative
+B,Minus,0.49609375,0.9476562312882175,Probability u,Negative second derivative
+B,Minus,0.4970703125,0.9462554277911752,Probability u,Negative second derivative
+B,Minus,0.498046875,0.9452507098682843,Probability u,Negative second derivative
+B,Minus,0.4990234375,0.9446462185863571,Probability u,Negative second derivative
+B,Minus,0.5,0.9444444444444444,Probability u,Negative second derivative
+C,Upper,0.0,6.25,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,0.1220703125,6.2743186950683,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,0.244140625,6.2984466552734,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,0.3662109375,6.3223838806152,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,0.48828125,6.3461303710937,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,0.6103515625,6.3696861267089,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,0.732421875,6.393051147460899,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,0.8544921875,6.4162254333496005,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,0.9765625,6.439208984375,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,1.0986328125,6.4620018005371005,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,1.220703125,6.484603881835899,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,1.3427734375,6.5070152282714,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,1.46484375,6.5292358398437,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,1.5869140625,6.5512657165527,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,1.708984375,6.5731048583984,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,1.8310546875,6.5947532653808,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,1.953125,6.6162109375,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,2.0751953125,6.6374778747558,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,2.197265625,6.6585540771484,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,2.3193359375,6.679439544677701,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,2.44140625,6.7001342773437,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,2.5634765625,6.7206382751464,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,2.685546875,6.7409515380859,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,2.8076171875,6.7610740661621,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,2.9296875,6.781005859375,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,3.0517578125,6.8007469177246005,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,3.173828125,6.820297241210899,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,3.2958984375,6.8396568298339,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,3.41796875,6.858825683593699,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,3.5400390625,6.877803802490201,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,3.662109375,6.896591186523399,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,3.7841796875,6.9151878356933,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,3.90625,6.93359375,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,4.0283203125,6.951808929443301,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,4.150390625,6.9698333740234,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,4.2724609375,6.9876670837402,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,4.39453125,7.0053100585937,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,4.5166015625,7.0227622985839,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,4.638671875,7.0400238037109,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,4.7607421875,7.0570945739746005,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,4.8828125,7.073974609375,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,5.0048828125,7.0906639099121005,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,5.126953125,7.1071624755859,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,5.2490234375,7.1234703063964,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,5.37109375,7.1395874023437,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,5.4931640625,7.1555137634277,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,5.615234375,7.171249389648399,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,5.7373046875,7.1867942810058,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,5.859375,7.2021484375,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,5.9814453125,7.2173118591308,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,6.103515625,7.232284545898399,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,6.2255859375,7.2470664978027,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,6.34765625,7.2616577148437,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,6.4697265625,7.2760581970214,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,6.591796875,7.2902679443359,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,6.7138671875,7.3042869567871005,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,6.8359375,7.318115234375,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,6.9580078125,7.3317527770996005,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,7.080078125,7.3451995849609,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,7.2021484375,7.3584556579589,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,7.32421875,7.3715209960937,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,7.4462890625,7.3843955993652,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,7.568359375,7.3970794677734,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,7.6904296875,7.409572601318301,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,7.8125,7.421875,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,7.9345703125,7.4339866638183,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,8.056640625,7.445907592773399,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,8.1787109375,7.457637786865201,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,8.30078125,7.469177246093699,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,8.4228515625,7.4805259704589,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,8.544921875,7.491683959960899,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,8.6669921875,7.5026512145996005,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,8.7890625,7.513427734375,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,8.9111328125,7.5240135192871,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,9.033203125,7.5344085693359,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,9.1552734375,7.5446128845214,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,9.27734375,7.5546264648437,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,9.3994140625,7.564449310302701,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,9.521484375,7.5740814208984,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,9.6435546875,7.5835227966308,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,9.765625,7.5927734375,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,9.8876953125,7.6018333435058,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,10.009765625,7.6107025146484,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,10.1318359375,7.6193809509277,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,10.25390625,7.6278686523437,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,10.3759765625,7.6361656188964,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,10.498046875,7.644271850585899,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,10.6201171875,7.6521873474121005,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,10.7421875,7.659912109375,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,10.8642578125,7.6674461364746005,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,10.986328125,7.674789428710899,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,11.1083984375,7.6819419860839,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,11.23046875,7.6889038085937,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,11.3525390625,7.6956748962402,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,11.474609375,7.7022552490234,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,11.5966796875,7.7086448669433,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,11.71875,7.71484375,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,11.8408203125,7.7208518981933,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,11.962890625,7.7266693115234,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,12.0849609375,7.732295989990201,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,12.20703125,7.7377319335937,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,12.3291015625,7.7429771423339,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,12.451171875,7.7480316162109,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,12.5732421875,7.7528953552246,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,12.6953125,7.757568359375,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,12.8173828125,7.7620506286621005,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,12.939453125,7.766342163085899,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,13.0615234375,7.7704429626464,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,13.18359375,7.774353027343699,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,13.3056640625,7.778072357177701,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,13.427734375,7.781600952148399,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,13.5498046875,7.7849388122558,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,13.671875,7.7880859375,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,13.7939453125,7.791042327880801,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,13.916015625,7.7938079833984,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,14.0380859375,7.7963829040527,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,14.16015625,7.7987670898437,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,14.2822265625,7.8009605407714,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,14.404296875,7.8029632568359,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,14.5263671875,7.8047752380371005,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,14.6484375,7.806396484375,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,14.7705078125,7.8078269958496005,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,14.892578125,7.8090667724609,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,15.0146484375,7.8101158142089,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,15.13671875,7.8109741210937,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,15.2587890625,7.8116416931152,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,15.380859375,7.812118530273399,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,15.5029296875,7.8124046325683,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,15.625,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,15.7470703125,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,15.869140625,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,15.9912109375,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,16.11328125,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,16.2353515625,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,16.357421875,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,16.4794921875,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,16.6015625,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,16.7236328125,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,16.845703125,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,16.9677734375,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,17.08984375,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,17.2119140625,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,17.333984375,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,17.4560546875,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,17.578125,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,17.7001953125,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,17.822265625,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,17.9443359375,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,18.06640625,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,18.1884765625,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,18.310546875,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,18.4326171875,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,18.5546875,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,18.6767578125,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,18.798828125,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,18.9208984375,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,19.04296875,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,19.1650390625,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,19.287109375,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,19.4091796875,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,19.53125,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,19.6533203125,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,19.775390625,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,19.8974609375,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,20.01953125,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,20.1416015625,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,20.263671875,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,20.3857421875,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,20.5078125,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,20.6298828125,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,20.751953125,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,20.8740234375,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,20.99609375,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,21.1181640625,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,21.240234375,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,21.3623046875,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,21.484375,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,21.6064453125,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,21.728515625,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,21.8505859375,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,21.97265625,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,22.0947265625,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,22.216796875,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,22.3388671875,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,22.4609375,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,22.5830078125,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,22.705078125,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,22.8271484375,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,22.94921875,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,23.0712890625,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,23.193359375,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,23.3154296875,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,23.4375,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,23.5595703125,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,23.681640625,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,23.8037109375,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,23.92578125,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,24.0478515625,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,24.169921875,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,24.2919921875,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,24.4140625,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,24.5361328125,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,24.658203125,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,24.7802734375,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,24.90234375,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,25.0244140625,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,25.146484375,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,25.2685546875,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,25.390625,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,25.5126953125,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,25.634765625,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,25.7568359375,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,25.87890625,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,26.0009765625,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,26.123046875,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,26.2451171875,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,26.3671875,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,26.4892578125,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,26.611328125,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,26.7333984375,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,26.85546875,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,26.9775390625,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,27.099609375,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,27.2216796875,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,27.34375,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,27.4658203125,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,27.587890625,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,27.7099609375,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,27.83203125,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,27.9541015625,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,28.076171875,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,28.1982421875,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,28.3203125,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,28.4423828125,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,28.564453125,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,28.6865234375,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,28.80859375,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,28.9306640625,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,29.052734375,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,29.1748046875,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,29.296875,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,29.4189453125,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,29.541015625,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,29.6630859375,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,29.78515625,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,29.9072265625,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,30.029296875,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,30.1513671875,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,30.2734375,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,30.3955078125,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,30.517578125,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,30.6396484375,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,30.76171875,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,30.8837890625,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,31.005859375,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,31.1279296875,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Upper,31.25,7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,0.0,-6.25,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,0.1220703125,-6.2743186950683,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,0.244140625,-6.2984466552734,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,0.3662109375,-6.3223838806152,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,0.48828125,-6.3461303710937,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,0.6103515625,-6.3696861267089,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,0.732421875,-6.393051147460899,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,0.8544921875,-6.4162254333496005,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,0.9765625,-6.439208984375,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,1.0986328125,-6.4620018005371005,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,1.220703125,-6.484603881835899,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,1.3427734375,-6.5070152282714,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,1.46484375,-6.5292358398437,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,1.5869140625,-6.5512657165527,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,1.708984375,-6.5731048583984,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,1.8310546875,-6.5947532653808,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,1.953125,-6.6162109375,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,2.0751953125,-6.6374778747558,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,2.197265625,-6.6585540771484,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,2.3193359375,-6.679439544677701,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,2.44140625,-6.7001342773437,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,2.5634765625,-6.7206382751464,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,2.685546875,-6.7409515380859,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,2.8076171875,-6.7610740661621,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,2.9296875,-6.781005859375,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,3.0517578125,-6.8007469177246005,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,3.173828125,-6.820297241210899,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,3.2958984375,-6.8396568298339,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,3.41796875,-6.858825683593699,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,3.5400390625,-6.877803802490201,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,3.662109375,-6.896591186523399,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,3.7841796875,-6.9151878356933,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,3.90625,-6.93359375,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,4.0283203125,-6.951808929443301,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,4.150390625,-6.9698333740234,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,4.2724609375,-6.9876670837402,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,4.39453125,-7.0053100585937,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,4.5166015625,-7.0227622985839,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,4.638671875,-7.0400238037109,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,4.7607421875,-7.0570945739746005,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,4.8828125,-7.073974609375,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,5.0048828125,-7.0906639099121005,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,5.126953125,-7.1071624755859,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,5.2490234375,-7.1234703063964,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,5.37109375,-7.1395874023437,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,5.4931640625,-7.1555137634277,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,5.615234375,-7.171249389648399,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,5.7373046875,-7.1867942810058,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,5.859375,-7.2021484375,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,5.9814453125,-7.2173118591308,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,6.103515625,-7.232284545898399,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,6.2255859375,-7.2470664978027,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,6.34765625,-7.2616577148437,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,6.4697265625,-7.2760581970214,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,6.591796875,-7.2902679443359,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,6.7138671875,-7.3042869567871005,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,6.8359375,-7.318115234375,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,6.9580078125,-7.3317527770996005,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,7.080078125,-7.3451995849609,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,7.2021484375,-7.3584556579589,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,7.32421875,-7.3715209960937,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,7.4462890625,-7.3843955993652,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,7.568359375,-7.3970794677734,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,7.6904296875,-7.409572601318301,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,7.8125,-7.421875,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,7.9345703125,-7.4339866638183,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,8.056640625,-7.445907592773399,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,8.1787109375,-7.457637786865201,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,8.30078125,-7.469177246093699,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,8.4228515625,-7.4805259704589,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,8.544921875,-7.491683959960899,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,8.6669921875,-7.5026512145996005,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,8.7890625,-7.513427734375,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,8.9111328125,-7.5240135192871,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,9.033203125,-7.5344085693359,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,9.1552734375,-7.5446128845214,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,9.27734375,-7.5546264648437,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,9.3994140625,-7.564449310302701,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,9.521484375,-7.5740814208984,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,9.6435546875,-7.5835227966308,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,9.765625,-7.5927734375,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,9.8876953125,-7.6018333435058,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,10.009765625,-7.6107025146484,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,10.1318359375,-7.6193809509277,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,10.25390625,-7.6278686523437,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,10.3759765625,-7.6361656188964,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,10.498046875,-7.644271850585899,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,10.6201171875,-7.6521873474121005,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,10.7421875,-7.659912109375,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,10.8642578125,-7.6674461364746005,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,10.986328125,-7.674789428710899,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,11.1083984375,-7.6819419860839,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,11.23046875,-7.6889038085937,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,11.3525390625,-7.6956748962402,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,11.474609375,-7.7022552490234,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,11.5966796875,-7.7086448669433,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,11.71875,-7.71484375,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,11.8408203125,-7.7208518981933,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,11.962890625,-7.7266693115234,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,12.0849609375,-7.732295989990201,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,12.20703125,-7.7377319335937,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,12.3291015625,-7.7429771423339,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,12.451171875,-7.7480316162109,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,12.5732421875,-7.7528953552246,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,12.6953125,-7.757568359375,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,12.8173828125,-7.7620506286621005,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,12.939453125,-7.766342163085899,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,13.0615234375,-7.7704429626464,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,13.18359375,-7.774353027343699,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,13.3056640625,-7.778072357177701,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,13.427734375,-7.781600952148399,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,13.5498046875,-7.7849388122558,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,13.671875,-7.7880859375,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,13.7939453125,-7.791042327880801,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,13.916015625,-7.7938079833984,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,14.0380859375,-7.7963829040527,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,14.16015625,-7.7987670898437,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,14.2822265625,-7.8009605407714,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,14.404296875,-7.8029632568359,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,14.5263671875,-7.8047752380371005,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,14.6484375,-7.806396484375,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,14.7705078125,-7.8078269958496005,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,14.892578125,-7.8090667724609,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,15.0146484375,-7.8101158142089,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,15.13671875,-7.8109741210937,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,15.2587890625,-7.8116416931152,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,15.380859375,-7.812118530273399,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,15.5029296875,-7.8124046325683,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,15.625,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,15.7470703125,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,15.869140625,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,15.9912109375,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,16.11328125,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,16.2353515625,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,16.357421875,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,16.4794921875,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,16.6015625,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,16.7236328125,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,16.845703125,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,16.9677734375,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,17.08984375,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,17.2119140625,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,17.333984375,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,17.4560546875,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,17.578125,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,17.7001953125,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,17.822265625,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,17.9443359375,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,18.06640625,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,18.1884765625,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,18.310546875,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,18.4326171875,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,18.5546875,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,18.6767578125,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,18.798828125,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,18.9208984375,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,19.04296875,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,19.1650390625,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,19.287109375,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,19.4091796875,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,19.53125,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,19.6533203125,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,19.775390625,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,19.8974609375,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,20.01953125,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,20.1416015625,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,20.263671875,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,20.3857421875,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,20.5078125,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,20.6298828125,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,20.751953125,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,20.8740234375,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,20.99609375,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,21.1181640625,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,21.240234375,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,21.3623046875,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,21.484375,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,21.6064453125,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,21.728515625,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,21.8505859375,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,21.97265625,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,22.0947265625,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,22.216796875,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,22.3388671875,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,22.4609375,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,22.5830078125,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,22.705078125,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,22.8271484375,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,22.94921875,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,23.0712890625,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,23.193359375,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,23.3154296875,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,23.4375,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,23.5595703125,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,23.681640625,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,23.8037109375,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,23.92578125,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,24.0478515625,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,24.169921875,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,24.2919921875,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,24.4140625,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,24.5361328125,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,24.658203125,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,24.7802734375,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,24.90234375,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,25.0244140625,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,25.146484375,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,25.2685546875,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,25.390625,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,25.5126953125,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,25.634765625,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,25.7568359375,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,25.87890625,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,26.0009765625,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,26.123046875,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,26.2451171875,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,26.3671875,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,26.4892578125,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,26.611328125,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,26.7333984375,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,26.85546875,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,26.9775390625,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,27.099609375,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,27.2216796875,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,27.34375,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,27.4658203125,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,27.587890625,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,27.7099609375,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,27.83203125,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,27.9541015625,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,28.076171875,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,28.1982421875,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,28.3203125,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,28.4423828125,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,28.564453125,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,28.6865234375,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,28.80859375,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,28.9306640625,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,29.052734375,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,29.1748046875,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,29.296875,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,29.4189453125,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,29.541015625,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,29.6630859375,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,29.78515625,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,29.9072265625,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,30.029296875,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,30.1513671875,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,30.2734375,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,30.3955078125,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,30.517578125,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,30.6396484375,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,30.76171875,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,30.8837890625,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,31.005859375,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,31.1279296875,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+C,Lower,31.25,-7.8125,Uniform residual ε × 10³,Score contrast × 10³
+D,KKT,0.0,-6.25,Information supplied,Score contrast × 10³
+D,KKT,0.0,6.25,Information supplied,Score contrast × 10³
+D,Slopes,1.0,-1.953125,Information supplied,Score contrast × 10³
+D,Slopes,1.0,1.953125,Information supplied,Score contrast × 10³
+D,Analytic pair,2.0,-0.379407389209,Information supplied,Score contrast × 10³
+D,Analytic pair,2.0,0.379407389209,Information supplied,Score contrast × 10³

@@ -1,0 +1,103 @@
+\topic{A16 / Survey inputs}{Rebuilding the occupied spectrum}
+\lead{The pressure grid increases the number of model comparisons. All 4,422 dispersion slices coincide with a previously available source, so the survey adds no independent scattering data.}
+\sub{Provenance and scope}
+George-Rafael Domenikos supplied the additional calculations and the pressure-dependent histogram viewer \cite{dcl,domenikosdata}. All 114 archive members match the extracted tree. The supplied list covers 113 payloads. The earlier 399-pressure viewer contains all 22 pressure slices here. All 535,062 binary energy entries in the common grid agree. The public single-pressure release at revision \code{601f6a6} has 2,302 matching manifest entries. No HTML code was executed.
+
+The coarse survey uses .10 atm and 1 through 20 atm, with 23 temperatures .10--1.20 K at 50 mK spacing. The 2.50 atm reference uses 201 temperatures .10--2.10 K at 10 mK spacing. Independently evaluate the target on that full temperature grid at all 22 pressures. This numerical grid includes temperatures where an excitation model may cease to be a useful description of the superfluid. No fit extrapolation or transition estimate is attached to it.
+\sub{Population and density}
+The nodes are $q=0,.025,\ldots,3$ in inverse angstroms. Interpolate $E=\epsilon/k_{\rm B}$ linearly on each chord and split it at every native bin edge. With $w=1/64$ K, assign the intervals by interior energy and compute
+\[
+ N_j/V=\frac{10^{30}}{2\pi^2}\int_{jw\le E<(j+1)w}
+ \frac{q^2\,\dd q}{\exp(E/T)-1},\qquad
+ p_j=N_j/\sum_i N_i,\quad H_j=p_j/w .
+\]
+This retains the absolute population in $\mathrm m^{-3}$ before normalizing. Gauss nodes avoid evaluating the removable endpoint at zero. The 1,930 cells cover the maximum energy 30.14094 K. No supplied chord is flat. For constant energy a whole chord contributes to its assigned bin. An explicit atom test checks the alternative window convention in A20.
+
+\sub{Checks against the supplied numbers}
+On 684 states, the maximum relative population error is $2.16\,10^{-13}$ and the absolute density discrepancies below $1.8\,10^{-13}$ per K. The maximum absolute ratio error is $4.37\,10^{-11}$. Orders 12 and 24 agree within $2.2\,10^{-16}$ in TV. On 35 selected slices the order-48 check stays within $1.2\,10^{-16}$ TV and adaptive direct integration within $1.3\,10^{-15}$ relative population. Removing bins below $10^{-13}$ and renormalizing costs less than $5.23\,10^{-12}$ TV across the full grid. At the fine score maxima, the supplied target Shannon values match the untrimmed population. The cutoff reduces them by about $1.2\,10^{-10}$ nats.
+\src{See \code{target_grid.csv}, \code{histogram_checks.csv}, \code{direct_checks.csv} and \code{configs/inputs.json}. The comparisons assess processing agreement only.}
+
+\topic{A17 / Selection and omissions}{How the pressure paths were counted}
+\sub{Peak qualification and sign}
+For each method keep every strict interior maximum of its score in $.30\le T\le1.10$ K, requiring both immediate neighbors on the original grid to be accepted. Rank those peaks by score and keep ties. Store the global maximum separately. All 1,449 survey positions agree with the earlier traces on masks, scores, relative values and native TV. Every accepted state has seven coefficients. Missing states are blank. No top tie occurs. Of 63 paths, 32 have competing maxima, 29 have one and two have none, namely Chebyshev at 18 atm and spline at 19 atm. There are 101 qualifying local maxima.
+\[
+ r(T)=\frac{\max_{448\le j<640} H_j(T)}{\max_{0\le j<448}H_j(T)},\qquad
+ T_{\rm eq}=T_i+(T_{i+1}-T_i)\frac{1-r_i}{r_{i+1}-r_i}.
+\]
+Record every adjacent $r_i<1\le r_{i+1}$. The original and dense target grids each have exactly one such bracket at every pressure. Both endpoints count as hits. A within-step hit means $|T_{\rm peak}-T_{\rm eq}|$ is at most the grid spacing. Report differences as peak minus crossing. This uses the ratio itself for interpolation. The $1/16$ K fitting windows overlap at $1/32$ K spacing and do not define this height comparison.
+\sub{Timing out is a property of a stage}
+The 3,720 log entries include 1,358 completed baselines, 77 timed baselines with usable iterates and 14 without a saved iterate. There are three candidate timeouts, 42 in the first block pass and 30 in the second. Library and graph stages completed. A saved iterate does not establish an optimum or convergence. No missing value was filled across a gap.
+\tab{\begin{tabularx}{\linewidth}{@{}Lrrr@{}}\toprule
+Survey representation&Accepted / 483&Mean TV&Maximum TV\\\midrule
+Cubic spline&473&2.80\%&8.86\%\\
+Chebyshev&480&1.79\%&5.48\%\\
+Gaussian RBF&482&1.59\%&5.27\%\\\bottomrule\end{tabularx}}
+Nine of 61 selected peaks have a timed baseline at that state. None has an own-state candidate timeout. The release block convention predicts timed coverage of 14 peak states. Its block counts match all paths, but membership and the effect on the saved result cannot be verified without the original work list. Of the 44 selected paths with any timeout, 35 have no direct timeout on either member of the comparison pair.
+\src{Use \code{score_states.csv}, \code{paths.csv}, \code{peaks.csv}, \code{stage_counts.csv} and \code{trace_audit.json}. All pressure and temperature keys named P and t use integer hundredths.}
+
+\topic{A18 / Tracking}{The discrepancy survives several selection rules}
+\fig{PHYS-P4-F01}{A--C show the highest eligible score peaks in orange, secondary peaks as pluses, absent peaks as crosses and inclusive hits as rings. Bars bracket target equality. Lines join interpolated target temperatures. D uses selected peak minus target. Coincident symbols refer to the same physical input.}
+\tab{\begin{tabularx}{\linewidth}{@{}Lrrrr@{}}\toprule
+Coarse selection&Hits / rows&Early / late&Median (mK)&Median absolute (mK)\\\midrule
+Spline&3 / 20&10 / 10&$+37.7$&165.7\\
+Chebyshev&0 / 20&20 / 0&$-209.7$&209.7\\
+RBF&2 / 21&20 / 1&$-210.9$&210.9\\
+All selected&5 / 61&50 / 11&$-185.1$&190.1\\
+All states present&4 / 48&44 / 4&$-186.5$&188.3\\
+No timed stage&2 / 17&11 / 6&$-71.0$&186.5\\
+Only one peak&2 / 29&26 / 3&$-186.5$&190.1\\
+Nearest eligible peak&8 / 61&39 / 22&$-70.5$&134.8\\\bottomrule\end{tabularx}}
+\src{Bracket and within-50 mK counts agree in these rows. The 61 selected rows use 46 distinct pressure--temperature pairs. Giving each pressure one median absolute error yields a median of 208.9 mK. The nearest choice uses the answer and is diagnostic only. See \code{tracking.csv} and \code{pressure_errors.csv}.}
+
+\topic{A19 / Four observables}{A small total error can hide a local deficit}
+\fig{PHYS-P4-F02}{A plots moving aligned ratios at 2.50 atm. B--D freeze each dispersion at .35 K. B changes sliding width and shows the aligned native width. C gives four offsets relative to sliding. D compares adjacent differences at 15.625 mK. PCHIP is a shape-preserving cubic interpolation.}
+\tab{\begin{tabularx}{\linewidth}{@{}Lrrr@{}}\toprule
+Moving 2.50 atm object&Bracket (K)&Interpolant (K)&Offset (mK)\\\midrule
+Target&.70--.71&.701594&0\\
+Spline forward&.75--.76&.750453&$+48.86$\\
+Chebyshev forward&.75--.76&.750049&$+48.45$\\
+RBF forward&.73--.74&.737667&$+36.07$\\\bottomrule\end{tabularx}}
+\sub{A direct pointwise test}
+For normalized vectors with TV $e$, every bin mass differs by at most $e$. A band maximum moves by at most $e/w$ and the difference of two maxima by at most $2e/w$. This sufficient margin test resolves none of 39 accepted rows in .65--.77 K. At .71 K, RBF TV is 1.590\%, yet the high peak is 33.06\% too low. The target ratio is 1.1022 and the reconstruction gives .7317. Normalizing the forward vectors leaves ratios invariant. Maximum mass drift is below $1.87\,10^{-9}$.
+\src{The three learned score maxima precede their own reconstructed exchanges by 50.45, 70.05 and 27.67 mK. Brackets use consecutive accepted samples only. See \code{fine_forward.csv} and \code{forward_roots.csv}.}
+
+\topic{A20 / Ordering in pressure}{Sliding removes the origin, not the width}
+\sub{A direct center search}
+Freeze each .35 K slice. Use sharp $(x,x+w]$ windows contained in $[0,5]$ or $[7,10]$ K. Maximize the two occupied masses independently and solve the log-ratio zero in .35--1.20 K. A fixed grid permits only $x=(j+\phi)w$ with integer $j$. For a sliding window evaluate contacts at every node energy and its shift by $-w$, the band limits and a regular mesh. On either side of each competitive maximum, the derivative is the density at $x+w$ minus the density at $x$. Refine candidate interior extrema. A constant-energy interval contributes an atom, so also evaluate accessible left limits $[x,x+w)$. Synthetic flat intervals confirm both choices.
+
+Compare direct chord intersections with the separate cumulative branch code using denser center searches. For PCHIP repeat the branch code at 20 and 32 quadrature nodes with doubled center refinement. The largest root discrepancy across 220 cases is below $2.5\,10^{-8}$ mK. The 12 smallest recorded competing-peak gaps were rechecked on a fivefold finer mesh. No root moved at stored precision. The smallest relative gap sampled was about $1.18\,10^{-4}$. The six pressures shared with the earlier study reproduce all 18 sliding roots to $2.5\,10^{-11}$ mK. These are numerical checks, not an interval proof of global optimization.
+\tab{\begin{tabularx}{\linewidth}{@{}Lrrr@{}}\toprule
+Rises as pressure increases&22 grid&21 grid&Inverted pairs on 22\\\midrule
+Sliding, 7.8125 mK&6&6&20\\
+Sliding, 15.625 mK&0&0&0\\
+Sliding, 62.5 mK&0&0&0\\
+Fixed, $0,1/4,1/2,3/4$ native bin&5, 5, 5, 5&4, 5, 4, 5&6, 6, 5, 9\\
+PCHIP sliding, increasing widths&6, 1, 0&6, 1, 0&10, 1, 0\\
+Moving native target, dense&5&5&10\\\bottomrule\end{tabularx}}
+\sub{Which effect is largest?}
+Among the frozen grids the largest origin span is 36.32 mK at 4 atm. An offset moves the crossing as far as 38.66 mK from sliding at 8 atm. The largest sliding width span is 84.59 mK at .10 atm. The native linear root falls from .719912 to .544055 K. The smallest adjacent decrease is .821 mK. PCHIP instead rises by .968 mK from .10 to 1 atm. At 2.50 atm the aligned zero-origin frozen root is .720453 K and sliding gives .696850 K.
+\src{The 21-grid excludes 2.50 atm. Inverted pairs count all pressure pairs with a larger root at the higher pressure. See \code{windows.csv}, \code{inversions.csv}, \code{near_ties.csv} and \code{pressure_order.csv}.}
+
+\topic{A21 / Controls}{Changing sector populations also changes the fit}
+\fig{PHYS-P4-F03}{A uses the .95 inverse angstrom boundary at 2.50 atm. B marks the RBF score peaks of separately retrained libraries. C uses the same reweighted targets. D compares three fixed statistics on the original 21 coarse grids.}
+\sub{Conditioning on the population split}
+Integrate both momentum sectors separately, normalize each shape and recombine as $(1-f)p_L+fp_H$. The TV closure error stays below $2.2\,10^{-16}$. The supplied split at .95 inverse angstroms differs from the sampled maxon near 1.10. At .70 K the resulting high shares are 4.0653\% and 4.0650\%. Numerical closeness there does not equate the definitions. The .90 and 1.00 checks reproduce the supplied low fractions within $5\,10^{-16}$.
+\tab{\begin{tabularx}{\linewidth}{@{}Lrrrr@{}}\toprule
+Fixed weights from&.60 K&.70 K&.80 K&Unmodified\\\midrule
+Accepted RBF scores of 201&193&199&200&193\\
+Highest local maximum (K)&.62&.85&.51&.71\\
+Eligible local maxima&2&3&6&6\\\bottomrule\end{tabularx}}
+\src{Holding weights fixed still changes the within-sector shapes, moments and fitted coefficients. The nonmonotone response cannot be read as the isolated effect of a roton population. See \code{anchor_controls.csv} and \code{control_coverage.csv}.}
+
+\topic{A22 / Limits and reproducibility}{What the controls do and do not establish}
+\sub{Fixed statistics and sampling}
+For the same normalized targets compute $-\sum p_i\log p_i$, $-\log\sum p_i^2$ and $-\log\max_i p_i$. The coarse hit counts are 0, 1 and 21 of 21, with median absolute errors of 173.1, 87.8 and 18.1 mK. At 10 mK resolution the hit counts are 0, 0 and 21. Where the low peak falls and the high one rises and no third band wins, the largest probability has a minimum at exchange. Thus min-entropy uses the very feature used to define the target. This pattern is neither a general theorem about arbitrary spectra nor an independent physical calibration.
+
+Keeping the old learned peaks and refining only the physical target moves the estimate at most 6.075 mK at 4 atm. Zero of 61 learned peaks hit the new 10 mK brackets. Five remain within 50 mK and the median absolute gap is 192.6 mK. This shrinking-bracket result must not be presented as failure of a new fine pressure fit.
+\sub{Coverage, sequence and roughness}
+The low-sector-only fits cover 201, 197 and 198 samples. Their selected peaks are 1.10, .84 and .94 K. High-sector coverage is 9, 200 and 200. The spline ends at .18 K and has no eligible peak. Chebyshev and RBF select .62 and .89 K. Sparse seven-point population-only pilots have 6, 7 and 7 accepted values, with sampled leaders .65, .65 and .80 K. The first misses .70 K. Doubling the population multiplier moves a pilot maximum from .60 to .75 K on reversing the starting order. High-peak errors reach 67.61\% and errors at the maxon peak reach 797.9\% when its reference signal is small.
+
+The centered score-change and term-attribution checks reproduce the saved diagnostics. Roughness over .50--.90 K uses neighbors outside the endpoints. Restricting evaluation to interior centers alone changes the values. In one reported 120 s restart, generator variation fell 23.03\% while the score corner grew 76.01\%. The run timed out. Sparse pilots, local restarts and derivative diagnostics therefore stay in the archive. Signed generator decompositions depend on normalization, as shown in the companion study.
+\sub{Physical conclusion and evidence access}
+The .77 K equality of heat-capacity contributions discussed by Godfrin et al. \cite{godfrin} has different weights from an occupied-height maximum. Its proximity cannot calibrate a fitted score. The fine survey halted during Chebyshev initialization at .10 atm after completing 2.50 atm. New two-pressure solver controls use different code. No other original fine path is claimed. The matched 15 atm refit uses 12 training anchors and a .10--1.20 K fit range. The companion methods record gives solver tolerances and all alternative starts.
+\rowref{Rebuild}{Use \code{python studies/phase4_build.py physics} with the common instructions. A full numerical replay needs the authorized inputs. The per-case tables, including absent peaks and failed starts, remain available with the research records.}

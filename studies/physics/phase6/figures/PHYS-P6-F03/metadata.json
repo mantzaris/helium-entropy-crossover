@@ -1,0 +1,8 @@
+{
+  "caption": "A shows lower and upper certificates rounded for display. Diamond marks the tightened fixed-input solution. The offset floor uses three observations. B shows the original signed functional and a search for extrema. C and D use signed residuals on all 66 rows. The shaded strip marks unit widths. D shifts model temperatures by −1, +1 and 0 mK, holding the nominal conversion fixed.",
+  "figure": "PHYS-P6-F03",
+  "inputs": "certified_bounds replay_upper contact source_tests dual_nodes dual_stationary contact_rows source_crosswalk replay_rows",
+  "points": 543,
+  "script": "src/figures6.py",
+  "title": "Continuous bounds and calibration sensitivity"
+}

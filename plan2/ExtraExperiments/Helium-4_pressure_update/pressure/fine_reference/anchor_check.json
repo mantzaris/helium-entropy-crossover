@@ -1,0 +1,56 @@
+{
+  "status": "passed",
+  "pressure_atm": 2.5,
+  "shared_temperatures": 192,
+  "comparison": "exact array values, shapes, dtypes and missing-value locations",
+  "methods": {
+    "bspline": {
+      "available": 198,
+      "fields": [
+        "available",
+        "baseline_beta",
+        "baseline_entropy",
+        "baseline_quality",
+        "beta",
+        "caps",
+        "entropy",
+        "forward",
+        "quality"
+      ],
+      "peak_T_K": 0.7,
+      "peak_score": 0.13377331970689063
+    },
+    "chebyshev": {
+      "available": 200,
+      "fields": [
+        "available",
+        "baseline_beta",
+        "baseline_entropy",
+        "baseline_quality",
+        "beta",
+        "caps",
+        "entropy",
+        "forward",
+        "quality"
+      ],
+      "peak_T_K": 0.68,
+      "peak_score": 0.015513108888787352
+    },
+    "rbf": {
+      "available": 193,
+      "fields": [
+        "available",
+        "baseline_beta",
+        "baseline_entropy",
+        "baseline_quality",
+        "beta",
+        "caps",
+        "entropy",
+        "forward",
+        "quality"
+      ],
+      "peak_T_K": 0.71,
+      "peak_score": 0.01643220152087222
+    }
+  }
+}

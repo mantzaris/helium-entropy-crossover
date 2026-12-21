@@ -1,0 +1,9 @@
+design,width,possible,queries,meaning
+none,0.00390625,2,0,"strict, away from calibrated zero"
+widest,0.00390625,2,1,"strict, away from calibrated zero"
+minimax,0.00341796875,2,1,"strict, away from calibrated zero"
+middle,0.00390625,2,1,"strict, away from calibrated zero"
+four uniform,0.0034960937500000027,2,4,"strict, away from calibrated zero"
+four minimax,0.001953125,2,4,"strict, away from calibrated zero"
+new optimizer,0.00390625,2,1,"strict, away from calibrated zero"
+calibrated,0.0,1,1,"strict, away from calibrated zero"

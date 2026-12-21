@@ -1,0 +1,19 @@
+{
+  "phase": 3,
+  "target": "Physical Review E",
+  "base": "4804d0f",
+  "seen": "All input systems, oracle labels, five named alternative winners, analytic example, prior exact certificates and failed controls. This is a matched reanalysis, no blind population.",
+  "primary": "Unique joint top and existence of a different winning index C versus D on all 360 paths and 30 graphs. Include all 120 small and 300 same-seed counts. No deletion of ties, incompatible or indeterminate cases.",
+  "cases": "small_inputs, planted and reserved_systems JSON in stored order. Replay 30 point clouds seed 27019 then multinomial draws at 1000,10000,100000; empirical moments. Check against counts.csv. Tie includes identical spectra.",
+  "regimes": {
+    "A": "majorization; strictly concave normalized slope drop 1, closure supported at hinges for bounds; require interior mass for non-equivalent ties",
+    "B": "0.5 <= k <= 1.5, integral 1, endpoints zero",
+    "C": "B plus common exact finite KKT",
+    "D": "C plus planted slopes at knots including endpoints",
+    "E": "C plus slope intervals truth +/-0.0001 incl endpoints (centered instrument scenario)",
+    "F": "B plus L-infinity stationarity tolerance 0.0001; for counts only 0.003. No derivative data."
+  },
+  "observations": "For counts D/E use oracle at empirical probabilities. Compare to empirical planted-generator top. Structural zeros removed; sampled zeros use inequalities.",
+  "numerics": "Target 1e-9 score separation, check primal feasibility independently <=1e-8. Keep zero overlaps unresolved except symmetry or constructed ties. Retain inner common-generator witnesses, dual or analytic outer bounds, ambiguity counts and conservative rank displacement bounds. Report log and failure categories. No statistical inference across correlated states.",
+  "secondary": "Single vs multiple energy moments, graph vs path, probe design on rational pair and observed graphs, spin with fixed fields, precision, rank and curvature stress are exploratory."
+}

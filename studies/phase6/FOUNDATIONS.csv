@@ -1,0 +1,30 @@
+id,owner,statement,status,current_topic,placement,note
+PHYS-T01,PRB,Ordered sharp intervals give a strict increase and at most one crossing,proved,PHYS-P6-C01,research archive,Closest current topic. Original assumptions and decision survive only in their stated domain.
+PHYS-T02,PRB,Gaussian blur preserves strict order under a common measure,proved,PHYS-P6-C01,research archive,Closest current topic. Original assumptions and decision survive only in their stated domain.
+PHYS-T03,PRB,Shell enhancement has a finite-resolution amplitude with square-root crossover,asymptotic,PHYS-P6-C01,research archive,Closest current topic. Original assumptions and decision survive only in their stated domain.
+PHYS-T04,PRB,Sampling changes the narrow-window exponent,conditional,PHYS-P6-C01,research archive,Closest current topic. Original assumptions and decision survive only in their stated domain.
+PHYS-T05,PRB,The 2.50 atm width effect survives elimination of the bin origin,supported,PHYS-P6-C11,research archive,Closest current topic. Original assumptions and decision survive only in their stated domain.
+PHYS-T06,PRB,Nearby crossovers of population and response are inequivalent,supported,PHYS-P6-C11,research archive,Closest current topic. Original assumptions and decision survive only in their stated domain.
+PHYS-T07,PRB,The locked geometry predictor passes on sharp linear viewer windows,conditional pass,PHYS-P6-C12,research archive,Retain only on its original locked geometry
+PHYS-T08,PRB,Improvement reverses under both smooth alternatives,adverse,PHYS-P6-C12,research archive,Retain the adverse smooth results
+PHYS-T09,PRB,Gaussian width dominates the k sweep at 50 mK,supported in model,PHYS-P6-C14,research archive,Closest current topic. Original assumptions and decision survive only in their stated domain.
+PHYS-T10,PRB,Mask-only reconstruction passes but the smoothed pipeline fails,transfer withheld,PHYS-P6-C12,research archive,Closest current topic. Original assumptions and decision survive only in their stated domain.
+PHYS-T11,PRB,Roton gaps decrease across the seven pressure columns,descriptive,PHYS-P6-C12,research archive,Closest current topic. Original assumptions and decision survive only in their stated domain.
+PHYS-T12,PRB,Distinct spectra can have almost equal heat capacities on a finite grid,supported,PHYS-P6-C11,research archive,The fixed-measure comparison and finite exact-data theorem now have separate roles
+PHYS-T13,PRB,Count noise and center selection move inferred crossings,conditional,PHYS-P6-C17,research archive,Closest current topic. Original assumptions and decision survive only in their stated domain.
+PHYS-T14,PRB,Integrated peak heights pass targeted numerical checks,supported,PHYS-P6-C01,research archive,Closest current topic. Original assumptions and decision survive only in their stated domain.
+PHYS-T15,PRB,Only the 20 atm raised high band loses the minimum in the tested grid,adverse,PHYS-P6-C12,research archive,Closest current topic. Original assumptions and decision survive only in their stated domain.
+PHYS-T16,PRB,A separate sine boundary exhibits a square-root edge,supported,PHYS-P6-C01,research archive,Closest current topic. Original assumptions and decision survive only in their stated domain.
+PHYS-T17,PRB,At broad elastic-line widths an equality can lose sector selectivity,illustrative,PHYS-P6-C17,research archive,Closest current topic. Original assumptions and decision survive only in their stated domain.
+MATH-T01,PRE,Strict trace KKT needs order and ties,proved,MATH-P6-C01,research archive,Closest current topic. Original assumptions and decision survive only in their stated domain.
+MATH-T02,PRE,Interior score increments fill a sliced box,proved,MATH-P6-C02,research archive,Closest current topic. Original assumptions and decision survive only in their stated domain.
+MATH-T03,PRE,Sharp residual curve on the four-cell pair,proved,MATH-P6-C04,research archive,Closest current topic. Original assumptions and decision survive only in their stated domain.
+MATH-T04,PRE,Separate favorable comparisons need not compose,proved,MATH-P6-C07,research archive,Closest current topic. Original assumptions and decision survive only in their stated domain.
+MATH-T05,PRE,KKT can force an incomparable order,proved,MATH-P6-C08,research archive,Closest current topic. Original assumptions and decision survive only in their stated domain.
+MATH-T06,PRE,Best midpoint targets contrast capacity,proved,MATH-P6-C10,research archive,Use the centered rule if endpoint balance binds after refinement
+MATH-T07,PRE,Inexact stationarity bounds regret,proved,MATH-P6-C09,research archive,Closest current topic. Original assumptions and decision survive only in their stated domain.
+MATH-T08,PRE,Most planted fixed-slope winners are unique,numerical,MATH-P6-C12,research archive,Closest current topic. Original assumptions and decision survive only in their stated domain.
+MATH-T09,PRE,Finite sampling degrades ranking recovery,simulation,MATH-P6-C13,research archive,Closest current topic. Original assumptions and decision survive only in their stated domain.
+MATH-T10,PRE,Archived helium fits require accommodation,numerical,MATH-P6-C23,research archive,Keep reported failures distinct from new conditional path results
+MATH-T11,PRE,Uniformly interior curvature forbids exact level identification except permutations,proved,MATH-P6-C02,research archive,Closest current topic. Original assumptions and decision survive only in their stated domain.
+MATH-T12,PRE,Slope measurement noise and mesh spacing give separately sharp coefficients,proved,MATH-P6-C09,research archive,The two leading terms are also jointly sharp

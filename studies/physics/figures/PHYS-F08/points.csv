@@ -1,0 +1,283 @@
+panel,series,x,y,x_label,y_label
+A,Background,0.35,8.096312358887644,Temperature (K),Log ratio $R$
+A,Background,0.5,7.152909535422717,Temperature (K),Log ratio $R$
+A,Background,0.7,6.453454871620084,Temperature (K),Log ratio $R$
+A,Background,0.85,6.110170620457779,Temperature (K),Log ratio $R$
+A,Background,1.0,5.856281772813521,Temperature (K),Log ratio $R$
+A,Background,1.2,5.623197439072675,Temperature (K),Log ratio $R$
+A,Double,0.35,10.84880749862756,Temperature (K),Log ratio $R$
+A,Double,0.5,4.935072973357495,Temperature (K),Log ratio $R$
+A,Double,0.7,1.0636265363324344,Temperature (K),Log ratio $R$
+A,Double,0.85,-0.6064308522958456,Temperature (K),Log ratio $R$
+A,Double,1.0,-1.7520007454971775,Temperature (K),Log ratio $R$
+A,Double,1.2,-2.808061817743344,Temperature (K),Log ratio $R$
+A,Ordinary,0.35,-10.84880749862756,Temperature (K),Log ratio $R$
+A,Ordinary,0.5,-4.935072973357495,Temperature (K),Log ratio $R$
+A,Ordinary,0.7,-1.0636265363324344,Temperature (K),Log ratio $R$
+A,Ordinary,0.85,0.6064308522958456,Temperature (K),Log ratio $R$
+A,Ordinary,1.0,1.7520007454971775,Temperature (K),Log ratio $R$
+A,Ordinary,1.2,2.808061817743344,Temperature (K),Log ratio $R$
+B,a,-5.0,-1.6720208346917997,Perturbation (%),Forecast − integrated shift (mK)
+B,a,-2.0,-0.7241306829965,Perturbation (%),Forecast − integrated shift (mK)
+B,a,-1.0,-0.3614178259925,Perturbation (%),Forecast − integrated shift (mK)
+B,a,1.0,0.3601362870115,Perturbation (%),Forecast − integrated shift (mK)
+B,a,2.0,0.7190041988890001,Perturbation (%),Forecast − integrated shift (mK)
+B,a,5.0,1.7881246831262998,Perturbation (%),Forecast − integrated shift (mK)
+B,b,-5.0,0.3104091715708003,Perturbation (%),Forecast − integrated shift (mK)
+B,b,-2.0,0.23121663418159982,Perturbation (%),Forecast − integrated shift (mK)
+B,b,-1.0,0.12373648731950002,Perturbation (%),Forecast − integrated shift (mK)
+B,b,1.0,-0.10999840045000002,Perturbation (%),Forecast − integrated shift (mK)
+B,b,2.0,-0.2066713716714001,Perturbation (%),Forecast − integrated shift (mK)
+B,b,5.0,-0.42060887479809966,Perturbation (%),Forecast − integrated shift (mK)
+B,gap,-5.0,-0.5004370850323971,Perturbation (%),Forecast − integrated shift (mK)
+B,gap,-2.0,-0.2366119396261003,Perturbation (%),Forecast − integrated shift (mK)
+B,gap,-1.0,-0.1254182283231993,Perturbation (%),Forecast − integrated shift (mK)
+B,gap,1.0,0.13434813734190115,Perturbation (%),Forecast − integrated shift (mK)
+B,gap,2.0,0.259415336056102,Perturbation (%),Forecast − integrated shift (mK)
+B,gap,5.0,0.3816721534956949,Perturbation (%),Forecast − integrated shift (mK)
+B,sigma,-5.0,-0.07435584848639998,Perturbation (%),Forecast − integrated shift (mK)
+B,sigma,-2.0,-0.028851804140800047,Perturbation (%),Forecast − integrated shift (mK)
+B,sigma,-1.0,-0.014275619278300036,Perturbation (%),Forecast − integrated shift (mK)
+B,sigma,1.0,0.013973036722099994,Perturbation (%),Forecast − integrated shift (mK)
+B,sigma,2.0,0.02764194683049998,Perturbation (%),Forecast − integrated shift (mK)
+B,sigma,5.0,0.06681502529150003,Perturbation (%),Forecast − integrated shift (mK)
+B,weight,-5.0,0.06612449483069972,Perturbation (%),Forecast − integrated shift (mK)
+B,weight,-2.0,0.025628567721100143,Perturbation (%),Forecast − integrated shift (mK)
+B,weight,-1.0,0.012682730833200026,Perturbation (%),Forecast − integrated shift (mK)
+B,weight,1.0,-0.012427146213200044,Perturbation (%),Forecast − integrated shift (mK)
+B,weight,2.0,-0.02460594508270006,Perturbation (%),Forecast − integrated shift (mK)
+B,weight,5.0,-0.05972064335530011,Perturbation (%),Forecast − integrated shift (mK)
+C,Leading edge,0.0001154781984689,9.623340486153431e-06,Relative energy width,Relative error
+C,Leading edge,0.0001503430419787,1.2528853556070807e-05,Relative energy width,Relative error
+C,Leading edge,0.0001957341781487,1.6311633856402885e-05,Relative energy width,Relative error
+C,Leading edge,0.0002548296747979,2.123657294816894e-05,Relative energy width,Relative error
+C,Leading edge,0.0003317671127842,2.764855890791118e-05,Relative energy width,Relative error
+C,Leading edge,0.0004319332794051,3.59966427232461e-05,Relative energy width,Relative error
+C,Leading edge,0.0005623413251903,4.686551092514257e-05,Relative energy width,Relative error
+C,Leading edge,0.0007321217907829,6.101647819112266e-05,Relative energy width,Relative error
+C,Leading edge,0.0009531618832347,7.944088512568115e-05,Relative energy width,Relative error
+C,Leading edge,0.0012409377607517,0.00010342966555876298,Relative energy width,Relative error
+C,Leading edge,0.0016155980984398,0.00013466400204198425,Relative energy width,Relative error
+C,Leading edge,0.002103374801087,0.0001753334916428928,Relative energy width,Relative error
+C,Leading edge,0.0027384196342643,0.00022829022772374863,Relative energy width,Relative error
+C,Leading edge,0.0035651953657755,0.0002972498073748886,Relative energy width,Relative error
+C,Leading edge,0.0046415888336127,0.00038705371630243235,Relative energy width,Relative error
+C,Leading edge,0.0060429639023813,0.0005040121043640156,Relative energy width,Relative error
+C,Leading edge,0.0078674380765993,0.0006563520444288207,Relative energy width,Relative error
+C,Leading edge,0.0102427522138159,0.0008548045232453783,Relative energy width,Relative error
+C,Leading edge,0.0133352143216332,0.0011133744431537362,Relative energy width,Relative error
+C,Leading edge,0.0173613436400452,0.0014503529879279498,Relative energy width,Relative error
+C,Leading edge,0.0226030302714191,0.001889652567886424,Relative energy width,Relative error
+C,Leading edge,0.0294272717620928,0.0024625738808243813,Relative energy width,Relative error
+C,Leading edge,0.0383118684955728,0.003210156607364345,Relative energy width,Relative error
+C,Leading edge,0.0498788769644909,0.004186326704354815,Relative energy width,Relative error
+C,Leading edge,0.0649381631576211,0.0054621455301731014,Relative energy width,Relative error
+C,Leading edge,0.0845441054594691,0.007131608768068176,Relative energy width,Relative error
+C,Leading edge,0.1100694171252208,0.009319671540250485,Relative energy width,Relative error
+C,Leading edge,0.1433012570236962,0.012193556153897389,Relative energy width,Relative error
+C,Leading edge,0.1865663578576911,0.015979060035658854,Relative energy width,Relative error
+C,Leading edge,0.2428939327345075,0.020984792426777976,Relative energy width,Relative error
+C,Leading edge,0.3162277660168379,0.02763962622011984,Relative energy width,Relative error
+C,First correction,0.0001154781984689,2.49888221226513e-10,Relative energy width,Relative error
+C,First correction,0.0001503430419787,4.236926365308591e-10,Relative energy width,Relative error
+C,First correction,0.0001957341781487,7.184062233989152e-10,Relative energy width,Relative error
+C,First correction,0.0002548296747979,1.217691725230452e-09,Relative energy width,Relative error
+C,First correction,0.0003317671127842,2.0639157050084123e-09,Relative energy width,Relative error
+C,First correction,0.0004319332794051,3.4984510843827366e-09,Relative energy width,Relative error
+C,First correction,0.0005623413251903,5.930026691913781e-09,Relative energy width,Relative error
+C,First correction,0.0007321217907829,1.0051583676506937e-08,Relative energy width,Relative error
+C,First correction,0.0009531618832347,1.7038191524321178e-08,Relative energy width,Relative error
+C,First correction,0.0012409377607517,2.8881310454309528e-08,Relative energy width,Relative error
+C,First correction,0.0016155980984398,4.895741412269672e-08,Relative energy width,Relative error
+C,First correction,0.002103374801087,8.299088938290566e-08,Relative energy width,Relative error
+C,First correction,0.0027384196342643,1.4068773857012218e-07,Relative energy width,Relative error
+C,First correction,0.0035651953657755,2.385063633258966e-07,Relative energy width,Relative error
+C,First correction,0.0046415888336127,4.043588519575536e-07,Relative energy width,Relative error
+C,First correction,0.0060429639023813,6.85589744753301e-07,Relative energy width,Relative error
+C,First correction,0.0078674380765993,1.1625221342237424e-06,Relative energy width,Relative error
+C,First correction,0.0102427522138159,1.971468004735577e-06,Relative energy width,Relative error
+C,First correction,0.0133352143216332,3.3438402525787225e-06,Relative energy width,Relative error
+C,First correction,0.0173613436400452,5.672690976066264e-06,Relative energy width,Relative error
+C,First correction,0.0226030302714191,9.626034784160353e-06,Relative energy width,Relative error
+C,First correction,0.0294272717620928,1.6340136552162043e-05,Relative energy width,Relative error
+C,First correction,0.0383118684955728,2.774982421593908e-05,Relative energy width,Relative error
+C,First correction,0.0498788769644909,4.715439686542311e-05,Relative energy width,Relative error
+C,First correction,0.0649381631576211,8.019040850704151e-05,Relative energy width,Relative error
+C,First correction,0.0845441054594691,0.00013651127009439712,Relative energy width,Relative error
+C,First correction,0.1100694171252208,0.00023270434766831105,Relative energy width,Relative error
+C,First correction,0.1433012570236962,0.0003973973956262755,Relative energy width,Relative error
+C,First correction,0.1865663578576911,0.0006802931335885276,Relative energy width,Relative error
+C,First correction,0.2428939327345075,0.001168387928915382,Relative energy width,Relative error
+C,First correction,0.3162277660168379,0.0020156804898107117,Relative energy width,Relative error
+D,1.00 K,0.35,57432.61926761735,Temperature (K),Gain per million loss events
+D,1.00 K,0.36,62176.52402211632,Temperature (K),Gain per million loss events
+D,1.00 K,0.37,67024.12145260844,Temperature (K),Gain per million loss events
+D,1.00 K,0.38,71964.74394172296,Temperature (K),Gain per million loss events
+D,1.00 K,0.39,76988.24246074546,Temperature (K),Gain per million loss events
+D,1.00 K,0.4,82084.9986238988,Temperature (K),Gain per million loss events
+D,1.00 K,0.41,87245.92793298686,Temperature (K),Gain per million loss events
+D,1.00 K,0.42,92462.47606292,Temperature (K),Gain per million loss events
+D,1.00 K,0.43,97726.60973498988,Temperature (K),Gain per million loss events
+D,1.00 K,0.44,103030.8034617642,Temperature (K),Gain per million loss events
+D,1.00 K,0.45,108368.02322189591,Temperature (K),Gain per million loss events
+D,1.00 K,0.4600000000000001,113731.70793120888,Temperature (K),Gain per million loss events
+D,1.00 K,0.4700000000000001,119115.74941423329,Temperature (K),Gain per million loss events
+D,1.00 K,0.4800000000000001,124514.47144412302,Temperature (K),Gain per million loss events
+D,1.00 K,0.4900000000000001,129922.60830505952,Temperature (K),Gain per million loss events
+D,1.00 K,0.5000000000000001,135335.28323661277,Temperature (K),Gain per million loss events
+D,1.00 K,0.5100000000000001,140747.98704123075,Temperature (K),Gain per million loss events
+D,1.00 K,0.5200000000000001,146156.55707154254,Temperature (K),Gain per million loss events
+D,1.00 K,0.5300000000000001,151557.1567613044,Temperature (K),Gain per million loss events
+D,1.00 K,0.5400000000000001,156946.25582071365,Temperature (K),Gain per million loss events
+D,1.00 K,0.5500000000000002,162320.61118184828,Temperature (K),Gain per million loss events
+D,1.00 K,0.5600000000000002,167677.2487517972,Temperature (K),Gain per million loss events
+D,1.00 K,0.5700000000000002,173013.44600847174,Temperature (K),Gain per million loss events
+D,1.00 K,0.5800000000000002,178326.71545615324,Temperature (K),Gain per million loss events
+D,1.00 K,0.5900000000000002,183614.7889437244,Temperature (K),Gain per million loss events
+D,1.00 K,0.6000000000000002,188875.60283756195,Temperature (K),Gain per million loss events
+D,1.00 K,0.6100000000000002,194107.2840326682,Temperature (K),Gain per million loss events
+D,1.00 K,0.6200000000000002,199308.1367793123,Temperature (K),Gain per million loss events
+D,1.00 K,0.6300000000000002,204476.63029784305,Temperature (K),Gain per million loss events
+D,1.00 K,0.6400000000000002,209611.38715109797,Temperature (K),Gain per million loss events
+D,1.00 K,0.6500000000000002,214711.1723416974,Temperature (K),Gain per million loss events
+D,1.00 K,0.6600000000000003,219774.88310025376,Temperature (K),Gain per million loss events
+D,1.00 K,0.6700000000000003,224801.53932996164,Temperature (K),Gain per million loss events
+D,1.00 K,0.6800000000000003,229790.27467301695,Temperature (K),Gain per million loss events
+D,1.00 K,0.6900000000000003,234740.32816471168,Temperature (K),Gain per million loss events
+D,1.00 K,0.7000000000000003,239651.036441776,Temperature (K),Gain per million loss events
+D,1.00 K,0.7100000000000003,244521.8264724992,Temperature (K),Gain per million loss events
+D,1.00 K,0.7200000000000003,249352.20877729636,Temperature (K),Gain per million loss events
+D,1.00 K,0.7300000000000003,254141.77110964071,Temperature (K),Gain per million loss events
+D,1.00 K,0.7400000000000003,258890.17256861745,Temperature (K),Gain per million loss events
+D,1.00 K,0.7500000000000003,263597.1381157269,Temperature (K),Gain per million loss events
+D,1.00 K,0.7600000000000003,268262.4534699611,Temperature (K),Gain per million loss events
+D,1.00 K,0.7700000000000004,272885.96035656537,Temperature (K),Gain per million loss events
+D,1.00 K,0.7800000000000004,277467.5520862674,Temperature (K),Gain per million loss events
+D,1.00 K,0.7900000000000004,282007.1694430939,Temperature (K),Gain per million loss events
+D,1.00 K,0.8000000000000004,286504.79686019034,Temperature (K),Gain per million loss events
+D,1.00 K,0.8100000000000004,290960.4588643104,Temperature (K),Gain per million loss events
+D,1.00 K,0.8200000000000004,295374.21677083964,Temperature (K),Gain per million loss events
+D,1.00 K,0.8300000000000004,299746.1656123574,Temperature (K),Gain per million loss events
+D,1.00 K,0.8400000000000004,304076.4312848336,Temperature (K),Gain per million loss events
+D,1.00 K,0.8500000000000004,308365.16789658164,Temperature (K),Gain per million loss events
+D,1.00 K,0.8600000000000004,312612.55530606885,Temperature (K),Gain per million loss events
+D,1.00 K,0.8700000000000004,316818.7968355991,Temperature (K),Gain per million loss events
+D,1.00 K,0.8800000000000004,320984.11714875285,Temperature (K),Gain per million loss events
+D,1.00 K,0.8900000000000005,325108.76028028,Temperature (K),Gain per million loss events
+D,1.00 K,0.9000000000000005,329192.98780790577,Temperature (K),Gain per million loss events
+D,1.00 K,0.9100000000000004,333237.077156224,Temperature (K),Gain per million loss events
+D,1.00 K,0.9200000000000004,337241.32002352405,Temperature (K),Gain per million loss events
+D,1.00 K,0.9300000000000004,341206.02092302154,Temperature (K),Gain per million loss events
+D,1.00 K,0.9400000000000004,345131.4958305505,Temperature (K),Gain per million loss events
+D,1.00 K,0.9500000000000004,349018.07093132014,Temperature (K),Gain per million loss events
+D,1.00 K,0.9600000000000004,352866.08145884913,Temperature (K),Gain per million loss events
+D,1.00 K,0.9700000000000004,356675.870619668,Temperature (K),Gain per million loss events
+D,1.00 K,0.9800000000000004,360447.78859782126,Temperature (K),Gain per million loss events
+D,1.00 K,0.9900000000000004,364182.1916336152,Temperature (K),Gain per million loss events
+D,1.00 K,1.0000000000000004,367879.4411714425,Temperature (K),Gain per million loss events
+D,1.00 K,1.010000000000001,371539.90307187336,Temperature (K),Gain per million loss events
+D,1.00 K,1.0200000000000005,375163.9468835336,Temperature (K),Gain per million loss events
+D,1.00 K,1.0300000000000007,378751.94517060736,Temperature (K),Gain per million loss events
+D,1.00 K,1.0400000000000005,382304.2728920808,Temperature (K),Gain per million loss events
+D,1.00 K,1.0500000000000007,385821.30682912434,Temperature (K),Gain per million loss events
+D,1.00 K,1.0600000000000005,389303.4250572482,Temperature (K),Gain per million loss events
+D,1.00 K,1.0700000000000007,392751.0064601108,Temperature (K),Gain per million loss events
+D,1.00 K,1.0800000000000003,396164.4302820657,Temperature (K),Gain per million loss events
+D,1.00 K,1.0900000000000007,399544.075716742,Temperature (K),Gain per million loss events
+D,1.00 K,1.1000000000000003,402890.3215291332,Temperature (K),Gain per million loss events
+D,1.00 K,1.1100000000000008,406203.5457088528,Temperature (K),Gain per million loss events
+D,1.00 K,1.1200000000000006,409484.1251523644,Temperature (K),Gain per million loss events
+D,1.00 K,1.1300000000000008,412732.4353721587,Temperature (K),Gain per million loss events
+D,1.00 K,1.1400000000000006,415948.8502309771,Temperature (K),Gain per million loss events
+D,1.00 K,1.1500000000000008,419133.7416993228,Temperature (K),Gain per million loss events
+D,1.00 K,1.1600000000000006,422287.4796346125,Temperature (K),Gain per million loss events
+D,1.00 K,1.1700000000000008,425410.4315804417,Temperature (K),Gain per million loss events
+D,1.00 K,1.1800000000000006,428502.9625845362,Temperature (K),Gain per million loss events
+D,1.00 K,1.1900000000000008,431565.4350340656,Temperature (K),Gain per million loss events
+D,1.00 K,1.2000000000000006,434598.2085070784,Temperature (K),Gain per million loss events
+D,8.57 K,0.35,2.317286868807716e-05,Temperature (K),Gain per million loss events
+D,8.57 K,0.36,4.57506246912133e-05,Temperature (K),Gain per million loss events
+D,8.57 K,0.37,8.70654316269533e-05,Temperature (K),Gain per million loss events
+D,8.57 K,0.38,0.0001601720221418,Temperature (K),Gain per million loss events
+D,8.57 K,0.39,0.0002855953309801,Temperature (K),Gain per million loss events
+D,8.57 K,0.4,0.000494717559605,Temperature (K),Gain per million loss events
+D,8.57 K,0.41,0.000834303796935,Temperature (K),Gain per million loss events
+D,8.57 K,0.42,0.0013724077669285,Temperature (K),Gain per million loss events
+D,8.57 K,0.43,0.0022059121351507,Temperature (K),Gain per million loss events
+D,8.57 K,0.44,0.0034699629797885,Temperature (K),Gain per million loss events
+D,8.57 K,0.45,0.0053495545784018,Temperature (K),Gain per million loss events
+D,8.57 K,0.4600000000000001,0.0080935080841787,Temperature (K),Gain per million loss events
+D,8.57 K,0.4700000000000001,0.0120310659340428,Temperature (K),Gain per million loss events
+D,8.57 K,0.4800000000000001,0.0175912933665686,Temperature (K),Gain per million loss events
+D,8.57 K,0.4900000000000001,0.0253254400589113,Temperature (K),Gain per million loss events
+D,8.57 K,0.5000000000000001,0.0359323697885086,Temperature (K),Gain per million loss events
+D,8.57 K,0.5100000000000001,0.0502871156163282,Temperature (K),Gain per million loss events
+D,8.57 K,0.5200000000000001,0.0694725639740055,Temperature (K),Gain per million loss events
+D,8.57 K,0.5300000000000001,0.0948142148997269,Temperature (K),Gain per million loss events
+D,8.57 K,0.5400000000000001,0.1279179091888712,Temperature (K),Gain per million loss events
+D,8.57 K,0.5500000000000002,0.1707103580132226,Temperature (K),Gain per million loss events
+D,8.57 K,0.5600000000000002,0.2254822580909971,Temperature (K),Gain per million loss events
+D,8.57 K,0.5700000000000002,0.2949337270527196,Temperature (K),Gain per million loss events
+D,8.57 K,0.5800000000000002,0.3822217503268163,Temperature (K),Gain per million loss events
+D,8.57 K,0.5900000000000002,0.4910092935150206,Temperature (K),Gain per million loss events
+D,8.57 K,0.6000000000000002,0.6255157034565322,Temperature (K),Gain per million loss events
+D,8.57 K,0.6100000000000002,0.7905679973749334,Temperature (K),Gain per million loss events
+D,8.57 K,0.6200000000000002,0.9916526228283278,Temperature (K),Gain per million loss events
+D,8.57 K,0.6300000000000002,1.234967261607295,Temperature (K),Gain per million loss events
+D,8.57 K,0.6400000000000002,1.5274722480386005,Temperature (K),Gain per million loss events
+D,8.57 K,0.6500000000000002,1.876941175998326,Temperature (K),Gain per million loss events
+D,8.57 K,0.6600000000000003,2.292010278839748,Temperature (K),Gain per million loss events
+D,8.57 K,0.6700000000000003,2.782226181829172,Temperature (K),Gain per million loss events
+D,8.57 K,0.6800000000000003,3.3580916469222943,Temperature (K),Gain per million loss events
+D,8.57 K,0.6900000000000003,4.031108954127592,Temperature (K),Gain per million loss events
+D,8.57 K,0.7000000000000003,4.8138205915963885,Temperature (K),Gain per million loss events
+D,8.57 K,0.7100000000000003,5.719846957255572,Temperature (K),Gain per million loss events
+D,8.57 K,0.7200000000000003,6.763920807580009,Temperature (K),Gain per million loss events
+D,8.57 K,0.7300000000000003,7.96191822333744,Temperature (K),Gain per million loss events
+D,8.57 K,0.7400000000000003,9.330885897220812,Temperature (K),Gain per million loss events
+D,8.57 K,0.7500000000000003,10.889064583651535,Temperature (K),Gain per million loss events
+D,8.57 K,0.7600000000000003,12.655908586184188,Temperature (K),Gain per million loss events
+D,8.57 K,0.7700000000000004,14.652101192420671,Temperature (K),Gain per million loss events
+D,8.57 K,0.7800000000000004,16.89956599975811,Temperature (K),Gain per million loss events
+D,8.57 K,0.7900000000000004,19.421474107316996,Temperature (K),Gain per million loss events
+D,8.57 K,0.8000000000000004,22.24224717975017,Temperature (K),Gain per million loss events
+D,8.57 K,0.8100000000000004,25.38755641709618,Temperature (K),Gain per million loss events
+D,8.57 K,0.8200000000000004,28.88431749124509,Temperature (K),Gain per million loss events
+D,8.57 K,0.8300000000000004,32.76068153380724,Temperature (K),Gain per million loss events
+D,8.57 K,0.8400000000000004,37.04602228213719,Temperature (K),Gain per million loss events
+D,8.57 K,0.8500000000000004,41.77091950992822,Temperature (K),Gain per million loss events
+D,8.57 K,0.8600000000000004,46.96713888614872,Temperature (K),Gain per million loss events
+D,8.57 K,0.8700000000000004,52.66760842116932,Temperature (K),Gain per million loss events
+D,8.57 K,0.8800000000000004,58.90639167177478,Temperature (K),Gain per million loss events
+D,8.57 K,0.8900000000000005,65.71865788744374,Temperature (K),Gain per million loss events
+D,8.57 K,0.9000000000000005,73.14064928890014,Temperature (K),Gain per million loss events
+D,8.57 K,0.9100000000000004,81.20964567659612,Temperature (K),Gain per million loss events
+D,8.57 K,0.9200000000000004,89.96392657159203,Temperature (K),Gain per million loss events
+D,8.57 K,0.9300000000000004,99.44273109438166,Temperature (K),Gain per million loss events
+D,8.57 K,0.9400000000000004,109.68621578868932,Temperature (K),Gain per million loss events
+D,8.57 K,0.9500000000000004,120.73541059728424,Temperature (K),Gain per million loss events
+D,8.57 K,0.9600000000000004,132.63217319552882,Temperature (K),Gain per million loss events
+D,8.57 K,0.9700000000000004,145.4191418858585,Temperature (K),Gain per million loss events
+D,8.57 K,0.9800000000000004,159.13968725277647,Temperature (K),Gain per million loss events
+D,8.57 K,0.9900000000000004,173.83786277340386,Temperature (K),Gain per million loss events
+D,8.57 K,1.0000000000000004,189.55835457322567,Temperature (K),Gain per million loss events
+D,8.57 K,1.010000000000001,206.34643051057924,Temperature (K),Gain per million loss events
+D,8.57 K,1.0200000000000005,224.24788876671383,Temperature (K),Gain per million loss events
+D,8.57 K,1.0300000000000007,243.30900611104772,Temperature (K),Gain per million loss events
+D,8.57 K,1.0400000000000005,263.57648600359965,Temperature (K),Gain per million loss events
+D,8.57 K,1.0500000000000007,285.0974066886612,Temperature (K),Gain per million loss events
+D,8.57 K,1.0600000000000005,307.9191694255608,Temperature (K),Gain per million loss events
+D,8.57 K,1.0700000000000007,332.0894469940647,Temperature (K),Gain per million loss events
+D,8.57 K,1.0800000000000003,357.6561326034711,Temperature (K),Gain per million loss events
+D,8.57 K,1.0900000000000007,384.6672893260593,Temperature (K),Gain per million loss events
+D,8.57 K,1.1000000000000003,413.1711001670171,Temperature (K),Gain per million loss events
+D,8.57 K,1.1100000000000008,443.21581887470137,Temperature (K),Gain per million loss events
+D,8.57 K,1.1200000000000006,474.8497215867331,Temperature (K),Gain per million loss events
+D,8.57 K,1.1300000000000008,508.1210593994216,Temperature (K),Gain per million loss events
+D,8.57 K,1.1400000000000006,543.0780119400164,Temperature (K),Gain per million loss events
+D,8.57 K,1.1500000000000008,579.7686420136756,Temperature (K),Gain per million loss events
+D,8.57 K,1.1600000000000006,618.2408513895031,Temperature (K),Gain per million loss events
+D,8.57 K,1.1700000000000008,658.5423377829025,Temperature (K),Gain per million loss events
+D,8.57 K,1.1800000000000006,700.7205530844814,Temperature (K),Gain per million loss events
+D,8.57 K,1.1900000000000008,744.8226628792218,Temperature (K),Gain per million loss events
+D,8.57 K,1.2000000000000006,790.895507293178,Temperature (K),Gain per million loss events

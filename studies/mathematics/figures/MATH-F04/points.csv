@@ -1,0 +1,125 @@
+panel,series,x,y,x_label,y_label
+A,m=0.01,0.0,82.39028265878989,Residual tolerance,Full width × 10³
+A,m=0.01,1e-08,82.3902860429276,Residual tolerance,Full width × 10³
+A,m=0.01,1e-06,82.3906202893442,Residual tolerance,Full width × 10³
+A,m=0.01,0.0001,82.4240343465646,Residual tolerance,Full width × 10³
+A,m=0.01,0.01,85.63912649700569,Residual tolerance,Full width × 10³
+A,m=0.01,0.015625,87.4093342268405,Residual tolerance,Full width × 10³
+A,m=0.01,0.02,88.7705912857485,Residual tolerance,Full width × 10³
+A,m=0.1,0.0,36.249999960195495,Residual tolerance,Full width × 10³
+A,m=0.1,1e-08,36.2500039988577,Residual tolerance,Full width × 10³
+A,m=0.1,1e-06,36.2503999811959,Residual tolerance,Full width × 10³
+A,m=0.1,0.0001,36.2899557950082,Residual tolerance,Full width × 10³
+A,m=0.1,0.01,39.8086206162814,Residual tolerance,Full width × 10³
+A,m=0.1,0.015625,41.4224137611811,Residual tolerance,Full width × 10³
+A,m=0.1,0.02,42.48448271182411,Residual tolerance,Full width × 10³
+A,m=0.5,0.0,12.499999996831601,Residual tolerance,Full width × 10³
+A,m=0.5,1e-08,12.5000039987553,Residual tolerance,Full width × 10³
+A,m=0.5,1e-06,12.500399985176099,Residual tolerance,Full width × 10³
+A,m=0.5,0.0001,12.5398719932543,Residual tolerance,Full width × 10³
+A,m=0.5,0.01,15.219999996344098,Residual tolerance,Full width × 10³
+A,m=0.5,0.015625,15.624999952796498,Residual tolerance,Full width × 10³
+A,m=0.5,0.02,15.6249999991897,Residual tolerance,Full width × 10³
+A,m=0.9,0.0,2.4999999855801005,Residual tolerance,Full width × 10³
+A,m=0.9,1e-08,2.5000039870523,Residual tolerance,Full width × 10³
+A,m=0.9,1e-06,2.5003999335724005,Residual tolerance,Full width × 10³
+A,m=0.9,0.0001,2.5393599852097997,Residual tolerance,Full width × 10³
+A,m=0.9,0.01,3.1249999810724,Residual tolerance,Full width × 10³
+A,m=0.9,0.015625,3.1249999028981996,Residual tolerance,Full width × 10³
+A,m=0.9,0.02,3.1249999688251,Residual tolerance,Full width × 10³
+A,m=1,0.0,0.0,Residual tolerance,Full width × 10³
+A,m=1,1e-08,0.0,Residual tolerance,Full width × 10³
+A,m=1,1e-06,0.0,Residual tolerance,Full width × 10³
+A,m=1,0.0001,0.0,Residual tolerance,Full width × 10³
+A,m=1,0.01,0.0,Residual tolerance,Full width × 10³
+A,m=1,0.015625,0.0,Residual tolerance,Full width × 10³
+A,m=1,0.02,0.0,Residual tolerance,Full width × 10³
+B,full domain,0.0,-0.016,Squared slope budget × 10³,Best contrast
+B,full domain,0.01,-0.0139298033219729,Squared slope budget × 10³,Best contrast
+B,full domain,0.1,-0.0094534632929202,Squared slope budget × 10³,Best contrast
+B,full domain,0.6096774193548,0.0001644771824097,Squared slope budget × 10³,Best contrast
+B,full domain,1.0,0.0047019667802706,Squared slope budget × 10³,Best contrast
+B,full domain,1.2193548387096,0.0068600228600342,Squared slope budget × 10³,Best contrast
+B,full domain,1.8290322580645,0.0119976957577214,Squared slope budget × 10³,Best contrast
+B,full domain,2.4387096774193,0.0163289543648194,Squared slope budget × 10³,Best contrast
+B,full domain,3.0483870967741002,0.0201448698006124,Squared slope budget × 10³,Best contrast
+B,full domain,3.658064516129,0.0235947210557653,Squared slope budget × 10³,Best contrast
+B,full domain,4.2677419354838,0.0267671866980342,Squared slope budget × 10³,Best contrast
+B,full domain,4.8774193548387,0.0297200457200685,Squared slope budget × 10³,Best contrast
+B,full domain,5.4870967741935,0.0324934315472292,Squared slope budget × 10³,Best contrast
+B,full domain,6.0967741935483,0.0351165650822358,Squared slope budget × 10³,Best contrast
+B,full domain,6.7064516129032,0.0376115057463143,Squared slope budget × 10³,Best contrast
+B,full domain,7.316129032258,0.0399953915154429,Squared slope budget × 10³,Best contrast
+B,full domain,7.9258064516129005,0.0422818513222459,Squared slope budget × 10³,Best contrast
+B,full domain,8.5354838709677,0.0444819354529022,Squared slope budget × 10³,Best contrast
+B,full domain,9.1451612903225,0.0466047509276227,Squared slope budget × 10³,Best contrast
+B,full domain,9.7548387096774,0.0486579087296389,Squared slope budget × 10³,Best contrast
+B,full domain,10.0,0.0494653670707977,Squared slope budget × 10³,Best contrast
+B,full domain,10.3645161290322,0.0506478468059619,Squared slope budget × 10³,Best contrast
+B,full domain,10.974193548387,0.0525800685801028,Squared slope budget × 10³,Best contrast
+B,full domain,11.5838709677419,0.0544593225132931,Squared slope budget × 10³,Best contrast
+B,full domain,12.193548387096701,0.0562897396012248,Squared slope budget × 10³,Best contrast
+B,full domain,12.8032258064516,0.0580749402577791,Squared slope budget × 10³,Best contrast
+B,full domain,13.4129032258064,0.0598181185256808,Squared slope budget × 10³,Best contrast
+B,full domain,14.0225806451612,0.0615221092292698,Squared slope budget × 10³,Best contrast
+B,full domain,14.6322580645161,0.0631894421115307,Squared slope budget × 10³,Best contrast
+B,full domain,15.2419354838709,0.0648223859120487,Squared slope budget × 10³,Best contrast
+B,full domain,15.851612903225801,0.0664229845801325,Squared slope budget × 10³,Best contrast
+B,full domain,16.0,0.0668078671210825,Squared slope budget × 10³,Best contrast
+B,full domain,16.461290322580602,0.0679930872731644,Squared slope budget × 10³,Best contrast
+B,full domain,17.0709677419354,0.0695343733960684,Squared slope budget × 10³,Best contrast
+B,full domain,17.6806451612903,0.0710483736484416,Squared slope budget × 10³,Best contrast
+B,full domain,18.2903225806451,0.0725364878308336,Squared slope budget × 10³,Best contrast
+B,full domain,18.8999999999999,0.074,Squared slope budget × 10³,Best contrast
+B,"observed, centered",0.0,0.074,Squared slope budget × 10³,Best contrast
+B,"observed, centered",0.01,0.074,Squared slope budget × 10³,Best contrast
+B,"observed, centered",0.1,0.074,Squared slope budget × 10³,Best contrast
+B,"observed, centered",0.6096774193548,0.074,Squared slope budget × 10³,Best contrast
+B,"observed, centered",1.0,0.074,Squared slope budget × 10³,Best contrast
+B,"observed, centered",1.2193548387096,0.074,Squared slope budget × 10³,Best contrast
+B,"observed, centered",1.8290322580645,0.074,Squared slope budget × 10³,Best contrast
+B,"observed, centered",2.4387096774193,0.074,Squared slope budget × 10³,Best contrast
+B,"observed, centered",3.0483870967741002,0.074,Squared slope budget × 10³,Best contrast
+B,"observed, centered",3.658064516129,0.074,Squared slope budget × 10³,Best contrast
+B,"observed, centered",4.2677419354838,0.074,Squared slope budget × 10³,Best contrast
+B,"observed, centered",4.8774193548387,0.074,Squared slope budget × 10³,Best contrast
+B,"observed, centered",5.4870967741935,0.074,Squared slope budget × 10³,Best contrast
+B,"observed, centered",6.0967741935483,0.074,Squared slope budget × 10³,Best contrast
+B,"observed, centered",6.7064516129032,0.074,Squared slope budget × 10³,Best contrast
+B,"observed, centered",7.316129032258,0.074,Squared slope budget × 10³,Best contrast
+B,"observed, centered",7.9258064516129005,0.074,Squared slope budget × 10³,Best contrast
+B,"observed, centered",8.5354838709677,0.074,Squared slope budget × 10³,Best contrast
+B,"observed, centered",9.1451612903225,0.074,Squared slope budget × 10³,Best contrast
+B,"observed, centered",9.7548387096774,0.074,Squared slope budget × 10³,Best contrast
+B,"observed, centered",10.0,0.074,Squared slope budget × 10³,Best contrast
+B,"observed, centered",10.3645161290322,0.074,Squared slope budget × 10³,Best contrast
+B,"observed, centered",10.974193548387,0.074,Squared slope budget × 10³,Best contrast
+B,"observed, centered",11.5838709677419,0.074,Squared slope budget × 10³,Best contrast
+B,"observed, centered",12.193548387096701,0.074,Squared slope budget × 10³,Best contrast
+B,"observed, centered",12.8032258064516,0.074,Squared slope budget × 10³,Best contrast
+B,"observed, centered",13.4129032258064,0.074,Squared slope budget × 10³,Best contrast
+B,"observed, centered",14.0225806451612,0.074,Squared slope budget × 10³,Best contrast
+B,"observed, centered",14.6322580645161,0.074,Squared slope budget × 10³,Best contrast
+B,"observed, centered",15.2419354838709,0.074,Squared slope budget × 10³,Best contrast
+B,"observed, centered",15.851612903225801,0.074,Squared slope budget × 10³,Best contrast
+B,"observed, centered",16.0,0.074,Squared slope budget × 10³,Best contrast
+B,"observed, centered",16.461290322580602,0.074,Squared slope budget × 10³,Best contrast
+B,"observed, centered",17.0709677419354,0.074,Squared slope budget × 10³,Best contrast
+B,"observed, centered",17.6806451612903,0.074,Squared slope budget × 10³,Best contrast
+B,"observed, centered",18.2903225806451,0.074,Squared slope budget × 10³,Best contrast
+B,"observed, centered",18.8999999999999,0.074,Squared slope budget × 10³,Best contrast
+C,one moment,0.0,92.77777777777777,Levels,Mean forced pairs (%)
+C,one moment,1.0,93.00925925925925,Levels,Mean forced pairs (%)
+C,one moment,2.0,93.05555555555554,Levels,Mean forced pairs (%)
+C,two moments,0.0,98.88888888888889,Levels,Mean forced pairs (%)
+C,two moments,1.0,99.12037037037037,Levels,Mean forced pairs (%)
+C,two moments,2.0,99.16666666666667,Levels,Mean forced pairs (%)
+D,binomial interval,0.0,20.357418925074587,Multinomial total,Top recovered (%)
+D,binomial interval,0.0,38.92659589077878,Multinomial total,Top recovered (%)
+D,hit rate,0.0,28.999999999999996,Multinomial total,Top recovered (%)
+D,binomial interval,1.0,56.88272492224288,Multinomial total,Top recovered (%)
+D,binomial interval,1.0,76.08014653773981,Multinomial total,Top recovered (%)
+D,hit rate,1.0,67.0,Multinomial total,Top recovered (%)
+D,binomial interval,2.0,81.16988678035574,Multinomial total,Top recovered (%)
+D,binomial interval,2.0,94.37929797145127,Multinomial total,Top recovered (%)
+D,hit rate,2.0,89.0,Multinomial total,Top recovered (%)

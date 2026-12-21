@@ -1,0 +1,29 @@
+studies/phase9/baseline.sha256 82 verified
+studies/phase9/previews.sha256 18 verified
+studies/phase10/papers.sha256 92 verified
+studies/phase10/dependencies.sha256 378 verified
+PhysicaA main 1 tables 35 numerical entries
+PhysicaA supplement 3 tables 42 numerical entries
+Cryogenics main 1 tables 20 numerical entries
+Cryogenics supplement 3 tables 69 numerical entries
+JLTP main 0 tables 0 numerical entries
+JLTP supplement 2 tables 42 numerical entries
+208 entries verified within half a displayed unit
+Took 0.39 s studies/phase9/check_tables.py
+..................................                                       [100%]
+34 passed in 5.03s
+Took 5.38 s -m pytest -q -p no:cacheprovider tests/test_physics.py tests/test_edges.py tests/test_extensions.py studies/physics/phase5/tests studies/physics/phase6/tests
+.......                                                                  [100%]
+7 passed in 1.27s
+physica_a -m 1.66 seconds
+.......                                                                  [100%]
+7 passed in 0.61s
+cryogenics -m 0.95 seconds
+.......                                                                  [100%]
+7 passed in 0.55s
+normal_density -m 0.88 seconds
+Took 3.54 s studies/phase9/run.py all studies/phase9 --test-only
+228 reference files matched in each of 2 trees
+..............                                                           [100%]
+14 passed in 12.04s
+Took 12.39 s -m pytest -q -p no:cacheprovider studies/phase10/tests

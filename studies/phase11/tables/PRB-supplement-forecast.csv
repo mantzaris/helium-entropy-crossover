@@ -1,0 +1,4 @@
+Method,Cases,Pressure alone,With peak
+Spline,20,9.402,9.164
+Chebyshev,20,10.435,10.639
+Gaussian RBF,21,9.953,9.885

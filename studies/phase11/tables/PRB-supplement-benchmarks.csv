@@ -1,0 +1,8 @@
+Pair,Heat ppm,Sharp,50 mK,L_E,L_C
+Original,-64.156,+31.457,-4.069,7.300,4.667
+Distance one,-9.209,+5.756,-.580,7.300,4.665
+Earlier one ppm,\le.923,+14.626,+.786,7.313,4.664
+Refined composite,\le.981,+16.634,+.823,7.330,4.543
+Refined smooth,\le.982,+13.890,-.157,3.316,5.628
+Sharp parent,\le1,+.499,-.012,3.316,5.579
+Selected mixture,\le.414,+.225,-.086,3.316,5.585

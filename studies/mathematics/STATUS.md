@@ -1,0 +1,10 @@
+# Mathematics · Closeout on 19 December 2026
+
+- M0–M2. Rechecked the inherited order certificate, continuation cost and support convention. Rational examples preceded the study freeze at 2dd1dc3. The application uses previous inputs only.
+- M3. The fixed-slope gap solver, conic calculation and independent interpolation checks were separated. Small coefficients in an endpoint equation were lost under default LP scaling. Using increment variables with a row of ones removed that failure. The first latent run returned 12 failed solves. After redundant equations were removed and the remaining block was orthonormalized, all 120 passed the numerical gates, including one reduced-accuracy exit. Raw failures remain.
+- M4–M5. Checked 840 small contrasts, 480 margins, 360 planted paths, 300 count perturbations and 30 reserved graphs. No generated reserved graph initially had a boundary zero. A separate fivefold multiplier stress produced 299 zeros. The exact envelope was extended to a continuum of residual budgets. The protected pair shows that moment constraints alone can force a strict order even for incomparable tables.
+- M6. All 124 scale-specific helium checks require positive residuals. Leave the earlier adverse result intact. The helium application is optional to the theorem. The 34 numerical output files matched byte for byte in a second output tree. Eight local tests passed. The eight-page report and thirteen-page appendix were rendered and inspected, and an overflowing reference line was corrected. Claim links, source digests and figure files passed verification.
+
+- Extension. A separate observation-error estimate has sharp asymptotic coefficients for measurement uncertainty and mesh spacing. Its rational constructions are in A07b and Figure 7.
+
+Next priority is independent review of the sharp dual, the interpretation of stationarity errors, and novelty against inverse optimization and robust ordinal regression. No external submission or push. See [instructions](README.md) for the replay.

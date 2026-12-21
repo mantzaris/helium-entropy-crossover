@@ -1,0 +1,8 @@
+{
+  "caption": "Peak-location feasibility in independent TV balls. 21 pressures, 63 paths, 61 selected maxima. A and B use nominal radii. Next and further denote exclusions. Circles around extrema in B identify the strongest rigorous rival. A negative bound alone is inconclusive. C includes all accepted rivals, no temperature interpolation. Lines connect sensitivity runs. No common equilibrium requirement.",
+  "figure": "MATH-P6-F02",
+  "inputs": "results/{selection,path_checks,all_competitors,sensitivity}.csv",
+  "points": 112,
+  "script": "src/figures6.py",
+  "title": "Full paths versus next samples"
+}

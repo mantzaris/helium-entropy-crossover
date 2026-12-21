@@ -1,0 +1,13 @@
+{
+  "caption": "Axial spin energy is proportional to the square of the magnetic quantum number. A uses only energy. B shows the lower endpoint for each of 86 neighboring comparisons, colored by the full interval. B\u2013C use normalized curvature from 0.2 to 6 with two moments. D tests the narrower default range. The design grid is descriptive.",
+  "dpi": 310,
+  "files": {
+    "MATH-P3-F03.pdf": "1e60d964b76ed81ad5d85d15876adbd324a442932013eb0c8f6feb1ce3184d59",
+    "MATH-P3-F03.png": "79909e6ba9cf1135f216235b36dffba8e2f9dee24f2fec97e75543172aebdadf",
+    "points.csv": "71d0205104fb51df38e979252bfae0102ae80f53d523da88a0dce9821f34d47c"
+  },
+  "inputs": {
+    "canonical": "b179da3d49b108f75d764ce1d8e6cd331273bd941934ef9aab2e80608d3e73d2",
+    "spin": "ea66a72bd287c9753a1e6b01627909ef9d520afbdc86135af427df7efbfdc1b1"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "caption": "All windows have full width 15.625 mK. Each trace uses the same signed pair across resolutions. Contact brackets in B are narrower than the markers. In C both curves remain positive at 50 mK. The smooth refit in D was constructed without a crossover objective.",
+  "dpi": 360,
+  "figure": "PHYS-P5-F04",
+  "hashes": {
+    "PHYS-P5-F04.pdf": "115fe610859e284276054ae49ef1ec0dac545b872b81487a5735001cf1453bfa",
+    "PHYS-P5-F04.png": "b2a69bf4e317bcaa4bc730e0351bb375dffea4267880dfd7c9ef888693953df7",
+    "points.csv": "42dec9a2870c52c6a605da53e2dba3de74fc953d7bc3615fc5448ba124b5df9b"
+  },
+  "inputs": {
+    "contacts": "f1fe4e9f85e336bdf5db5a55368cb1970a736379e75f066a1f25a319e40907ff",
+    "profiles": "9bc0a9cd2f9e9465eedf74acbc9b7fa4b619b1c18e5e4d982cbcfc68b5c51691",
+    "sensitivity": "90fd06d9f1186c613916a1cad88cc8a61ecc11cd24667877fcafe28e234618e3"
+  },
+  "title": "The reversal belongs to a fixed pair and a specified response"
+}

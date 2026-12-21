@@ -1,0 +1,119 @@
+panel,series,x,y,x_label,y_label
+A,Spline,1.0,-145.2552991986183,Rank by lower bound,Lower bound × 10⁴
+A,Spline,2.0,-116.54899902565366,Rank by lower bound,Lower bound × 10⁴
+A,Spline,3.0,-83.74241066010914,Rank by lower bound,Lower bound × 10⁴
+A,Spline,4.0,-80.62164066050966,Rank by lower bound,Lower bound × 10⁴
+A,Spline,5.0,-74.53231746335916,Rank by lower bound,Lower bound × 10⁴
+A,Spline,6.0,-68.81518954326329,Rank by lower bound,Lower bound × 10⁴
+A,Spline,7.0,-66.42141541538797,Rank by lower bound,Lower bound × 10⁴
+A,Spline,8.0,-49.91157991321392,Rank by lower bound,Lower bound × 10⁴
+A,Spline,9.0,-31.538909133649113,Rank by lower bound,Lower bound × 10⁴
+A,Spline,11.0,-19.186938949633277,Rank by lower bound,Lower bound × 10⁴
+A,Spline,12.0,-17.732712552404116,Rank by lower bound,Lower bound × 10⁴
+A,Spline,13.0,-15.47283538888163,Rank by lower bound,Lower bound × 10⁴
+A,Spline,14.0,-15.425158214526077,Rank by lower bound,Lower bound × 10⁴
+A,Spline,17.0,-4.892626933238403,Rank by lower bound,Lower bound × 10⁴
+A,Spline,19.0,-4.076040689063538,Rank by lower bound,Lower bound × 10⁴
+A,Spline,24.0,0.843322077176944,Rank by lower bound,Lower bound × 10⁴
+A,Spline,25.0,0.9219986037068781,Rank by lower bound,Lower bound × 10⁴
+A,Spline,40.0,1.6267941141078608,Rank by lower bound,Lower bound × 10⁴
+A,Spline,42.0,1.668560711213899,Rank by lower bound,Lower bound × 10⁴
+A,Spline,45.0,1.713006263017398,Rank by lower bound,Lower bound × 10⁴
+A,Chebyshev,16.0,-4.904422701204956,Rank by lower bound,Lower bound × 10⁴
+A,Chebyshev,20.0,-0.04904346013100926,Rank by lower bound,Lower bound × 10⁴
+A,Chebyshev,22.0,0.6017478606576716,Rank by lower bound,Lower bound × 10⁴
+A,Chebyshev,23.0,0.6447320894006874,Rank by lower bound,Lower bound × 10⁴
+A,Chebyshev,27.0,0.988921316263954,Rank by lower bound,Lower bound × 10⁴
+A,Chebyshev,28.0,0.9920449436980081,Rank by lower bound,Lower bound × 10⁴
+A,Chebyshev,31.0,1.3907454472496579,Rank by lower bound,Lower bound × 10⁴
+A,Chebyshev,32.0,1.3954933265980172,Rank by lower bound,Lower bound × 10⁴
+A,Chebyshev,35.0,1.452148122309722,Rank by lower bound,Lower bound × 10⁴
+A,Chebyshev,37.0,1.561854753542681,Rank by lower bound,Lower bound × 10⁴
+A,Chebyshev,39.0,1.6199127774769875,Rank by lower bound,Lower bound × 10⁴
+A,Chebyshev,41.0,1.6632202436671635,Rank by lower bound,Lower bound × 10⁴
+A,Chebyshev,43.0,1.70173951159383,Rank by lower bound,Lower bound × 10⁴
+A,Chebyshev,44.0,1.710763809346016,Rank by lower bound,Lower bound × 10⁴
+A,Chebyshev,48.0,1.7630511245547245,Rank by lower bound,Lower bound × 10⁴
+A,Chebyshev,50.0,1.7833995228674189,Rank by lower bound,Lower bound × 10⁴
+A,Chebyshev,53.0,1.8043218562881393,Rank by lower bound,Lower bound × 10⁴
+A,Chebyshev,54.0,1.8114510806156665,Rank by lower bound,Lower bound × 10⁴
+A,Chebyshev,55.0,1.8260144097580946,Rank by lower bound,Lower bound × 10⁴
+A,Chebyshev,56.0,1.8493780860706104,Rank by lower bound,Lower bound × 10⁴
+A,RBF,10.0,-30.973349077323643,Rank by lower bound,Lower bound × 10⁴
+A,RBF,15.0,-5.454613404112858,Rank by lower bound,Lower bound × 10⁴
+A,RBF,18.0,-4.132357019310339,Rank by lower bound,Lower bound × 10⁴
+A,RBF,21.0,0.2616705756463765,Rank by lower bound,Lower bound × 10⁴
+A,RBF,26.0,0.9465284413631606,Rank by lower bound,Lower bound × 10⁴
+A,RBF,29.0,1.0574233985865962,Rank by lower bound,Lower bound × 10⁴
+A,RBF,30.0,1.3623671686738732,Rank by lower bound,Lower bound × 10⁴
+A,RBF,33.0,1.4288465824088403,Rank by lower bound,Lower bound × 10⁴
+A,RBF,34.0,1.4519221274642624,Rank by lower bound,Lower bound × 10⁴
+A,RBF,36.0,1.54333245523598,Rank by lower bound,Lower bound × 10⁴
+A,RBF,38.0,1.6005253980931007,Rank by lower bound,Lower bound × 10⁴
+A,RBF,46.0,1.7271641778576992,Rank by lower bound,Lower bound × 10⁴
+A,RBF,47.0,1.7304330082993162,Rank by lower bound,Lower bound × 10⁴
+A,RBF,49.0,1.7662478548564664,Rank by lower bound,Lower bound × 10⁴
+A,RBF,51.0,1.793487165773086,Rank by lower bound,Lower bound × 10⁴
+A,RBF,52.0,1.7970169065280965,Rank by lower bound,Lower bound × 10⁴
+A,RBF,57.0,1.8630262162976416,Rank by lower bound,Lower bound × 10⁴
+A,RBF,58.0,1.8645025545895797,Rank by lower bound,Lower bound × 10⁴
+A,RBF,59.0,1.880171612451383,Rank by lower bound,Lower bound × 10⁴
+A,RBF,60.0,2.4321571485505413,Rank by lower bound,Lower bound × 10⁴
+A,RBF,61.0,3.294173876559206,Rank by lower bound,Lower bound × 10⁴
+B,"[0.5, 1.5]",1.0,41.0,Multiplier of each reported radius,Positive lower bounds / 61
+B,"[0.5, 1.5]",1.25,40.0,Multiplier of each reported radius,Positive lower bounds / 61
+B,"[0.5, 1.5]",1.5,37.0,Multiplier of each reported radius,Positive lower bounds / 61
+B,"[0.5, 1.5]",2.0,34.0,Multiplier of each reported radius,Positive lower bounds / 61
+B,"[0.2, 6]",1.0,31.0,Multiplier of each reported radius,Positive lower bounds / 61
+B,"[0.2, 6]",1.25,26.0,Multiplier of each reported radius,Positive lower bounds / 61
+B,"[0.2, 6]",1.5,20.0,Multiplier of each reported radius,Positive lower bounds / 61
+B,"[0.2, 6]",2.0,11.0,Multiplier of each reported radius,Positive lower bounds / 61
+C,Spline,20.0,0.9219986037068781,Pressure (atm),Lower bound × 10⁴
+C,Spline,15.0,1.6267941141078608,Pressure (atm),Lower bound × 10⁴
+C,Spline,14.0,1.668560711213899,Pressure (atm),Lower bound × 10⁴
+C,Chebyshev,14.0,0.9920449436980081,Pressure (atm),Lower bound × 10⁴
+C,Chebyshev,20.0,1.561854753542681,Pressure (atm),Lower bound × 10⁴
+C,Chebyshev,15.0,1.70173951159383,Pressure (atm),Lower bound × 10⁴
+C,RBF,20.0,1.54333245523598,Pressure (atm),Lower bound × 10⁴
+C,RBF,15.0,1.7662478548564664,Pressure (atm),Lower bound × 10⁴
+C,RBF,14.0,1.793487165773086,Pressure (atm),Lower bound × 10⁴
+D,Rise,1.0,135.64223808771237,Rank by negative witness,Signed example × 10⁴
+D,Rise,2.0,92.28083827022489,Rank by negative witness,Signed example × 10⁴
+D,Rise,3.0,100.42069885283942,Rank by negative witness,Signed example × 10⁴
+D,Rise,4.0,68.20352480613593,Rank by negative witness,Signed example × 10⁴
+D,Rise,5.0,34.594061403267204,Rank by negative witness,Signed example × 10⁴
+D,Rise,6.0,41.63140260795954,Rank by negative witness,Signed example × 10⁴
+D,Rise,7.0,67.67028784134413,Rank by negative witness,Signed example × 10⁴
+D,Rise,8.0,38.94069568736174,Rank by negative witness,Signed example × 10⁴
+D,Rise,9.0,19.47738493126626,Rank by negative witness,Signed example × 10⁴
+D,Rise,10.0,33.326967403156296,Rank by negative witness,Signed example × 10⁴
+D,Rise,11.0,19.667258459940655,Rank by negative witness,Signed example × 10⁴
+D,Rise,12.0,13.173471762704242,Rank by negative witness,Signed example × 10⁴
+D,Rise,13.0,13.8836483740768,Rank by negative witness,Signed example × 10⁴
+D,Rise,14.0,13.282152147718845,Rank by negative witness,Signed example × 10⁴
+D,Rise,15.0,9.350579535969196,Rank by negative witness,Signed example × 10⁴
+D,Rise,16.0,24.96888822128254,Rank by negative witness,Signed example × 10⁴
+D,Rise,17.0,10.64670567224279,Rank by negative witness,Signed example × 10⁴
+D,Rise,18.0,10.036194503608165,Rank by negative witness,Signed example × 10⁴
+D,Rise,19.0,13.353846773119841,Rank by negative witness,Signed example × 10⁴
+D,Rise,20.0,5.582286362313261,Rank by negative witness,Signed example × 10⁴
+D,Fall,1.0,-145.25529864148666,Rank by negative witness,Signed example × 10⁴
+D,Fall,2.0,-116.54899857981576,Rank by negative witness,Signed example × 10⁴
+D,Fall,3.0,-83.74241028030625,Rank by negative witness,Signed example × 10⁴
+D,Fall,4.0,-80.62164027973404,Rank by negative witness,Signed example × 10⁴
+D,Fall,5.0,-74.5323171381431,Rank by negative witness,Signed example × 10⁴
+D,Fall,6.0,-68.81518921824554,Rank by negative witness,Signed example × 10⁴
+D,Fall,7.0,-66.42141511963165,Rank by negative witness,Signed example × 10⁴
+D,Fall,8.0,-49.91157966115496,Rank by negative witness,Signed example × 10⁴
+D,Fall,9.0,-31.538908931549557,Rank by negative witness,Signed example × 10⁴
+D,Fall,10.0,-30.973348877809254,Rank by negative witness,Signed example × 10⁴
+D,Fall,11.0,-19.186938782316933,Rank by negative witness,Signed example × 10⁴
+D,Fall,12.0,-17.73271238082357,Rank by negative witness,Signed example × 10⁴
+D,Fall,13.0,-15.472835220553108,Rank by negative witness,Signed example × 10⁴
+D,Fall,14.0,-15.425158053256494,Rank by negative witness,Signed example × 10⁴
+D,Fall,15.0,-5.454613302857724,Rank by negative witness,Signed example × 10⁴
+D,Fall,16.0,-4.904422591313609,Rank by negative witness,Signed example × 10⁴
+D,Fall,17.0,-4.892626827168072,Rank by negative witness,Signed example × 10⁴
+D,Fall,18.0,-4.132356927761765,Rank by negative witness,Signed example × 10⁴
+D,Fall,19.0,-4.076040594403937,Rank by negative witness,Signed example × 10⁴
+D,Fall,20.0,-0.04904341304432311,Rank by negative witness,Signed example × 10⁴

@@ -1,0 +1,17 @@
+{
+  "caption": "The original distinct catalogue is screened at one sampled ppm within the common 8 by 5 allowance. A point measures energy, while the contrast is the mean of symmetric flanks minus the gap. The threshold in B is in mK on the final scalar, so costs differ. Panel C optimizes the offset separately for each named example.",
+  "dpi": 360,
+  "figure": "PHYS-P5-F06",
+  "hashes": {
+    "PHYS-P5-F06.pdf": "fe6449f6a6d57588c055850cbde780ccb2519e3704506415d7674783ee5026c8",
+    "PHYS-P5-F06.png": "0e2ac47258ffc46f9226a0f61f15eb45c6805e2bf3fb07350898d548b70c36d3",
+    "points.csv": "df07c5d0c88cc0d4a14ace7f903967e7c8c35f4c193b080967b48c41ca5c2c32"
+  },
+  "inputs": {
+    "contrast_design": "613b699aea8f35030b2274a88858bb26880ac6bd28b1bef1c04d3b951d4fb568",
+    "probe_contrast": "59a8134923586a51d765444305be04e09ee0f8dcd076434d1bc979e48783ceb6",
+    "probe_curves": "e9092888b2ed9508045f61de1e4a76e1a0b97119be473d2778489a8705a1799e",
+    "probe_scan": "96ac92c6c0d6a2e762a9040a9873c19a71fa1a6522fcc2ef1c8930a500e5fcf4"
+  },
+  "title": "Which neutron measurement can separate the alternatives?"
+}

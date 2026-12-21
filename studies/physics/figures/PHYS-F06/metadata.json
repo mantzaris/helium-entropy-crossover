@@ -1,0 +1,16 @@
+{
+  "caption": "Each pressure label in A\u2013C denotes a mask applied to the same SVP curve. B and C show worst errors over three sharp widths. C fails the 10 mK transfer gate. D uses the actual energy columns and common-error simulations with a separate raw-minimum fit center. The percentiles are sensitivity scenarios. The final pressure lies beyond viewer support.",
+  "dpi": 310,
+  "files": {
+    "PHYS-F06.pdf": "ac626c4c227ce0ef4e4554a8c9047475b1cd7c34230541491c162dcb0ad6c315",
+    "PHYS-F06.png": "08ab45939950116c982e47693c067e26f22a281d14fe304f73938958cfe42119",
+    "points.csv": "72683ffb5bc19bfa9567f032cc90dbc676468eef9205a254f00a7123628d53ce"
+  },
+  "inputs": {
+    "mask_filter": "e5dd22c00aa439cb4f3a210b125b96489931ad8834b36c3a7be5e004efb880d5",
+    "mask_recovery": "475e70e428b60f1014922e05496c64959a32e65243c05319736c749aa092b376",
+    "masks": "2353488d13f3d5dde8f12f03ec8555528c37c944d49062b51ac648e2f76da9b0",
+    "measurement_scenarios": "af72a88d67c231a58bd59a7b3263eb969f3bed7c49a137e71669927aa93cbb89",
+    "roton_fits": "2caa5158690f698782c99893302838d4af67ff3595be1f2a171710f634806549"
+  }
+}

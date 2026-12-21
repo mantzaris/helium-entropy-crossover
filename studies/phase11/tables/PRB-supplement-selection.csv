@@ -1,0 +1,9 @@
+Selection,Accepted,Hits/paths,Early/late,Signed,Absolute
+Spline,473,3/20,10/10,+37.7,165.7
+Chebyshev,480,0/20,20/0,-209.7,209.7
+Gaussian RBF,482,2/21,20/1,-210.9,210.9
+Pooled,,5/61,50/11,-185.1,190.1
+Complete,,4/48,44/4,-186.5,188.3
+No timed stage,,2/17,11/6,-71.0,186.5
+Single peak,,2/29,26/3,-186.5,190.1
+Nearest,,8/61,39/22,-70.5,134.8

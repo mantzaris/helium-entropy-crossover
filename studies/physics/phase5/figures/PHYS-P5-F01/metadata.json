@@ -1,0 +1,16 @@
+{
+  "caption": "The first panel groups energies in 0.010 inverse angstrom bins relative to the calibration gap. Whiskers show mean marginal scales without an independence reduction. The other panels retain the original momenta. The composite and neutron column share a source.",
+  "dpi": 360,
+  "figure": "PHYS-P5-F01",
+  "hashes": {
+    "PHYS-P5-F01.pdf": "532ecb8ab509b70d6e972b139fc1156a3d484e4838b02d53519475735b6e5aec",
+    "PHYS-P5-F01.png": "4020c5469cc4bedbb2e2cc7c4ecbfea0fdd66bbe89bf06eac949a328a15fd26f",
+    "points.csv": "1cd3050115e926a445f06f71338cbab142d67b343833e964267882144a40862e"
+  },
+  "inputs": {
+    "energy_groups": "5a06c5c9292b42b7678702de108c4ea6dd00d5aec9d9a583793476f9bcfbdb51",
+    "energy_residuals": "08e4531fe4d563faa0aa18d56f4ecfe787d6d88307cde119a89f04c0b1723191",
+    "flanks": "576d5d758d3453f759c7faa95796403eaa251ce1737b0d9b380c830db9be7d33"
+  },
+  "title": "Where the composite agrees with neutron energies"
+}

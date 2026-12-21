@@ -1,0 +1,13 @@
+# PRE sources and attribution
+
+## Framework and scope
+
+George-Rafael Domenikos provided the fitted pressure paths and fine controls. The [Domenikos, Chew and Leong framework](https://arxiv.org/abs/2604.24802v1) motivates the forward construction. The [archived helium computation](https://github.com/RDomenikos/Generative-Entropy-Superfluid-Helium/tree/601f6a6472ff1352e9b9ebb0dae6ba6842c641d9) is distinct from the additionally supplied pressure survey. A changing generator is allowed in the original construction. Requiring one scalar function across observations is an additional inverse question.
+
+[Zozor and Bercher](https://doi.org/10.3390/e23070911) and the [Kesavan and Kapur record](https://doi.org/10.1109/21.44019) give historical context. [Taylor, Hendrickx and Glineur, Theorem 4](https://arxiv.org/abs/1502.05666) provide the smooth strongly convex interpolation framework specialized in A02. [Horodecki, Oppenheim and Sparaciari, Lemma 1](https://arxiv.org/abs/1706.05264) give the extremal approximations in full ℓ₁ distance. Shifted mass is half that distance. A17–A18 and A27 specialize and combine these tools with common curvature. See the [bibliography](../report/src/library.bib) for ordinal regression, thermal order and optimal recovery. The literature comparison establishes context, without a priority claim.
+
+## Authorized input route
+
+Use the existing local checkout and [relative path digests](../configs/inputs.sha256). Phase 3 provides synthetic regimes, spin labels and conic controls. Phase 4 supplies the selection record, bounds, direct forward comparison and reported spectral targets. The private pressure inputs consist of the scores and original comparison tables, three archived forward files and regenerated target arrays in the two Phase 4 private trees. The reconstruction route is in studies/phase4_reproduction.md sections 2–3 in the authorized checkout. The original adaptive coarse forward arrays and solver were unavailable. Archive-derived work is retrospective.
+
+The independent author follow-up after Phase 4 supplied the all-equilibria challenge, step witnesses, conflict weights, radius sweep and pressure diagnostic. Its archive SHA-256 is 105fc2120ab8f24cd4a072600b9a15f2c921f2d31c82ca35f89067ab3997311b. Only the two designated mathematics scripts were inspected and replayed here. Their code and original outputs are not redistributed. The two data trees are confirmations on the same model, not independent experiments. The [earlier ID map](../results/MATH-P6_history.csv) and [joint index](../../../phase6/README.md) give the interpretation of the prior claims.

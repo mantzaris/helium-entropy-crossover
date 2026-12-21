@@ -1,0 +1,422 @@
+panel,series,x,y,x_label,y_label
+A,$\mathcal{A}(s)$,0.08,1.8588353814813967,Blur ratio $s=\sigma/w$,Dimensionless value
+A,$\mathcal{A}(s)$,0.16,1.7437366554582856,Blur ratio $s=\sigma/w$,Dimensionless value
+A,$\mathcal{A}(s)$,0.25,1.625814281981785,Blur ratio $s=\sigma/w$,Dimensionless value
+A,$\mathcal{A}(s)$,0.32,1.5386495616748148,Blur ratio $s=\sigma/w$,Dimensionless value
+A,$\mathcal{A}(s)$,0.5,1.3394000421310417,Blur ratio $s=\sigma/w$,Dimensionless value
+A,$\mathcal{A}(s)$,0.64,1.2168618243324072,Blur ratio $s=\sigma/w$,Dimensionless value
+A,$\mathcal{A}(s)$,1.0,1.0006109276266817,Blur ratio $s=\sigma/w$,Dimensionless value
+A,$\mathcal{A}(s)$,1.28,0.891337940345752,Blur ratio $s=\sigma/w$,Dimensionless value
+A,$\mathcal{A}(s)$,2.0,0.7183256476989638,Blur ratio $s=\sigma/w$,Dimensionless value
+A,$\mathcal{A}(s)$,2.56,0.636192686668168,Blur ratio $s=\sigma/w$,Dimensionless value
+A,$\mathcal{A}(s)$,4.0,0.5099049883658687,Blur ratio $s=\sigma/w$,Dimensionless value
+A,$\mathcal{A}(s)$,5.12,0.4509247235407671,Blur ratio $s=\sigma/w$,Dimensionless value
+A,$\mathcal{A}(s)$,8.0,0.3609088464926747,Blur ratio $s=\sigma/w$,Dimensionless value
+A,$\mathcal{A}(s)$,12.8,0.2853800676369203,Blur ratio $s=\sigma/w$,Dimensionless value
+A,$\mathcal{A}(s)$,16.0,0.2552633740197172,Blur ratio $s=\sigma/w$,Dimensionless value
+A,$\mathcal{A}(s)$,32.0,0.1805094784629988,Blur ratio $s=\sigma/w$,Dimensionless value
+A,$\mathcal{A}(s)$,64.0,0.1276414238672137,Blur ratio $s=\sigma/w$,Dimensionless value
+A,$\sqrt{s}\mathcal{A}(s)$,0.08,0.5257580413419914,Blur ratio $s=\sigma/w$,Dimensionless value
+A,$\sqrt{s}\mathcal{A}(s)$,0.16,0.6974946621833142,Blur ratio $s=\sigma/w$,Dimensionless value
+A,$\sqrt{s}\mathcal{A}(s)$,0.25,0.8129071409908923,Blur ratio $s=\sigma/w$,Dimensionless value
+A,$\sqrt{s}\mathcal{A}(s)$,0.32,0.8703916311439764,Blur ratio $s=\sigma/w$,Dimensionless value
+A,$\sqrt{s}\mathcal{A}(s)$,0.5,0.9470988525124072,Blur ratio $s=\sigma/w$,Dimensionless value
+A,$\sqrt{s}\mathcal{A}(s)$,0.64,0.9734894594659258,Blur ratio $s=\sigma/w$,Dimensionless value
+A,$\sqrt{s}\mathcal{A}(s)$,1.0,1.0006109276266817,Blur ratio $s=\sigma/w$,Dimensionless value
+A,$\sqrt{s}\mathcal{A}(s)$,1.28,1.0084337631157303,Blur ratio $s=\sigma/w$,Dimensionless value
+A,$\sqrt{s}\mathcal{A}(s)$,2.0,1.0158658731763124,Blur ratio $s=\sigma/w$,Dimensionless value
+A,$\sqrt{s}\mathcal{A}(s)$,2.56,1.0179082986690688,Blur ratio $s=\sigma/w$,Dimensionless value
+A,$\sqrt{s}\mathcal{A}(s)$,4.0,1.0198099767317377,Blur ratio $s=\sigma/w$,Dimensionless value
+A,$\sqrt{s}\mathcal{A}(s)$,5.12,1.020326175425106,Blur ratio $s=\sigma/w$,Dimensionless value
+A,$\sqrt{s}\mathcal{A}(s)$,8.0,1.02080437098074,Blur ratio $s=\sigma/w$,Dimensionless value
+A,$\sqrt{s}\mathcal{A}(s)$,12.8,1.0210067690554268,Blur ratio $s=\sigma/w$,Dimensionless value
+A,$\sqrt{s}\mathcal{A}(s)$,16.0,1.0210534960788689,Blur ratio $s=\sigma/w$,Dimensionless value
+A,$\sqrt{s}\mathcal{A}(s)$,32.0,1.0211158103170686,Blur ratio $s=\sigma/w$,Dimensionless value
+A,$\sqrt{s}\mathcal{A}(s)$,64.0,1.0211313909377098,Blur ratio $s=\sigma/w$,Dimensionless value
+A,$z_*/s$,0.08,5.109786501901552,Blur ratio $s=\sigma/w$,Dimensionless value
+A,$z_*/s$,0.16,2.282717834825004,Blur ratio $s=\sigma/w$,Dimensionless value
+A,$z_*/s$,0.25,1.4052139413187816,Blur ratio $s=\sigma/w$,Dimensionless value
+A,$z_*/s$,0.32,1.1378671694699125,Blur ratio $s=\sigma/w$,Dimensionless value
+A,$z_*/s$,0.5,0.9043426581254376,Blur ratio $s=\sigma/w$,Dimensionless value
+A,$z_*/s$,0.64,0.847292893293003,Blur ratio $s=\sigma/w$,Dimensionless value
+A,$z_*/s$,1.0,0.7975934641193442,Blur ratio $s=\sigma/w$,Dimensionless value
+A,$z_*/s$,1.28,0.7846920518118117,Blur ratio $s=\sigma/w$,Dimensionless value
+A,$z_*/s$,2.0,0.7729674328783601,Blur ratio $s=\sigma/w$,Dimensionless value
+A,$z_*/s$,2.56,0.7698322944472016,Blur ratio $s=\sigma/w$,Dimensionless value
+A,$z_*/s$,4.0,0.7669459269202406,Blur ratio $s=\sigma/w$,Dimensionless value
+A,$z_*/s$,5.12,0.76616783890645,Blur ratio $s=\sigma/w$,Dimensionless value
+A,$z_*/s$,8.0,0.7654490824627944,Blur ratio $s=\sigma/w$,Dimensionless value
+A,$z_*/s$,12.8,0.7651454214001555,Blur ratio $s=\sigma/w$,Dimensionless value
+A,$z_*/s$,16.0,0.765075400949004,Blur ratio $s=\sigma/w$,Dimensionless value
+A,$z_*/s$,32.0,0.7649819925381346,Blur ratio $s=\sigma/w$,Dimensionless value
+A,$z_*/s$,64.0,0.7649586639200839,Blur ratio $s=\sigma/w$,Dimensionless value
+B,$\theta=0$,0.001,1.0,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0$,0.0012589254117941,1.0,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0$,0.0015848931924611,0.9999999999999982,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0$,0.0019952623149688,1.0,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0$,0.0025118864315095,1.0000000000000018,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0$,0.0031622776601683,1.0,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0$,0.0039810717055349,1.0,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0$,0.0050118723362727,1.0000000000000018,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0$,0.0063095734448019,1.0000000000000018,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0$,0.0079432823472428,1.0,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0$,0.01,0.9999999999999992,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0$,0.0125892541179416,1.0000000000000009,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0$,0.0158489319246111,1.0000000000000009,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0$,0.0199526231496888,1.0,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0$,0.0251188643150958,0.9999999999999992,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0$,0.0316227766016837,1.0,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0$,0.0398107170553497,1.0000000000000009,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0$,0.0501187233627272,1.0000000000000009,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0$,0.0630957344480193,0.9999999999999992,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0$,0.0794328234724281,0.9999999999999992,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0$,0.1,1.0,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0$,0.1258925411794167,1.0,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0$,0.1584893192461114,1.0000000000000002,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0$,0.199526231496888,1.0000000000000004,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0$,0.2511886431509582,0.9999999999999998,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0$,0.3162277660168379,0.9999999999999998,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0$,0.3981071705534973,1.0000000000000002,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0$,0.5011872336272725,1.0,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0$,0.6309573444801936,0.9999999999999996,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0$,0.7943282347242822,1.0,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0$,1.0,0.6797658300208991,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0$,1.2589254117941675,0.3867748310013084,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0$,1.584893192461114,0.4423543906052638,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0$,1.9952623149688808,0.4994096929303497,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0$,2.5118864315095824,0.5564803055710366,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0$,3.1622776601683795,0.612104247912514,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0$,3.981071705534973,0.5358552913858712,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0$,5.011872336272725,0.4580762258933264,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0$,6.309573444801936,0.5125192696813166,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0$,7.943282347242821,0.5302582063022481,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0$,10.0,0.5012614886525344,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0$,12.589254117941689,0.5119293136993597,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0$,15.848931924611142,0.5082773711109292,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0$,19.952623149688787,0.5009853597876193,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0$,25.11886431509582,0.5052289415859894,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0$,31.622776601683796,0.4947963568709568,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0$,39.81071705534978,0.5067608994092119,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0$,50.11872336272725,0.5046905053254616,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0$,63.09573444801943,0.5003517044174135,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0$,79.43282347242821,0.5009752602768565,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0$,100.0,0.4996992353023062,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0$,125.89254117941688,0.4983294587856157,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0$,158.48931924611142,0.5008639076217865,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0$,199.5262314968883,0.501103656337551,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0$,251.18864315095823,0.4999880777346561,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0$,316.227766016838,0.5004409373571796,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0$,398.1071705534977,0.5000817796928363,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0$,501.18723362727246,0.4999484075359532,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0$,630.9573444801943,0.5003086943441382,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0$,794.3282347242822,0.4999214631541946,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0$,1000.0,0.4998934720685986,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.375$,0.001,1.0000000000000309,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.375$,0.0012589254117941,0.9999999999999892,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.375$,0.0015848931924611,0.9999999999999876,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.375$,0.0019952623149688,1.0,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.375$,0.0025118864315095,1.0,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.375$,0.0031622776601683,1.000000000000005,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.375$,0.0039810717055349,1.0,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.375$,0.0050118723362727,1.0000000000000036,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.375$,0.0063095734448019,1.0,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.375$,0.0079432823472428,1.0000000000000009,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.375$,0.01,1.0,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.375$,0.0125892541179416,1.0000000000000009,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.375$,0.0158489319246111,0.9999999999999982,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.375$,0.0199526231496888,0.9999999999999982,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.375$,0.0251188643150958,1.0,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.375$,0.0316227766016837,0.9999999999999996,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.375$,0.0398107170553497,1.0000000000000009,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.375$,0.0501187233627272,1.000000000000001,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.375$,0.0630957344480193,1.0000000000000009,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.375$,0.0794328234724281,0.9999999999999992,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.375$,0.1,0.9999999999999992,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.375$,0.1258925411794167,1.0,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.375$,0.1584893192461114,1.0000000000000002,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.375$,0.199526231496888,0.9919931484313962,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.375$,0.2511886431509582,0.6139114697169489,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.375$,0.3162277660168379,0.2662691038703142,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.375$,0.3981071705534973,0.3134135851166574,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.375$,0.5011872336272725,0.3647385331010578,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.375$,0.6309573444801936,0.4193210714114203,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.375$,0.7943282347242822,0.4759430060392005,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.375$,1.0,0.5331874810413832,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.375$,1.2589254117941675,0.5895748928165445,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.375$,1.584893192461114,0.5873205181326282,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.375$,1.9952623149688808,0.5410165393557926,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.375$,2.5118864315095824,0.4729585627444326,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.375$,3.1622776601683795,0.4495812248164128,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.375$,3.981071705534973,0.5067212733120678,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.375$,5.011872336272725,0.5315550057589165,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.375$,6.309573444801936,0.4999814630180164,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.375$,7.943282347242821,0.486670575857842,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.375$,10.0,0.511383239105665,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.375$,12.589254117941689,0.5011549827613799,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.375$,15.848931924611142,0.4983378433712282,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.375$,19.952623149688787,0.5023344044506253,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.375$,25.11886431509582,0.4998375698563801,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.375$,31.622776601683796,0.5041649724261879,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.375$,39.81071705534978,0.4966068722569901,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.375$,50.11872336272725,0.4983423518063539,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.375$,63.09573444801943,0.5007393206208866,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.375$,79.43282347242821,0.500533269825163,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.375$,100.0,0.5007772069080518,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.375$,125.89254117941688,0.5013029394030015,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.375$,158.48931924611142,0.4999658568773286,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.375$,199.5262314968883,0.4994103467714126,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.375$,251.18864315095823,0.5002676912994151,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.375$,316.227766016838,0.5000557971894866,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.375$,398.1071705534977,0.5002510253660875,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.375$,501.18723362727246,0.5001117794190542,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.375$,630.9573444801943,0.4998260250874331,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.375$,794.3282347242822,0.5001891060289925,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.375$,1000.0,0.500267809772218,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.5$,0.001,0.0011232301353885,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.5$,0.0012589254117941,0.0012684400750004,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.5$,0.0015848931924611,0.0015963379496799,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.5$,0.0019952623149688,0.0020088255282133,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.5$,0.0025118864315095,0.0025276237494494,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.5$,0.0031622776601683,0.0031799721441567,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.5$,0.0039810717055349,0.0039999966573088,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.5$,0.0050118723362727,0.0050303965307305,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.5$,0.0063095734448019,0.0063245129379171,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.5$,0.0079432823472428,0.0079488472385182,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.5$,0.01,0.0099860973415859,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.5$,0.0125892541179416,0.0125387726490528,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.5$,0.0158489319246111,0.0157334250499505,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.5$,0.0199526231496888,0.0197254859975202,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.5$,0.0251188643150958,0.0247046143900118,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.5$,0.0316227766016837,0.03090031883788,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.5$,0.0398107170553497,0.0385873990310851,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.5$,0.0501187233627272,0.0480904315828468,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.5$,0.0630957344480193,0.0597860903708629,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.5$,0.0794328234724281,0.0741015478106128,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.5$,0.1,0.0915066101840117,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.5$,0.1258925411794167,0.1124967449257731,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.5$,0.1584893192461114,0.1375640381366814,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.5$,0.199526231496888,0.1671537978265788,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.5$,0.2511886431509582,0.2016064920676407,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.5$,0.3162277660168379,0.2410883470029907,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.5$,0.3981071705534973,0.285519071851954,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.5$,0.5011872336272725,0.3345106984252309,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.5$,0.6309573444801936,0.3873351430369089,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.5$,0.7943282347242822,0.4429369643482075,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.5$,1.0,0.5000000000000002,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.5$,1.2589254117941675,0.5570630356517925,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.5$,1.584893192461114,0.6126648569630906,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.5$,1.9952623149688808,0.5011710965683589,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.5$,2.5118864315095824,0.3879314760253396,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.5$,3.1622776601683795,0.4417719747540181,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.5$,3.981071705534973,0.4988193874990445,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.5$,5.011872336272725,0.5340530938969414,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.5$,6.309573444801936,0.4904562911783254,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.5$,7.943282347242821,0.4689525519748145,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.5$,10.0,0.5113327011685151,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.5$,12.589254117941689,0.4970126749820531,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.5$,15.848931924611142,0.4976387881047417,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.5$,19.952623149688787,0.4999816791461908,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.5$,25.11886431509582,0.4913557868962241,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.5$,31.622776601683796,0.5027406849454152,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.5$,39.81071705534978,0.4955795555899662,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.5$,50.11872336272725,0.4973081704357502,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.5$,63.09573444801943,0.4999652879459377,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.5$,79.43282347242821,0.4999450376446637,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.5$,100.0,0.5003228363555436,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.5$,125.89254117941688,0.5011189624243517,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.5$,158.48931924611142,0.4996598557398712,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.5$,199.5262314968883,0.4989787477883984,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.5$,251.18864315095823,0.5000737213954913,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.5$,316.227766016838,0.4999083967614206,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.5$,398.1071705534977,0.5001704731879766,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.5$,501.18723362727246,0.5000183208538118,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.5$,630.9573444801943,0.4997159984354322,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.5$,794.3282347242822,0.5001282430913907,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+B,$\theta=0.5$,1000.0,0.5002123550688833,$u=w/(a h_q^2)$,$\mathrm{d}\log M/\mathrm{d}\log w$
+C,$h_q=0.1$,0.001,0.0722806322324201,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.1$,0.0012589254117941,0.0811002032533892,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.1$,0.0015848931924611,0.0909959246979418,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.1$,0.0019952623149688,0.1020991067773631,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.1$,0.0025118864315095,0.1145570819719474,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.1$,0.0031622776601683,0.1285351600435085,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.1$,0.0039810717055349,0.1442188215954725,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.1$,0.0050118723362727,0.1618161792878032,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.1$,0.0063095734448019,0.18156073936555,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.1$,0.0079432823472428,0.2037145001448561,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.1$,0.01,0.2285714285714287,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.1$,0.0125892541179416,0.256461360983306,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.1$,0.0158489319246111,0.287754379838667,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.1$,0.0199526231496888,0.3228657244852008,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.1$,0.0251188643150958,0.3622613011339687,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.1$,0.0316227766016837,0.4064638651517536,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.1$,0.0398107170553497,0.4560599577071724,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.1$,0.0501187233627272,0.5117076888156206,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.1$,0.0630957344480193,0.5741454700593326,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.1$,0.0794328234724281,0.6442018128604468,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.1$,0.1,0.7228063223242011,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.1$,0.1258925411794167,0.8110020325338867,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.1$,0.1584893192461114,0.9099592469794224,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.1$,0.199526231496888,1.0209910677736302,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.1$,0.2511886431509582,1.141354544368275,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.1$,0.3162277660168379,1.0759800934473176,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.1$,0.3981071705534973,1.0248832446393232,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.1$,0.5011872336272725,0.9873859738052309,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.1$,0.6309573444801936,0.9629907149430744,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.1$,0.7943282347242822,0.9513737577894418,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.1$,1.0,0.9523809523809524,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.1$,1.2589254117941675,0.9660256635779,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.1$,1.584893192461114,0.9924889484078292,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.1$,1.9952623149688808,1.005663684761255,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.1$,2.5118864315095824,1.0114140617592122,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.1$,3.1622776601683795,0.9932177681948928,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.1$,3.981071705534973,0.9882008709708698,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.1$,5.011872336272725,0.996296798909069,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.1$,6.309573444801936,1.0026658731111129,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.1$,7.943282347242821,0.996288293962424,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.1$,10.0,0.9965299339521916,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.1$,12.589254117941689,1.0015247250368349,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.1$,15.848931924611142,0.9970601184664936,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.1$,19.952623149688787,1.0007583998485383,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.1$,25.11886431509582,0.9981325673303626,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.1$,31.622776601683796,1.00068354407307,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.1$,39.81071705534978,1.0000488633821911,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.1$,50.11872336272725,0.9991211039468774,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.1$,63.09573444801943,0.99928574218803,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.1$,79.43282347242821,0.9994613323529462,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.1$,100.0,0.9995311767463664,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.1$,125.89254117941688,0.9998191205881922,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.1$,158.48931924611142,1.0001311011766776,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.1$,199.5262314968883,0.9998034000667804,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.1$,251.18864315095823,0.9998595570998606,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.1$,316.227766016838,0.9999266598271136,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.1$,398.1071705534977,0.9998852493765374,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.1$,501.18723362727246,1.0000422594836818,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.1$,630.9573444801943,0.9999367211191772,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.1$,794.3282347242822,0.9999621408994026,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.1$,1000.0,1.0000238059450122,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.025$,0.001,0.0722806322324201,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.025$,0.0012589254117941,0.0811002032533892,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.025$,0.0015848931924611,0.0909959246979418,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.025$,0.0019952623149688,0.1020991067773631,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.025$,0.0025118864315095,0.1145570819719474,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.025$,0.0031622776601683,0.1285351600435085,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.025$,0.0039810717055349,0.1442188215954725,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.025$,0.0050118723362727,0.1618161792878032,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.025$,0.0063095734448019,0.18156073936555,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.025$,0.0079432823472428,0.2037145001448561,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.025$,0.01,0.2285714285714287,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.025$,0.0125892541179416,0.256461360983306,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.025$,0.0158489319246111,0.287754379838667,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.025$,0.0199526231496888,0.3228657244852008,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.025$,0.0251188643150958,0.3622613011339687,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.025$,0.0316227766016837,0.4064638651517536,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.025$,0.0398107170553497,0.4560599577071724,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.025$,0.0501187233627272,0.5117076888156206,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.025$,0.0630957344480193,0.5741454700593326,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.025$,0.0794328234724281,0.6442018128604468,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.025$,0.1,0.7228063223242011,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.025$,0.1258925411794167,0.8110020325338867,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.025$,0.1584893192461114,0.9099592469794224,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.025$,0.199526231496888,1.0209910677736302,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.025$,0.2511886431509582,1.141354544368275,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.025$,0.3162277660168379,1.0759800934473176,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.025$,0.3981071705534973,1.0248832446393232,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.025$,0.5011872336272725,0.9873859738052309,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.025$,0.6309573444801936,0.9629907149430744,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.025$,0.7943282347242822,0.9513737577894418,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.025$,1.0,0.9523809523809524,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.025$,1.2589254117941675,0.9660256635779,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.025$,1.584893192461114,0.9924889484078292,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.025$,1.9952623149688808,1.005663684761255,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.025$,2.5118864315095824,1.0114140617592122,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.025$,3.1622776601683795,0.9932177681948928,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.025$,3.981071705534973,0.9882008709708698,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.025$,5.011872336272725,0.996296798909069,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.025$,6.309573444801936,1.0026658731111129,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.025$,7.943282347242821,0.996288293962424,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.025$,10.0,0.9965299339521916,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.025$,12.589254117941689,1.0015247250368349,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.025$,15.848931924611142,0.9970601184664936,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.025$,19.952623149688787,1.0007583998485383,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.025$,25.11886431509582,0.9981325673303626,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.025$,31.622776601683796,1.00068354407307,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.025$,39.81071705534978,1.0000488633821911,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.025$,50.11872336272725,0.9991211039468774,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.025$,63.09573444801943,0.99928574218803,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.025$,79.43282347242821,0.9994613323529462,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.025$,100.0,0.9995311767463664,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.025$,125.89254117941688,0.9998191205881922,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.025$,158.48931924611142,1.0001311011766776,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.025$,199.5262314968883,0.9998034000667804,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.025$,251.18864315095823,0.9998595570998606,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.025$,316.227766016838,0.9999266598271136,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.025$,398.1071705534977,0.9998852493765374,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.025$,501.18723362727246,1.0000422594836818,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.025$,630.9573444801943,0.9999367211191772,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.025$,794.3282347242822,0.9999621408994026,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.025$,1000.0,1.0000238059450122,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.00625$,0.001,0.0722806322324201,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.00625$,0.0012589254117941,0.0811002032533892,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.00625$,0.0015848931924611,0.0909959246979418,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.00625$,0.0019952623149688,0.1020991067773631,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.00625$,0.0025118864315095,0.1145570819719474,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.00625$,0.0031622776601683,0.1285351600435085,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.00625$,0.0039810717055349,0.1442188215954725,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.00625$,0.0050118723362727,0.1618161792878032,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.00625$,0.0063095734448019,0.18156073936555,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.00625$,0.0079432823472428,0.2037145001448561,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.00625$,0.01,0.2285714285714287,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.00625$,0.0125892541179416,0.256461360983306,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.00625$,0.0158489319246111,0.287754379838667,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.00625$,0.0199526231496888,0.3228657244852008,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.00625$,0.0251188643150958,0.3622613011339687,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.00625$,0.0316227766016837,0.4064638651517536,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.00625$,0.0398107170553497,0.4560599577071724,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.00625$,0.0501187233627272,0.5117076888156206,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.00625$,0.0630957344480193,0.5741454700593326,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.00625$,0.0794328234724281,0.6442018128604468,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.00625$,0.1,0.7228063223242011,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.00625$,0.1258925411794167,0.8110020325338867,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.00625$,0.1584893192461114,0.9099592469794224,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.00625$,0.199526231496888,1.0209910677736302,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.00625$,0.2511886431509582,1.141354544368275,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.00625$,0.3162277660168379,1.0759800934473176,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.00625$,0.3981071705534973,1.0248832446393232,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.00625$,0.5011872336272725,0.9873859738052309,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.00625$,0.6309573444801936,0.9629907149430744,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.00625$,0.7943282347242822,0.9513737577894418,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.00625$,1.0,0.9523809523809524,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.00625$,1.2589254117941675,0.9660256635779,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.00625$,1.584893192461114,0.9924889484078292,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.00625$,1.9952623149688808,1.005663684761255,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.00625$,2.5118864315095824,1.0114140617592122,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.00625$,3.1622776601683795,0.9932177681948928,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.00625$,3.981071705534973,0.9882008709708698,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.00625$,5.011872336272725,0.996296798909069,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.00625$,6.309573444801936,1.0026658731111129,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.00625$,7.943282347242821,0.996288293962424,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.00625$,10.0,0.9965299339521916,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.00625$,12.589254117941689,1.0015247250368349,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.00625$,15.848931924611142,0.9970601184664936,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.00625$,19.952623149688787,1.0007583998485383,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.00625$,25.11886431509582,0.9981325673303626,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.00625$,31.622776601683796,1.00068354407307,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.00625$,39.81071705534978,1.0000488633821911,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.00625$,50.11872336272725,0.9991211039468774,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.00625$,63.09573444801943,0.99928574218803,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.00625$,79.43282347242821,0.9994613323529462,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.00625$,100.0,0.9995311767463664,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.00625$,125.89254117941688,0.9998191205881922,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.00625$,158.48931924611142,1.0001311011766776,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.00625$,199.5262314968883,0.9998034000667804,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.00625$,251.18864315095823,0.9998595570998606,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.00625$,316.227766016838,0.9999266598271136,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.00625$,398.1071705534977,0.9998852493765374,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.00625$,501.18723362727246,1.0000422594836818,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.00625$,630.9573444801943,0.9999367211191772,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.00625$,794.3282347242822,0.9999621408994026,$u=w/(a h_q^2)$,Mass / smooth prediction
+C,$h_q=0.00625$,1000.0,1.0000238059450122,$u=w/(a h_q^2)$,Mass / smooth prediction
+D,Dilute,0.0,14.17358312763365,Interpolant,Median error (mK)
+D,Dilute,1.0,5.2457140393993,Interpolant,Median error (mK)
+D,Sampled,0.0,6.48487389358435,Interpolant,Median error (mK)
+D,Sampled,1.0,7.13215009576675,Interpolant,Median error (mK)

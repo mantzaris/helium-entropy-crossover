@@ -1,0 +1,17 @@
+{
+  "caption": "Residuals are for the original composite. Saturation contributions are estimated before comparing 66 adopted values. Panel D profiles all series offsets on the 0.5 mK grid. A positive defect precludes any static positive spectrum under the nominal pointwise allowances. Passing this necessary test does not demonstrate a fit.",
+  "dpi": 360,
+  "figure": "PHYS-P5-F02",
+  "hashes": {
+    "PHYS-P5-F02.pdf": "674edb9827ae63c06cb2f5a400574ae03c4481c957c7d6f78367a775ca73a3c2",
+    "PHYS-P5-F02.png": "0d6b4ec639a482d19133bdeccb86c312023c09abbcc093ff1c6af7f910c35988",
+    "points.csv": "ded8dcae3e13ed6917060ebc2b8d16465811a8421b41193d744c9e60b079dcf1"
+  },
+  "inputs": {
+    "benchmark_thermal": "dd251d50c2c1cb24924c2bab7e516873fbb3a464a6a9f332fb5507562da17c27",
+    "series_offsets": "1a57b80c369c87e8fffe07a53cef05cf618a0f36883b23909f3f1c8639928835",
+    "thermal_observations": "6c0e6c9d543367d3212a9403ab153820af8d548268c62ab7605802c9876783ec",
+    "thermal_reference": "1867bdcc08315dff0ba7d7725b0af261528725929e0a7843e0a8b3b964ba2de0"
+  },
+  "title": "Calorimetry tests absolute fit and pairwise agreement separately"
+}

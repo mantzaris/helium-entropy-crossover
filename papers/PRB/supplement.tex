@@ -1,0 +1,285 @@
+\documentclass[aps,prb,reprint,onecolumn,superscriptaddress,amsmath,amssymb,longbibliography]{revtex4-2}
+\usepackage{graphicx}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+\renewcommand{\thesection}{S\arabic{section}}
+\renewcommand{\thefigure}{S\arabic{figure}}
+\renewcommand{\thetable}{S\arabic{table}}
+\renewcommand{\theequation}{S\arabic{equation}}
+\hypersetup{pdfauthor={George-Rafael Domenikos, Alexander V. Mantzaris, Emmanouil D. Rogdakis},pdftitle={Supplemental Material for Resolution-dependent ordering of phonon-roton crossovers in superfluid helium-4},pdfsubject={Author-review outline}}
+\begin{document}
+\title{Supplemental Material for \emph{Resolution-dependent ordering of phonon-roton crossovers in superfluid helium-4}}
+\author{George-Rafael Domenikos}
+% Prof. (Research Assistant Professor). ORCID https://orcid.org/0000-0002-1046-1068
+\email[Email: ]{georgios.rd@ntu.edu.sg}
+\affiliation{Early Mental Potential \& Wellbeing Research Centre, Nanyang Technological University, Clinical Sciences Building, 11 Mandalay Road, Singapore 308232}
+\author{Alexander V. Mantzaris}
+% Prof. (Associate Professor). ORCID https://orcid.org/0000-0002-0026-5725
+\email[Email: ]{Alexander.Mantzaris@ucf.edu}
+\affiliation{Dr. Yvette Kanouff School of Data, Mathematical, and Statistical Sciences, University of Central Florida, 4000 Central Florida Blvd., Orlando, FL 32816, USA}
+\author{Emmanouil D. Rogdakis}
+% Confirm institutional wording for this work before submission.
+\affiliation{National Technical University of Athens, Athens, Greece}
+\begin{abstract}
+\textit{Author-review outline.}\quad
+\textbf{Reading guide.} Compare the absolute calorimetric residuals with pairwise differences. Check which comparisons track fixed spectra, how response and interpolation change the signs, and where pressure extrapolation fails. Use temperature units for both energy divided by Boltzmann's constant and the thermodynamic temperature.
+\end{abstract}
+\maketitle
+
+% PHYS-P6-C04--C10 | R8--11 | A25--A27,A40--A41
+\section{Absolute residuals and thermometry}\label{sec:thermometry}
+\subsection{Which reference is being tested?}
+\begin{itemize}
+\item Compare the original saturated vapor pressure (SVP) composite with the 66 adopted entries in Table~7.1 of Donnelly and Barenghi~\cite{donnelly}. At the printed $T_{90}$ define the dimensionless signed residual for model heat $C_V$, measured heat $Y$, adopted fraction $u$ and estimated saturation fraction $h$ by
+\end{itemize}
+\begin{equation}
+ z=(C_V/Y-1+h)/u .\label{eq:residual}
+\end{equation}
+\begin{itemize}
+\item Inspect Table~\ref{tab:residuals} and Fig.~\ref{fig:residuals}. Every composite residual is negative. The largest fractional deficit (4.994\%) occurs in the Wiebes series, key 3, attributed to the Leiden thesis~\cite{wiebes}. Numerical entries and widths are those of the compilation. Phillips gives the largest magnitude in adopted widths~\cite{phillips}.
+\item At .70 K compare .038458 with .039036 J/(mol K) from the model and the corrected Greywall fit, respectively~\cite{greywall,corr}. The fit shares data ancestry with key 2. Agreement with calculations using the same neutron inputs checks integration and units~\cite{godfrin}.
+\end{itemize}
+% PHYS-P6-T-A26-1 | thermal_observations.csv
+\begin{table}[htbp]
+\caption{Composite at full widths, no calibration fit. RMS is the root mean square of Eq.~\eqref{eq:residual} over the series. Temperature refers to its largest absolute residual.}\label{tab:residuals}
+\begin{ruledtabular}
+\begin{tabular}{lrrrrr}
+Key and source&Readings&$u$&RMS $z$&Worst $z$&$T$ (K)\\\hline
+2 Greywall&28&.01&.821&$-1.785$&.84173\\
+3 Wiebes&10&.02&2.025&$-2.497$&.70212\\
+4 Phillips&28&.01&2.348&$-3.748$&.75048
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+% PHYS-P5-F02 | R8
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/PHYS-P5-F02.pdf}
+\caption{Absolute and pairwise comparisons. (A) Original composite against the adopted series with an estimated saturation correction. (B) Comparisons with the corrected fit and a calculation using the same spectral source. (C) Thermal matching at the imposed anchor. (D) Worst log-convexity defect after scanning source offsets at .5 mK steps. A positive defect excludes feasibility. Passing this test is only necessary.}\label{fig:residuals}
+\end{figure}
+
+\subsection{Path and relative temperature sensitivity}
+\begin{itemize}
+\item For the strongest triple in Table~\ref{tab:triple} take the most favorable endpoint boxes. With $B_i^\pm=T_i^2Y_i(1-h_i\pm Lu_i)$ and $\lambda$ interpolating $1/T_j$ between $1/T_i$ and $1/T_k$, maximize the log defect
+\end{itemize}
+\begin{equation}
+ \log B_j^- -\lambda\log B_i^+-(1-\lambda)\log B_k^+ .
+\end{equation}
+\begin{itemize}
+\item In Table~\ref{tab:paths} vary $h=(C_s-C_V)/Y$ by factors 0, 1 and 2 at fixed temperature. Then hold $h$ fixed and change only model temperatures in the kernel and inverse-temperature test by $(-1,+1,0)$ mK for keys $(2,3,4)$.
+\item A common shift up to 3 mK barely changes the strongest exclusion. Opposed shifts near .870 mK per side can remove it. Of 2,197 source combinations on a half-mK grid within $\pm3$ mK, 287 clear all triples. This scan gives no calibration probability.
+\end{itemize}
+% PHYS-P6-T-R9-1 | source_crosswalk.csv, source_tests.csv
+\begin{table}[htbp]
+\caption{Strongest three-point obstruction at the estimated path. Indices start at zero after sorting. Roles refer to the bounds on the positive thermal transform.}\label{tab:triple}
+\begin{ruledtabular}
+\begin{tabular}{rlrrl}
+Index&Source&$T$ (K)&Width&Box side\\\hline
+23&Greywall&.492800000&1\%&Upper\\
+25&Wiebes&.501607656&2\%&Lower\\
+26&Greywall&.507100000&1\%&Upper
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+% PHYS-P6-T-A42-1 | source_tests.csv
+\begin{table}[htbp]
+\caption{Necessary tests on 45,760 triples per row. Defects and failure counts use $L=1$. Floors are the required three-point multipliers, shown to nearest decimal precision.}\label{tab:paths}
+\begin{ruledtabular}
+\begin{tabular}{lrrr}
+Correction and temperature&Failed&Floor&Worst defect\\\hline
+Zero, printed&143&1.351179&.01066371\\
+Estimated, printed&143&1.351206&.01066594\\
+Doubled, printed&143&1.351232&.01066818\\
+Estimated, model offsets&0&.947754&$-.00158332$
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+
+\subsection{Arithmetic of the pooled bound}
+\begin{itemize}
+\item With the printed powers of ten, the chosen rows of Table~7.1 contain 4, 37 and 25 exponents of $-1,-2,-3$, respectively~\cite{donnelly}. Compute $h$ from the printed heat and temperature using the path constants in the article, including the pressure factor $0.1$ exactly once. Use 50 decimal digits and round $h$ to 24 decimal places, nearest with ties to even. The eight active values are printed in the article. Rounding all values to 15 places instead moves any residual by less than $5\times10^{-14}$ widths.
+\item For both sides of the test enclose $e^{-x}$ by truncating the alternating series at degrees 43 and 42 for $x/512$, then squaring nine times. Round lower endpoints down and upper endpoints up at scale $10^{100}$. Here $0\le x\le100$ for the exponential evaluations, using successive steps in energy for the dual nodes. At $x=0$ set $f=1$ exactly. Else $f=x^2 y/(1-y)^2$ increases with $y=e^{-x}$ at fixed $x$.
+\item For the upper bound round the four positive contributions outward at scale $10^{40}$. Sum and check both signed residual limits at each of 66 temperatures. For the lower bound start at $H(0)=\sum_i c_i<0$. Carry both endpoints for each node at scale $10^{42}$. In each row of the inverse collocation matrix take the upper input for positive entries and the lower input for negative entries. Round the resulting upper controls and all subdivision averages up. Retain the parent remainder on both children. The tail uses the separate exponential estimate of the article.
+\item As a second check, bound node exponentials by adjacent directed decimals with 100 significant digits. On a panel of half-width $d$, interpolate the endpoints and center by a quadratic. Maximize at endpoints and any interior maximum, add the sum of the three node uncertainties (each cardinal polynomial has magnitude at most one), then add $1211d^3$ from the same unit disks. Subdivision gives 3403 negative panels through 50 K, with upper bounds below $-3.28\times10^{-14}$. The same exponential enclosures check every atom sum independently. Neither test includes uncertainty in the physical input.
+\end{itemize}
+
+% PHYS-P6-C11--C16 | R2,R13--14 | A28,A31--A32,A37
+\section{Earlier examples and fit tradeoffs}\label{sec:benchmarks}
+\subsection{Follow the same labels}
+\begin{itemize}
+\item At $w=15.625$ mK use the signed difference $\Delta T_*=T_{*,+}-T_{*,-}$. Figure~\ref{fig:earlier} follows fixed pairs. Table~\ref{tab:benchmarks} separates mutual heat agreement from costs of fitting the measurements.
+\item Beyond the maxon put $x=(E-E_r)/.06$, where $E_r$ is the roton energy in K. Add $.06a x e^{-x}(1-cx)$ with opposite amplitudes and fit $c$ per side to the .85 K heat. Reduce the Euclidean pair distance in marginal energy units from 6.967 to 4, 2 and 1. At 20 mK Gaussian RMS the shifts are 4.451, 2.619, 1.321 and .662 mK. The corresponding zeros occur near 28.166, 28.380, 28.458 and 28.478 mK RMS. No independence model for the knots is established.
+\item The earlier one-ppm pair turns only near 72.930 mK. Reapplying its perturbation to the smooth refit gives about 243 ppm disagreement. Reapplying the original compensated change moves its zero to 39.675 mK.
+\end{itemize}
+% PHYS-P5-F04 | R14
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/PHYS-P5-F04.pdf}
+\caption{Fixed alternatives at 15.625 mK full width. (A,B) Compensated family and its Gaussian contacts, with brackets narrower than symbols. (C) Both sharp one-ppm examples remain positive at 50 mK RMS. (D) Apply the original amplitude to a refit made without using a crossing target.}\label{fig:earlier}
+\end{figure}
+% PHYS-P6-T-R2-1,R14-1,A33-1 | benchmark_calibration.csv, shifts.csv, interval_checks.csv, limits.csv
+\begin{table}[htbp]
+\caption{Signed shifts in mK for sharp and 50 mK Gaussian RMS windows. Costs $L_E,L_C$ are multiples of residual widths with a shared offset per observable. Rows 1--4 use the composite and rows 5--7 the smooth refit. First two ppm values are signed extrema by magnitude over 51 nodes. Inequalities bound the larger heat ratio minus one over the continuous interval.}\label{tab:benchmarks}
+\begin{ruledtabular}
+\begin{tabular}{lrrrrr}
+Pair&Heat ppm&Sharp&50 mK&$L_E$&$L_C$\\\hline
+Original&$-64.156$&$+31.457$&$-4.069$&7.300&4.667\\
+Distance one&$-9.209$&$+5.756$&$-.580$&7.300&4.665\\
+Earlier one ppm&$\le.923$&$+14.626$&$+.786$&7.313&4.664\\
+Refined composite&$\le.981$&$+16.634$&$+.823$&7.330&4.543\\
+Refined smooth&$\le.982$&$+13.890$&$-.157$&3.316&5.628\\
+Sharp parent&$\le1$&$+.499$&$-.012$&3.316&5.579\\
+Selected mixture&$\le.414$&$+.225$&$-.086$&3.316&5.585
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+\subsection{What is optimized?}
+\begin{itemize}
+\item For the first two rows sample $10^6(C_+/C_- -1)$ every .01 K on .35--.85 K, with the .85 K anchor. For the original pair the symmetric sampled maximum is 64.160 ppm. Use both ratio directions between nodes for the later bounds.
+\item For stacked residuals $r_i$ of both spectra and full widths $s_i$, reserve $b=.5$ microelectronvolts or .0025 fractional heat. Seek intersection of all $[r_i-L(s_i-b),r_i+L(s_i-b)]$ with $[-b,b]$. Original full, unshifted costs are 5.200 and 3.750. Locking the reserved offsets to zero gives 7.800 and 5.001.
+\item In Fig.~\ref{fig:tradeoffs} distinguish exact finite enumeration from achieved multistart results. At allowances $(8,5)$ and one sampled ppm 453 distinct catalogue pairs remain. At $(7,5)$ the only absolute pair misses even 100 ppm.
+\end{itemize}
+% PHYS-P5-F03 | R13
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/PHYS-P5-F03.pdf}
+\caption{Different optimization questions. (A,B) Largest sharp split in mK at 100 sampled ppm. A cross denotes no eligible spectrum and a dash no distinct pair. Spacing is categorical. (C) Sufficient allowances among evaluated examples. (D) Achieved lower bounds at one ppm on 51 temperatures, allowing different optimizers at each resolution.}\label{fig:tradeoffs}
+\end{figure}
+
+% PHYS-P6-C11--C17 | A11,A13,A32,A36--A37,A46--A47
+\section{Response and numerical checks}\label{sec:checks}
+\subsection{Orientation, competing centers and brackets}
+\begin{itemize}
+\item Detect $E+sZ$ at response RMS $s$. For $s>0$ use the standardized cumulative distribution $F_Z$ in
+\end{itemize}
+\begin{equation}
+ K(x-E)=F_Z((x+w/2-E)/s)-F_Z((x-w/2-E)/s).
+\end{equation}
+\begin{itemize}
+\item Compare standard Gaussian, logistic scale $\sqrt{3}/\pi$, Laplace scale $1/\sqrt2$ and a skew response. Mix $N(-.30,.80^2)$ and $N(1.20,.80^2)$ in proportions .8 and .2. Check zero mean and unit variance. Reflection reverses the third moment .324. Split quadrature at both moving window edges for the Laplace cusp.
+\item For sharp windows clip momentum chords and test boundaries, knot contacts, admissible atom limits and interior stationary points. Between contacts the two edge densities before occupation are quadratic. Bound their occupied difference and subdivide uncertain intervals. An early implementation missed two one-sided contacts.
+\item For blur use fast convolution to locate candidates and unbinned integration to compare them. A coarse search missed acoustic competitors, moving a root by .004727 mK. At 10 mK Gaussian RMS, short brackets shifted individual coarse roots by up to .000022 mK. The combined refinement spread was .0000371 mK. Wider brackets with endpoints recovered the fine shift $+.139157944$ mK.
+\item Separate the older 40-root native replication (largest discrepancy about $4.4\times10^{-8}$ mK) from the 160 refined primary comparisons (below $4.73\times10^{-8}$ mK). The selected Laplace shift still differs by .0000193 mK across methods. Retain .000020 mK for that difference.
+\end{itemize}
+\subsection{Continuous and sampled checks}
+\begin{itemize}
+\item In Table~\ref{tab:replication} use two inverse-temperature interpolations, degrees seven and nine, both with .0002 ppm empirical padding beyond analytic controls. Of ten initial one-ppm candidates, eight exceed that threshold on refinement and one more lacks a confirming bound. Contract differences about the midpoint by 2\% where needed and retest absolute costs.
+\item For the selected mixture cross half, native and double width with chords, shape-preserving cubic Hermite interpolation (PCHIP) and cubic splines, each with Gaussian and logistic blur. All 18 margins exceed .0818 mK after estimated numerical errors. These settings share data and selection. The continuous bounds in the table are specific to chords.
+\item The parent controls give different signs. The sharp parent gives a positive 50 mK logistic shift. The second parent fails double width. On a different, tighter composite reversal pair PCHIP changes the sharp shift to $-1.078$ mK. For another composite optimizer a chord approximation gave $+.00850\pm.01778$ mK, then direct cubic integration gave $+.00486$ mK.
+\end{itemize}
+% PHYS-P6-T-A48-1,A12-1 | limits.csv, resolution_checks.csv, root_checks.csv
+\begin{table}[htbp]
+\caption{Shared absolute costs in remaining widths and continuous symmetric heat bounds over .35--.85 K. Both upper bounds are rounded upward to six decimals. The two implementations use the same eleven directions.}\label{tab:replication}
+\begin{ruledtabular}
+\begin{tabular}{lrrrr}
+Chord pair&$L_E$&$L_C$&Degree 7 (ppm)&Degree 9 (ppm)\\\hline
+Sharp parent&3.31584&5.57935&.999792&.999799\\
+Contracted parent&3.31584&5.58698&.981170&.981201\\
+Mixture&3.31584&5.58478&.413332&.413336
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+
+\subsection{An ideal counting comparison}
+\begin{itemize}
+\item Use only the earlier 31.457 mK pair for Fig.~\ref{fig:counting}. At each resolution evaluate $D=\log(H_-/L_-)-\log(H_+/L_+)$ at the mean of the two roots. $H,L$ denote the respective high and low winning masses.
+\item In an idealized equal-count approximation take four independent Poisson windows, each with expected net gain count $N$, background ratio $r$ and an equal-time blank. The net variance $N(1+2r)$ gives log-ratio variance $4(1+2r)/N$ to first order. The three-standard-error scale is
+\end{itemize}
+\begin{equation}
+ N\ge36(1+2r)/D^2 .
+\end{equation}
+\begin{itemize}
+\item At zero background the ideal scale grows from about 283 to 12,828 net events per window between 5 and 20 mK RMS. For neutron energy transfer into the sample $k_{\rm B}u>0$, detailed balance gives $S(q,-u)/S(q,u)=e^{-u/T}$~\cite{berk}. Hence the ideal gain count corresponds to $N e^{u/T}$ on the loss side before kinematic or efficiency corrections. Energy resolution alone establishes neither coverage nor counting precision~\cite{andersen,godfrin}.
+\end{itemize}
+% PHYS-P3-F04 | R20
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,trim=0 0 0 18bp,clip]{figures/PHYS-P3-F04.pdf}
+\caption{Earlier compensated pair. (A) Log double ratio at the mean of the two roots. (B) Gain counts for three backgrounds. Near 28 mK RMS the small contrast raises the required count. (C) Loss counts using detailed balance at the gap with zero background. (D) High-window acceptance. No exposure time is implied.}\label{fig:counting}
+\end{figure}
+
+% PHYS-P6-C18,C19 | A16--A22,A39,A48
+\section{Pressure and marker controls}\label{sec:pressure}
+\subsection{Which peaks qualify?}
+\begin{itemize}
+\item George-Rafael Domenikos supplied the pressure fits and fine calculation. The score uses the adaptive entropy construction~\cite{dcl,computation}. Compare 21 pressures (.10 and 1 through 20 atm) at 23 temperatures in .05 K steps. Keep the 10 mK grid at 2.50 atm as a separate fine calculation.
+\item Select the highest strict interior score maximum in .30--1.10 K with both immediate neighbors accepted. Of 63 paths, 32 have competing peaks, 29 have one and two have none. Keep 101 local maxima and 61 selected paths distinct. Count no peak for Chebyshev at 18 atm and spline at 19 atm.
+\item Interpolate where the ratio of the two maximum aligned bin heights first rises through one. Use $[7,10)$ K over all bins below 7 K and full width $1/64$ K. Count either bracket endpoint as a hit. Compare Fig.~\ref{fig:tracking} and Table~\ref{tab:selection}.
+\end{itemize}
+% PHYS-P4-F01 | A19
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,trim=0 0 0 18bp,clip]{figures/PHYS-P4-F01.pdf}
+\caption{Moving spectra on the coarse pressure survey. (A--C) Orange symbols select highest eligible peaks, pluses mark other peaks, crosses mark missing peaks and rings mark inclusive bracket hits. Gray bars bracket the target exchange and lines join ratio interpolants. (D) Selected peak temperature minus target temperature. Coincident symbols can share an input.}\label{fig:tracking}
+\end{figure}
+% PHYS-P6-T-A18-1,A19-1 | tracking.csv, score_states.csv
+\begin{table}[htbp]
+\caption{Selection sensitivity. Accepted states out of 483 per method are distinct from eligible paths. Signed and absolute medians in mK compare score peak with interpolated target. Subsets overlap. Nearest selection uses the answer.}\label{tab:selection}
+\begin{ruledtabular}
+\begin{tabular}{lrrrrr}
+Selection&Accepted&Hits/paths&Early/late&Signed&Absolute\\\hline
+Spline&473&3/20&10/10&$+37.7$&165.7\\
+Chebyshev&480&0/20&20/0&$-209.7$&209.7\\
+Gaussian RBF&482&2/21&20/1&$-210.9$&210.9\\
+Pooled& &5/61&50/11&$-185.1$&190.1\\
+Complete& &4/48&44/4&$-186.5$&188.3\\
+No timed stage& &2/17&11/6&$-71.0$&186.5\\
+Single peak& &2/29&26/3&$-186.5$&190.1\\
+Nearest& &8/61&39/22&$-70.5$&134.8
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+\subsection{Observables and prediction}
+\begin{itemize}
+\item At 2.50 atm compare the fine moving target, saved forward reconstructions and fitted score peaks in Fig.~\ref{fig:markers} and Table~\ref{tab:markers}. At .71 K the radial basis function (RBF) reconstruction differs by 1.590\% in total variation yet underestimates the high peak by 33.06\%.
+\item Freeze each .35 K dispersion. Across 22 pressures the 15.625 mK sliding chord root for $[0,5]$ and $[7,10]$ K falls at every step. Four fixed origins give five rises each. Half width gives six. PCHIP also breaks monotonicity.
+\item Keep the direct 190.1 mK median absolute discrepancy separate from Table~\ref{tab:forecast}. Fit an intercept and pressure, then add the selected peak. Delete each pressure in turn and check against leverage calculations. Changes have both signs on related, previously examined targets.
+\end{itemize}
+% PHYS-P4-F02 | A20
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,trim=0 0 0 18bp,clip]{figures/PHYS-P4-F02.pdf}
+\caption{Four model comparisons. (A) Aligned moving ratios at 2.50 atm. (B--D) Fixed .35 K dispersions. Compare sliding widths and native alignment, four fixed origins relative to sliding, and adjacent pressure differences with different interpolations. The ratio reference is one and the signed differences are compared with zero.}\label{fig:markers}
+\end{figure}
+% PHYS-P6-T-R21-1,A20-1 | forward_roots.csv, windows.csv
+\begin{table}[htbp]
+\caption{Fine comparison at 2.50 atm. Temperatures in K. For reconstructions the peak is the learned score maximum and the exchange uses aligned forward bins. The last row changes both temperature dependence and the admissible windows.}\label{tab:markers}
+\begin{ruledtabular}
+\begin{tabular}{lrrr}
+Object&Score peak&Exchange bracket&Exchange\\\hline
+Moving target&---&.70--.71&.701594\\
+Spline&.70&.75--.76&.750453\\
+Chebyshev&.68&.75--.76&.750049\\
+Gaussian RBF&.71&.73--.74&.737667\\
+Frozen sliding&---&---&.696850
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+% PHYS-P6-T-A40-1 | pressure.csv, folds.csv
+\begin{table}[htbp]
+\caption{Held-out pressure prediction. Mean absolute error in mK for two nested linear models on each method's selected paths. Adding the peak has no consistent benefit.}\label{tab:forecast}
+\begin{ruledtabular}
+\begin{tabular}{lrrr}
+Method&Cases&Pressure alone&With peak\\\hline
+Spline&20&9.402&9.164\\
+Chebyshev&20&10.435&10.639\\
+Gaussian RBF&21&9.953&9.885
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+
+\section{Reproducibility}\label{sec:reproduce}
+\subsection{Input and numerical checks}
+\begin{itemize}
+\item Identify the version 1 ancillary SVP composite and measured pressure columns by coverage and units~\cite{godfrin}. Read the measured mask without filling its gaps. Convert meV to K by multiplying by $1.602176634\times10^{-22}/k_{\rm B}$.
+\item Recover the adopted heat entries from p.~1238 of Ref.~\onlinecite{donnelly} and verify the exponents. Keep the 3.6 inverse angstrom cutoff for the composite. Truncating it at the last measured point changes heat by up to 7,438 ppm. Record baseline knots, perturbations, quadrature, boundaries, calibration and interpolation together.
+\item Check root brackets by clipped momentum and energy integration. For blurred windows repeat 8- and 14-node Gaussian integration with smaller panels. Compare heat on 501 temperatures before applying interval controls. Repeated implementations share underlying observations.
+\item Test representations by withholding knots. A local quartic improves median measured holdout energy error to 13.95 mK yet gives a 29.26 mK worst clean-mask root error. A known quartic bowl is a favorable control. No representation wins every forecast test.
+\end{itemize}
+\subsection{Limits of reconstruction}
+\begin{itemize}
+\item Target arrays can be reconstructed from the supplied spectra. The original coarse solver and complete optimization history are unavailable. Saved iterates and timeouts establish no optimum. Refining the targets alone cannot validate fitted peaks.
+\item The corrected calorimetry archive remains unauthenticated. Missing relative thermometer covariance, joint neutron response and line strengths limit experimental interpretation.
+\end{itemize}
+\bibliography{references}
+\end{document}

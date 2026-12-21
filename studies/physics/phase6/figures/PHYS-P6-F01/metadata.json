@@ -1,0 +1,8 @@
+{
+  "caption": "Fixed post-screen mixture on 1,727 shared knots. A shows both chord spectra relative to the common gap. B resolves each perturbation. C samples 501 temperatures. D uses a 15.625 mK window and fixed labels. Independent two-root numerical error bars are smaller than the symbols. The diamond brackets a Gaussian reversal. No detector or calibration uncertainty is implied.",
+  "figure": "PHYS-P6-F01",
+  "inputs": "flanks heat_profile gaussian_context window_shifts zero_bracket",
+  "points": 646,
+  "script": "src/figures6.py",
+  "title": "One pair across resolutions"
+}

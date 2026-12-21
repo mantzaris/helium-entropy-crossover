@@ -1,0 +1,104 @@
+{
+  "status": {
+    "status": "timeout",
+    "seconds": 120.010775,
+    "temperature_range_K": [
+      0.7,
+      0.8
+    ],
+    "time_limit_seconds": 120,
+    "unchanged_objective": true,
+    "unchanged_caps": true
+  },
+  "unchanged_caps": true,
+  "unchanged_outside_test": true,
+  "old_generator_variation": 1.949009169632785e-05,
+  "new_generator_variation": 1.5001421637855609e-05,
+  "variation_reduction_percent": 23.030523039139705,
+  "old_score_corner_measure": 0.005460533690712812,
+  "new_score_corner_measure": 0.009610990495659276,
+  "score_corner_reduction_percent": -76.00826292868578,
+  "old_max_T_in_test_K": 0.71,
+  "new_max_T_in_test_K": 0.7,
+  "old_mean_TV_percent": 2.5166769281613766,
+  "new_mean_TV_percent": 2.2158954647798206,
+  "verification": [
+    {
+      "T_K": 0.7,
+      "forward_difference": 0.0,
+      "numerical_pass": true,
+      "minimum_curvature": 0.01814259646311805,
+      "max_cap_excess": -0.8983525201044329
+    },
+    {
+      "T_K": 0.71,
+      "forward_difference": 0.0,
+      "numerical_pass": true,
+      "minimum_curvature": 0.017181788488508352,
+      "max_cap_excess": -0.9360615137151327
+    },
+    {
+      "T_K": 0.72,
+      "forward_difference": 0.0,
+      "numerical_pass": true,
+      "minimum_curvature": 0.016386713035914265,
+      "max_cap_excess": -0.43652720636820064
+    },
+    {
+      "T_K": 0.73,
+      "forward_difference": 0.0,
+      "numerical_pass": true,
+      "minimum_curvature": 0.015500519579239053,
+      "max_cap_excess": -0.9931607599116576
+    },
+    {
+      "T_K": 0.74,
+      "forward_difference": 0.0,
+      "numerical_pass": true,
+      "minimum_curvature": 0.014561195907720587,
+      "max_cap_excess": -1.411531547654601
+    },
+    {
+      "T_K": 0.75,
+      "forward_difference": 0.0,
+      "numerical_pass": true,
+      "minimum_curvature": 0.013190493608047889,
+      "max_cap_excess": -1.2296844287859487
+    },
+    {
+      "T_K": 0.76,
+      "forward_difference": 0.0,
+      "numerical_pass": true,
+      "minimum_curvature": 0.012089239741048141,
+      "max_cap_excess": -1.2002448908711258
+    },
+    {
+      "T_K": 0.77,
+      "forward_difference": 0.0,
+      "numerical_pass": true,
+      "minimum_curvature": 0.01124358940869215,
+      "max_cap_excess": -1.2826507593074647
+    },
+    {
+      "T_K": 0.78,
+      "forward_difference": 0.0,
+      "numerical_pass": true,
+      "minimum_curvature": 0.009647760227160294,
+      "max_cap_excess": -1.4758782908771901
+    },
+    {
+      "T_K": 0.79,
+      "forward_difference": 0.0,
+      "numerical_pass": true,
+      "minimum_curvature": 0.008326478608767564,
+      "max_cap_excess": -1.9786539308729942
+    },
+    {
+      "T_K": 0.8,
+      "forward_difference": 0.0,
+      "numerical_pass": true,
+      "minimum_curvature": 0.006914490599810185,
+      "max_cap_excess": -1.4226982250552633
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Generative entropy for superfluid helium-4 · Pressure results</title>
+<style>
+:root{--ink:#142f42;--muted:#41596a;--accent:#08695d;--rule:#cedbdc;--light:#eef5f4}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);font:16px/1.5 system-ui,-apple-system,sans-serif;background:#fbfcfc}
+main{max-width:1060px;margin:0 auto;padding:36px 40px 64px}
+header{display:flex;justify-content:space-between;align-items:baseline;padding-bottom:15px;border-bottom:1px solid var(--rule);gap:12px;flex-wrap:wrap;font-size:.88rem;color:var(--muted)}
+header b{color:var(--accent);letter-spacing:.06em}
+a{color:#155f83;text-underline-offset:3px;text-decoration-thickness:1px}a:hover{color:#094e40}
+h1,h2{font-family:Georgia,'Times New Roman',serif;line-height:1.15;letter-spacing:-.027em}
+h1{font-size:clamp(2.05rem,4.6vw,3.15rem);margin:25px 0 13px}
+h2{font-size:1.8rem;margin:0 0 10px}
+h3{font-size:1.04rem;margin:0 0 7px;color:var(--accent)}
+p{margin:0 0 14px;max-width:87ch}.lead{font-size:1.09rem;margin-bottom:19px}
+nav{display:flex;align-items:center;gap:12px 23px;flex-wrap:wrap;margin-bottom:28px}
+.cta{background:var(--accent);border-radius:5px;padding:9px 16px;color:#fff;text-decoration:none;font-weight:600}
+.cta:hover{background:#124c49;color:white}
+button,select{color:var(--ink);padding:7px 13px;background:white;border:1px solid #9fb6ba;font:inherit;border-radius:5px;cursor:pointer}
+button:disabled{opacity:.35;cursor:default}button:not(:disabled):hover{background:var(--light)}
+.selector{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:14px 19px;border-bottom:1px solid var(--rule)}
+.control{display:flex;align-items:center;gap:8px}.control label{margin-right:4px;font-weight:600}
+#gridLabel{color:var(--muted);font-size:.92rem}
+.plot{background:#fff;border:1px solid var(--rule);border-radius:9px;overflow:hidden}
+img{display:block;width:100%;height:auto}
+#plot{max-width:940px;margin:auto}
+figcaption{padding:12px 19px 14px;font-size:.93rem;background:var(--light);color:var(--muted)}
+figcaption strong{color:var(--ink)}
+figure{margin:0}section{margin-top:32px;padding-top:24px;border-top:1px solid var(--rule)}.small{font-size:.91rem;color:var(--muted)}
+.twocol{display:grid;grid-template-columns:1fr 1fr;gap:14px 32px;margin-top:15px}ul{list-style:none;padding:0;margin:0}li{padding:7px 0}
+li a{font-weight:600}li span{display:block;color:var(--muted);font-size:.895rem;margin-top:3px}
+details{margin:18px 0 0}summary{cursor:pointer;color:var(--accent);font-weight:600}
+details>img{margin-top:12px;max-width:900px}
+.note{font-size:.91rem;margin:16px auto 0 0;color:var(--muted)}
+footer{border-top:1px solid var(--rule);margin-top:29px;padding-top:16px;font-size:.89rem;color:var(--muted)}
+@media(max-width:700px){main{padding:20px 16px}header{font-size:.78rem}.twocol{grid-template-columns:1fr}nav{gap:13px;font-size:.92rem}.selector{padding:12px}.control{gap:4px}.control label{margin-right:1px}button,select{padding:7px 9px}h2{font-size:1.55rem}}
+@media print{main{padding:12px}button,select{display:none}section,figure{break-inside:avoid}}
+</style>
+</head>
+<body>
+<main>
+<header><b>SUPERFLUID HELIUM-4</b><span>Dr. George-Rafael Domenikos &nbsp; · &nbsp; 19 December 2026</span></header>
+<h1>Does the entropy peak follow pressure?</h1>
+<p class="lead">At 2.5 atm, three independently fitted generators reach their maxima as the roton peak grows to the height of the low-energy phonon lobe. Across the pressure survey, that histogram crossover moves to lower temperatures. The fitted entropy maxima show more variation between methods.</p>
+<nav><a class="cta" href="Pressure_brief.pdf">Read the two-page brief</a>
+<a href="histograms/Histogram_explorer.html">Explore excitation histograms</a>
+<a href="#data">Data and run details</a><a href="#controls">2.5 atm controls</a></nav>
+
+<figure class="plot">
+<div class="selector">
+ <div class="control"><label for="pressure">Pressure</label><button id="prev" aria-label="Previous pressure">←</button>
+ <select id="pressure"><option value="0.1">0.1 atm</option><option value="1">1 atm</option><option value="2">2 atm</option><option value="2.5" selected>2.5 atm</option><option value="3">3 atm</option><option value="4">4 atm</option><option value="5">5 atm</option><option value="6">6 atm</option><option value="7">7 atm</option><option value="8">8 atm</option><option value="9">9 atm</option><option value="10">10 atm</option><option value="11">11 atm</option><option value="12">12 atm</option><option value="13">13 atm</option><option value="14">14 atm</option><option value="15">15 atm</option><option value="16">16 atm</option><option value="17">17 atm</option><option value="18">18 atm</option><option value="19">19 atm</option><option value="20">20 atm</option></select>
+ <button id="next" aria-label="Next pressure">→</button></div>
+ <div id="gridLabel">2.5 atm reference · 0.01 K spacing</div>
+</div>
+<img id="plot" width="1228" height="518" alt="Normalized generative entropy versus temperature at 2.5 atm" src="pressure/curves/p0250.png">
+<figcaption aria-live="polite" id="caption">The shaded interval brackets equal heights of the roton and low-energy peaks in the target histogram.</figcaption>
+</figure>
+<p class="note">Each curve shows the inferred entropy score divided by its own maximum over the fitted range. Gaps mark missing fits. All panels show the same temperature interval. The fitted score describes the excitation distribution, with bulk thermodynamic entropy used separately as a reference.</p>
+<details open><summary>Compare the 21 survey pressures</summary>
+<img width="2205" height="1302" src="pressure/pressure_comparison.png" alt="Survey peak temperatures for each fit against the crossover in histogram peak heights">
+<p class="small">The equal-height marker falls from about 0.74 K at 0.1 atm to 0.55 K at 20 atm. It uses the largest probability density in the 7 to 10 K energy window divided by the largest density below 7 K. The purple line estimates where that ratio reaches one from the two temperatures bracketing the crossing. Each colored point is the highest local score peak from 0.30 to 1.10 K with both neighboring states available.</p>
+</details>
+<section id="data">
+<h2>What the two runs cover</h2>
+<div class="twocol">
+<div><h3>21-pressure survey</h3><p>All three methods produced curves at 0.1 atm and 1 through 20 atm in whole-atmosphere steps. They used 12 training temperatures and 23 fitted temperatures from 0.10 to 1.20 K. Of 1,449 fits, 1,435 met the acceptance criteria.</p><a href="pressure/original_survey/report.html">Original survey and heat maps</a></div>
+<div><h3>Fine-grid replication at 2.5 atm</h3><p>The fresh solve used 21 training temperatures and 201 fitted temperatures from 0.10 to 2.10 K. It reproduced the released curves exactly. The subsequent extension stopped during Chebyshev initialization at 0.1 atm and 0.10 K.</p><a href="pressure/fine_reference/anchor_check.json">Replication check</a> · <a href="pressure/fine_reference/run_status.json">Stop record</a></div>
+</div>
+<div class="twocol">
+<ul><li><a href="pressure/peak_comparison.csv">Peak locations and crossover intervals</a><span>One row per pressure, with the fine-grid reference identified separately.</span></li>
+<li><a href="pressure/method_summary.csv">Coverage and reconstruction errors</a><span>Global maximum, strongest local peak and number of competing maxima.</span></li></ul>
+<ul><li><a href="pressure/scores_and_betas.csv">Raw scores, normalized curves and seven coefficients</a><span>One row per method, pressure and temperature, including missing fits.</span></li>
+<li><a href="pressure/histogram_heights.csv">Histogram peaks and excitation densities</a><span>Underlying peak heights, their ratio and total modeled excitations per cubic metre.</span></li></ul>
+</div>
+<p class="note"><a href="pressure/Reading_the_data.txt">Units and numerical conventions</a> · <a href="pressure/original_survey/peak_sampling_check.png">Temperature subsampling check</a> · <a href="pressure/original_survey/entropy_isobars.png">Six isobars side by side</a></p>
+<p class="note">The <a href="histograms/Histogram_explorer.html">offline histogram explorer</a> covers 22 pressures and 201 temperatures. It evaluates the occupation model at stored dispersion nodes. Only the fitted states listed above have entropy results.</p>
+
+</section>
+<section id="controls"><h2>What drives the 2.5 atm peak?</h2>
+<p>These follow-up studies test whether the turnover follows a change in the number of excitations, a change in the histogram shape or a change in the fitted generator. The <a href="controls/Crossover_note.pdf">earlier crossover note</a> describes the physical interpretation and the thermodynamic literature.</p>
+<div class="twocol">
+<ul>
+<li><a href="controls/peak_structure_shannon_check/report.html">Peak structure and Shannon entropy</a><span>Shannon entropy continues rising through the 0.70 K turnover on the same target histograms.</span></li>
+<li><a href="controls/sector_entropy_comparison/full_run/report.html">Separate momentum sectors</a><span>The low- and high-momentum distributions are separated before fitting. Gaussian RBF has selected paths for both sectors.</span></li>
+<li><a href="controls/population_balance_control/full_run/report.html">Fixed population fractions</a><span>The sector shapes evolve while their number fractions are held at three reference values.</span></li>
+<li><a href="controls/population_only_pilot/results/report.html">Population-only pilot</a><span>Seven test temperatures with fixed sector shapes and varying fractions.</span></li>
+</ul>
+<ul>
+<li><a href="controls/population_multiplier_pilot/results/report.html">Population multiplier pilot</a><span>Halving and doubling the high-momentum population tests the direction of peak shifts.</span></li>
+<li><a href="controls/entropy_change_attribution/report.html">Distribution and generator contributions</a><span>Changes in the fitted coefficients account for most of the rise from 0.50 K to each score maximum.</span></li>
+<li><a href="controls/entropy_response_070K/report.html">Temperature response</a><span>Compares the derivative of the inferred score with reference heat capacities.</span></li>
+<li><a href="controls/entropy_corner_audit/report.html">Local variation</a><span>Compares sharp changes in the inferred score with fixed-generator and Shannon curves. See the <a href="controls/entropy_corner_audit/full_range_comparison.png">full-range plot</a>.</span></li>
+</ul></div>
+<p class="note">Five target histograms from 0.55 to 0.75 K · <a href="controls/energy_histograms_055_075/normalized_histograms.png">Normalized</a> · <a href="controls/energy_histograms_055_075/absolute_histograms.png">Absolute density</a></p>
+</section>
+<footer>Reference release · <a href="https://github.com/RDomenikos/Generative-Entropy-Superfluid-Helium/tree/601f6a6472ff1352e9b9ebb0dae6ba6842c641d9">Generative Entropy for Superfluid Helium-4</a> · <a href="https://arxiv.org/abs/2604.24802">Underlying framework</a> · <a href="https://srd.nist.gov/jpcrdreprint/1.555549.pdf">Brooks and Donnelly</a></footer>
+</main>
+<script>
+const states=[{"file": "pressure/curves/p0010.png", "pressure": "0.1", "grid": "Pressure survey · 0.05 K spacing · fit to 1.20 K", "detail": "<strong>Highest local score peak</strong> &nbsp; Cubic spline 1.00 K &nbsp; · &nbsp; Chebyshev 0.45 K &nbsp; · &nbsp; Gaussian RBF 0.45 K<br>Equal-height interval in the target histogram &nbsp; <strong>0.70 to 0.75 K</strong>"}, {"file": "pressure/curves/p0100.png", "pressure": "1", "grid": "Pressure survey · 0.05 K spacing · fit to 1.20 K", "detail": "<strong>Highest local score peak</strong> &nbsp; Cubic spline 0.65 K &nbsp; · &nbsp; Chebyshev 0.40 K &nbsp; · &nbsp; Gaussian RBF 0.40 K<br>Equal-height interval in the target histogram &nbsp; <strong>0.70 to 0.75 K</strong>"}, {"file": "pressure/curves/p0200.png", "pressure": "2", "grid": "Pressure survey · 0.05 K spacing · fit to 1.20 K", "detail": "<strong>Highest local score peak</strong> &nbsp; Cubic spline 1.00 K &nbsp; · &nbsp; Chebyshev 0.55 K &nbsp; · &nbsp; Gaussian RBF 0.50 K<br>Equal-height interval in the target histogram &nbsp; <strong>0.70 to 0.75 K</strong>"}, {"file": "pressure/curves/p0250.png", "pressure": "2.5", "grid": "Fine reference · 0.01 K spacing · fit to 2.10 K", "detail": "<strong>Highest local score peak</strong> &nbsp; Cubic spline 0.70 K &nbsp; · &nbsp; Chebyshev 0.68 K &nbsp; · &nbsp; Gaussian RBF 0.71 K<br>Equal-height interval in the target histogram &nbsp; <strong>0.70 to 0.71 K</strong>"}, {"file": "pressure/curves/p0300.png", "pressure": "3", "grid": "Pressure survey · 0.05 K spacing · fit to 1.20 K", "detail": "<strong>Highest local score peak</strong> &nbsp; Cubic spline 0.70 K &nbsp; · &nbsp; Chebyshev 0.45 K &nbsp; · &nbsp; Gaussian RBF 0.50 K<br>Equal-height interval in the target histogram &nbsp; <strong>0.70 to 0.75 K</strong>"}, {"file": "pressure/curves/p0400.png", "pressure": "4", "grid": "Pressure survey · 0.05 K spacing · fit to 1.20 K", "detail": "<strong>Highest local score peak</strong> &nbsp; Cubic spline 0.70 K &nbsp; · &nbsp; Chebyshev 0.40 K &nbsp; · &nbsp; Gaussian RBF 0.40 K<br>Equal-height interval in the target histogram &nbsp; <strong>0.70 to 0.75 K</strong>"}, {"file": "pressure/curves/p0500.png", "pressure": "5", "grid": "Pressure survey · 0.05 K spacing · fit to 1.20 K", "detail": "<strong>Highest local score peak</strong> &nbsp; Cubic spline 1.10 K &nbsp; · &nbsp; Chebyshev 0.50 K &nbsp; · &nbsp; Gaussian RBF 0.45 K<br>Equal-height interval in the target histogram &nbsp; <strong>0.65 to 0.70 K</strong>"}, {"file": "pressure/curves/p0600.png", "pressure": "6", "grid": "Pressure survey · 0.05 K spacing · fit to 1.20 K", "detail": "<strong>Highest local score peak</strong> &nbsp; Cubic spline 0.80 K &nbsp; · &nbsp; Chebyshev 0.35 K &nbsp; · &nbsp; Gaussian RBF 0.65 K<br>Equal-height interval in the target histogram &nbsp; <strong>0.65 to 0.70 K</strong>"}, {"file": "pressure/curves/p0700.png", "pressure": "7", "grid": "Pressure survey · 0.05 K spacing · fit to 1.20 K", "detail": "<strong>Highest local score peak</strong> &nbsp; Cubic spline 1.00 K &nbsp; · &nbsp; Chebyshev 0.45 K &nbsp; · &nbsp; Gaussian RBF 0.40 K<br>Equal-height interval in the target histogram &nbsp; <strong>0.65 to 0.70 K</strong>"}, {"file": "pressure/curves/p0800.png", "pressure": "8", "grid": "Pressure survey · 0.05 K spacing · fit to 1.20 K", "detail": "<strong>Highest local score peak</strong> &nbsp; Cubic spline 0.40 K &nbsp; · &nbsp; Chebyshev 0.40 K &nbsp; · &nbsp; Gaussian RBF 0.60 K<br>Equal-height interval in the target histogram &nbsp; <strong>0.60 to 0.65 K</strong>"}, {"file": "pressure/curves/p0900.png", "pressure": "9", "grid": "Pressure survey · 0.05 K spacing · fit to 1.20 K", "detail": "<strong>Highest local score peak</strong> &nbsp; Cubic spline 0.45 K &nbsp; · &nbsp; Chebyshev 0.40 K &nbsp; · &nbsp; Gaussian RBF 0.45 K<br>Equal-height interval in the target histogram &nbsp; <strong>0.60 to 0.65 K</strong>"}, {"file": "pressure/curves/p1000.png", "pressure": "10", "grid": "Pressure survey · 0.05 K spacing · fit to 1.20 K", "detail": "<strong>Highest local score peak</strong> &nbsp; Cubic spline 0.70 K &nbsp; · &nbsp; Chebyshev 0.40 K &nbsp; · &nbsp; Gaussian RBF 0.40 K<br>Equal-height interval in the target histogram &nbsp; <strong>0.60 to 0.65 K</strong>"}, {"file": "pressure/curves/p1100.png", "pressure": "11", "grid": "Pressure survey · 0.05 K spacing · fit to 1.20 K", "detail": "<strong>Highest local score peak</strong> &nbsp; Cubic spline 0.75 K &nbsp; · &nbsp; Chebyshev 0.45 K &nbsp; · &nbsp; Gaussian RBF 0.40 K<br>Equal-height interval in the target histogram &nbsp; <strong>0.60 to 0.65 K</strong>"}, {"file": "pressure/curves/p1200.png", "pressure": "12", "grid": "Pressure survey · 0.05 K spacing · fit to 1.20 K", "detail": "<strong>Highest local score peak</strong> &nbsp; Cubic spline 0.50 K &nbsp; · &nbsp; Chebyshev 0.40 K &nbsp; · &nbsp; Gaussian RBF 0.70 K<br>Equal-height interval in the target histogram &nbsp; <strong>0.60 to 0.65 K</strong>"}, {"file": "pressure/curves/p1300.png", "pressure": "13", "grid": "Pressure survey · 0.05 K spacing · fit to 1.20 K", "detail": "<strong>Highest local score peak</strong> &nbsp; Cubic spline 0.60 K &nbsp; · &nbsp; Chebyshev 0.40 K &nbsp; · &nbsp; Gaussian RBF 0.40 K<br>Equal-height interval in the target histogram &nbsp; <strong>0.60 to 0.65 K</strong>"}, {"file": "pressure/curves/p1400.png", "pressure": "14", "grid": "Pressure survey · 0.05 K spacing · fit to 1.20 K", "detail": "<strong>Highest local score peak</strong> &nbsp; Cubic spline 0.40 K &nbsp; · &nbsp; Chebyshev 0.40 K &nbsp; · &nbsp; Gaussian RBF 0.40 K<br>Equal-height interval in the target histogram &nbsp; <strong>0.55 to 0.60 K</strong>"}, {"file": "pressure/curves/p1500.png", "pressure": "15", "grid": "Pressure survey · 0.05 K spacing · fit to 1.20 K", "detail": "<strong>Highest local score peak</strong> &nbsp; Cubic spline 0.40 K &nbsp; · &nbsp; Chebyshev 0.40 K &nbsp; · &nbsp; Gaussian RBF 0.40 K<br>Equal-height interval in the target histogram &nbsp; <strong>0.55 to 0.60 K</strong>"}, {"file": "pressure/curves/p1600.png", "pressure": "16", "grid": "Pressure survey · 0.05 K spacing · fit to 1.20 K", "detail": "<strong>Highest local score peak</strong> &nbsp; Cubic spline 1.05 K &nbsp; · &nbsp; Chebyshev 0.40 K &nbsp; · &nbsp; Gaussian RBF 0.40 K<br>Equal-height interval in the target histogram &nbsp; <strong>0.55 to 0.60 K</strong>"}, {"file": "pressure/curves/p1700.png", "pressure": "17", "grid": "Pressure survey · 0.05 K spacing · fit to 1.20 K", "detail": "<strong>Highest local score peak</strong> &nbsp; Cubic spline 0.85 K &nbsp; · &nbsp; Chebyshev 0.40 K &nbsp; · &nbsp; Gaussian RBF 0.35 K<br>Equal-height interval in the target histogram &nbsp; <strong>0.55 to 0.60 K</strong>"}, {"file": "pressure/curves/p1800.png", "pressure": "18", "grid": "Pressure survey · 0.05 K spacing · fit to 1.20 K", "detail": "<strong>Highest local score peak</strong> &nbsp; Cubic spline 0.70 K &nbsp; · &nbsp; Chebyshev no qualifying peak &nbsp; · &nbsp; Gaussian RBF 0.30 K<br>Equal-height interval in the target histogram &nbsp; <strong>0.55 to 0.60 K</strong>"}, {"file": "pressure/curves/p1900.png", "pressure": "19", "grid": "Pressure survey · 0.05 K spacing · fit to 1.20 K", "detail": "<strong>Highest local score peak</strong> &nbsp; Cubic spline no qualifying peak &nbsp; · &nbsp; Chebyshev 0.40 K &nbsp; · &nbsp; Gaussian RBF 0.40 K<br>Equal-height interval in the target histogram &nbsp; <strong>0.55 to 0.60 K</strong>"}, {"file": "pressure/curves/p2000.png", "pressure": "20", "grid": "Pressure survey · 0.05 K spacing · fit to 1.20 K", "detail": "<strong>Highest local score peak</strong> &nbsp; Cubic spline 0.40 K &nbsp; · &nbsp; Chebyshev 0.40 K &nbsp; · &nbsp; Gaussian RBF 0.40 K<br>Equal-height interval in the target histogram &nbsp; <strong>0.55 to 0.60 K</strong>"}];
+const byId=id=>document.getElementById(id);
+const menu=byId('pressure');
+function selectPressure(i){
+  const s=states[i];
+  menu.selectedIndex=i;
+  byId('prev').disabled=i===0;
+  byId('next').disabled=i===states.length-1;
+  byId('gridLabel').textContent=s.grid;
+  byId('caption').innerHTML=s.detail;
+  const plot=byId('plot');
+  plot.alt='Normalized generative entropy versus temperature at '+s.pressure+' atm';
+  plot.src=s.file;
+}
+menu.onchange=()=>selectPressure(menu.selectedIndex);
+byId('prev').onclick=()=>selectPressure(menu.selectedIndex-1);
+byId('next').onclick=()=>selectPressure(menu.selectedIndex+1);
+selectPressure(3);
+</script>
+</body>
+</html>

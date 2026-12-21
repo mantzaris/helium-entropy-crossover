@@ -1,0 +1,16 @@
+{
+  "caption": "A uses a root-linearization diagnostic with recomputed peak centers. B reduces the perturbation to 92 percent for the uniform-temperature check. C compares independent errors with a common standardized energy error. D tests a known quartic bowl. Its recovery does not validate that bowl for the tabulated SVP spectrum.",
+  "dpi": 310,
+  "files": {
+    "PHYS-P3-F05.pdf": "023b2fc5aa1af3b3ff81a807b541495abcb72bdbf50a4baa699fa849365e713f",
+    "PHYS-P3-F05.png": "7ef34dd527654738565720088728fed8aeb724caffcb59e41408b7ab4999ee9e",
+    "points.csv": "d2a5547185e6e8da40c7afc5b34c66efe985a4f724cd0ae41feb86dda037d0fa"
+  },
+  "inputs": {
+    "bowl": "3240a2c6fbaeb1d0c896dca8bf3f6283b114acce6d1b5aee2fdf38036f77ed82",
+    "mask_validation": "79b82b0101b3a1d48cc7ac0744c8566c3160e065d8f86dbb9a6ac5bccda3d379",
+    "mechanism": "09bcbd1b1d710a2f78971e70edd5ece4401fa7a581153b0d814d187c8bda1310",
+    "nonlinear": "32024aebebf88d0e499bcfced9e41903243df34494a7219203a12db0e44454aa",
+    "uniform": "42c722e9ab9c029cea106a34861cdb0a07d1dbd87639a89f1f24fef81b96c82e"
+  }
+}

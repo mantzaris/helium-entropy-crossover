@@ -1,0 +1,14 @@
+{
+  "caption": "A compares a model with a corrected empirical fit at fixed molar volume. The temperature offsets illustrate calibration sensitivity. B and C deform the reconstructed SVP spectrum while matching its heat capacity at 0.85 K. D uses 1,000 Poisson replicates for each Gaussian width and incident population scale. There are no measured crossing points.",
+  "dpi": 310,
+  "files": {
+    "PHYS-F07.pdf": "87d8e5be1a560b1da1c16a681f473f88274b19dd79894abdaa79789ca8be8cb1",
+    "PHYS-F07.png": "83814650bbe28936bf50787aaebcb29eab7e4c20b22cde0c1e0dec60b22049ec",
+    "points.csv": "53f8258d944d2a3b0b1e6d077194be7ba0751f42ffdce0fca841ce0e92de8534"
+  },
+  "inputs": {
+    "bulk": "4ec9f2fa49b4c9f5bb415ae7cc2f930b1f33f9a2e0eb4467091979d036bbf619",
+    "counts": "9f88ef794ed16cb8ab276000fb1de723b5cca77a1a61776b5ffd37523a18b245",
+    "deformation": "843a7a514aaaf370db9cb850c5c1e73fc221d1a03cdce8ff17399e5ddcfd1d68"
+  }
+}

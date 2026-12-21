@@ -1,0 +1,12 @@
+phase,worker_status,baseline_outcome,count
+baseline,ok,complete,1358
+baseline,ok,no saved iterate,14
+baseline,ok,timeout,77
+candidates,ok,,1446
+candidates,timeout,,3
+graph,ok,,63
+library,ok,,63
+pass1,ok,,273
+pass1,timeout,,42
+pass2,ok,,351
+pass2,timeout,,30

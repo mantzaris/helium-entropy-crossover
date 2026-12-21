@@ -1,0 +1,14 @@
+{
+  "caption": "A and B report signed finite-difference ratios in the release normalization. The two component orders have the same total. C uses the normalized archived forward states at the raw maximum and the next 10 mK sample, with no coarse error budgets. D compares the sampled maximum within the 0.45\u20131.05 K window under alternative midpoint and chord normalizations (cap fraction f). Overlapping points denote agreement. These changes do not assign causal fractions.",
+  "dpi": 310,
+  "files": {
+    "MATH-P4-F02.pdf": "0cd56772915657b777e3ade8901ae0d3c234a3792eded96fe4a784316d3e5bf4",
+    "MATH-P4-F02.png": "73cf65bf2cc0c987dcdce6a35029faccbb84b2456f7d7825affa14ea250174e0",
+    "points.csv": "07bca895cc2693172d98ce04acb9148b8f64a981a6f5aebcad0d7d748c4dd744"
+  },
+  "inputs": {
+    "actual_forward_order": "7ddf6d0c8b88672614d76af01c9e5958bbba69eb97620807afc64b6c6c3a41f2",
+    "gauge_phases": "c1c53ec2d9be25b3d14a2b0e19f97b7542411536db2c9ed44dd9e821b0ce12e9",
+    "phases": "a62bea70847418a0b15b860a7452c131bbf923ebbe4bca28f9e5693be1d940e9"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "pressure_atm": 2.5,
+  "fine_temperatures": 201,
+  "training_temperatures": 21,
+  "energy_upper_K": 27.75,
+  "native_energy_width_K": 0.015625,
+  "window_K": 0.0625,
+  "stride_K": 0.03125,
+  "coarse_dense_max_fractional_bin_difference": 2.0612546990175712e-16
+}
